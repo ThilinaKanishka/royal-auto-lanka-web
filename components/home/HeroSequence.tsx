@@ -118,7 +118,7 @@ export default function HeroSequence({ manifest }: { manifest: FrameManifest | n
       <section className="relative flex min-h-svh items-end overflow-hidden bg-ink">
         {manifest ? (
           <Image
-            src={frameUrl(manifest, "desktop", Math.floor(manifest.frameCount * 0.5), false)}
+            src={frameUrl(manifest, "desktop", 0, false)}
             alt=""
             fill
             priority
