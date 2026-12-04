@@ -14,17 +14,6 @@ export type FrameManifest = {
 
 export type FrameSet = "desktop" | "mobile";
 
-export async function loadManifest(name: string): Promise<FrameManifest | null> {
-  try {
-    const res = await fetch(`/frames/${name}/manifest.json`, { cache: "no-cache" });
-    if (!res.ok) return null;
-    const m = (await res.json()) as FrameManifest;
-    return m && m.frameCount > 0 ? m : null;
-  } catch {
-    return null;
-  }
-}
-
 /** Phones (and data-saver mode) get the lighter, lower-resolution frames. */
 export function pickFrameSet(): FrameSet {
   const small = window.matchMedia("(max-width: 767px)").matches;
@@ -32,9 +21,11 @@ export function pickFrameSet(): FrameSet {
   return small || conn?.saveData ? "mobile" : "desktop";
 }
 
-export function frameUrl(m: FrameManifest, set: FrameSet, index: number) {
+/** `versioned` adds ?v=<version> for long-term caching (canvas frames). Leave it
+ *  off for next/image, which does not accept query strings on local images. */
+export function frameUrl(m: FrameManifest, set: FrameSet, index: number, versioned = true) {
   const n = String(index + 1).padStart(4, "0");
-  return `/frames/${m.name}/${set}/${n}.webp${m.version ? `?v=${m.version}` : ""}`;
+  return `/frames/${m.name}/${set}/${n}.webp${versioned && m.version ? `?v=${m.version}` : ""}`;
 }
 
 type Options = {
@@ -106,8 +97,13 @@ export class FrameSequence {
   async loadAll(concurrency = 6) {
     const order: number[] = [];
     const seen = new Set<number>([0]);
-    for (let i = 0; i < this.count; i += 6) if (!seen.has(i)) (order.push(i), seen.add(i));
-    for (let i = 0; i < this.count; i++) if (!seen.has(i)) (order.push(i), seen.add(i));
+    const add = (i: number) => {
+      if (seen.has(i)) return;
+      order.push(i);
+      seen.add(i);
+    };
+    for (let i = 0; i < this.count; i += 6) add(i);
+    for (let i = 0; i < this.count; i++) add(i);
 
     let cursor = 0;
     const worker = async () => {

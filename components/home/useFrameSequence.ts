@@ -1,21 +1,20 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
-import { FrameSequence, loadManifest, pickFrameSet, type FrameManifest } from "@/lib/frameSequence";
+import { FrameSequence, pickFrameSet, type FrameManifest } from "@/lib/frameSequence";
 
 export type SequenceStatus = "loading" | "ready" | "missing";
 
 /**
- * Connects a <canvas> to /public/frames/<name>/.
- * status "missing" means the video has not been added yet: show the placeholder.
+ * Connects a <canvas> to the frames described by `manifest`.
+ * A null manifest means the video has not been added yet: status "missing".
  */
 export function useFrameSequence(
-  name: string,
+  manifest: FrameManifest | null,
   canvasRef: RefObject<HTMLCanvasElement | null>,
   options?: { focusX?: number; focusY?: number; enabled?: boolean },
 ) {
-  const [status, setStatus] = useState<SequenceStatus>("loading");
-  const [manifest, setManifest] = useState<FrameManifest | null>(null);
+  const [loaded, setLoaded] = useState(false);
   const seqRef = useRef<FrameSequence | null>(null);
   const progressRef = useRef(0);
   const enabled = options?.enabled ?? true;
@@ -23,33 +22,29 @@ export function useFrameSequence(
   const focusY = options?.focusY;
 
   useEffect(() => {
+    if (!manifest || !enabled || !canvasRef.current) return;
     let cancelled = false;
-    loadManifest(name).then(async (m) => {
+    const seq = new FrameSequence(canvasRef.current, manifest, pickFrameSet(), { focusX, focusY });
+    seqRef.current = seq;
+    seq.setProgress(progressRef.current);
+    seq.loadFirst().then(() => {
       if (cancelled) return;
-      setManifest(m);
-      if (!m) return setStatus("missing");
-      if (!enabled || !canvasRef.current) return setStatus("ready");
-
-      const seq = new FrameSequence(canvasRef.current, m, pickFrameSet(), { focusX, focusY });
-      seqRef.current = seq;
-      seq.setProgress(progressRef.current);
-      await seq.loadFirst();
-      if (cancelled) return;
-      setStatus("ready");
+      setLoaded(true);
       seq.loadAll();
     });
     return () => {
       cancelled = true;
-      seqRef.current?.dispose();
+      seq.dispose();
       seqRef.current = null;
     };
-  }, [name, canvasRef, enabled, focusX, focusY]);
+  }, [manifest, canvasRef, enabled, focusX, focusY]);
 
-  /** Call from a ScrollTrigger update with a value between 0 and 1. */
+  /** Call from a scroll animation with a value between 0 and 1. */
   const setProgress = useCallback((p: number) => {
     progressRef.current = p;
     seqRef.current?.setProgress(p);
   }, []);
 
-  return { status, manifest, setProgress };
+  const status: SequenceStatus = !manifest ? "missing" : loaded ? "ready" : "loading";
+  return { status, setProgress };
 }

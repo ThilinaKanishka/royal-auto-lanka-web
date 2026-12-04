@@ -1,0 +1,208 @@
+import type { Metadata } from "next";
+import { hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { notFound } from "next/navigation";
+import { routing, type AppLocale } from "@/i18n/routing";
+import { Link } from "@/i18n/navigation";
+import { siteConfig, whatsappLink } from "@/config/site";
+import { localeAlternates, localeUrl, ogLocale } from "@/lib/seo";
+import { formatNumber, getAllVehicles, getRelatedVehicles, getVehicle, vehicleName, type Vehicle } from "@/lib/vehicles";
+import VehicleGallery from "@/components/vehicles/VehicleGallery";
+import VehicleCard from "@/components/vehicles/VehicleCard";
+import Reveal from "@/components/ui/Reveal";
+import { ArrowLeft, Phone, WhatsApp } from "@/components/ui/icons";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getAllVehicles().map((v) => ({ slug: v.slug }));
+}
+
+async function describe(v: Vehicle, locale: AppLocale) {
+  const t = await getTranslations({ locale, namespace: "vehicle" });
+  return {
+    price: t("price", { amount: formatNumber(v.price) }),
+    mileage: t("mileage", { value: formatNumber(v.mileageKm) }),
+    fuel: t(`fuel.${v.fuel}`),
+    transmission: t(`transmission.${v.transmission}`),
+  };
+}
+
+export async function generateMetadata({ params }: PageProps<"/[locale]/inventory/[slug]">): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const v = getVehicle(slug);
+  if (!hasLocale(routing.locales, locale) || !v) return {};
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const d = await describe(v, locale);
+  const name = vehicleName(v);
+  const title = t("vehicleTitle", { year: String(v.manufactureYear), name });
+  const description = t("vehicleDescription", { year: String(v.manufactureYear), name, ...d });
+
+  return {
+    title,
+    description,
+    alternates: localeAlternates(locale, `/inventory/${v.slug}`),
+    openGraph: {
+      title,
+      description,
+      url: `/${locale}/inventory/${v.slug}`,
+      locale: ogLocale[locale],
+      images: [{ url: v.images[0], width: 1600, height: 1000, alt: name }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [v.images[0]] },
+  };
+}
+
+export default async function VehiclePage({ params }: PageProps<"/[locale]/inventory/[slug]">) {
+  const { locale, slug } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  const v = getVehicle(slug);
+  if (!v) notFound();
+  setRequestLocale(locale);
+
+  const t = await getTranslations({ locale, namespace: "vehicle" });
+  const wa = await getTranslations({ locale, namespace: "whatsapp" });
+  const d = await describe(v, locale);
+  const name = vehicleName(v);
+  const pageUrl = localeUrl(locale, `/inventory/${v.slug}`);
+
+  // WhatsApp message pre-filled in the visitor's current language
+  const waMessage = v.sold
+    ? wa("vehicleSold", { year: String(v.manufactureYear), name, url: pageUrl })
+    : wa("vehicle", { year: String(v.manufactureYear), name, price: d.price, url: pageUrl });
+
+  const specs: { label: string; value: string }[] = [
+    { label: t("labels.manufactureYear"), value: String(v.manufactureYear) },
+    { label: t("labels.registrationYear"), value: String(v.registrationYear) },
+    { label: t("labels.mileage"), value: d.mileage },
+    { label: t("labels.engine"), value: t("engineCc", { value: formatNumber(v.engineCc) }) },
+    { label: t("labels.fuel"), value: d.fuel },
+    { label: t("labels.transmission"), value: d.transmission },
+    { label: t("labels.colour"), value: v.colour[locale] },
+    { label: t("labels.owners"), value: String(v.owners) },
+  ];
+
+  const related = getRelatedVehicles(v, 3);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Car",
+    name,
+    brand: { "@type": "Brand", name: v.brand },
+    model: v.model,
+    vehicleModelDate: String(v.manufactureYear),
+    productionDate: String(v.manufactureYear),
+    mileageFromOdometer: { "@type": "QuantitativeValue", value: v.mileageKm, unitCode: "KMT" },
+    fuelType: v.fuel,
+    vehicleTransmission: v.transmission,
+    color: v.colour.en,
+    numberOfPreviousOwners: v.owners,
+    itemCondition: "https://schema.org/UsedCondition",
+    image: v.images.map((src) => `${siteConfig.url}${src}`),
+    description: v.description[locale],
+    url: pageUrl,
+    offers: {
+      "@type": "Offer",
+      price: v.price,
+      priceCurrency: "LKR",
+      availability: v.sold ? "https://schema.org/SoldOut" : "https://schema.org/InStock",
+      seller: { "@type": "AutoDealer", name: siteConfig.name },
+    },
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+
+      <div className="mx-auto max-w-[1400px] px-5 pt-28 pb-20 sm:px-8 sm:pt-36">
+        <Link href="/inventory" className="group mb-8 inline-flex items-center gap-2 text-sm text-mist transition-colors hover:text-gold">
+          <ArrowLeft className="transition-transform duration-500 group-hover:-translate-x-1" />
+          {t("back")}
+        </Link>
+
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">
+          <VehicleGallery images={v.images} name={name} sold={v.sold} />
+
+          {/* Summary + actions */}
+          <aside className="lg:sticky lg:top-28 lg:self-start">
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="eyebrow">{v.brand}</p>
+              {v.sold && (
+                <span className="rounded-full bg-cream px-3 py-1 text-xs font-semibold text-ink">
+                  <span className="btn-label">{t("sold")}</span>
+                </span>
+              )}
+            </div>
+            <h1 className="mt-3 font-display text-4xl leading-tight sm:text-5xl">{v.model}</h1>
+            <p className="mt-2 text-mist">
+              {v.manufactureYear} · {d.mileage} · {d.fuel} · {d.transmission}
+            </p>
+
+            <div className="mt-8 rounded-2xl border border-line bg-panel p-6">
+              <p className="text-xs text-mist">{t("priceLabel")}</p>
+              <div className="mt-1 flex flex-wrap items-baseline gap-3">
+                <p className={`font-display text-3xl sm:text-4xl ${v.sold ? "text-mist line-through decoration-1" : "text-gold-light"}`}>
+                  {d.price}
+                </p>
+                {v.negotiable && !v.sold && (
+                  <span className="rounded-full border border-gold/60 px-3 py-1 text-xs text-gold-light">{t("negotiable")}</span>
+                )}
+              </div>
+
+              {v.sold && <p className="mt-4 text-sm text-cream/80">{t("soldNotice")}</p>}
+
+              <div className="mt-6 flex flex-col gap-3">
+                <a href={whatsappLink(waMessage)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp min-h-14 w-full text-base">
+                  <WhatsApp />
+                  <span className="btn-label">{v.sold ? t("askSimilar") : t("inquire")}</span>
+                </a>
+                <a href={`tel:${siteConfig.phoneLink}`} className="btn btn-ghost w-full">
+                  <Phone />
+                  <span className="btn-label">{t("call")}</span>
+                  <span className="text-mist">{siteConfig.phoneDisplay}</span>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        {/* Details */}
+        <Reveal className="mt-20 grid gap-12 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">
+          <section data-reveal>
+            <h2 className="eyebrow mb-6">{t("description")}</h2>
+            <p className="text-lg leading-relaxed text-cream/85">{v.description[locale]}</p>
+
+            <h3 className="eyebrow mt-12 mb-4">{t("labels.condition")}</h3>
+            <p className="rounded-2xl border border-line bg-panel p-6 text-cream/80">{v.conditionNotes[locale]}</p>
+          </section>
+
+          <section data-reveal>
+            <h2 className="eyebrow mb-6">{t("specs")}</h2>
+            <table className="w-full text-sm">
+              <tbody>
+                {specs.map((s) => (
+                  <tr key={s.label} className="border-b border-line">
+                    <th scope="row" className="py-4 pr-4 text-left font-normal text-mist">{s.label}</th>
+                    <td className="py-4 text-right text-cream">{s.value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        </Reveal>
+
+        {related.length > 0 && (
+          <Reveal as="section" className="mt-28">
+            <div className="hairline mb-16" />
+            <h2 data-reveal className="display-md caps mb-10">{t("related")}</h2>
+            <div className="grid gap-6 sm:grid-cols-2 lg:gap-8 xl:grid-cols-3">
+              {related.map((r) => (
+                <VehicleCard key={r.slug} vehicle={r} reveal />
+              ))}
+            </div>
+          </Reveal>
+        )}
+      </div>
+    </>
+  );
+}

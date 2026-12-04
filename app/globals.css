@@ -104,6 +104,11 @@ body {
   html[lang="ta"] { --display-scale: 0.68; }
 }
 
+/* Sinhala/Tamil spec labels are long: use two columns in vehicle cards */
+html:not([lang="en"]) .spec-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 /* Uppercase + tracking: ENGLISH ONLY */
 html[lang="en"] .caps {
   text-transform: uppercase;

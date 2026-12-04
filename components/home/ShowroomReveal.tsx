@@ -5,16 +5,16 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { gsap } from "@/lib/gsap";
-import { frameUrl } from "@/lib/frameSequence";
+import { frameUrl, type FrameManifest } from "@/lib/frameSequence";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 import SplitWords from "@/components/ui/SplitWords";
 import { ArrowRight } from "@/components/ui/icons";
 import { useFrameSequence, type SequenceStatus } from "./useFrameSequence";
 
-const FRAMES = "showroom"; // /public/frames/showroom  (from /public/videos/showroom.mp4)
+// Frames: /public/frames/showroom  (from /public/videos/showroom.mp4), passed in as `manifest` (null until the video is added)
 const SCROLL_LENGTH = 2.2;
 
-export default function ShowroomReveal() {
+export default function ShowroomReveal({ manifest }: { manifest: FrameManifest | null }) {
   const t = useTranslations("showroom");
   const reduced = useReducedMotion();
 
@@ -26,7 +26,7 @@ export default function ShowroomReveal() {
   const textRef = useRef<HTMLParagraphElement>(null);
   const ctaRef = useRef<HTMLDivElement>(null);
 
-  const { status, manifest, setProgress } = useFrameSequence(FRAMES, canvasRef, { enabled: !reduced });
+  const { status, setProgress } = useFrameSequence(manifest, canvasRef, { enabled: !reduced });
 
   useEffect(() => {
     if (reduced || !sectionRef.current) return;
@@ -56,6 +56,7 @@ export default function ShowroomReveal() {
         .fromTo("[data-car]", { autoAlpha: 0, y: 50, scale: 0.94 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.45, ease: "power2.out" }, 0.08)
         .fromTo("[data-floor]", { autoAlpha: 0, scaleX: 0.2 }, { autoAlpha: 1, scaleX: 1, duration: 0.4, ease: "power2.out" }, 0.15)
         // copy
+        .to("[data-car]", { opacity: 0.45, duration: 0.2 }, 0.42)
         .fromTo(eyebrowRef.current, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.1 }, 0.42)
         .to(words, { autoAlpha: 1, yPercent: 0, duration: 0.14, stagger: 0.02, ease: "power3.out" }, 0.46)
         .fromTo(textRef.current, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.12 }, 0.64)
@@ -69,7 +70,7 @@ export default function ShowroomReveal() {
       <section className="relative flex min-h-svh items-end justify-center overflow-hidden bg-ink">
         {manifest ? (
           <Image
-            src={frameUrl(manifest, "desktop", manifest.frameCount - 1)}
+            src={frameUrl(manifest, "desktop", manifest.frameCount - 1, false)}
             alt=""
             fill
             sizes="100vw"
@@ -116,13 +117,13 @@ function ShowroomPlaceholder({ status, animated = false }: { status: SequenceSta
         className={`absolute inset-x-0 top-0 mx-auto h-[85%] w-[min(1100px,140vw)] origin-top bg-[radial-gradient(50%_100%_at_50%_0%,rgba(236,232,220,0.20),rgba(181,154,110,0.08)_45%,transparent_75%)] ${hidden}`}
       />
       {/* car */}
-      <div className="absolute inset-x-0 top-[24%] mx-auto w-[min(880px,86vw)] sm:top-[20%]">
+      <div className="absolute inset-x-0 top-[22%] mx-auto w-[min(700px,84vw)] sm:top-[13%]">
         <div data-car className={hidden}>
           <Image src="/images/car-lineart.png" alt="" width={1380} height={444} sizes="(min-width: 1024px) 880px, 86vw" className="h-auto w-full opacity-90" />
         </div>
         <div
           data-floor
-          className={`mx-auto mt-1 h-px w-[110%] -translate-x-[4.5%] bg-gradient-to-r from-transparent via-gold to-transparent ${hidden}`}
+          className={`mx-auto mt-1 h-px w-[110%] -translate-x-[4.5%] bg-linear-to-r from-transparent via-gold to-transparent ${hidden}`}
         />
       </div>
       <div className="grain absolute inset-0" />
@@ -133,8 +134,8 @@ function ShowroomPlaceholder({ status, animated = false }: { status: SequenceSta
 function Shade() {
   return (
     <>
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-ink to-transparent" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-ink via-ink/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/3 bg-linear-to-b from-ink to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-ink via-ink/70 to-transparent" />
     </>
   );
 }
@@ -161,7 +162,7 @@ function Copy({
       <p ref={refs?.eyebrowRef} {...reveal} className="eyebrow mb-5">
         {t("eyebrow")}
       </p>
-      <h2 ref={refs?.headingRef} {...reveal} className="display-xl caps max-w-5xl">
+      <h2 ref={refs?.headingRef} {...reveal} className="display-lg caps max-w-4xl">
         <SplitWords text={t("heading")} />
       </h2>
       <p ref={refs?.textRef} {...reveal} className="mt-6 max-w-xl text-base text-cream/75 sm:text-lg">
