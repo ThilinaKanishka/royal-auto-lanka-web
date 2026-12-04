@@ -253,11 +253,14 @@ html[data-splash="play"] body {
   mask-composite: intersect;
 }
 @media (orientation: portrait) {
-  /* the crest sits in the middle of a wide video: enlarge it on phones */
+  /* the crest sits in the middle of a wide video: enlarge it on phones, and
+     feather the top/bottom edges so the video melts into the cream background */
   .splash-video {
     width: 190vw;
     max-width: none;
     height: auto;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 13%, #000 87%, transparent);
+    mask-image: linear-gradient(180deg, transparent, #000 13%, #000 87%, transparent);
   }
 }
 
