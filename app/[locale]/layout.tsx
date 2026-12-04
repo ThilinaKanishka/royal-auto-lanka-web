@@ -21,6 +21,7 @@ import SmoothScroll from "@/components/layout/SmoothScroll";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
+import BootScript from "@/components/layout/BootScript";
 
 // --- Fonts -------------------------------------------------------------------
 // English: Cinzel (headings) + Inter (body).
@@ -97,9 +98,10 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   return (
     <html lang={locale} className={fontVars} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        <BootScript code={bootScript} />
       </head>
-      <body>
+      {/* Browser extensions (e.g. Grammarly) add attributes to <body> before React loads */}
+      <body suppressHydrationWarning>
         <NextIntlClientProvider>
           <IntroProvider>
             <a href="#main" className="skip-link">

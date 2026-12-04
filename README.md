@@ -74,25 +74,19 @@ numbers in "Driven by trust") are in **`config/site.ts`** — every placeholder 
 
 ---
 
-## 4. Add your hero and showroom videos
+## 4. Change the hero and showroom pictures
 
-1. Put the videos in `public/videos/`:
-   - `public/videos/hero.mp4` — the first scroll scene (already added)
-   - `public/videos/showroom.mp4` — the car revealed in the showroom
-2. Run the frame extractor:
+The two big scroll scenes use photos:
 
-   ```bash
-   npm run frames              # converts every video in public/videos (except logo-intro)
-   npm run frames showroom     # or just one video
-   ```
+- `public/images/hero.webp` — first scene (headlights glow, slow zoom while scrolling)
+- `public/images/showroom.webp` — car under the ceiling spotlight
 
-   This creates `public/frames/<video-name>/desktop/`, `…/mobile/` (lighter frames for phones)
-   and a `manifest.json`. ffmpeg is included through the `ffmpeg-static` package; if you have
-   ffmpeg installed system-wide it is used instead. On Windows run it from **Git Bash** or any
-   terminal where `bash` works.
-3. Restart `npm run dev`. Until a video's frames exist, that section shows an animated placeholder.
+To change one, replace the file with a new picture of the **same size (1920×1072)** and the same name.
+If the car is in a different place, update the positions at the top of the component:
 
-Tips: 4–8 second clips work best. Smaller files: `FPS=20 QUALITY=55 npm run frames`.
+- `components/home/Hero.tsx` → `HEADLIGHTS` (percent of the picture's width/height) and `focusXMobile`
+  (which part of the picture phones show: `0` = left edge, `1` = right edge)
+- `components/home/ShowroomReveal.tsx` → `SPOT` (the spotlight) and `focusXMobile`
 
 **Logo intro:** to replace it, overwrite `public/videos/logo-intro.mp4` and run `npm run intro`
 (creates the compressed `logo-intro-web.mp4` + `.webm` the site actually uses).
@@ -117,12 +111,12 @@ Every push to GitHub redeploys the site automatically — including vehicle chan
 
 ```
 app/[locale]/              pages (home, inventory, inventory/[slug]) for /en /si /ta
-components/home/           hero scroll video, showroom, brands, latest, about, why us, CTA
+components/home/           hero, showroom, brands, latest, about, why us, CTA
 components/vehicles/       vehicle card, inventory filters, gallery
 components/layout/         navbar, language switcher, footer, WhatsApp button, smooth scroll
 components/intro/          logo splash screen
 config/site.ts             business details  ← edit me
 data/vehicles.json         inventory          ← edit me
 messages/*.json            translations       ← edit me
-scripts/                   ffmpeg scripts (frames + intro)
+scripts/                   ffmpeg script for the logo intro
 ```
