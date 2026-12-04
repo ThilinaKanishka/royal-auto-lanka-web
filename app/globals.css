@@ -1,0 +1,349 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Brand tokens (taken from the Royal Auto Lanka crest)
+--------------------------------------------------------------------------- */
+@theme inline {
+  --color-ink: #111619;
+  --color-panel: #1a2126;
+  --color-panel-2: #222b31;
+  --color-line: rgb(236 232 220 / 0.1);
+  --color-gold: #b59a6e;
+  --color-gold-light: #d2bc94;
+  --color-cream: #ece8dc;
+  --color-mist: #a7a9a3;
+  --color-splash: #efe9dc;
+  --color-whatsapp: #25d366;
+
+  --font-display: var(--ff-display);
+  --font-sans: var(--ff-body);
+
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------------------------------------------------------------------------
+   Per-language typography
+   - English: Cinzel headings + Inter body, uppercase + letter-spacing allowed
+   - Sinhala / Tamil: Noto fonts, NEVER uppercase, smaller display sizes and
+     taller line-height because the words are longer and have tall glyphs.
+--------------------------------------------------------------------------- */
+:root {
+  --ff-display: var(--font-cinzel), "Times New Roman", serif;
+  --ff-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --display-scale: 1;
+  --display-leading: 1.02;
+  --body-leading: 1.65;
+  color-scheme: dark;
+}
+
+html[lang="si"] {
+  --ff-display: var(--font-serif-si), var(--font-cinzel), serif;
+  --ff-body: var(--font-sans-si), var(--font-inter), ui-sans-serif, sans-serif;
+  --display-scale: 0.7;
+  --display-leading: 1.32;
+  --body-leading: 1.85;
+}
+
+html[lang="ta"] {
+  --ff-display: var(--font-serif-ta), var(--font-cinzel), serif;
+  --ff-body: var(--font-sans-ta), var(--font-inter), ui-sans-serif, sans-serif;
+  --display-scale: 0.6;
+  --display-leading: 1.36;
+  --body-leading: 1.9;
+}
+
+html {
+  background: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-family: var(--ff-body);
+  line-height: var(--body-leading);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+/* Large display headings — sizes shrink for Sinhala/Tamil via --display-scale */
+@utility display-xl {
+  font-family: var(--ff-display);
+  font-weight: 500;
+  font-size: calc(clamp(2.5rem, 7.4vw, 8rem) * var(--display-scale-xl, var(--display-scale)));
+  line-height: var(--display-leading);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+@utility display-lg {
+  font-family: var(--ff-display);
+  font-weight: 500;
+  font-size: calc(clamp(2.25rem, 5.6vw, 5.75rem) * var(--display-scale));
+  line-height: var(--display-leading);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+@utility display-md {
+  font-family: var(--ff-display);
+  font-weight: 500;
+  font-size: calc(clamp(1.6rem, 3.2vw, 2.75rem) * max(var(--display-scale), 0.8));
+  line-height: max(var(--display-leading), 1.2);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+/* Tamil/Sinhala get a little more room on phones where every pixel counts */
+@media (max-width: 640px) {
+  html[lang="si"] { --display-scale: 0.78; }
+  html[lang="ta"] { --display-scale: 0.68; }
+}
+
+/* Uppercase + tracking: ENGLISH ONLY */
+html[lang="en"] .caps {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+html[lang="en"] .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.7rem;
+}
+.eyebrow {
+  font-family: var(--ff-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-gold);
+}
+html[lang="en"] .btn-label {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+}
+
+/* ---------------------------------------------------------------------------
+   Buttons
+--------------------------------------------------------------------------- */
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.7rem 1.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    line-height: 1.25;
+    text-align: center;
+    transition:
+      background-color 0.5s var(--ease-lux),
+      color 0.5s var(--ease-lux),
+      border-color 0.5s var(--ease-lux),
+      transform 0.5s var(--ease-lux),
+      box-shadow 0.5s var(--ease-lux);
+    max-width: 100%;
+  }
+  .btn:focus-visible {
+    outline: 2px solid var(--color-gold-light);
+    outline-offset: 3px;
+  }
+  .btn-gold {
+    background: var(--color-gold);
+    color: var(--color-ink);
+    box-shadow: 0 10px 30px -12px rgb(181 154 110 / 0.6);
+  }
+  .btn-gold:hover {
+    background: var(--color-gold-light);
+    transform: translateY(-2px);
+  }
+  .btn-ghost {
+    border: 1px solid rgb(236 232 220 / 0.25);
+    color: var(--color-cream);
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-gold);
+    color: var(--color-gold-light);
+  }
+  .btn-whatsapp {
+    background: var(--color-whatsapp);
+    color: #06290f;
+  }
+  .btn-whatsapp:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+  }
+
+  .field {
+    width: 100%;
+    min-height: 2.9rem;
+    border-radius: 0.6rem;
+    border: 1px solid var(--color-line);
+    background: var(--color-panel);
+    color: var(--color-cream);
+    padding: 0.55rem 0.9rem;
+    font-size: 0.92rem;
+    transition: border-color 0.3s;
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--color-gold);
+  }
+  select.field {
+    appearance: none;
+    padding-right: 2.25rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23b59a6e' stroke-width='1.5'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.9rem center;
+  }
+}
+
+/* Gold hairline used as a divider */
+.hairline {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  opacity: 0.5;
+}
+
+/* Film-grain overlay for a cinematic feel */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("/images/grain.png");
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+}
+
+/* ---------------------------------------------------------------------------
+   Splash screen (logo intro). Visible only when the inline script in the
+   layout decides this is the first visit of the session.
+--------------------------------------------------------------------------- */
+.splash {
+  display: none;
+}
+html[data-splash="play"] .splash {
+  display: flex;
+}
+html[data-splash="play"],
+html[data-splash="play"] body {
+  overflow: hidden;
+}
+.splash-video {
+  width: 100vw;
+  height: 100svh;
+  object-fit: contain;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent),
+    linear-gradient(180deg, transparent, #000 4%, #000 96%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent),
+    linear-gradient(180deg, transparent, #000 4%, #000 96%, transparent);
+  mask-composite: intersect;
+}
+@media (orientation: portrait) {
+  /* the crest sits in the middle of a wide video: enlarge it on phones */
+  .splash-video {
+    width: 190vw;
+    max-width: none;
+    height: auto;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Animated placeholder used until real scroll videos are added
+--------------------------------------------------------------------------- */
+.placeholder-gradient {
+  background:
+    radial-gradient(60% 50% at 30% 40%, rgb(181 154 110 / 0.22), transparent 70%),
+    radial-gradient(50% 60% at 75% 65%, rgb(80 105 120 / 0.28), transparent 70%),
+    radial-gradient(80% 80% at 50% 110%, rgb(181 154 110 / 0.14), transparent 70%),
+    linear-gradient(180deg, #0d1215, #151c20 60%, #0b0f11);
+  background-size: 160% 160%, 170% 170%, 100% 100%, 100% 100%;
+  animation: drift 18s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  0% { background-position: 0% 0%, 100% 100%, 50% 50%, 0 0; }
+  50% { background-position: 60% 40%, 30% 70%, 50% 50%, 0 0; }
+  100% { background-position: 100% 100%, 0% 20%, 50% 50%, 0 0; }
+}
+
+/* ---------------------------------------------------------------------------
+   Brands marquee
+--------------------------------------------------------------------------- */
+.marquee-track {
+  animation: marquee 60s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes scroll-cue {
+  0% { transform: scaleY(0); transform-origin: top; }
+  45% { transform: scaleY(1); transform-origin: top; }
+  55% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+.scroll-cue-line {
+  animation: scroll-cue 2.4s var(--ease-lux) infinite;
+}
+
+/* Elements that animate in with GSAP start hidden only when JS + motion are on */
+html.js-motion [data-reveal] {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .placeholder-gradient,
+  .marquee-track,
+  .scroll-cue-line {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--color-gold);
+  color: var(--color-ink);
+  transition: top 0.3s;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
