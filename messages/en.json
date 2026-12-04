@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "siteName": "Royal Auto Lanka",
+    "homeTitle": "Royal Auto Lanka | Quality Used Vehicles in Sri Lanka",
+    "homeDescription": "Quality used vehicles in Sri Lanka. Every vehicle inspected, with genuine mileage, clear documents and fair prices. Browse Toyota, Honda, Nissan, Suzuki, BMW and Mercedes-Benz.",
+    "inventoryTitle": "Used Vehicles for Sale",
+    "inventoryDescription": "Browse inspected, quality used vehicles for sale at Royal Auto Lanka. Filter by brand, price, year, fuel type and transmission.",
+    "vehicleTitle": "{year} {name} for sale",
+    "vehicleDescription": "{year} {name} for sale in Sri Lanka: {mileage}, {fuel}, {transmission}, {price}. Inspected, with clear documents.",
+    "notFoundTitle": "Page not found"
+  },
+  "common": {
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "home": "Home",
+    "inventory": "Inventory",
+    "about": "About",
+    "whyUs": "Why us",
+    "contact": "Contact",
+    "browse": "Browse inventory",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "splash": {
+    "skip": "Skip"
+  },
+  "hero": {
+    "eyebrow": "Royal Auto Lanka · Pre-owned vehicles",
+    "line1": "Quality used vehicles.",
+    "line2": "Know exactly what you’re buying.",
+    "line3": "Inspected. Documented. Ready.",
+    "scroll": "Scroll",
+    "progress": "Section progress"
+  },
+  "showroom": {
+    "eyebrow": "The showroom",
+    "heading": "Your next vehicle starts here.",
+    "text": "Hand-picked, inspected and ready to drive. Explore vehicles chosen with care.",
+    "cta": "Browse inventory"
+  },
+  "brands": {
+    "label": "Brands you’ll often find here"
+  },
+  "latest": {
+    "eyebrow": "Just arrived",
+    "heading": "Latest arrivals.",
+    "viewAll": "View all vehicles"
+  },
+  "vehicle": {
+    "price": "Rs. {amount}",
+    "mileage": "{value} km",
+    "engineCc": "{value} cc",
+    "sold": "Sold",
+    "negotiable": "Negotiable",
+    "inspected": "Inspected",
+    "priceLabel": "Price",
+    "viewDetails": "View details",
+    "labels": {
+      "manufactureYear": "Year of manufacture",
+      "registrationYear": "Year of registration",
+      "mileage": "Mileage",
+      "engine": "Engine capacity",
+      "fuel": "Fuel",
+      "transmission": "Transmission",
+      "colour": "Colour",
+      "owners": "Owners",
+      "condition": "Condition notes"
+    },
+    "short": {
+      "manufactureYear": "Manufactured",
+      "registrationYear": "Registered"
+    },
+    "fuel": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "electric": "Electric"
+    },
+    "transmission": {
+      "automatic": "Automatic",
+      "manual": "Manual"
+    },
+    "description": "About this vehicle",
+    "specs": "Specifications",
+    "inquire": "Inquire on WhatsApp",
+    "call": "Call now",
+    "back": "All vehicles",
+    "soldNotice": "This vehicle has been sold. Message us and we’ll let you know when something similar arrives.",
+    "askSimilar": "Ask about similar vehicles",
+    "related": "More vehicles",
+    "gallery": {
+      "open": "Open photo {n} in full screen",
+      "close": "Close",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "photoAlt": "{name}, photo {n}",
+      "fullscreen": "Full screen"
+    }
+  },
+  "inventory": {
+    "eyebrow": "Our inventory",
+    "heading": "Every vehicle, inspected.",
+    "intro": "Browse our current selection of quality used vehicles. Every one is inspected, documented and ready for you to test drive.",
+    "search": "Search make or model…",
+    "searchLabel": "Search",
+    "brand": "Brand",
+    "allBrands": "All brands",
+    "minPrice": "Min price",
+    "maxPrice": "Max price",
+    "noMin": "No min",
+    "noMax": "No max",
+    "year": "Year",
+    "anyYear": "Any year",
+    "yearFrom": "{year} or newer",
+    "fuel": "Fuel",
+    "allFuels": "All fuel types",
+    "transmission": "Transmission",
+    "allTransmissions": "Any transmission",
+    "sort": "Sort by",
+    "sortNewest": "Newest arrivals",
+    "sortPriceAsc": "Price: low to high",
+    "sortPriceDesc": "Price: high to low",
+    "sortMileage": "Lowest mileage",
+    "hideSold": "Hide sold vehicles",
+    "reset": "Clear filters",
+    "filters": "Filters",
+    "results": "{count, plural, one {# vehicle} other {# vehicles}}",
+    "empty": "No vehicles match your search.",
+    "emptyHint": "Try removing a filter, or message us and we’ll let you know when one arrives."
+  },
+  "about": {
+    "eyebrow": "Who we are",
+    "heading": "Driven by trust.",
+    "body": "Royal Auto Lanka is a showroom dedicated to one thing: quality used vehicles you can trust. Every car we sell is hand-picked, carefully inspected and sold with clear documents and honest information, so you always know exactly what you’re buying.",
+    "body2": "No pressure and no hidden surprises. Just good vehicles, fair prices and a team that’s still here to help long after you drive away.",
+    "stats": {
+      "sold": "Vehicles sold",
+      "years": "Years in business",
+      "customers": "Happy customers"
+    }
+  },
+  "why": {
+    "eyebrow": "The Royal promise",
+    "heading": "Why buy from us.",
+    "items": {
+      "inspected": {
+        "title": "Every vehicle inspected before sale",
+        "text": "Engine, gearbox, body, electrics and underbody are all checked before a vehicle reaches our showroom floor."
+      },
+      "genuine": {
+        "title": "Genuine mileage and clear documents",
+        "text": "Mileage is verified against service records, and every vehicle comes with complete paperwork, ready for transfer."
+      },
+      "pricing": {
+        "title": "Transparent, fair pricing",
+        "text": "Prices are based on real condition and market value. Clearly shown, with no hidden charges."
+      },
+      "testDrive": {
+        "title": "Test drive before you buy",
+        "text": "Take the wheel, feel the drive and take your time. We want you to be completely sure before you decide."
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "Ready when you are",
+    "heading": "Your next vehicle starts here.",
+    "text": "Visit our showroom or send us a message. We’ll help you find the right vehicle.",
+    "browse": "Browse inventory",
+    "whatsapp": "Message us on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Quality used vehicles. Inspected, documented and ready.",
+    "visit": "Visit us",
+    "contact": "Get in touch",
+    "hours": "Opening hours",
+    "explore": "Explore",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "directions": "Get directions",
+    "mapTitle": "Map showing the Royal Auto Lanka showroom",
+    "rights": "© {year} Royal Auto Lanka. All rights reserved."
+  },
+  "whatsapp": {
+    "float": "Chat with us on WhatsApp",
+    "general": "Hello Royal Auto Lanka, I’d like to know more about your vehicles.",
+    "vehicle": "Hello Royal Auto Lanka, I’m interested in the {year} {name} listed at {price}. Is it still available?\n{url}",
+    "vehicleSold": "Hello Royal Auto Lanka, I saw the {year} {name} on your website. Do you have a similar vehicle available?\n{url}"
+  },
+  "notFound": {
+    "heading": "Wrong turn.",
+    "text": "The page you’re looking for doesn’t exist or has moved.",
+    "back": "Back to home"
+  }
+}
