@@ -40,9 +40,6 @@ export default function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  // Close the menu after navigating
-  useEffect(() => setOpen(false), [pathname]);
-
   /** Section links scroll smoothly when the section is on the current page */
   const onSectionClick = (item: NavItem) => (e: MouseEvent) => {
     if (!item.section) return;
@@ -64,7 +61,7 @@ export default function Navbar() {
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-700 ease-lux ${
           scrolled || open
             ? "border-b border-line bg-ink/85 backdrop-blur-xl"
-            : "border-b border-transparent bg-gradient-to-b from-ink/70 to-transparent"
+            : "border-b border-transparent bg-linear-to-b from-ink/70 to-transparent bg-no-repeat"
         }`}
       >
         <nav className="mx-auto flex h-[4.5rem] max-w-[1400px] items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
@@ -106,7 +103,7 @@ export default function Navbar() {
       {/* Mobile menu */}
       <div
         id="mobile-menu"
-        className={`fixed inset-0 z-40 bg-ink/97 backdrop-blur-xl transition-[opacity,visibility] duration-700 ease-lux lg:hidden ${
+        className={`fixed inset-0 z-[45] bg-ink/97 backdrop-blur-xl transition-[opacity,visibility] duration-700 ease-lux lg:hidden ${
           open ? "visible opacity-100" : "invisible opacity-0"
         }`}
         aria-hidden={!open}

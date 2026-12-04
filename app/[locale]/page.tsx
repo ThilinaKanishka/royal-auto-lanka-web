@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/config/site";
 import { localeUrl } from "@/lib/seo";
+import { getFrameManifest } from "@/lib/frames.server";
 import HeroSequence from "@/components/home/HeroSequence";
 import ShowroomReveal from "@/components/home/ShowroomReveal";
 import BrandsMarquee from "@/components/home/BrandsMarquee";
@@ -40,8 +41,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\u003c") }} />
-      <HeroSequence />
-      <ShowroomReveal />
+      <HeroSequence manifest={getFrameManifest("hero")} />
+      <ShowroomReveal manifest={getFrameManifest("showroom")} />
       <BrandsMarquee />
       <LatestArrivals />
       <AboutSection />

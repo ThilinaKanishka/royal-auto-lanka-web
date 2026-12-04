@@ -39,7 +39,7 @@ export default function VehicleCard({ vehicle: v, priority = false, reveal = fal
             sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw"
             className={`object-cover transition-transform duration-[1.6s] ease-lux group-hover:scale-[1.06] ${v.sold ? "grayscale-[0.7]" : ""}`}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-panel/80 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-panel/80 via-transparent to-transparent" />
           <div className="absolute top-4 left-4 flex flex-wrap gap-2">
             {v.sold && (
               <span className="rounded-full bg-cream px-3 py-1 text-xs font-semibold text-ink">
@@ -58,11 +58,11 @@ export default function VehicleCard({ vehicle: v, priority = false, reveal = fal
           <p className="eyebrow mb-1">{v.brand}</p>
           <h3 className="font-display text-xl leading-snug text-cream sm:text-2xl">{v.model}</h3>
 
-          <dl className="mt-5 grid grid-cols-3 gap-x-3 gap-y-4 border-t border-line pt-5">
+          <dl className="spec-grid mt-5 grid grid-cols-3 gap-x-3 gap-y-4 border-t border-line pt-5">
             {specs.map((s) => (
               <div key={s.label} className="min-w-0">
-                <dt className="text-[0.7rem] leading-tight [overflow-wrap:anywhere] text-mist">{s.label}</dt>
-                <dd className="mt-1 text-sm leading-snug [overflow-wrap:anywhere] text-cream">{s.value}</dd>
+                <dt className="text-[0.7rem] leading-tight [overflow-wrap:break-word] text-mist">{s.label}</dt>
+                <dd className="mt-1 text-sm leading-snug [overflow-wrap:break-word] text-cream">{s.value}</dd>
               </div>
             ))}
           </dl>

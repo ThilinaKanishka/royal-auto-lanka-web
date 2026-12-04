@@ -4,19 +4,19 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { gsap } from "@/lib/gsap";
-import { frameUrl } from "@/lib/frameSequence";
+import { frameUrl, type FrameManifest } from "@/lib/frameSequence";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useIntro } from "@/components/intro/IntroContext";
 import SplitWords from "@/components/ui/SplitWords";
 import { useFrameSequence } from "./useFrameSequence";
 
-const FRAMES = "hero"; // /public/frames/hero  (from /public/videos/hero.mp4)
+// Frames: /public/frames/hero  (from /public/videos/hero.mp4), passed in as `manifest` (null until the video is added)
 const SCROLL_LENGTH = 3; // how many screen-heights the hero stays pinned
 
 /** Where each heading takes over, as a fraction of the pinned scroll */
 const CHAPTERS = [0, 0.3, 0.64];
 
-export default function HeroSequence() {
+export default function HeroSequence({ manifest }: { manifest: FrameManifest | null }) {
   const t = useTranslations("hero");
   const reduced = useReducedMotion();
   const { introDone } = useIntro();
@@ -27,7 +27,7 @@ export default function HeroSequence() {
   const zoomWrapRef = useRef<HTMLDivElement>(null);
   const fadeRef = useRef<HTMLDivElement>(null);
   const eyebrowRef = useRef<HTMLParagraphElement>(null);
-  const line1Ref = useRef<HTMLHeadingElement>(null);
+  const line1Ref = useRef<HTMLDivElement>(null);
   const line1InnerRef = useRef<HTMLSpanElement>(null);
   const line2Ref = useRef<HTMLParagraphElement>(null);
   const line3Ref = useRef<HTMLParagraphElement>(null);
@@ -35,7 +35,7 @@ export default function HeroSequence() {
   const railRef = useRef<HTMLDivElement>(null);
   const fillRef = useRef<HTMLDivElement>(null);
 
-  const { status, manifest, setProgress } = useFrameSequence(FRAMES, canvasRef, { enabled: !reduced });
+  const { status, setProgress } = useFrameSequence(manifest, canvasRef, { enabled: !reduced });
 
   // Scroll-driven timeline: frames + headings + progress rail
   useEffect(() => {
@@ -83,7 +83,7 @@ export default function HeroSequence() {
         .fromTo(zoomWrapRef.current, { scale: 1 }, { scale: 1.12, duration: 1 }, 0)
         .to(cueRef.current, { autoAlpha: 0, duration: 0.04 }, 0.02)
         // 1 → out
-        .to([line1Ref.current, eyebrowRef.current], { autoAlpha: 0, y: -70, duration: 0.1, ease: "power2.in" }, 0.17)
+        .to(line1Ref.current, { autoAlpha: 0, y: -70, duration: 0.1, ease: "power2.in" }, 0.17)
         // 2 → in / out
         .to(words2, { autoAlpha: 1, yPercent: 0, duration: 0.1, stagger: 0.012, ease: "power3.out" }, CHAPTERS[1])
         .to(line2Ref.current, { autoAlpha: 0, y: -70, duration: 0.1, ease: "power2.in" }, 0.52)
@@ -118,7 +118,7 @@ export default function HeroSequence() {
       <section className="relative flex min-h-svh items-end overflow-hidden bg-ink">
         {manifest ? (
           <Image
-            src={frameUrl(manifest, "desktop", Math.floor(manifest.frameCount * 0.5))}
+            src={frameUrl(manifest, "desktop", Math.floor(manifest.frameCount * 0.5), false)}
             alt=""
             fill
             priority
@@ -142,6 +142,13 @@ export default function HeroSequence() {
   /* ---------- Full cinematic version ---------- */
   return (
     <section ref={sectionRef} className="relative h-svh w-full overflow-hidden bg-ink">
+      {/* Only the first frame is preloaded; React moves these tags into <head> */}
+      {manifest && (
+        <>
+          <link rel="preload" as="image" href={frameUrl(manifest, "desktop", 0)} media="(min-width: 768px)" fetchPriority="high" />
+          <link rel="preload" as="image" href={frameUrl(manifest, "mobile", 0)} media="(max-width: 767px)" fetchPriority="high" />
+        </>
+      )}
       <div ref={introWrapRef} className="absolute inset-0 will-change-transform">
         <div ref={zoomWrapRef} className="absolute inset-0 will-change-transform">
           <canvas
@@ -165,12 +172,12 @@ export default function HeroSequence() {
         <div className="relative h-32 w-px bg-cream/15 sm:h-44">
           <div ref={fillRef} className="absolute inset-0 origin-top scale-y-0 bg-gold" />
         </div>
-        <ol className="hidden flex-col gap-6 font-[family-name:var(--font-cinzel)] text-[0.65rem] tracking-[0.2em] sm:flex">
+        <ol className="hidden flex-col gap-7 font-[family-name:var(--font-cinzel)] text-xs tracking-[0.2em] sm:flex">
           {CHAPTERS.map((_, i) => (
             <li
               key={i}
               data-step
-              className="text-cream/30 transition-colors duration-700 data-[active]:text-gold"
+              className="text-cream/30 transition-all duration-700 data-[active]:translate-x-1 data-[active]:text-gold"
             >
               0{i + 1}
             </li>
@@ -178,17 +185,19 @@ export default function HeroSequence() {
         </ol>
       </div>
 
-      {/* Headings */}
+      {/* Headings: all three share one grid cell and swap while scrolling */}
       <div className="relative z-10 mx-auto flex h-full max-w-[1400px] flex-col justify-end px-5 pb-[17svh] pl-9 sm:px-8 sm:pl-24 lg:pl-28">
-        <p ref={eyebrowRef} data-reveal className="eyebrow mb-5 sm:mb-7">
-          {t("eyebrow")}
-        </p>
-        <div className="grid">
-          <h1 ref={line1Ref} className="display-xl caps max-w-[60rem] self-end [grid-area:1/1]">
-            <span ref={line1InnerRef} data-reveal className="block">
-              <SplitWords text={t("line1")} />
-            </span>
-          </h1>
+        <div className="grid [&>*]:min-w-0">
+          <div ref={line1Ref} className="self-end [grid-area:1/1]">
+            <p ref={eyebrowRef} data-reveal className="eyebrow mb-5 sm:mb-7">
+              {t("eyebrow")}
+            </p>
+            <h1 className="display-xl caps max-w-[60rem]">
+              <span ref={line1InnerRef} data-reveal className="block">
+                <SplitWords text={t("line1")} />
+              </span>
+            </h1>
+          </div>
           <p ref={line2Ref} data-reveal className="display-xl caps max-w-[60rem] self-end [grid-area:1/1]">
             <SplitWords text={t("line2")} />
           </p>
@@ -218,8 +227,8 @@ function Overlays() {
   return (
     <>
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_90%_at_50%_40%,transparent_40%,rgba(17,22,25,0.85)_100%)]" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-ink via-ink/55 to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-2/3 bg-gradient-to-r from-ink/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-3/4 bg-linear-to-t from-ink via-ink/55 to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 w-2/3 bg-linear-to-r from-ink/70 to-transparent" />
       <div className="grain pointer-events-none absolute inset-0" />
     </>
   );
