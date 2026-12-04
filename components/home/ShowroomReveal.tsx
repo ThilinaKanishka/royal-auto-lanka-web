@@ -1,32 +1,29 @@
 "use client";
 
 import { useEffect, useRef, type RefObject } from "react";
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { gsap } from "@/lib/gsap";
-import { frameUrl, type FrameManifest } from "@/lib/frameSequence";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 import SplitWords from "@/components/ui/SplitWords";
 import { ArrowRight } from "@/components/ui/icons";
-import { useFrameSequence, type SequenceStatus } from "./useFrameSequence";
+import CoverImage from "@/components/ui/CoverImage";
 
-// Frames: /public/frames/showroom  (from /public/videos/showroom.mp4), passed in as `manifest` (null until the video is added)
 const SCROLL_LENGTH = 2.2;
 
-export default function ShowroomReveal({ manifest }: { manifest: FrameManifest | null }) {
+/** The ceiling spotlight in /public/images/showroom.webp (percent of image width / height) */
+const SPOT = { x: 50, y: 2 };
+
+export default function ShowroomReveal() {
   const t = useTranslations("showroom");
   const reduced = useReducedMotion();
 
   const sectionRef = useRef<HTMLElement>(null);
-  const canvasRef = useRef<HTMLCanvasElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
   const eyebrowRef = useRef<HTMLParagraphElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const textRef = useRef<HTMLParagraphElement>(null);
   const ctaRef = useRef<HTMLDivElement>(null);
-
-  const { status, setProgress } = useFrameSequence(manifest, canvasRef, { enabled: !reduced });
 
   useEffect(() => {
     if (reduced || !sectionRef.current) return;
@@ -34,7 +31,6 @@ export default function ShowroomReveal({ manifest }: { manifest: FrameManifest |
       const words = headingRef.current!.querySelectorAll("[data-word]");
       gsap.set(words, { autoAlpha: 0, yPercent: 70 });
       gsap.set(headingRef.current, { autoAlpha: 1 });
-      const frame = { p: 0 };
 
       const tl = gsap.timeline({
         defaults: { ease: "none" },
@@ -49,36 +45,25 @@ export default function ShowroomReveal({ manifest }: { manifest: FrameManifest |
         },
       });
 
-      tl.to(frame, { p: 1, duration: 1, onUpdate: () => setProgress(frame.p) }, 0)
-        .fromTo(stageRef.current, { scale: 1.08 }, { scale: 1, duration: 1 }, 0)
-        // placeholder scene (only present until showroom.mp4 is added)
-        .fromTo("[data-spot]", { autoAlpha: 0, scaleX: 0.6 }, { autoAlpha: 1, scaleX: 1, duration: 0.4, ease: "power2.out" }, 0)
-        .fromTo("[data-car]", { autoAlpha: 0, y: 50, scale: 0.94 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.45, ease: "power2.out" }, 0.08)
-        .fromTo("[data-floor]", { autoAlpha: 0, scaleX: 0.2 }, { autoAlpha: 1, scaleX: 1, duration: 0.4, ease: "power2.out" }, 0.15)
-        // copy
-        .to("[data-car]", { opacity: 0.45, duration: 0.2 }, 0.42)
+      tl.fromTo(stageRef.current, { scale: 1.08 }, { scale: 1, duration: 1 }, 0)
+        // the spotlight switches on, its beam pours down, the car comes out of the dark
+        .fromTo("[data-lamp]", { autoAlpha: 0, scale: 0.4 }, { autoAlpha: 1, scale: 1, duration: 0.12, ease: "power2.out" }, 0)
+        .fromTo("[data-beam]", { autoAlpha: 0, scaleY: 0.15 }, { autoAlpha: 1, scaleY: 1, duration: 0.3, ease: "power2.out" }, 0.06)
+        .fromTo("[data-veil]", { opacity: 0.88 }, { opacity: 0, duration: 0.34, ease: "power1.inOut" }, 0.08)
+        // copy: dim the car a little so the text reads
+        .to("[data-veil]", { opacity: 0.4, duration: 0.2 }, 0.44)
         .fromTo(eyebrowRef.current, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.1 }, 0.42)
         .to(words, { autoAlpha: 1, yPercent: 0, duration: 0.14, stagger: 0.02, ease: "power3.out" }, 0.46)
         .fromTo(textRef.current, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.12 }, 0.64)
         .fromTo(ctaRef.current, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.12 }, 0.7);
     }, sectionRef);
     return () => ctx.revert();
-  }, [reduced, setProgress]);
+  }, [reduced]);
 
   if (reduced) {
     return (
       <section className="relative flex min-h-svh items-end justify-center overflow-hidden bg-ink">
-        {manifest ? (
-          <Image
-            src={frameUrl(manifest, "desktop", manifest.frameCount - 1, false)}
-            alt=""
-            fill
-            sizes="100vw"
-            className="object-cover"
-          />
-        ) : (
-          <ShowroomPlaceholder status="missing" />
-        )}
+        <ShowroomImage veil={0.35} />
         <Shade />
         <Copy t={t} />
       </section>
@@ -86,48 +71,35 @@ export default function ShowroomReveal({ manifest }: { manifest: FrameManifest |
   }
 
   return (
-    <section ref={sectionRef} className="relative h-svh w-full overflow-hidden bg-ink">
-      <div ref={stageRef} className="absolute inset-0 will-change-transform">
-        <canvas
-          ref={canvasRef}
-          className={`absolute inset-0 h-full w-full transition-opacity duration-1000 ${status === "ready" ? "opacity-100" : "opacity-0"}`}
-          aria-hidden
-        />
-        <ShowroomPlaceholder status={status} animated />
-      </div>
-      <Shade />
-      <Copy t={t} refs={{ eyebrowRef, headingRef, textRef, ctaRef }} animated />
-    </section>
+    // Plain wrapper: GSAP moves the pinned <section> into a spacer element, so
+    // React must remove this wrapper (not the section) when leaving the page.
+    <div>
+      <section ref={sectionRef} className="relative h-svh w-full overflow-hidden bg-ink">
+        <div ref={stageRef} className="absolute inset-0 origin-[50%_40%] will-change-transform">
+          <ShowroomImage veil={0.88} />
+        </div>
+        <Shade />
+        <Copy t={t} refs={{ eyebrowRef, headingRef, textRef, ctaRef }} animated />
+      </section>
+    </div>
   );
 }
 
-/** Spotlight + car line-art: stands in for the showroom video until it is added. */
-function ShowroomPlaceholder({ status, animated = false }: { status: SequenceStatus; animated?: boolean }) {
-  // Always rendered (so the scroll timeline can bind to it) and faded out
-  // once real frames are available.
-  const hidden = animated ? "opacity-0" : "";
+/** The showroom photo with a light beam and lamp glow lined up with the ceiling spotlight. */
+function ShowroomImage({ veil }: { veil: number }) {
   return (
-    <div
-      className={`absolute inset-0 bg-[#0c1013] transition-opacity duration-1000 ${status === "ready" ? "opacity-0" : "opacity-100"}`}
-      aria-hidden
+    <CoverImage
+      src="/images/showroom.webp"
+      width={1920}
+      height={1072}
+      // the car is slightly right of centre: keep it centred on phones
+      focusXMobile={0.53}
     >
-      {/* light cone */}
-      <div
-        data-spot
-        className={`absolute inset-x-0 top-0 mx-auto h-[85%] w-[min(1100px,140vw)] origin-top bg-[radial-gradient(50%_100%_at_50%_0%,rgba(236,232,220,0.20),rgba(181,154,110,0.08)_45%,transparent_75%)] ${hidden}`}
-      />
-      {/* car */}
-      <div className="absolute inset-x-0 top-[22%] mx-auto w-[min(700px,84vw)] sm:top-[13%]">
-        <div data-car className={hidden}>
-          <Image src="/images/car-lineart.png" alt="" width={1380} height={444} sizes="(min-width: 1024px) 880px, 86vw" className="h-auto w-full opacity-90" />
-        </div>
-        <div
-          data-floor
-          className={`mx-auto mt-1 h-px w-[110%] -translate-x-[4.5%] bg-linear-to-r from-transparent via-gold to-transparent ${hidden}`}
-        />
-      </div>
+      <div data-veil className="absolute inset-0 bg-black" style={{ opacity: veil }} />
+      <div data-beam className="spot-beam" style={{ left: `${SPOT.x}%`, top: `${SPOT.y}%`, width: "34%", height: "62%" }} />
+      <div data-lamp className="spot-lamp" style={{ left: `${SPOT.x}%`, top: `${SPOT.y}%` }} />
       <div className="grain absolute inset-0" />
-    </div>
+    </CoverImage>
   );
 }
 

@@ -16,16 +16,6 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  async headers() {
-    return [
-      {
-        // Scroll-video frames are requested with a ?v=<version> from their
-        // manifest.json, so they can be cached for a long time.
-        source: "/frames/:name/:set(desktop|mobile)/:file*",
-        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
-      },
-    ];
-  },
 };
 
 export default withNextIntl(nextConfig);
