@@ -2,12 +2,7 @@
 
 import { useId, useState } from "react";
 import type { Localized } from "@/lib/i18n-content";
-
-const LANGS = [
-  { code: "en", tab: "EN", name: "English" },
-  { code: "si", tab: "සිං", name: "Sinhala" },
-  { code: "ta", tab: "தமிழ்", name: "Tamil" },
-] as const;
+import LangTabs, { LANGS, type LangCode } from "./LangTabs";
 
 type Props = {
   /** Inputs are submitted as `${name}.en`, `${name}.si`, `${name}.ta` */
@@ -21,15 +16,17 @@ type Props = {
   hint?: string;
   maxLength?: number;
   placeholder?: string;
+  /** Called with the English text while typing (e.g. to fill a URL name) */
+  onEnglishChange?: (value: string) => void;
 };
 
 /**
  * A text field in three languages with EN / සිං / தமிழ் tabs. Only English is
  * required; an empty Sinhala or Tamil text falls back to English on the website.
  */
-export default function LocalizedField({ name, label, defaultValue, multiline, rows = 5, required, error, hint, maxLength, placeholder }: Props) {
+export default function LocalizedField({ name, label, defaultValue, multiline, rows = 5, required, error, hint, maxLength, placeholder, onEnglishChange }: Props) {
   const id = useId();
-  const [lang, setLang] = useState<(typeof LANGS)[number]["code"]>("en");
+  const [lang, setLang] = useState<LangCode>("en");
   const [values, setValues] = useState<Localized>({
     en: defaultValue?.en ?? "",
     si: defaultValue?.si ?? "",
@@ -43,25 +40,12 @@ export default function LocalizedField({ name, label, defaultValue, multiline, r
           {label}
           {required && <span className="text-gold"> *</span>}
         </label>
-        <div role="tablist" aria-label={`${label} language`} className="flex rounded-full border border-line p-0.5 text-xs">
-          {LANGS.map((l) => {
-            const filled = Boolean(values[l.code]?.trim());
-            return (
-              <button
-                key={l.code}
-                type="button"
-                role="tab"
-                aria-selected={lang === l.code}
-                aria-label={`${l.name}${filled ? "" : " (empty)"}`}
-                onClick={() => setLang(l.code)}
-                className={`relative rounded-full px-3 py-1 transition-colors ${lang === l.code ? "bg-gold text-ink" : "text-cream/70 hover:text-cream"}`}
-              >
-                {l.tab}
-                {filled && lang !== l.code && <span className="absolute top-0.5 right-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400" />}
-              </button>
-            );
-          })}
-        </div>
+        <LangTabs
+          label={label}
+          value={lang}
+          onChange={setLang}
+          filled={{ en: !!values.en.trim(), si: !!values.si?.trim(), ta: !!values.ta?.trim() }}
+        />
       </div>
 
       {LANGS.map((l) => {
@@ -70,7 +54,10 @@ export default function LocalizedField({ name, label, defaultValue, multiline, r
           name: `${name}.${l.code}`,
           lang: l.code,
           value: values[l.code] ?? "",
-          onChange: (e: { target: { value: string } }) => setValues((v) => ({ ...v, [l.code]: e.target.value })),
+          onChange: (e: { target: { value: string } }) => {
+            setValues((v) => ({ ...v, [l.code]: e.target.value }));
+            if (l.code === "en") onEnglishChange?.(e.target.value);
+          },
           hidden: lang !== l.code,
           maxLength,
           required: required && l.code === "en",

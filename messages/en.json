@@ -7,7 +7,9 @@
     "inventoryDescription": "Browse inspected, quality used vehicles for sale at Royal Auto Lanka. Filter by brand, price, year, fuel type and transmission.",
     "vehicleTitle": "{year} {name} for sale",
     "vehicleDescription": "{year} {name} for sale in Sri Lanka: {mileage}, {fuel}, {transmission}, {price}. Inspected, with clear documents.",
-    "notFoundTitle": "Page not found"
+    "notFoundTitle": "Page not found",
+    "articlesTitle": "Articles: Vehicle Guides and News",
+    "articlesDescription": "Guides for vehicle buyers in Sri Lanka: Japanese import grades, auction sheets, colours, buying tips and the latest news from Royal Auto Lanka."
   },
   "common": {
     "skipToContent": "Skip to content"
@@ -21,7 +23,8 @@
     "browse": "Browse inventory",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "language": "Language"
+    "language": "Language",
+    "articles": "Articles"
   },
   "splash": {
     "skip": "Skip"
@@ -195,5 +198,29 @@
     "heading": "Wrong turn.",
     "text": "The page you’re looking for doesn’t exist or has moved.",
     "back": "Back to home"
+  },
+  "articles": {
+    "eyebrow": "Articles",
+    "heading": "Guides and news.",
+    "intro": "Helpful guides for vehicle buyers in Sri Lanka: grades, auction sheets, colours, imports and buying tips.",
+    "search": "Search articles…",
+    "searchLabel": "Search articles",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "readArticle": "Read Article",
+    "empty": "No articles match your search.",
+    "none": "Articles are coming soon.",
+    "minRead": "{count, plural, one {# min read} other {# min read}}",
+    "share": "Share",
+    "shareWhatsApp": "Share on WhatsApp",
+    "shareFacebook": "Share on Facebook",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "related": "Related articles",
+    "back": "All articles",
+    "latestEyebrow": "From the blog",
+    "latestHeading": "Latest articles.",
+    "viewAll": "View all articles",
+    "publishedOn": "Published on {date}"
   }
 }

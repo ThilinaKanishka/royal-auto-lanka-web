@@ -8,10 +8,11 @@ import Logo from "./Logo";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { ArrowRight, Close, Menu } from "@/components/ui/icons";
 
-type NavItem = { key: "inventory" | "about" | "whyUs" | "contact"; href: string; section?: string };
+type NavItem = { key: "inventory" | "articles" | "about" | "whyUs" | "contact"; href: string; section?: string };
 
 const NAV: NavItem[] = [
   { key: "inventory", href: "/inventory" },
+  { key: "articles", href: "/articles" },
   { key: "about", href: "/#about", section: "about" },
   { key: "whyUs", href: "/#why-us", section: "why-us" },
   { key: "contact", href: "#contact", section: "contact" },
@@ -73,7 +74,7 @@ export default function Navbar() {
                 <Link
                   href={item.href}
                   onClick={onSectionClick(item)}
-                  className={`${linkClass} ${item.key === "inventory" && pathname.startsWith("/inventory") ? "text-gold" : ""}`}
+                  className={`${linkClass} ${!item.section && pathname.startsWith(item.href) ? "text-gold" : ""}`}
                 >
                   <span className="btn-label">{t(item.key)}</span>
                 </Link>

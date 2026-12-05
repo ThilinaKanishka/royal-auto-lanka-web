@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { requireAdmin } from "@/lib/admin/auth";
 import { daysInStock, listVehiclesForAdmin } from "@/lib/admin/vehicles";
 import VehicleAdminList, { type AdminVehicleItem } from "@/components/admin/VehicleAdminList";
-import { IconPlus } from "@/components/admin/icons";
+import { PageHeader } from "@/components/admin/ui";
 
 export const metadata: Metadata = { title: "Vehicles" };
 
@@ -27,12 +26,7 @@ export default async function AdminVehiclesPage({ searchParams }: PageProps<"/ad
 
   return (
     <div className="mx-auto max-w-6xl">
-      <div className="mb-5 flex items-center justify-between gap-4">
-        <h1 className="font-display text-2xl tracking-[0.06em] uppercase sm:text-3xl">Vehicles</h1>
-        <Link href="/admin/vehicles/new" className="btn btn-gold hidden sm:inline-flex">
-          <IconPlus /> <span className="btn-label">Add vehicle</span>
-        </Link>
-      </div>
+      <PageHeader title="Vehicles" addHref="/admin/vehicles/new" addLabel="Add vehicle" />
       {typeof saved === "string" && (
         <p role="status" className="mb-4 rounded-xl border border-emerald-400/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">
           Saved “{saved}”. The website is updated.
