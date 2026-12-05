@@ -3,6 +3,8 @@ import { routing } from "@/i18n/routing";
 import { localeUrl } from "@/lib/seo";
 import { getAllVehicles } from "@/lib/data/vehicles";
 import { getArticleSummaries } from "@/lib/data/articles";
+import { getCarModels } from "@/lib/data/tools";
+import { TOOLS } from "@/lib/tools";
 
 /** /sitemap.xml — every page in every language, with hreflang alternates */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -21,6 +23,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entry("", 1),
     ...entry("/inventory", 0.9),
     ...(await getAllVehicles().catch(() => [])).flatMap((v) => entry(`/inventory/${v.slug}`, v.sold ? 0.4 : 0.8, v.updatedAt)),
+    ...entry("/tools", 0.7),
+    ...TOOLS.flatMap((t) => entry(t.path, 0.7)),
+    ...(await getCarModels().catch(() => [])).filter((m) => m.gradeCount > 0).flatMap((m) => entry(`/tools/grade-comparison/${m.slug}`, 0.6)),
     ...entry("/articles", 0.7),
     ...(await getArticleSummaries().catch(() => [])).flatMap((a) => entry(`/articles/${a.slug}`, 0.6, a.updatedAt)),
   ];

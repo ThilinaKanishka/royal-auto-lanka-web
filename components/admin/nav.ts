@@ -20,6 +20,14 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin/articles", label: "Articles", icon: "article", primary: true },
     ],
   },
+  {
+    title: "Tools",
+    items: [
+      { href: "/admin/tools/models", label: "Models & grades", icon: "tools" },
+      { href: "/admin/tools/shipping", label: "Shipping schedule", icon: "ship" },
+      { href: "/admin/tools/production", label: "Production ranges", icon: "calendar" },
+    ],
+  },
 ];
 
 export const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
