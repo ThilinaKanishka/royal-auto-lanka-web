@@ -6,16 +6,25 @@ import { routing, type AppLocale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { siteConfig, whatsappLink } from "@/config/site";
 import { localeAlternates, localeUrl, ogLocale } from "@/lib/seo";
-import { formatNumber, getAllVehicles, getRelatedVehicles, getVehicle, vehicleName, type Vehicle } from "@/lib/vehicles";
+import { formatNumber, vehicleName, type Vehicle } from "@/lib/vehicles";
+import { getAllVehicles, getRelatedVehicles, getVehicle } from "@/lib/data/vehicles";
+import { tr } from "@/lib/i18n-content";
+import { absoluteImageUrl } from "@/lib/images";
 import VehicleGallery from "@/components/vehicles/VehicleGallery";
 import VehicleCard from "@/components/vehicles/VehicleCard";
 import Reveal from "@/components/ui/Reveal";
 import { ArrowLeft, Phone, WhatsApp } from "@/components/ui/icons";
 
-export const dynamicParams = false;
+// Vehicles added in the admin panel after the build are rendered on first visit.
+export const dynamicParams = true;
 
-export function generateStaticParams() {
-  return getAllVehicles().map((v) => ({ slug: v.slug }));
+export async function generateStaticParams() {
+  try {
+    return (await getAllVehicles()).map((v) => ({ slug: v.slug }));
+  } catch {
+    // Database not reachable at build time: render every vehicle on demand.
+    return [];
+  }
 }
 
 async function describe(v: Vehicle, locale: AppLocale) {
@@ -30,8 +39,9 @@ async function describe(v: Vehicle, locale: AppLocale) {
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/inventory/[slug]">): Promise<Metadata> {
   const { locale, slug } = await params;
-  const v = getVehicle(slug);
-  if (!hasLocale(routing.locales, locale) || !v) return {};
+  if (!hasLocale(routing.locales, locale)) return {};
+  const v = await getVehicle(slug);
+  if (!v) return {};
   const t = await getTranslations({ locale, namespace: "meta" });
   const d = await describe(v, locale);
   const name = vehicleName(v);
@@ -47,16 +57,16 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/inventor
       description,
       url: `/${locale}/inventory/${v.slug}`,
       locale: ogLocale[locale],
-      images: [{ url: v.images[0], width: 1600, height: 1000, alt: name }],
+      images: v.images[0] ? [{ url: v.images[0], width: 1600, height: 1000, alt: name }] : undefined,
     },
-    twitter: { card: "summary_large_image", title, description, images: [v.images[0]] },
+    twitter: { card: "summary_large_image", title, description, images: v.images[0] ? [v.images[0]] : undefined },
   };
 }
 
 export default async function VehiclePage({ params }: PageProps<"/[locale]/inventory/[slug]">) {
   const { locale, slug } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
-  const v = getVehicle(slug);
+  const v = await getVehicle(slug);
   if (!v) notFound();
   setRequestLocale(locale);
 
@@ -73,16 +83,18 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
 
   const specs: { label: string; value: string }[] = [
     { label: t("labels.manufactureYear"), value: String(v.manufactureYear) },
-    { label: t("labels.registrationYear"), value: String(v.registrationYear) },
+    { label: t("labels.registrationYear"), value: v.registrationYear ? String(v.registrationYear) : t("unregistered") },
     { label: t("labels.mileage"), value: d.mileage },
-    { label: t("labels.engine"), value: t("engineCc", { value: formatNumber(v.engineCc) }) },
+    ...(v.engineCc ? [{ label: t("labels.engine"), value: t("engineCc", { value: formatNumber(v.engineCc) }) }] : []),
     { label: t("labels.fuel"), value: d.fuel },
     { label: t("labels.transmission"), value: d.transmission },
-    { label: t("labels.colour"), value: v.colour[locale] },
+    { label: t("labels.colour"), value: tr(v.colour, locale) },
     { label: t("labels.owners"), value: String(v.owners) },
   ];
 
-  const related = getRelatedVehicles(v, 3);
+  const related = await getRelatedVehicles(v, 3);
+  const description = tr(v.description, locale);
+  const conditionNotes = tr(v.conditionNotes, locale);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -98,8 +110,8 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
     color: v.colour.en,
     numberOfPreviousOwners: v.owners,
     itemCondition: "https://schema.org/UsedCondition",
-    image: v.images.map((src) => `${siteConfig.url}${src}`),
-    description: v.description[locale],
+    image: v.images.map(absoluteImageUrl),
+    description,
     url: pageUrl,
     offers: {
       "@type": "Offer",
@@ -170,10 +182,14 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
         <Reveal className="mt-20 grid gap-12 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">
           <section data-reveal>
             <h2 className="eyebrow mb-6">{t("description")}</h2>
-            <p className="text-lg leading-relaxed text-cream/85">{v.description[locale]}</p>
+            <p className="text-lg leading-relaxed whitespace-pre-line text-cream/85">{description}</p>
 
-            <h3 className="eyebrow mt-12 mb-4">{t("labels.condition")}</h3>
-            <p className="rounded-2xl border border-line bg-panel p-6 text-cream/80">{v.conditionNotes[locale]}</p>
+            {conditionNotes && (
+              <>
+                <h3 className="eyebrow mt-12 mb-4">{t("labels.condition")}</h3>
+                <p className="rounded-2xl border border-line bg-panel p-6 whitespace-pre-line text-cream/80">{conditionNotes}</p>
+              </>
+            )}
           </section>
 
           <section data-reveal>

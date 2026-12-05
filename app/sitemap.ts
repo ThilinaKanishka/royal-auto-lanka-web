@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { localeUrl } from "@/lib/seo";
-import { getAllVehicles } from "@/lib/vehicles";
+import { getAllVehicles } from "@/lib/data/vehicles";
 
 /** /sitemap.xml — every page in every language, with hreflang alternates */
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entry = (path: string, priority: number, lastModified?: string): MetadataRoute.Sitemap =>
     routing.locales.map((locale) => ({
       url: localeUrl(locale, path),
@@ -19,6 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entry("", 1),
     ...entry("/inventory", 0.9),
-    ...getAllVehicles().flatMap((v) => entry(`/inventory/${v.slug}`, v.sold ? 0.4 : 0.8, v.addedDate)),
+    ...(await getAllVehicles().catch(() => [])).flatMap((v) => entry(`/inventory/${v.slug}`, v.sold ? 0.4 : 0.8, v.updatedAt)),
   ];
 }

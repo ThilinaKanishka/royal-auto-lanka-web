@@ -1,13 +1,14 @@
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getLatestVehicles } from "@/lib/vehicles";
+import { getLatestVehicles } from "@/lib/data/vehicles";
 import VehicleCard from "@/components/vehicles/VehicleCard";
 import Reveal from "@/components/ui/Reveal";
 import { ArrowRight } from "@/components/ui/icons";
 
-export default function LatestArrivals() {
-  const t = useTranslations("latest");
-  const vehicles = getLatestVehicles(6);
+export default async function LatestArrivals() {
+  const t = await getTranslations("latest");
+  const vehicles = await getLatestVehicles(6);
+  if (vehicles.length === 0) return null;
 
   return (
     <Reveal as="section" id="latest" className="relative mx-auto max-w-[1400px] scroll-mt-24 px-5 py-24 sm:px-8 sm:py-32">

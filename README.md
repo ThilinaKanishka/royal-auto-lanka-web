@@ -21,38 +21,32 @@ Production check: `npm run build` then `npm start`.
 
 ---
 
-## 2. Add, edit or mark a vehicle as sold — `data/vehicles.json`
+## 2. Vehicles, photos and the admin panel
 
-Each vehicle is one `{ … }` block. Copy an existing block, paste it, and change the values:
+Vehicles live in a **Supabase** database and are managed at **`/admin`** (works on a phone).
 
-| Field | Example | Notes |
-| --- | --- | --- |
-| `slug` | `"toyota-axio-2018"` | Used in the URL. Lowercase, dashes, must be unique |
-| `brand`, `model` | `"Toyota"`, `"Axio G"` | |
-| `manufactureYear`, `registrationYear` | `2017`, `2018` | |
-| `mileageKm` | `68000` | Numbers only, no commas |
-| `engineCc` | `1500` | |
-| `fuel` | `"petrol"` | `petrol` · `diesel` · `hybrid` · `electric` |
-| `transmission` | `"automatic"` | `automatic` · `manual` |
-| `colour` | `{ "en": "White", "si": "සුදු", "ta": "வெள்ளை" }` | |
-| `owners` | `1` | |
-| `price` | `8500000` | In LKR, no commas — shown as **Rs. 8,500,000** |
-| `negotiable` | `true` | Shows the "Negotiable" tag |
-| `sold` | `false` | **Set to `true` to mark as sold** (shows the "Sold" badge) |
-| `addedDate` | `"2026-12-04"` | Newest dates appear first in "Latest arrivals" |
-| `images` | `["/vehicles/toyota-axio-2018/1.jpg", …]` | First image is the cover photo |
-| `conditionNotes` | `{ "en": "…", "si": "…", "ta": "…" }` | |
-| `description` | `{ "en": "…", "si": "…", "ta": "…" }` | |
+- **Add vehicle** → fill in the form, add photos (they are resized and compressed on your phone
+  before upload), then **Add vehicle**. The website updates immediately.
+- **Photos:** hold and drag to reorder; the first photo is the cover (or tap **Cover** on any photo).
+- **Vehicle list:** search, and one-tap **Mark sold**, **Featured** (shown first on the home page),
+  **Visible / Hidden**, **Edit** and **Delete**.
+- Text fields have **EN / සිං / தமிழ්** tabs. Only English is required; an empty Sinhala or Tamil
+  text shows the English text instead.
 
-**Photos:** create a folder `public/vehicles/<slug>/` and put the photos in it (JPG/WebP, ideally
-landscape ~1600×1000). Then list them in `images`. They are resized and lazy-loaded automatically.
+### Local development with a local database
 
-**To remove a vehicle**, delete its block (mind the commas between blocks).
-After editing, run `npm run build` (or just push to GitHub — Vercel rebuilds automatically).
+Requires [Docker Desktop](https://www.docker.com/products/docker-desktop/) running.
 
-> Tip: check your JSON at <https://jsonlint.com> if the build complains — usually a missing comma or quote.
+```bash
+npm run db:start                  # starts a local Supabase and applies supabase/migrations
+# copy the printed URL + publishable/secret keys into .env.local (see .env.example)
+npm run import:vehicles           # one-time: copies data/vehicles.json + photos into the database
+npm run create-admin -- you@example.com "a-strong-password"
+npm run dev                       # http://localhost:3000/admin
+```
 
----
+Database changes are SQL files in `supabase/migrations/`. Row Level Security: the public can only
+read published content; only users in the `admins` table can create, edit and delete.
 
 ## 3. Edit the English, Sinhala and Tamil text
 
@@ -98,12 +92,13 @@ If the car is in a different place, update the positions at the top of the compo
 1. Push this project to GitHub (a private repository is fine).
 2. Go to <https://vercel.com>, sign in with GitHub (Hobby plan is free).
 3. **Add New… → Project**, pick the repository, leave all settings as detected (Next.js) → **Deploy**.
-4. In the project's **Settings → Environment Variables** add
-   `NEXT_PUBLIC_SITE_URL` = your final address, e.g. `https://royalautolanka.lk`
-   (used for SEO, sitemap and WhatsApp links), then **Redeploy**.
+4. In the project's **Settings → Environment Variables** add every variable from `.env.example`
+   (`NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`,
+   `SUPABASE_SERVICE_ROLE_KEY`), then **Redeploy**.
 5. Optional: **Settings → Domains** to connect your own domain.
 
-Every push to GitHub redeploys the site automatically — including vehicle changes.
+Every push to GitHub redeploys the site automatically. Vehicle changes made in `/admin` appear
+immediately and do not need a redeploy.
 
 ---
 
@@ -111,12 +106,17 @@ Every push to GitHub redeploys the site automatically — including vehicle chan
 
 ```
 app/[locale]/              pages (home, inventory, inventory/[slug]) for /en /si /ta
+app/admin/                 admin panel (login, dashboard, vehicles) + Server Actions
+components/admin/          admin UI: vehicle form, photo manager, 3-language field
+lib/data/                  cached database queries for the public site
+lib/supabase/              Supabase clients (public, logged-in admin, browser, service role)
+supabase/migrations/       database tables, Row Level Security and storage rules
 components/home/           hero, showroom, brands, latest, about, why us, CTA
 components/vehicles/       vehicle card, inventory filters, gallery
 components/layout/         navbar, language switcher, footer, WhatsApp button, smooth scroll
 components/intro/          logo splash screen
 config/site.ts             business details  ← edit me
-data/vehicles.json         inventory          ← edit me
+data/vehicles.json         sample vehicles (imported once with npm run import:vehicles)
 messages/*.json            translations       ← edit me
-scripts/                   ffmpeg script for the logo intro
+scripts/                   logo-intro ffmpeg script, vehicle import, create-admin
 ```
