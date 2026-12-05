@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { formatNumber, vehicleName, type Vehicle } from "@/lib/vehicles";
 import { ArrowRight } from "@/components/ui/icons";
+import CardActions from "./CardActions";
 
 type Props = {
   vehicle: Vehicle;
@@ -85,6 +86,7 @@ export default function VehicleCard({ vehicle: v, priority = false, reveal = fal
           </div>
         </div>
       </Link>
+      <CardActions slug={v.slug} />
     </article>
   );
 }

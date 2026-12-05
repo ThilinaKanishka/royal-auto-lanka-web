@@ -20,6 +20,7 @@ export default function ImageField({
   hint,
   aspect = "aspect-[16/9]",
   onBusyChange,
+  onChange,
 }: {
   name: string;
   label: string;
@@ -30,13 +31,24 @@ export default function ImageField({
   hint?: string;
   aspect?: string;
   onBusyChange?: (busy: boolean) => void;
+  /** Called with the new URL ("" when removed) */
+  onChange?: (url: string) => void;
 }) {
-  const [url, setUrl] = useState(defaultValue ?? "");
+  const [url, setUrlState] = useState(defaultValue ?? "");
+  const setUrl = (next: string) => {
+    setUrlState(next);
+    onChange?.(next);
+  };
   const [busy, setBusy] = useState(false);
   const [uploadError, setUploadError] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => onBusyChange?.(busy), [busy, onBusyChange]);
+  // Report upload state; the callback may change on every render, so keep it in a ref
+  const busyCallback = useRef(onBusyChange);
+  useEffect(() => {
+    busyCallback.current = onBusyChange;
+  });
+  useEffect(() => busyCallback.current?.(busy), [busy]);
 
   async function choose(file: File) {
     setUploadError("");
