@@ -50,6 +50,7 @@ export default function Footer() {
           <ul className="space-y-3 text-sm">
             <li><Link href="/" className="text-cream/80 transition-colors hover:text-gold">{nav("home")}</Link></li>
             <li><Link href="/inventory" className="text-cream/80 transition-colors hover:text-gold">{nav("inventory")}</Link></li>
+            <li><Link href="/articles" className="text-cream/80 transition-colors hover:text-gold">{nav("articles")}</Link></li>
             <li><Link href="/#about" className="text-cream/80 transition-colors hover:text-gold">{nav("about")}</Link></li>
             <li><Link href="/#why-us" className="text-cream/80 transition-colors hover:text-gold">{nav("whyUs")}</Link></li>
           </ul>

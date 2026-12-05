@@ -4,14 +4,18 @@ import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { lockScroll, scrollToTarget } from "@/lib/scroll";
+import { TOOLS } from "@/lib/tools";
 import Logo from "./Logo";
 import LanguageSwitcher from "./LanguageSwitcher";
-import { ArrowRight, Close, Menu } from "@/components/ui/icons";
+import ToolIcon from "@/components/tools/ToolIcon";
+import { ArrowRight, ChevronDown, Close, Menu } from "@/components/ui/icons";
 
-type NavItem = { key: "inventory" | "about" | "whyUs" | "contact"; href: string; section?: string };
+type NavItem = { key: "inventory" | "articles" | "tools" | "about" | "whyUs" | "contact"; href: string; section?: string };
 
 const NAV: NavItem[] = [
   { key: "inventory", href: "/inventory" },
+  { key: "articles", href: "/articles" },
+  { key: "tools", href: "/tools" },
   { key: "about", href: "/#about", section: "about" },
   { key: "whyUs", href: "/#why-us", section: "why-us" },
   { key: "contact", href: "#contact", section: "contact" },
@@ -19,9 +23,19 @@ const NAV: NavItem[] = [
 
 export default function Navbar() {
   const t = useTranslations("nav");
+  const tt = useTranslations("tools");
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false);
+  const [mobileTools, setMobileTools] = useState(false);
+  const toolsRef = useRef<HTMLLIElement>(null);
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    // close menus after navigating
+    setLastPath(pathname);
+    setToolsOpen(false);
+  }
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -40,6 +54,19 @@ export default function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
+  // Desktop "Tools" dropdown: close on outside click or Escape
+  useEffect(() => {
+    if (!toolsOpen) return;
+    const onDown = (e: PointerEvent) => !toolsRef.current?.contains(e.target as Node) && setToolsOpen(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setToolsOpen(false);
+    document.addEventListener("pointerdown", onDown);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [toolsOpen]);
+
   /** Section links scroll smoothly when the section is on the current page */
   const onSectionClick = (item: NavItem) => (e: MouseEvent) => {
     if (!item.section) return;
@@ -54,12 +81,13 @@ export default function Navbar() {
 
   const linkClass =
     "relative py-2 text-[0.82rem] text-cream/80 transition-colors duration-500 hover:text-cream after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-700 after:ease-lux hover:after:scale-x-100";
+  const isCurrent = (item: NavItem) => !item.section && pathname.startsWith(item.href);
 
   return (
     <>
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-700 ease-lux ${
-          scrolled || open
+          scrolled || open || toolsOpen
             ? "border-b border-line bg-ink/85 backdrop-blur-xl"
             : "border-b border-transparent bg-linear-to-b from-ink/70 to-transparent bg-no-repeat"
         }`}
@@ -67,18 +95,55 @@ export default function Navbar() {
         <nav className="mx-auto flex h-[4.5rem] max-w-[1400px] items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
           <Logo withWordmark />
 
-          <ul className="hidden items-center gap-8 lg:flex">
-            {NAV.map((item) => (
-              <li key={item.key}>
-                <Link
-                  href={item.href}
-                  onClick={onSectionClick(item)}
-                  className={`${linkClass} ${item.key === "inventory" && pathname.startsWith("/inventory") ? "text-gold" : ""}`}
-                >
-                  <span className="btn-label">{t(item.key)}</span>
-                </Link>
-              </li>
-            ))}
+          <ul className="hidden items-center gap-6 lg:flex xl:gap-8">
+            {NAV.map((item) =>
+              item.key === "tools" ? (
+                <li key={item.key} ref={toolsRef} className="relative">
+                  <button
+                    type="button"
+                    onClick={() => setToolsOpen((o) => !o)}
+                    aria-expanded={toolsOpen}
+                    aria-controls="tools-menu"
+                    className={`${linkClass} inline-flex items-center gap-1.5 ${pathname.startsWith("/tools") ? "text-gold" : ""}`}
+                  >
+                    <span className="btn-label">{t("tools")}</span>
+                    <ChevronDown className={`transition-transform duration-300 ${toolsOpen ? "rotate-180" : ""}`} />
+                  </button>
+                  <div
+                    id="tools-menu"
+                    className={`absolute top-full left-1/2 mt-4 w-[34rem] -translate-x-1/2 rounded-2xl border border-line bg-ink/95 p-3 shadow-2xl backdrop-blur-xl transition-[opacity,visibility,transform] duration-300 ${
+                      toolsOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
+                    }`}
+                  >
+                    <div className="grid grid-cols-2 gap-1">
+                      {TOOLS.map((tool) => (
+                        <Link
+                          key={tool.key}
+                          href={tool.path}
+                          tabIndex={toolsOpen ? 0 : -1}
+                          className={`flex gap-3 rounded-xl p-3 transition-colors hover:bg-cream/5 ${pathname === tool.path ? "bg-gold/10" : ""}`}
+                        >
+                          <ToolIcon tool={tool.key} className="mt-0.5 shrink-0 text-gold" />
+                          <span>
+                            <span className="block text-sm text-cream">{tt(`items.${tool.key}.title`)}</span>
+                            <span className="mt-0.5 block text-xs leading-snug text-mist">{tt(`items.${tool.key}.short`)}</span>
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                    <Link href="/tools" tabIndex={toolsOpen ? 0 : -1} className="mt-1 flex items-center justify-center gap-2 rounded-xl border-t border-line p-3 text-sm text-gold hover:text-gold-light">
+                      {tt("all")} <ArrowRight />
+                    </Link>
+                  </div>
+                </li>
+              ) : (
+                <li key={item.key} className={item.key === "whyUs" ? "hidden xl:block" : undefined}>
+                  <Link href={item.href} onClick={onSectionClick(item)} className={`${linkClass} ${isCurrent(item) ? "text-gold" : ""}`}>
+                    <span className="btn-label">{t(item.key)}</span>
+                  </Link>
+                </li>
+              ),
+            )}
           </ul>
 
           <div className="flex items-center gap-3 sm:gap-5">
@@ -117,18 +182,50 @@ export default function Navbar() {
                 className={`transition-all duration-700 ease-lux ${open ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`}
                 style={{ transitionDelay: open ? `${120 + i * 70}ms` : "0ms" }}
               >
-                <Link
-                  href={item.href}
-                  tabIndex={open ? 0 : -1}
-                  onClick={(e) => {
-                    if ("section" in item) onSectionClick(item as NavItem)(e);
-                    setOpen(false);
-                  }}
-                  className="flex items-center justify-between border-b border-line py-4 font-display text-2xl text-cream sm:text-3xl"
-                >
-                  <span className="caps">{t(item.key)}</span>
-                  <ArrowRight className="text-gold" />
-                </Link>
+                {item.key === "tools" ? (
+                  <>
+                    <button
+                      type="button"
+                      tabIndex={open ? 0 : -1}
+                      onClick={() => setMobileTools((o) => !o)}
+                      aria-expanded={mobileTools}
+                      className="flex w-full items-center justify-between border-b border-line py-4 font-display text-2xl text-cream sm:text-3xl"
+                    >
+                      <span className="caps">{t("tools")}</span>
+                      <ChevronDown width={22} height={22} className={`text-gold transition-transform duration-300 ${mobileTools ? "rotate-180" : ""}`} />
+                    </button>
+                    {mobileTools && (
+                      <ul className="border-b border-line py-2">
+                        {TOOLS.map((tool) => (
+                          <li key={tool.key}>
+                            <Link href={tool.path} tabIndex={open ? 0 : -1} onClick={() => setOpen(false)} className="flex items-center gap-3 py-3 pl-1 text-base text-cream/85">
+                              <ToolIcon tool={tool.key} className="shrink-0 text-gold" />
+                              {tt(`items.${tool.key}.title`)}
+                            </Link>
+                          </li>
+                        ))}
+                        <li>
+                          <Link href="/tools" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)} className="flex items-center gap-2 py-3 pl-1 text-sm text-gold">
+                            {tt("all")} <ArrowRight />
+                          </Link>
+                        </li>
+                      </ul>
+                    )}
+                  </>
+                ) : (
+                  <Link
+                    href={item.href}
+                    tabIndex={open ? 0 : -1}
+                    onClick={(e) => {
+                      if ("section" in item) onSectionClick(item as NavItem)(e);
+                      setOpen(false);
+                    }}
+                    className="flex items-center justify-between border-b border-line py-4 font-display text-2xl text-cream sm:text-3xl"
+                  >
+                    <span className="caps">{t(item.key)}</span>
+                    <ArrowRight className="text-gold" />
+                  </Link>
+                )}
               </li>
             ))}
           </ul>

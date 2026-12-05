@@ -22,6 +22,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
 import BootScript from "@/components/layout/BootScript";
+import CompareBar from "@/components/vehicles/CompareBar";
 
 // --- Fonts -------------------------------------------------------------------
 // English: Cinzel (headings) + Inter (body).
@@ -112,6 +113,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <Navbar />
             <main id="main">{children}</main>
             <Footer />
+            <CompareBar />
             <WhatsAppFloat />
           </IntroProvider>
         </NextIntlClientProvider>

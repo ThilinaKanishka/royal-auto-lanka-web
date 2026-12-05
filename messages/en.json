@@ -7,7 +7,9 @@
     "inventoryDescription": "Browse inspected, quality used vehicles for sale at Royal Auto Lanka. Filter by brand, price, year, fuel type and transmission.",
     "vehicleTitle": "{year} {name} for sale",
     "vehicleDescription": "{year} {name} for sale in Sri Lanka: {mileage}, {fuel}, {transmission}, {price}. Inspected, with clear documents.",
-    "notFoundTitle": "Page not found"
+    "notFoundTitle": "Page not found",
+    "articlesTitle": "Articles: Vehicle Guides and News",
+    "articlesDescription": "Guides for vehicle buyers in Sri Lanka: Japanese import grades, auction sheets, colours, buying tips and the latest news from Royal Auto Lanka."
   },
   "common": {
     "skipToContent": "Skip to content"
@@ -21,7 +23,9 @@
     "browse": "Browse inventory",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "language": "Language"
+    "language": "Language",
+    "articles": "Articles",
+    "tools": "Tools"
   },
   "splash": {
     "skip": "Skip"
@@ -97,7 +101,9 @@
       "next": "Next photo",
       "photoAlt": "{name}, photo {n}",
       "fullscreen": "Full screen"
-    }
+    },
+    "unregistered": "Unregistered",
+    "featured": "Featured"
   },
   "inventory": {
     "eyebrow": "Our inventory",
@@ -193,5 +199,172 @@
     "heading": "Wrong turn.",
     "text": "The page you’re looking for doesn’t exist or has moved.",
     "back": "Back to home"
+  },
+  "articles": {
+    "eyebrow": "Articles",
+    "heading": "Guides and news.",
+    "intro": "Helpful guides for vehicle buyers in Sri Lanka: grades, auction sheets, colours, imports and buying tips.",
+    "search": "Search articles…",
+    "searchLabel": "Search articles",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "readArticle": "Read Article",
+    "empty": "No articles match your search.",
+    "none": "Articles are coming soon.",
+    "minRead": "{count, plural, one {# min read} other {# min read}}",
+    "share": "Share",
+    "shareWhatsApp": "Share on WhatsApp",
+    "shareFacebook": "Share on Facebook",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "related": "Related articles",
+    "back": "All articles",
+    "latestEyebrow": "From the blog",
+    "latestHeading": "Latest articles.",
+    "viewAll": "View all articles",
+    "publishedOn": "Published on {date}"
+  },
+  "tools": {
+    "eyebrow": "Free tools",
+    "all": "All tools",
+    "askUs": "Ask us on WhatsApp",
+    "open": "Open tool",
+    "indexHeading": "Vehicle buyer’s toolkit.",
+    "indexIntro": "Free tools for anyone buying a vehicle in Sri Lanka: compare Japanese grades and models, follow ships from Japan, check a manufacture year and more.",
+    "indexMetaTitle": "Free Tools for Vehicle Buyers in Sri Lanka",
+    "items": {
+      "gradeComparison": {
+        "title": "Grade comparisons",
+        "short": "See every grade of a model side by side.",
+        "intro": "Japanese models come in several grades with different equipment. Pick a model to see its grades side by side: engine, safety, comfort, exterior and technology. Turn on “Show only differences” to see what you really get for the extra money.",
+        "metaTitle": "Japanese Vehicle Grade Comparisons",
+        "metaDescription": "Compare the grades of popular Japanese vehicles side by side: engine, safety, comfort, exterior and technology. Free tool for buyers in Sri Lanka.",
+        "wa": "Hello Royal Auto Lanka, I have a question about vehicle grades."
+      },
+      "vehicleComparison": {
+        "title": "Vehicle comparisons",
+        "short": "Compare 2 or 3 models or vehicles in our showroom.",
+        "intro": "Choose 2 or 3 models to compare price range in Sri Lanka, engine, fuel economy, size, boot space, seats, safety and the pros and cons. The best value in each row is highlighted. You can also compare vehicles from our inventory, and share the comparison with a link.",
+        "metaTitle": "Compare Vehicles Side by Side",
+        "metaDescription": "Compare popular vehicles side by side: Sri Lankan price range, engine, fuel economy, dimensions, boot space, seats, safety, pros and cons.",
+        "wa": "Hello Royal Auto Lanka, I’m comparing vehicles and would like your advice."
+      },
+      "shippingSchedule": {
+        "title": "Shipping schedule",
+        "short": "Vessels from Japan to Colombo and their status.",
+        "intro": "Vehicle carriers sailing from Japanese ports to Colombo, with departure dates, expected arrival and status. Filter by port or month. Dates can change, so check the “last updated” date.",
+        "metaTitle": "Japan to Sri Lanka Vehicle Shipping Schedule",
+        "metaDescription": "Vehicle shipping schedule from Japan (Nagoya, Yokohama, Kobe, Osaka and more) to Colombo: departure dates, expected arrival and vessel status.",
+        "wa": "Hello Royal Auto Lanka, I have a question about the shipping schedule from Japan."
+      },
+      "manufactureYear": {
+        "title": "Manufacture year check",
+        "short": "Estimate the year and month from a chassis number.",
+        "intro": "Enter a Japanese chassis (frame) number, for example KSP210-0012345. We match the chassis code and serial number against known production ranges and show the estimated year and month of manufacture, the model and, if known, the grade.",
+        "metaTitle": "Manufacture Year Check by Chassis Number",
+        "metaDescription": "Find the estimated year and month of manufacture of a Japanese vehicle from its chassis number. Free tool for vehicle buyers in Sri Lanka.",
+        "wa": "Hello Royal Auto Lanka, can you help me check the manufacture year of a vehicle?"
+      }
+    },
+    "grade": {
+      "chooseModel": "Choose a model",
+      "none": "Grade comparisons are coming soon.",
+      "gradeCount": "{count, plural, one {# grade} other {# grades}}",
+      "metaTitle": "{model} Grades Compared",
+      "metaDescription": "Compare every {model} grade side by side ({grades}): engine, safety, comfort, exterior and technology.",
+      "heading": "{model} grades.",
+      "wa": "Hello Royal Auto Lanka, I have a question about the {model} grades.",
+      "allModels": "All models",
+      "switchModel": "Switch model",
+      "onlyDifferences": "Show only differences",
+      "photoAlt": "{model} {grade}",
+      "yes": "Yes",
+      "no": "No",
+      "noDifferences": "These grades are the same in every row listed.",
+      "sections": {
+        "engine": "Engine and performance",
+        "safety": "Safety",
+        "comfort": "Comfort and interior",
+        "exterior": "Exterior",
+        "technology": "Technology"
+      }
+    },
+    "compare": {
+      "modeLabel": "What to compare",
+      "modelsTab": "Models",
+      "inventoryTab": "Our vehicles",
+      "noModels": "Model comparisons are coming soon.",
+      "noVehicles": "No vehicles in our showroom right now.",
+      "slot": "Vehicle {n}",
+      "slotOptional": "Vehicle {n} (optional)",
+      "chooseModel": "Choose a model",
+      "chooseVehicle": "Choose a vehicle",
+      "needTwo": "Choose at least 2 to compare.",
+      "price": "Price range in Sri Lanka",
+      "engine": "Engine",
+      "fuel": "Fuel",
+      "economy": "Fuel economy",
+      "kmpl": "{value} km/l",
+      "dimensions": "Length × width × height",
+      "boot": "Boot space",
+      "litres": "{value} litres",
+      "seats": "Seats",
+      "safety": "Safety features",
+      "pros": "Pros",
+      "cons": "Cons",
+      "ourPrice": "Our price",
+      "best": "Best",
+      "share": "Copy link to this comparison",
+      "copied": "Link copied",
+      "modelsNote": "Prices are typical ranges in Sri Lanka and change often. Fuel economy is the manufacturer’s figure.",
+      "bestNote": "“Best” marks the lowest price, newest year, lowest mileage and fewest owners.",
+      "compare": "Compare",
+      "maxThree": "You can compare up to 3 vehicles.",
+      "selected": "{count, plural, one {# vehicle selected} other {# vehicles selected}}",
+      "compareNow": "Compare",
+      "clear": "Clear comparison"
+    },
+    "shipping": {
+      "port": "Departure port",
+      "month": "Departure month",
+      "allPorts": "All ports",
+      "allMonths": "All months",
+      "noMatch": "No vessels match these filters.",
+      "empty": "The shipping schedule will be published soon.",
+      "from": "From",
+      "departure": "Departure",
+      "eta": "Expected in Colombo",
+      "vessel": "Vessel",
+      "statusLabel": "Status",
+      "status": {
+        "scheduled": "Scheduled",
+        "departed": "Departed",
+        "arrived": "Arrived",
+        "delayed": "Delayed"
+      },
+      "tbc": "To be confirmed",
+      "lastUpdated": "Last updated: {date}",
+      "notUpdated": "Not published yet",
+      "note": "Schedules come from shipping lines and agents and can change without notice. Contact us before making plans based on these dates."
+    },
+    "year": {
+      "label": "Chassis number",
+      "checking": "Checking…",
+      "check": "Check",
+      "hint": "Found on the auction sheet, the export certificate or the frame plate, e.g. KSP210-0012345 or ZVW30-1234567.",
+      "found": "Estimated manufacture date",
+      "model": "Model",
+      "grade": "Grade",
+      "gradeUnknown": "Not known",
+      "chassis": "Chassis number",
+      "invalid": "That doesn’t look like a chassis number. Enter the code and serial number, e.g. KSP210-0012345.",
+      "noMatchTitle": "We couldn’t find this one yet.",
+      "serialUnknown": "We know the chassis code {code}, but this serial number is outside the production ranges in our database.",
+      "codeUnknown": "The chassis code {code} is not in our database yet.",
+      "error": "Something went wrong. Please try again in a moment.",
+      "wa": "Hello Royal Auto Lanka, can you check the manufacture year of chassis number {chassis}?",
+      "askWhatsApp": "Ask us on WhatsApp",
+      "disclaimer": "This result is an estimate from our own database of production ranges. Always confirm the manufacture date with official documents such as the export certificate or the auction sheet."
+    }
   }
 }

@@ -8,9 +8,13 @@ import Hero from "@/components/home/Hero";
 import ShowroomReveal from "@/components/home/ShowroomReveal";
 import BrandsMarquee from "@/components/home/BrandsMarquee";
 import LatestArrivals from "@/components/home/LatestArrivals";
+import LatestArticles from "@/components/home/LatestArticles";
 import AboutSection from "@/components/home/AboutSection";
 import WhyUs from "@/components/home/WhyUs";
 import FinalCTA from "@/components/home/FinalCTA";
+
+// Scheduled articles appear in "Latest articles" within 5 minutes
+export const revalidate = 300;
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
@@ -46,6 +50,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <LatestArrivals />
       <AboutSection />
       <WhyUs />
+      <LatestArticles />
       <FinalCTA />
     </>
   );

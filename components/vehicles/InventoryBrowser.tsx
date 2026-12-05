@@ -3,13 +3,11 @@
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { whatsappLink } from "@/config/site";
-import { formatNumber, sortVehicles, type Fuel, type SortKey, type Transmission, type Vehicle } from "@/lib/vehicles";
+import { formatNumber, sortVehicles, FUELS, TRANSMISSIONS, type SortKey, type Vehicle } from "@/lib/vehicles";
 import VehicleCard from "./VehicleCard";
 import { Filters as FiltersIcon, Search, WhatsApp } from "@/components/ui/icons";
 
 const PRICE_STEPS = [2_500_000, 5_000_000, 7_500_000, 10_000_000, 15_000_000, 20_000_000, 30_000_000, 50_000_000];
-const FUELS: Fuel[] = ["petrol", "diesel", "hybrid", "electric"];
-const TRANSMISSIONS: Transmission[] = ["automatic", "manual"];
 
 type FilterState = {
   q: string;

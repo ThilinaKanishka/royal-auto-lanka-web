@@ -1,18 +1,24 @@
-import data from "@/data/vehicles.json";
-import type { AppLocale } from "@/i18n/routing";
+// Client-safe vehicle types and helpers. Database queries live in lib/data/vehicles.ts.
+export type { Localized } from "@/lib/i18n-content";
+import type { Localized } from "@/lib/i18n-content";
 
-export type Localized = Record<AppLocale, string>;
 export type Fuel = "petrol" | "diesel" | "hybrid" | "electric";
 export type Transmission = "automatic" | "manual";
 
+export const FUELS: Fuel[] = ["petrol", "diesel", "hybrid", "electric"];
+export const TRANSMISSIONS: Transmission[] = ["automatic", "manual"];
+
 export type Vehicle = {
+  id: string;
   slug: string;
   brand: string;
   model: string;
   manufactureYear: number;
-  registrationYear: number;
+  /** null = not registered yet */
+  registrationYear: number | null;
   mileageKm: number;
-  engineCc: number;
+  /** null for electric vehicles */
+  engineCc: number | null;
   fuel: Fuel;
   transmission: Transmission;
   colour: Localized;
@@ -20,40 +26,20 @@ export type Vehicle = {
   price: number;
   negotiable: boolean;
   sold: boolean;
+  featured: boolean;
   /** YYYY-MM-DD — used for "Latest arrivals" and "Newest" sorting */
   addedDate: string;
+  /** First image is the cover photo */
   images: string[];
   conditionNotes: Localized;
   description: Localized;
+  updatedAt: string;
 };
 
 export type SortKey = "newest" | "priceAsc" | "priceDesc" | "mileage";
 
-const vehicles = data as Vehicle[];
-
 export function vehicleName(v: Pick<Vehicle, "brand" | "model">) {
   return `${v.brand} ${v.model}`;
-}
-
-/** All vehicles, newest arrivals first. */
-export function getAllVehicles(): Vehicle[] {
-  return sortVehicles(vehicles, "newest");
-}
-
-export function getVehicle(slug: string): Vehicle | undefined {
-  return vehicles.find((v) => v.slug === slug);
-}
-
-/** Newest arrivals; available vehicles are shown before sold ones. */
-export function getLatestVehicles(limit = 6): Vehicle[] {
-  return [...getAllVehicles()].sort((a, b) => Number(a.sold) - Number(b.sold)).slice(0, limit);
-}
-
-export function getRelatedVehicles(current: Vehicle, limit = 3): Vehicle[] {
-  return getAllVehicles()
-    .filter((v) => v.slug !== current.slug && !v.sold)
-    .sort((a, b) => Math.abs(a.price - current.price) - Math.abs(b.price - current.price))
-    .slice(0, limit);
 }
 
 export function sortVehicles(list: Vehicle[], sort: SortKey): Vehicle[] {
@@ -73,4 +59,15 @@ export function sortVehicles(list: Vehicle[], sort: SortKey): Vehicle[] {
 /** 8500000 -> "8,500,000" (Sri Lankan prices use western digit grouping). */
 export function formatNumber(n: number) {
   return new Intl.NumberFormat("en-US").format(n);
+}
+
+/** Turns "Toyota Axio G 2018" into "toyota-axio-g-2018". */
+export function slugify(text: string) {
+  return text
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80);
 }
