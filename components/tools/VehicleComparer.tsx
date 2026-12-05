@@ -58,7 +58,7 @@ export default function VehicleComparer({ models, vehicles }: { models: CompareM
   const [mode, setMode] = useState<Mode>("models");
   const [picked, setPicked] = useState<Record<Mode, string[]>>({ models: [], vehicles: [] });
   const [copied, setCopied] = useState(false);
-  const ready = useRef(false);
+  const [ready, setReady] = useState(false);
 
   // Read ?models=a,b or ?vehicles=x,y once after hydration (or the inventory "Compare" list)
   useEffect(() => {
@@ -75,8 +75,8 @@ export default function VehicleComparer({ models, vehicles }: { models: CompareM
     /* eslint-disable react-hooks/set-state-in-effect -- initial state comes from the URL, read after hydration */
     setPicked({ models: m, vehicles: v.length ? v : fromList });
     if (v.length || (!m.length && fromList.length)) setMode("vehicles");
+    setReady(true);
     /* eslint-enable react-hooks/set-state-in-effect */
-    ready.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps -- run once
   }, []);
 
@@ -84,13 +84,16 @@ export default function VehicleComparer({ models, vehicles }: { models: CompareM
 
   // Keep the address bar shareable
   useEffect(() => {
-    if (!ready.current) return;
+    if (!ready) return;
     const url = new URL(window.location.href);
     url.searchParams.delete("models");
     url.searchParams.delete("vehicles");
-    if (current.length) url.searchParams.set(mode, current.join(","));
-    window.history.replaceState(null, "", url);
-  }, [mode, current]);
+    // keep the commas readable: ?models=vezel,yaris-cross
+    const rest = url.searchParams.toString();
+    const pick = current.length ? `${mode}=${current.map(encodeURIComponent).join(",")}` : "";
+    const query = [rest, pick].filter(Boolean).join("&");
+    window.history.replaceState(null, "", `${url.pathname}${query ? `?${query}` : ""}${url.hash}`);
+  }, [ready, mode, current]);
 
   // Record popular comparisons (each combination once per visit)
   const logged = useRef(new Set<string>());
