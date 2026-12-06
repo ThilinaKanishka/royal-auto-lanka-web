@@ -1,0 +1,2441 @@
+{
+  "brand": "Toyota",
+  "model": "Aqua",
+  "slug": "toyota-aqua",
+  "generations": [
+    {
+      "code": "P10",
+      "chassisCodes": [
+        "NHP10",
+        "NHP10H"
+      ],
+      "productionStart": 2011,
+      "productionEnd": 2021,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.5 L",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 29.8,
+            "mode": "WLTC"
+          },
+          "weightKg": 1060,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "pedal_misapplication": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 S",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "pedal_misapplication": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 S ビジネス パッケージ (Business Package)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 S スタイルブラック (Style Black)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 S グランパー",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "pedal_misapplication": false,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 クロスオーバー グラム",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1100,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G GRスポーツ (GR Sport)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1100,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G GRスポーツ 17インチパッケージ (GR Sport 17-inch Package)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "weightKg": 1110,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 S KINTO ツーリングセレクション (Touring Selection)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 27.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1100,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 クロスオーバー (Crossover)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 34.4,
+            "mode": "JC08"
+          },
+          "weightKg": 1100,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G ソフトレザーセレクション (Soft Leather Selection)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 34.4,
+            "mode": "JC08"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 リルヴィー G",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": false,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 リルヴィー S",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "pedal_misapplication": false,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": false,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G ブラックソフトレザーセレクション (Black Soft Leather Selection)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 37.0,
+            "mode": "JC08"
+          },
+          "weightKg": 1080,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 X-URBAN",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 33.8,
+            "mode": "JC08"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 X-URBAN ソリッド (Solid)",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "fuelEconomy": {
+            "kmpl": 33.8,
+            "mode": "JC08"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G G's",
+          "engineCode": "1NZ-FXE",
+          "engineCc": 1496,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 54,
+          "torqueNm": 111.0,
+          "weightKg": 1110,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        }
+      ],
+      "localName": "NHP10"
+    },
+    {
+      "code": "K10",
+      "chassisCodes": [
+        "MXPK10",
+        "MXPK11",
+        "MXPK13",
+        "MXPK15",
+        "MXPK16",
+        "MXPK18"
+      ],
+      "productionStart": 2021,
+      "productionEnd": null,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.5 U",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 33.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1130,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 X",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 34.3,
+            "mode": "WLTC"
+          },
+          "weightKg": 1120,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 U E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1220,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 33.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1130,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 X E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1220,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 33.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1150,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1220,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1240,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 GRスポーツ (GR Sport)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.7,
+            "mode": "WLTC"
+          },
+          "weightKg": 1160,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z ラフィネ",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 32.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1140,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z ラフィネ E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1230,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": true,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 B",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 35.8,
+            "mode": "WLTC"
+          },
+          "weightKg": 1080,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 B E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.1,
+            "mode": "WLTC"
+          },
+          "weightKg": 1190,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        }
+      ],
+      "localName": "MXPK11"
+    }
+  ]
+}

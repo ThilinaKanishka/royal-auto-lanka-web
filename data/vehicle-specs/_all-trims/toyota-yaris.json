@@ -1,0 +1,1727 @@
+{
+  "brand": "Toyota",
+  "model": "Yaris",
+  "slug": "toyota-yaris",
+  "generations": [
+    {
+      "code": "XP210",
+      "chassisCodes": [
+        "KSP210",
+        "MXPA10",
+        "MXPA15",
+        "MXPH10",
+        "MXPH14",
+        "MXPH17"
+      ],
+      "productionStart": 2020,
+      "productionEnd": null,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.0 X",
+          "engineCode": "1KR-FE",
+          "engineCc": 996,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 51,
+          "torqueNm": 92.0,
+          "fuelEconomy": {
+            "kmpl": 20.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 950,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": false
+          }
+        },
+        {
+          "name": "1.5 X (CVT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 20.3,
+            "mode": "WLTC"
+          },
+          "weightKg": 1000,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": false
+          }
+        },
+        {
+          "name": "1.5 X (6MT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "manual",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 19.1,
+            "mode": "WLTC"
+          },
+          "weightKg": 990,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": false
+          }
+        },
+        {
+          "name": "1.0 G",
+          "engineCode": "1KR-FE",
+          "engineCc": 996,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 51,
+          "torqueNm": 92.0,
+          "fuelEconomy": {
+            "kmpl": 20.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 980,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G (CVT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 20.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1010,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G (6MT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "manual",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 19.1,
+            "mode": "WLTC"
+          },
+          "weightKg": 1000,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 X 4WD",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 18.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1110,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": false
+          }
+        },
+        {
+          "name": "1.5 Z (CVT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 20.3,
+            "mode": "WLTC"
+          },
+          "weightKg": 1030,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z (6MT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "manual",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 19.1,
+            "mode": "WLTC"
+          },
+          "weightKg": 1010,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド X (Hybrid X)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 36.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1050,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G 4WD",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 18.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1120,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z ウルバーノ (CVT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 19.7,
+            "mode": "WLTC"
+          },
+          "weightKg": 1030,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z ウルバーノ (6MT)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "manual",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 19.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1010,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド U (Hybrid U)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 35.4,
+            "mode": "WLTC"
+          },
+          "weightKg": 1050,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド G (Hybrid G)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 35.8,
+            "mode": "WLTC"
+          },
+          "weightKg": 1060,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド X E-Four 4WD (Hybrid X E-Four 4WD)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1160,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z 4WD",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 18.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1140,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド U E-Four 4WD (Hybrid U E-Four 4WD)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1160,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 Z ウルバーノ 4WD",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 18.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1140,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド Z (Hybrid Z)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 35.4,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド G E-Four 4WD (Hybrid G E-Four 4WD)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1170,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド Z ウルバーノ",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 32.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1090,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド Z E-Four 4WD (Hybrid Z E-Four 4WD)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 30.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1180,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド Z ウルバーノ E-Four 4WD",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "4wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 29.0,
+            "mode": "WLTC"
+          },
+          "weightKg": 1180,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5X",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 21.3,
+            "mode": "WLTC"
+          },
+          "weightKg": 990,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": true,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": false
+          }
+        },
+        {
+          "name": "1.0 X Bパッケージ (B Package)",
+          "engineCode": "1KR-FE",
+          "engineCc": 996,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 51,
+          "torqueNm": 92.0,
+          "fuelEconomy": {
+            "kmpl": 20.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 940,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": false,
+            "pedal_misapplication": false,
+            "lane_assist": false,
+            "blind_spot_monitor": false,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": false
+          }
+        },
+        {
+          "name": "1.5 ハイブリッド G KINTO ツーリングセレクション (Hybrid G KINTO Touring Selection)",
+          "engineCode": "M15A-FXE",
+          "engineCc": 1490,
+          "fuelType": "hybrid",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 67,
+          "torqueNm": 120.0,
+          "fuelEconomy": {
+            "kmpl": 32.6,
+            "mode": "WLTC"
+          },
+          "weightKg": 1070,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true,
+            "auto_air_conditioning": true
+          }
+        },
+        {
+          "name": "1.5 G KINTO ツーリングセレクション (Touring Selection)",
+          "engineCode": "M15A-FKS",
+          "engineCc": 1490,
+          "fuelType": "petrol",
+          "transmission": "cvt",
+          "driveType": "2wd",
+          "powerKw": 88,
+          "torqueNm": 145.0,
+          "fuelEconomy": {
+            "kmpl": 21.2,
+            "mode": "WLTC"
+          },
+          "weightKg": 1020,
+          "seats": 5,
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "pedal_misapplication": false,
+            "lane_assist": true,
+            "blind_spot_monitor": false,
+            "auto_high_beam": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": false,
+            "idle_stop": false,
+            "auto_air_conditioning": true
+          }
+        }
+      ],
+      "localName": "KSP210"
+    }
+  ]
+}

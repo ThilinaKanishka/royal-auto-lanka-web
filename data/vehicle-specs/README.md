@@ -3,6 +3,20 @@
 Data for **Grade Comparisons**, **Vehicle Comparisons** and the **Fuel Calculator**.
 One JSON file per model, named `<brand>-<model>.json`, for example `nissan-sunny.json`.
 
+The structure is Brand → Model → Generation → **Grade** → **Variant**:
+
+- A **grade** is a main trim as the maker sells it, usually 3 to 7 per generation
+  (Yaris XP210: X, G, Z, Hybrid X, Hybrid G, Hybrid Z). Visitors pick 2 to 4 grades to compare.
+  Each grade has a one-line description, features and photos.
+- A **variant** is an engine, gearbox or 2WD / 4WD option inside a grade
+  (“1.5 CVT 2WD”, “1.5 CVT 4WD”). Variants carry the specs. When a grade's variants differ,
+  the comparison shows each variant's value.
+- Packages and special editions (“L Package”, “Safety Edition”, “Smile Edition”) are not
+  grades. Leave them out.
+
+`_all-trims/` keeps the full trim lists the first Toyota files were built from (every
+package and edition, one row per trim). It is reference data and is never imported.
+
 Every file is checked against [`schema.json`](./schema.json) before anything is imported.
 Editors such as VS Code use the schema for hints and error checks when the file starts with
 `"$schema": "./schema.json"`.
@@ -14,6 +28,7 @@ npm run import-specs                     # all files
 npm run import-specs -- nissan-sunny     # one or more files (name without .json)
 npm run import-specs -- --dry-run        # only check the files, change nothing
 npm run import-specs -- --no-images      # import data but skip downloading photos
+npm run import-specs -- --prune          # also delete grades and features no longer in a file
 ```
 
 The script uses `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` from `.env.local`.
@@ -25,14 +40,17 @@ in `.env.local` for the run, or set them in the shell.
   - models by brand + name
   - generations by model + code
   - grades by generation + name
+  - variants: a grade's variants are replaced as a set when any of them changed
   - features by key
   - photos by their URL
 - **Nothing is published by the import.** New or changed models, generations and grades get
   the status **Needs review**. Unchanged ones keep their status. Review them in
   Admin › Dashboard (“Vehicle specs: needs review”) or Admin › Models & grades, then press
   **Publish**.
-- **Nothing is deleted.** Grades, features or photos removed from a file stay in the
-  database. Delete them in the admin panel.
+- **Nothing is deleted** unless you add `--prune`. Without it, grades and features removed
+  from a file stay in the database (delete them in the admin panel). With `--prune`, grades
+  and features of the imported generations that are not in the file are deleted.
+  Photos are never deleted by the import.
 - **Photos** are downloaded once, resized to at most 1920 px, saved as WebP and uploaded to
   Supabase Storage. You can give a direct image URL or a Wikimedia Commons file page
   (`https://commons.wikimedia.org/wiki/File:…`).
@@ -49,6 +67,7 @@ in `.env.local` for the run, or set them in the shell.
   "brand": "Nissan",                 // created if it doesn't exist yet
   "model": "Sunny",
   "slug": "nissan-sunny",            // optional (default: brand + model)
+  "tagline": "Simple, reliable family sedan",  // optional, one short line; or { "en", "si", "ta" }
   "generations": [
     {
       "code": "B15",
@@ -75,19 +94,25 @@ in `.env.local` for the run, or set them in the shell.
       ],
       "grades": [
         {
-          "name": "1.5 EX Saloon",
-          "engineCode": "QG15DE",
-          "engineCc": 1497,
-          "fuelType": "petrol",       // petrol, diesel, hybrid, plugin_hybrid, electric
-          "transmission": "automatic", // manual, automatic, cvt, dct, amt
-          "driveType": "2wd",         // 2wd, 4wd
-          "powerKw": 77,              // PS is worked out on the website
-          "torqueNm": 137,
-          "fuelEconomy": { "kmpl": 16.4, "mode": "10-15" },  // mode: 10-15, JC08 or WLTC
-          "dimensions": { "lengthMm": 4345, "widthMm": 1695, "heightMm": 1445, "wheelbaseMm": 2535 },
-          "weightKg": 1040,
-          "seats": 5,
-          "bootL": 460,               // boot space in litres
+          "name": "EX Saloon",
+          "description": { "en": "Mid grade with power windows and a CD player", "si": "…", "ta": "…" },  // or plain English text, max 160
+          "variants": [               // at least one
+            {
+              "name": "1.5 AT 2WD",     // optional (default: made from the specs, e.g. "1.5 AT 2WD")
+              "engineCode": "QG15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",       // petrol, diesel, hybrid, plugin_hybrid, electric
+              "transmission": "automatic", // manual, automatic, cvt, dct, amt
+              "driveType": "2wd",         // 2wd, 4wd
+              "powerKw": 77,              // PS is worked out on the website
+              "torqueNm": 137,
+              "fuelEconomy": { "kmpl": 16.4, "mode": "10-15" },  // mode: 10-15, JC08 or WLTC
+              "dimensions": { "lengthMm": 4345, "widthMm": 1695, "heightMm": 1445, "wheelbaseMm": 2535 },
+              "weightKg": 1040,
+              "seats": 5,
+              "bootL": 460                // boot space in litres
+            }
+          ],
           "features": { "abs": true, "airbags": "2" },  // true = ✓, false = ✗, text = value, null = unknown
           "images": []                // photos of this grade only (optional)
         }
@@ -106,7 +131,8 @@ in `.env.local` for the run, or set them in the shell.
   file for the same feature. That is how Vehicle Comparisons lines up features of different
   vehicles. Use lower case words joined by `_`.
 - Every key used in a grade's `features` must be in its generation's `features` list.
-- Grade names must be unique within a generation, and generation codes within a model.
+- Grade names must be unique within a generation, variant names within a grade, and
+  generation codes within a model.
 - Fuel economy always needs its test (`10-15`, `JC08` or `WLTC`), because the figures from
   different tests aren't comparable.
 - **Price range, pros and cons** are usually kept up to date in the admin panel. If a file

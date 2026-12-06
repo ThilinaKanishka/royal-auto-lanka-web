@@ -4,11 +4,11 @@ import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin/auth";
 import { getGenerationAdmin } from "@/lib/admin/specs";
 import { isUuid } from "@/lib/admin/forms";
-import { GRADE_FIELDS, type DataStatus } from "@/lib/specs";
+import { generationPath } from "@/lib/specs";
 import { toLocalizedList } from "@/lib/data/specs";
 import { GenerationForm } from "@/components/admin/specs/SpecForms";
 import { DeleteSpecButton, StatusControl } from "@/components/admin/specs/SpecControls";
-import GradeSpecsGrid from "@/components/admin/specs/GradeSpecsGrid";
+import GradeCards from "@/components/admin/specs/GradeCards";
 import FeatureGridEditor from "@/components/admin/specs/FeatureGridEditor";
 import SpecImageManager from "@/components/admin/specs/SpecImageManager";
 import { Notice, Section } from "@/components/admin/ui";
@@ -16,7 +16,6 @@ import { IconExternal } from "@/components/admin/icons";
 
 export const metadata: Metadata = { title: "Edit generation" };
 
-const str = (v: unknown) => (v === null || v === undefined ? "" : String(v));
 
 export default async function EditGenerationPage({ params, searchParams }: PageProps<"/admin/tools/generations/[id]">) {
   await requireAdmin();
@@ -46,7 +45,7 @@ export default async function EditGenerationPage({ params, searchParams }: PageP
         <div className="flex flex-col items-end gap-2">
           <StatusControl kind="generation" id={g.id} status={g.data_status} withGrades />
           {live && (
-            <a href={`/en/tools/grade-comparison/${g.slug}`} target="_blank" className="inline-flex items-center gap-1.5 text-sm text-mist hover:text-cream">
+            <a href={`/en/tools/grade-comparison/${d.model.slug}/${generationPath(d.model.slug, g.slug)}`} target="_blank" className="inline-flex items-center gap-1.5 text-sm text-mist hover:text-cream">
               <IconExternal width={15} height={15} /> View on website
             </a>
           )}
@@ -68,19 +67,8 @@ export default async function EditGenerationPage({ params, searchParams }: PageP
       </nav>
 
       <div id="grades" className="scroll-mt-20">
-        <Section title="Grades" description="All grades of this generation in one grid. Open a grade for its photos.">
-          <GradeSpecsGrid
-            key={gridKey}
-            generationId={g.id}
-            initial={d.grades.map((x) => ({
-              id: x.id,
-              name: x.name,
-              data_status: x.data_status as DataStatus,
-              images: x.images,
-              saved: true,
-              fields: Object.fromEntries(GRADE_FIELDS.map((f) => [f.key, str(x[f.key])])),
-            }))}
-          />
+        <Section title="Grades" description="The main grades as the maker sells them. Open a grade to fill its variants, specs, features and photos.">
+          <GradeCards generationId={g.id} grades={d.grades} />
         </Section>
       </div>
 

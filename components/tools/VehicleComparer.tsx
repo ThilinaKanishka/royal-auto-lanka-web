@@ -20,7 +20,11 @@ import {
   specRows,
   SPEC_FEATURE_SECTIONS,
   yearRange,
+  generationPath,
+  singleNumber,
+  variantValues,
   type GenerationDetail,
+  type GradeSpecs,
   type PickerBrand,
   type SpecGrade,
 } from "@/lib/specs";
@@ -171,7 +175,23 @@ export default function VehicleComparer({ brands, vehicles }: { brands: PickerBr
         { key: "chassis", label: ts("rows.chassisCodes"), cells: c.map((x) => text(x.detail.generation.chassisCodes.join(", "))) },
         { key: "body", label: ts("rows.bodyType"), cells: c.map((x) => (x.detail.generation.bodyType ? ts(`body.${x.detail.generation.bodyType}`) : null)) },
       ];
-      const sameMode = new Set(c.map((x) => x.grade.specs.economyMode)).size === 1;
+      const sameMode = new Set(c.flatMap((x) => x.grade.variants.map((v) => v.specs.economyMode))).size === 1;
+      // A grade's variants can differ (e.g. 2WD and 4WD): then each is listed
+      const specCell = (grade: SpecGrade, value: (s: GradeSpecs) => string | null): Cell => {
+        const vals = variantValues(grade, value);
+        if (vals.length === 1) return vals[0].value;
+        if (vals.every((v) => !v.value)) return null;
+        return (
+          <ul key="variants" className="space-y-1.5">
+            {vals.map((v) => (
+              <li key={v.label}>
+                <span className="block text-xs text-mist">{v.label}</span>
+                {v.value ?? "–"}
+              </li>
+            ))}
+          </ul>
+        );
+      };
       for (const r of specRows((k, v) => ts(k as never, v as never))) {
         const canRank = r.best && r.number && (r.key !== "economy" || sameMode);
         out.push({
@@ -179,8 +199,8 @@ export default function VehicleComparer({ brands, vehicles }: { brands: PickerBr
           section: r.section,
           label: r.label,
           best: canRank ? r.best : undefined,
-          values: canRank ? c.map((x) => r.number!(x.grade.specs)) : undefined,
-          cells: c.map((x) => r.value(x.grade.specs)),
+          values: canRank ? c.map((x) => singleNumber(x.grade, r.number!)) : undefined,
+          cells: c.map((x) => specCell(x.grade, r.value)),
         });
       }
       // Features, lined up by their key across generations
@@ -340,7 +360,7 @@ export default function VehicleComparer({ brands, vehicles }: { brands: PickerBr
                                     </div>
                                   ))}
                                 </div>
-                                <Link href={`/tools/grade-comparison/${c.detail.generation.slug}`} className="font-display text-lg text-cream hover:text-gold-light">
+                                <Link href={`/tools/grade-comparison/${c.detail.model.slug}/${generationPath(c.detail.model.slug, c.detail.generation.slug)}`} className="font-display text-lg text-cream hover:text-gold-light">
                                   {c.name}
                                 </Link>
                                 <span className="mt-0.5 block text-sm font-normal text-gold-light">{c.grade.name}</span>

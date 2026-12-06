@@ -1,22 +1,27 @@
 /**
  * Imports vehicle specs from data/vehicle-specs/*.json (one file per model)
- * into Supabase: brands, models, generations, grades, features and photos.
+ * into Supabase: brands, models, generations, grades (with their variants),
+ * features and photos.
  *
  *   npm run import-specs                      all files
  *   npm run import-specs -- nissan-sunny      only some files (name without .json)
  *   npm run import-specs -- --dry-run         only check the files, change nothing
  *   npm run import-specs -- --no-images       skip downloading photos
+ *   npm run import-specs -- --prune           also delete grades and features no longer in a file
  *
  * - Every file is checked against data/vehicle-specs/schema.json first. If any
  *   file has a mistake, nothing is imported.
  * - Safe to run again: rows are matched by name (brand, model, generation code,
- *   grade name, feature key, photo URL) and updated, never duplicated.
+ *   grade name, feature key, photo URL) and updated, never duplicated. A
+ *   grade's variants are replaced as a set when any of them changed.
  * - New or changed models, generations and grades get the status "Needs
  *   review", so nothing appears on the website until an admin publishes it.
  *   Unchanged rows keep their status.
  * - Photos are downloaded once, resized (max 1920 px), converted to WebP and
  *   uploaded to Supabase Storage. Wikimedia Commons file pages are supported.
- * - Nothing is ever deleted: grades or photos that are no longer in a file stay.
+ * - Nothing is deleted unless you pass --prune: then grades and features of
+ *   the imported generations that are no longer in the file are deleted.
+ *   Photos always stay.
  *
  * Needs NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (in .env.local
  * or the shell).
@@ -28,7 +33,19 @@ import Ajv2020 from "ajv/dist/2020";
 import addFormats from "ajv-formats";
 import sharp from "sharp";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
-import { BODY_TYPES, DRIVE_TYPES, ECONOMY_MODES, IMAGE_CATEGORIES, SPEC_FEATURE_SECTIONS, SPEC_FUELS, SPEC_TRANSMISSIONS } from "../lib/specs";
+import {
+  autoVariantName,
+  BODY_TYPES,
+  DRIVE_TYPES,
+  ECONOMY_MODES,
+  IMAGE_CATEGORIES,
+  SPEC_FEATURE_SECTIONS,
+  SPEC_FUELS,
+  SPEC_TRANSMISSIONS,
+  type DriveType,
+  type SpecFuel,
+  type SpecTransmission,
+} from "../lib/specs";
 
 // ---------------------------------------------------------------------------
 // Types of the JSON files (see schema.json)
@@ -38,8 +55,8 @@ type Localized = { en: string; si?: string; ta?: string };
 type JsonImage = { url: string; category: string; credit?: string; license?: string };
 type JsonFeature = { key: string; section: string; label: string | Localized };
 type FeatureValue = boolean | null | string | Localized;
-type JsonGrade = {
-  name: string;
+type JsonVariant = {
+  name?: string;
   engineCode?: string | null;
   engineCc?: number | null;
   fuelType?: string | null;
@@ -52,6 +69,11 @@ type JsonGrade = {
   weightKg?: number | null;
   seats?: number | null;
   bootL?: number | null;
+};
+type JsonGrade = {
+  name: string;
+  description?: string | Localized;
+  variants: JsonVariant[];
   features?: Record<string, FeatureValue>;
   images?: JsonImage[];
 };
@@ -70,7 +92,7 @@ type JsonGeneration = {
   features?: JsonFeature[];
   grades: JsonGrade[];
 };
-type SpecFile = { brand: string; model: string; slug?: string; generations: JsonGeneration[] };
+type SpecFile = { brand: string; model: string; slug?: string; tagline?: string | Localized; generations: JsonGeneration[] };
 
 // ---------------------------------------------------------------------------
 // Setup
@@ -81,6 +103,7 @@ const BUCKET = "media";
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry-run");
 const NO_IMAGES = args.includes("--no-images");
+const PRUNE = args.includes("--prune");
 const only = args.filter((a) => !a.startsWith("--")).map((a) => a.replace(/\.json$/i, "").toLowerCase());
 
 try {
@@ -123,10 +146,10 @@ async function loadSchema() {
   const lists: [string, unknown[], readonly unknown[]][] = [
     ["image category", d.image.properties.category.enum, IMAGE_CATEGORIES],
     ["feature section", d.feature.properties.section.enum, SPEC_FEATURE_SECTIONS],
-    ["fuel type", d.grade.properties.fuelType.enum.filter(Boolean), SPEC_FUELS],
-    ["transmission", d.grade.properties.transmission.enum.filter(Boolean), SPEC_TRANSMISSIONS],
-    ["drive type", d.grade.properties.driveType.enum.filter(Boolean), DRIVE_TYPES],
-    ["economy test", d.grade.properties.fuelEconomy.properties.mode.enum, ECONOMY_MODES],
+    ["fuel type", d.variant.properties.fuelType.enum.filter(Boolean), SPEC_FUELS],
+    ["transmission", d.variant.properties.transmission.enum.filter(Boolean), SPEC_TRANSMISSIONS],
+    ["drive type", d.variant.properties.driveType.enum.filter(Boolean), DRIVE_TYPES],
+    ["economy test", d.variant.properties.fuelEconomy.properties.mode.enum, ECONOMY_MODES],
     ["body type", d.generation.properties.bodyType.enum.filter(Boolean), BODY_TYPES],
   ];
   for (const [name, a, b] of lists) if (!same([...a].sort(), [...b].sort())) throw new Error(`schema.json ${name} list does not match lib/specs.ts`);
@@ -156,6 +179,12 @@ function extraChecks(file: SpecFile): string[] {
     g.grades.forEach((gr, ri) => {
       if (names.has(gr.name.toLowerCase())) errs.push(`${at}/grades/${ri}/name: "${gr.name}" is used twice`);
       names.add(gr.name.toLowerCase());
+      const vnames = new Set<string>();
+      gr.variants.forEach((v, vi) => {
+        const n = variantName(v).toLowerCase();
+        if (vnames.has(n)) errs.push(`${at}/grades/${ri}/variants/${vi}: two variants are both called "${variantName(v)}"; give them a "name"`);
+        vnames.add(n);
+      });
       for (const k of Object.keys(gr.features ?? {})) if (!keys.has(k)) errs.push(`${at}/grades/${ri}/features/${k}: not in this generation's "features" list`);
       const urls = (gr.images ?? []).map((i) => i.url);
       if (new Set(urls).size !== urls.length) errs.push(`${at}/grades/${ri}/images: the same URL is listed twice`);
@@ -205,6 +234,8 @@ const stats = {
   models: { created: 0, updated: 0, unchanged: 0 } as Counts,
   generations: { created: 0, updated: 0, unchanged: 0 } as Counts,
   grades: { created: 0, updated: 0, unchanged: 0 } as Counts,
+  variants: 0,
+  pruned: 0,
   images: { downloaded: 0, existing: 0, failed: 0, skipped: 0 },
 };
 
@@ -303,7 +334,20 @@ async function syncImages(db: SupabaseClient, owner: { column: "generation_id" |
   return changed;
 }
 
-function gradeColumns(g: JsonGrade) {
+/** The variant's name, or one made from its specs ("1.5 Hybrid CVT 2WD"). */
+function variantName(v: JsonVariant) {
+  return (
+    v.name?.trim() ||
+    autoVariantName({
+      engineCc: v.engineCc ?? null,
+      fuelType: (v.fuelType as SpecFuel | null) ?? null,
+      transmission: (v.transmission as SpecTransmission | null) ?? null,
+      driveType: (v.driveType as DriveType | null) ?? null,
+    })
+  );
+}
+
+function variantColumns(g: JsonVariant) {
   return {
     engine_code: g.engineCode ?? null,
     engine_cc: g.engineCc ?? null,
@@ -323,6 +367,8 @@ function gradeColumns(g: JsonGrade) {
     boot_l: g.bootL ?? null,
   };
 }
+
+const VARIANT_KEYS = Object.keys(variantColumns({}));
 
 function priceColumns(g: JsonGeneration, existing: Record<string, unknown> | null) {
   if (g.priceRange === undefined) return {};
@@ -358,9 +404,21 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
 
   // Model (matched by brand + name)
   const modelSlug = file.slug ?? slugify(`${brand.slug} ${file.model}`);
-  const models = check(await db.from("car_models").select("id, brand_id, name, slug").eq("brand_id", brand.id), "read models") as { id: string; brand_id: string; name: string; slug: string }[];
+  const models = check(await db.from("car_models").select("id, brand_id, name, slug, tagline").eq("brand_id", brand.id), "read models") as {
+    id: string;
+    brand_id: string;
+    name: string;
+    slug: string;
+    tagline: unknown;
+  }[];
   const existingModel = models.find((m) => m.name.toLowerCase() === file.model.trim().toLowerCase()) ?? null;
-  const model = await upsertRow(db, "car_models", existingModel, { brand_id: brand.id, name: file.model.trim(), slug: modelSlug }, stats.models);
+  const model = await upsertRow(
+    db,
+    "car_models",
+    existingModel,
+    { brand_id: brand.id, name: file.model.trim(), slug: modelSlug, ...(file.tagline !== undefined ? { tagline: loc(file.tagline) } : {}) },
+    stats.models,
+  );
 
   const gens = check(await db.from("car_generations").select("*").eq("model_id", model.id), "read generations") as Record<string, unknown>[];
   for (const [gi, g] of file.generations.entries()) {
@@ -443,14 +501,32 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
         }
       }
 
+      // Variants: compared as a set, by name and specs
+      const wantVariants = gr.variants.map((v, vi) => ({ name: variantName(v), ...variantColumns(v), sort_order: vi + 1 }));
+      let variantsChanged = !existing;
+      if (existing) {
+        const have = check(await db.from("car_grade_variants").select(`name, sort_order, ${VARIANT_KEYS.join(", ")}`).eq("grade_id", existing.id as string), "read variants") as unknown as Record<
+          string,
+          unknown
+        >[];
+        const key = (r: Record<string, unknown>) => stable(Object.fromEntries(["name", "sort_order", ...VARIANT_KEYS].map((k) => [k, typeof r[k] === "string" && k !== "name" && !isNaN(Number(r[k])) && r[k] !== "" ? Number(r[k]) : (r[k] ?? null)])));
+        variantsChanged = have.length !== wantVariants.length || have.map(key).sort().join() !== wantVariants.map(key).sort().join();
+      }
+
       const row = await upsertRow(
         db,
         "car_grades",
         existing,
-        { generation_id: gen.id, name: gr.name.trim(), slug, sort_order: ri + 1, ...gradeColumns(gr) },
+        { generation_id: gen.id, name: gr.name.trim(), slug, sort_order: ri + 1, ...(gr.description !== undefined ? { description: loc(gr.description) } : {}) },
         stats.grades,
-        cellsChanged,
+        cellsChanged || variantsChanged,
       );
+
+      if (variantsChanged) {
+        check(await db.from("car_grade_variants").delete().eq("grade_id", row.id), "clear variants");
+        check(await db.from("car_grade_variants").insert(wantVariants.map((v) => ({ ...v, grade_id: row.id }))), "save variants");
+        stats.variants += wantVariants.length;
+      }
 
       if (row.changed && wantCells.size) {
         const ids = [...wantCells.keys()];
@@ -461,6 +537,22 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
 
       const photosChanged = await syncImages(db, { column: "grade_id", id: row.id }, gr.images ?? [], `${genLabel} ${gr.name}`);
       if (photosChanged && !row.changed) check(await db.from("car_grades").update({ data_status: "needs_review" }).eq("id", row.id), "mark grade");
+    }
+
+    if (PRUNE) {
+      const keep = new Set(g.grades.map((x) => x.name.trim().toLowerCase()));
+      const gone = grades.filter((x) => !keep.has(String(x.name).toLowerCase()));
+      if (gone.length) {
+        check(await db.from("car_grades").delete().in("id", gone.map((x) => x.id as string)), "delete old grades");
+        stats.pruned += gone.length;
+        console.log(`  - ${g.code}: deleted ${gone.length} grade(s) no longer in the file`);
+      }
+      const keys = new Set((g.features ?? []).map((f) => f.key));
+      const oldFeatures = existingFeatures.filter((f) => !keys.has(f.key));
+      if (oldFeatures.length) {
+        check(await db.from("car_features").delete().in("id", oldFeatures.map((f) => f.id)), "delete old features");
+        console.log(`  - ${g.code}: deleted ${oldFeatures.length} feature(s) no longer in the file`);
+      }
     }
 
     const photosChanged = await syncImages(db, { column: "generation_id", id: gen.id }, g.images ?? [], genLabel);
@@ -505,7 +597,8 @@ async function main() {
   const c = (x: Counts) => `${x.created} new, ${x.updated} updated, ${x.unchanged} unchanged`;
   console.log(`\nModels:      ${c(stats.models)}`);
   console.log(`Generations: ${c(stats.generations)}`);
-  console.log(`Grades:      ${c(stats.grades)}`);
+  console.log(`Grades:      ${c(stats.grades)}${stats.pruned ? `, ${stats.pruned} deleted (--prune)` : ""}`);
+  console.log(`Variants:    ${stats.variants} written`);
   console.log(
     `Photos:      ${stats.images.downloaded} downloaded, ${stats.images.existing} already there${stats.images.skipped ? `, ${stats.images.skipped} skipped (--no-images)` : ""}${stats.images.failed ? `, ${stats.images.failed} failed` : ""}`,
   );

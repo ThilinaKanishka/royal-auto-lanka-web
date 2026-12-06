@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { deleteGeneration, deleteGrade, deleteModel, duplicateGrade, publishGenerationAll, setSpecStatus } from "@/app/admin/actions/specs";
+import { deleteGeneration, deleteGrade, deleteModel, duplicateGrade, publishGenerationAll, publishModelAll, setSpecStatus } from "@/app/admin/actions/specs";
 import { STATUS_LABEL, type DataStatus } from "@/lib/specs";
 import { Notice } from "../ui";
 import { IconTrash } from "../icons";
@@ -46,7 +46,12 @@ export function StatusControl({ kind, id, status, withGrades }: { kind: "model" 
         )}
         {withGrades && kind === "generation" && (
           <button type="button" disabled={pending} onClick={() => run(() => publishGenerationAll(id))} className="btn btn-ghost min-h-9 px-4 py-1.5 text-xs">
-            <span className="btn-label">Publish with all grades</span>
+            <span className="btn-label">Publish generation with all grades</span>
+          </button>
+        )}
+        {withGrades && kind === "model" && (
+          <button type="button" disabled={pending} onClick={() => run(() => publishModelAll(id))} className="btn btn-ghost min-h-9 px-4 py-1.5 text-xs">
+            <span className="btn-label">Publish whole model</span>
           </button>
         )}
       </div>

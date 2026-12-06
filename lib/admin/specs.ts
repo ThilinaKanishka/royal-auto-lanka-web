@@ -1,7 +1,7 @@
 import "server-only";
 import { createSessionClient } from "@/lib/supabase/server";
 import { toLocalized, type Localized } from "@/lib/i18n-content";
-import { GENERATION_COLUMNS, GRADE_COLUMNS, type GenerationRow, type GradeRow } from "@/lib/data/specs";
+import { GENERATION_COLUMNS, GRADE_COLUMNS, VARIANT_COLUMNS, type GenerationRow, type GradeRow, type VariantRow } from "@/lib/data/specs";
 import { generationLabel, type DataStatus, type ImageCategory, type SpecFeatureSection } from "@/lib/specs";
 
 export type AdminSpecImage = { id: string; url: string; category: ImageCategory; credit: string; license: string };
@@ -52,11 +52,43 @@ export async function listSpecTree(): Promise<AdminSpecBrand[]> {
   }));
 }
 
-export type AdminGenerationSummary = GenerationRow & { grades: number; needsReview: number; cover: string | null };
+/** A grade card in the admin: photo, name, description and status. */
+export type AdminGradeCard = { id: string; name: string; description: Localized; data_status: DataStatus; variants: number; photo: string | null };
+export type AdminGenerationSummary = GenerationRow & { grades: AdminGradeCard[]; needsReview: number; cover: string | null };
+
+const firstPhoto = (rows: { url: string; category: string }[]) => rows.find((i) => i.category.startsWith("exterior"))?.url ?? rows[0]?.url ?? null;
+
+/** Grade cards of some generations (with the generation photo when a grade has none). */
+async function gradeCards(generationIds: string[], covers: Map<string, string | null>) {
+  if (!generationIds.length) return new Map<string, AdminGradeCard[]>();
+  const db = await createSessionClient();
+  const { data: grades } = await db.from("car_grades").select(GRADE_COLUMNS).in("generation_id", generationIds).order("sort_order").order("name");
+  const ids = (grades ?? []).map((g) => g.id);
+  const [variants, images] = ids.length
+    ? await Promise.all([
+        db.from("car_grade_variants").select("grade_id").in("grade_id", ids),
+        db.from("car_spec_images").select("grade_id, url, category, sort_order").in("grade_id", ids).order("sort_order"),
+      ])
+    : [{ data: [] as { grade_id: string }[] }, { data: [] as { grade_id: string; url: string; category: string }[] }];
+  const out = new Map<string, AdminGradeCard[]>();
+  for (const g of (grades ?? []) as GradeRow[]) {
+    const list = out.get(g.generation_id) ?? [];
+    list.push({
+      id: g.id,
+      name: g.name,
+      description: toLocalized(g.description),
+      data_status: g.data_status as DataStatus,
+      variants: (variants.data ?? []).filter((v) => v.grade_id === g.id).length,
+      photo: firstPhoto((images.data ?? []).filter((i) => i.grade_id === g.id)) ?? covers.get(g.generation_id) ?? null,
+    });
+    out.set(g.generation_id, list);
+  }
+  return out;
+}
 
 export async function getModelAdmin(id: string) {
   const db = await createSessionClient();
-  const { data: model } = await db.from("car_models").select("id, brand_id, name, slug, data_status, updated_at").eq("id", id).maybeSingle();
+  const { data: model } = await db.from("car_models").select("id, brand_id, name, slug, tagline, data_status, updated_at").eq("id", id).maybeSingle();
   if (!model) return null;
   const [brand, gens] = await Promise.all([
     db.from("car_brands").select("id, name").eq("id", model.brand_id).single(),
@@ -64,27 +96,24 @@ export async function getModelAdmin(id: string) {
   ]);
   const genRows = (gens.data ?? []) as GenerationRow[];
   const ids = genRows.map((g) => g.id);
-  const [grades, images] = ids.length
-    ? await Promise.all([
-        db.from("car_grades").select("generation_id, data_status").in("generation_id", ids),
-        db.from("car_spec_images").select("generation_id, url, category, sort_order").in("generation_id", ids).order("sort_order"),
-      ])
-    : [{ data: [] as { generation_id: string; data_status: string }[] }, { data: [] as { generation_id: string; url: string; category: string }[] }];
+  const { data: images } = ids.length
+    ? await db.from("car_spec_images").select("generation_id, url, category, sort_order").in("generation_id", ids).order("sort_order")
+    : { data: [] as { generation_id: string; url: string; category: string }[] };
+  const covers = new Map(genRows.map((g) => [g.id, firstPhoto((images ?? []).filter((i) => i.generation_id === g.id))]));
+  const cards = await gradeCards(ids, covers);
   const generations: AdminGenerationSummary[] = genRows.map((g) => {
-    const gr = (grades.data ?? []).filter((x) => x.generation_id === g.id);
-    return {
-      ...g,
-      grades: gr.length,
-      needsReview: gr.filter((x) => x.data_status === "needs_review").length,
-      cover: (images.data ?? []).find((i) => i.generation_id === g.id && i.category.startsWith("exterior"))?.url ?? (images.data ?? []).find((i) => i.generation_id === g.id)?.url ?? null,
-    };
+    const grades = cards.get(g.id) ?? [];
+    return { ...g, grades, needsReview: grades.filter((x) => x.data_status === "needs_review").length, cover: covers.get(g.id) ?? null };
   });
-  return { model: { ...model, data_status: model.data_status as DataStatus }, brand: brand.data!, generations };
+  return {
+    model: { ...model, tagline: toLocalized(model.tagline), data_status: model.data_status as DataStatus },
+    brand: brand.data!,
+    generations,
+  };
 }
 
 export type AdminFeature = { id: string; key: string; section: SpecFeatureSection; label: Localized };
 export type AdminCell = { featureId: string; gradeId: string; kind: "yes" | "no" | "text"; text: Localized };
-export type AdminGrade = GradeRow & { images: number };
 
 async function imagesFor(column: "generation_id" | "grade_id", id: string): Promise<AdminSpecImage[]> {
   const db = await createSessionClient();
@@ -98,20 +127,16 @@ export async function getGenerationAdmin(id: string) {
   const { data: gen } = await db.from("car_generations").select(`${GENERATION_COLUMNS}, updated_at`).eq("id", id).maybeSingle();
   if (!gen) return null;
   const { data: model } = await db.from("car_models").select("id, brand_id, name, slug, data_status").eq("id", gen.model_id).single();
-  const [brand, grades, features, images] = await Promise.all([
+  const [brand, features, images] = await Promise.all([
     db.from("car_brands").select("name").eq("id", model!.brand_id).single(),
-    db.from("car_grades").select(GRADE_COLUMNS).eq("generation_id", id).order("sort_order").order("name"),
     db.from("car_features").select("id, key, section, label").eq("generation_id", id).order("sort_order"),
     imagesFor("generation_id", id),
   ]);
-  const gradeRows = (grades.data ?? []) as GradeRow[];
-  const gradeIds = gradeRows.map((g) => g.id);
-  const [cells, gradeImages] = gradeIds.length
-    ? await Promise.all([
-        db.from("car_grade_features").select("grade_id, feature_id, kind, text").in("grade_id", gradeIds),
-        db.from("car_spec_images").select("grade_id").in("grade_id", gradeIds),
-      ])
-    : [{ data: [] as { grade_id: string; feature_id: string; kind: string; text: unknown }[] }, { data: [] as { grade_id: string }[] }];
+  const cards = (await gradeCards([id], new Map([[id, firstPhoto(images)]]))).get(id) ?? [];
+  const gradeIds = cards.map((g) => g.id);
+  const { data: cells } = gradeIds.length
+    ? await db.from("car_grade_features").select("grade_id, feature_id, kind, text").in("grade_id", gradeIds)
+    : { data: [] as { grade_id: string; feature_id: string; kind: string; text: unknown }[] };
 
   return {
     brand: brand.data!.name,
@@ -119,9 +144,9 @@ export async function getGenerationAdmin(id: string) {
     generation: { ...(gen as GenerationRow & { updated_at: string }), data_status: gen.data_status as DataStatus },
     title: `${brand.data!.name} ${model!.name} ${generationLabel({ code: gen.code, localName: gen.local_name })}`,
     images,
-    grades: gradeRows.map((g) => ({ ...g, images: (gradeImages.data ?? []).filter((i) => i.grade_id === g.id).length })) as AdminGrade[],
+    grades: cards,
     features: (features.data ?? []).map((f) => ({ id: f.id, key: f.key, section: f.section as SpecFeatureSection, label: toLocalized(f.label) })),
-    cells: (cells.data ?? []).map((c) => ({ featureId: c.feature_id, gradeId: c.grade_id, kind: c.kind as AdminCell["kind"], text: toLocalized(c.text) })),
+    cells: (cells ?? []).map((c) => ({ featureId: c.feature_id, gradeId: c.grade_id, kind: c.kind as AdminCell["kind"], text: toLocalized(c.text) })),
   };
 }
 
@@ -131,13 +156,22 @@ export async function getGradeAdmin(id: string) {
   if (!grade) return null;
   const { data: gen } = await db.from("car_generations").select("id, model_id, code, slug, local_name, data_status").eq("id", grade.generation_id).single();
   const { data: model } = await db.from("car_models").select("id, brand_id, name, data_status").eq("id", gen!.model_id).single();
-  const [{ data: brand }, images] = await Promise.all([db.from("car_brands").select("name").eq("id", model!.brand_id).single(), imagesFor("grade_id", id)]);
+  const [{ data: brand }, images, variants, features, cells] = await Promise.all([
+    db.from("car_brands").select("name").eq("id", model!.brand_id).single(),
+    imagesFor("grade_id", id),
+    db.from("car_grade_variants").select(VARIANT_COLUMNS).eq("grade_id", id).order("sort_order"),
+    db.from("car_features").select("id, key, section, label").eq("generation_id", gen!.id).order("sort_order"),
+    db.from("car_grade_features").select("feature_id, kind, text").eq("grade_id", id),
+  ]);
   return {
-    grade: { ...(grade as GradeRow & { updated_at: string }), data_status: grade.data_status as DataStatus },
+    grade: { ...(grade as GradeRow & { updated_at: string }), description: toLocalized(grade.description), data_status: grade.data_status as DataStatus },
     generation: gen!,
     model: model!,
     title: `${brand!.name} ${model!.name} ${generationLabel({ code: gen!.code, localName: gen!.local_name })}`,
     images,
+    variants: (variants.data ?? []) as VariantRow[],
+    features: (features.data ?? []).map((f) => ({ id: f.id, key: f.key, section: f.section as SpecFeatureSection, label: toLocalized(f.label) })),
+    cells: (cells.data ?? []).map((c) => ({ featureId: c.feature_id, kind: c.kind as AdminCell["kind"], text: toLocalized(c.text) })),
   };
 }
 
