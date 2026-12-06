@@ -10,22 +10,67 @@ export type GridSection = { key: string; label: string; rows: { id: string; labe
 
 const cellKey = (c: Cell) => (c ? `${c.kind}:${c.text}` : "");
 
-export default function GradeGrid({ grades, sections, modelName }: { grades: { id: string; name: string; image: string | null }[]; sections: GridSection[]; modelName: string }) {
+export default function GradeGrid({
+  grades: allGrades,
+  sections: allSections,
+  modelName,
+}: {
+  grades: { id: string; name: string; image: string | null }[];
+  sections: GridSection[];
+  modelName: string;
+}) {
   const t = useTranslations("tools.grade");
   const [onlyDiff, setOnlyDiff] = useState(false);
+  // Brand → Model → Generation → Grade: choose which grades to compare
+  const [hidden, setHidden] = useState<Set<string>>(new Set());
+  const visible = allGrades.map((g, i) => ({ g, i })).filter(({ g }) => !hidden.has(g.id));
+  const grades = visible.map((v) => v.g);
 
   const shown = useMemo(
     () =>
-      sections
-        .map((s) => ({ ...s, rows: onlyDiff ? s.rows.filter((r) => new Set(r.cells.map(cellKey)).size > 1) : s.rows }))
+      allSections
+        .map((s) => {
+          const rows = s.rows.map((r) => ({ ...r, cells: visible.map((v) => r.cells[v.i]) }));
+          return { ...s, rows: onlyDiff ? rows.filter((r) => new Set(r.cells.map(cellKey)).size > 1) : rows };
+        })
         .filter((s) => s.rows.length > 0),
-    [sections, onlyDiff],
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `visible` is derived from hidden
+    [allSections, onlyDiff, hidden],
   );
+
+  const toggle = (id: string) =>
+    setHidden((h) => {
+      const next = new Set(h);
+      if (next.has(id)) next.delete(id);
+      else if (allGrades.length - next.size > 1) next.add(id); // keep at least one
+      return next;
+    });
 
   const firstCol = "sticky left-0 z-10 w-36 min-w-36 bg-ink sm:w-60 sm:min-w-60";
 
   return (
     <div>
+      {allGrades.length > 2 && (
+        <fieldset className="mb-5">
+          <legend className="mb-2 text-xs text-mist">{t("chooseGrades")}</legend>
+          <div className="flex flex-wrap gap-2">
+            {allGrades.map((g) => {
+              const on = !hidden.has(g.id);
+              return (
+                <button
+                  key={g.id}
+                  type="button"
+                  aria-pressed={on}
+                  onClick={() => toggle(g.id)}
+                  className={`rounded-full border px-3.5 py-1.5 text-sm transition-colors ${on ? "border-gold bg-gold/15 text-gold-light" : "border-line text-cream/60 hover:text-cream"}`}
+                >
+                  {g.name}
+                </button>
+              );
+            })}
+          </div>
+        </fieldset>
+      )}
       <label className="mb-6 inline-flex cursor-pointer items-center gap-3 rounded-full border border-line px-4 py-2.5">
         <span className="relative inline-flex">
           <input type="checkbox" checked={onlyDiff} onChange={(e) => setOnlyDiff(e.target.checked)} className="peer sr-only" />

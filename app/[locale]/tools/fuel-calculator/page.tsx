@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { toolJsonLd, toolMetadata, JsonLd } from "@/lib/tool-seo";
 import { getFuelPrices } from "@/lib/data/calculators";
-import { getCarModels } from "@/lib/data/tools";
+import { getEconomyOptions } from "@/lib/data/specs";
 import { getAllVehicles } from "@/lib/data/vehicles";
 import { formatDate } from "@/lib/format";
 import { vehicleName } from "@/lib/vehicles";
@@ -22,9 +22,9 @@ export default async function FuelCalculatorPage({ params }: PageProps<"/[locale
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "tools.fuel" });
-  const [{ prices, updatedAt }, models, vehicles] = await Promise.all([getFuelPrices(), getCarModels(), getAllVehicles()]);
+  const [{ prices, updatedAt }, models, vehicles] = await Promise.all([getFuelPrices(), getEconomyOptions().catch(() => []), getAllVehicles()]);
 
-  const modelOptions: FuelOption[] = models.map((m) => ({ id: m.slug, label: `${m.brand} ${m.name}`, fuel: m.fuel, kmpl: m.fuelEconomyKmpl }));
+  const modelOptions: FuelOption[] = models;
   const vehicleOptions: FuelOption[] = vehicles
     .filter((v) => !v.sold)
     .map((v) => ({ id: v.slug, label: `${v.manufactureYear} ${vehicleName(v)}`, fuel: v.fuel, kmpl: v.fuelEconomyKmpl }));

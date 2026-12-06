@@ -7,12 +7,14 @@ import { formatNumber } from "@/lib/vehicles";
 import { IconPlus } from "@/components/admin/icons";
 import ColumnChart from "@/components/admin/charts/ColumnChart";
 import RankedBars from "@/components/admin/charts/RankedBars";
+import NeedsReview from "@/components/admin/specs/NeedsReview";
+import { listNeedsReview } from "@/lib/admin/specs";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
 export default async function DashboardPage() {
   await requireAdmin();
-  const d = await getDashboard();
+  const [d, review] = await Promise.all([getDashboard(), listNeedsReview().catch(() => ({ items: [], models: [] }))]);
 
   const cards = [
     { label: "Available vehicles", value: d.cards.available, href: "/admin/vehicles?filter=available" },
@@ -68,6 +70,19 @@ export default async function DashboardPage() {
         <RankedBars title="Most searched models" description="Grade comparison, vehicle comparison and fuel calculator, last 30 days" items={d.models} empty="No searches yet." />
         <RankedBars title="Most searched chassis codes" description="Manufacture year check, last 30 days" items={d.chassisCodes} empty="No searches yet." />
       </div>
+
+      <section className="mt-6 rounded-2xl border border-line bg-panel p-4 sm:p-6">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <h2 className="font-medium">
+            Vehicle specs: needs review{" "}
+            {review.items.length + review.models.length > 0 && <span className="ml-1 rounded-full bg-amber-400/15 px-2 py-0.5 text-xs text-amber-200">{review.items.length + review.models.length}</span>}
+          </h2>
+          <Link href="/admin/tools/models" className="text-sm text-gold hover:text-gold-light">
+            Models & grades →
+          </Link>
+        </div>
+        <NeedsReview items={review.items} models={review.models} />
+      </section>
 
       <section className="mt-6 rounded-2xl border border-line bg-panel p-4 sm:p-6">
         <h2 className="mb-1 font-medium">Slow sellers</h2>

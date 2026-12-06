@@ -4,13 +4,13 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { tr } from "@/lib/i18n-content";
-import { lines } from "@/lib/tools";
+import { pickerBrands } from "@/lib/specs";
 import { vehicleName } from "@/lib/vehicles";
-import { getCarModels } from "@/lib/data/tools";
+import { getSpecCatalog } from "@/lib/data/specs";
 import { getAllVehicles } from "@/lib/data/vehicles";
 import { toolJsonLd, toolMetadata, JsonLd } from "@/lib/tool-seo";
 import ToolHero from "@/components/tools/ToolHero";
-import VehicleComparer, { type CompareModel, type CompareVehicle } from "@/components/tools/VehicleComparer";
+import VehicleComparer, { type CompareVehicle } from "@/components/tools/VehicleComparer";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/tools/vehicle-comparison">): Promise<Metadata> {
   const { locale } = await params;
@@ -22,27 +22,8 @@ export default async function VehicleComparisonPage({ params }: PageProps<"/[loc
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const tv = await getTranslations({ locale, namespace: "vehicle" });
-  const [models, vehicles] = await Promise.all([getCarModels().catch(() => []), getAllVehicles().catch(() => [])]);
-
-  const compareModels: CompareModel[] = models.map((m) => ({
-    slug: m.slug,
-    name: `${m.brand} ${m.name}`,
-    brand: m.brand,
-    image: m.image,
-    priceMin: m.priceMin,
-    priceMax: m.priceMax,
-    engine: tr(m.engine, locale),
-    fuel: m.fuel ? tv(`fuel.${m.fuel}`) : "",
-    economy: m.fuelEconomyKmpl,
-    length: m.lengthMm,
-    width: m.widthMm,
-    height: m.heightMm,
-    boot: m.bootLitres,
-    seats: m.seats,
-    safety: lines(tr(m.safety, locale)),
-    pros: lines(tr(m.pros, locale)),
-    cons: lines(tr(m.cons, locale)),
-  }));
+  const ts = await getTranslations({ locale, namespace: "tools.specs" });
+  const [catalog, vehicles] = await Promise.all([getSpecCatalog().catch(() => []), getAllVehicles().catch(() => [])]);
 
   const compareVehicles: CompareVehicle[] = vehicles.map((v) => ({
     slug: v.slug,
@@ -65,7 +46,7 @@ export default async function VehicleComparisonPage({ params }: PageProps<"/[loc
       <JsonLd data={await toolJsonLd(locale, "vehicleComparison")} />
       <ToolHero tool="vehicleComparison" />
       <div className="mx-auto max-w-[1400px] px-5 py-14 sm:px-8 sm:py-20">
-        <VehicleComparer models={compareModels} vehicles={compareVehicles} />
+        <VehicleComparer brands={pickerBrands(catalog, ts("present"))} vehicles={compareVehicles} />
       </div>
     </>
   );

@@ -1,6 +1,5 @@
 // Client-safe types and helpers for the vehicle information tools.
 import type { Localized } from "@/lib/i18n-content";
-import type { Fuel } from "@/lib/vehicles";
 
 /** Every tool page, in menu order. */
 export const TOOLS = [
@@ -14,44 +13,8 @@ export const TOOLS = [
 ] as const;
 export type ToolKey = (typeof TOOLS)[number]["key"];
 
-export const FEATURE_SECTIONS = ["engine", "safety", "comfort", "exterior", "technology"] as const;
-export type FeatureSection = (typeof FEATURE_SECTIONS)[number];
-
 export const SHIPPING_STATUSES = ["scheduled", "departed", "arrived", "delayed"] as const;
 export type ShippingStatus = (typeof SHIPPING_STATUSES)[number];
-
-export type CarModel = {
-  id: string;
-  brandId: string;
-  brand: string;
-  name: string;
-  slug: string;
-  image: string | null;
-  priceMin: number | null;
-  priceMax: number | null;
-  engine: Localized;
-  fuel: Fuel | null;
-  fuelEconomyKmpl: number | null;
-  lengthMm: number | null;
-  widthMm: number | null;
-  heightMm: number | null;
-  bootLitres: number | null;
-  seats: number | null;
-  safety: Localized;
-  pros: Localized;
-  cons: Localized;
-  gradeCount: number;
-};
-
-export type GradeCell = { kind: "yes" | "no" | "text"; text: Localized };
-
-export type GradeComparison = {
-  model: CarModel;
-  grades: { id: string; name: string; image: string | null }[];
-  features: { id: string; section: FeatureSection; label: Localized }[];
-  /** key: `${featureId}:${gradeId}` */
-  values: Record<string, GradeCell>;
-};
 
 export type ShippingRow = {
   id: string;
@@ -62,17 +25,6 @@ export type ShippingRow = {
   status: ShippingStatus;
   notes: Localized;
 };
-
-/** "Honda Vezel" */
-export const modelName = (m: Pick<CarModel, "brand" | "name">) => `${m.brand} ${m.name}`;
-
-/** Lines of a multi-line text ("one per line"), without empty lines or bullets. */
-export function lines(text: string) {
-  return text
-    .split(/\r?\n/)
-    .map((l) => l.replace(/^[\s•\-*]+/, "").trim())
-    .filter(Boolean);
-}
 
 // ---------------------------------------------------------------------------
 // Chassis numbers
