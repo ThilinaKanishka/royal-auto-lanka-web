@@ -17,8 +17,9 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { href: "/admin", label: "Dashboard", icon: "dashboard", exact: true, primary: true },
       { href: "/admin/vehicles", label: "Vehicles", icon: "car", primary: true },
-      { href: "/admin/articles", label: "Articles", icon: "article", primary: true },
+      { href: "/admin/inbox", label: "Inbox", icon: "inbox", primary: true },
       { href: "/admin/test-drives", label: "Test drives", icon: "calendar" },
+      { href: "/admin/articles", label: "Articles", icon: "article" },
     ],
   },
   {

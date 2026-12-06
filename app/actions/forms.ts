@@ -10,6 +10,7 @@ import { getAllVehicles } from "@/lib/data/vehicles";
 import { getTestDriveSettings } from "@/lib/data/calculators";
 import { availableSlots } from "@/lib/test-drive";
 import { formatNumber, FUELS, vehicleName } from "@/lib/vehicles";
+import { recordLead } from "@/lib/leads";
 import {
   isValidEmail,
   isValidPhone,
@@ -136,7 +137,7 @@ type Insert = {
   booking_status?: "pending";
 };
 
-/** Saves a request (with photos) and notifies the admin. */
+/** Saves a request (with photos), notifies the admin and records the lead. */
 async function saveRequest(row: Insert, files: File[], adminRows: [string, string][], page: string) {
   const id = crypto.randomUUID();
   let photos: string[] = [];
@@ -157,7 +158,11 @@ async function saveRequest(row: Insert, files: File[], adminRows: [string, strin
     console.error("Could not save request", error);
     return { error: "server" as const };
   }
-  after(() => notifyAdminOfRequest({ id, type: row.type, name: row.name, phone: row.phone, email: row.email, rows: adminRows, photoCount: photos.length }));
+  after(async () => {
+    await notifyAdminOfRequest({ id, type: row.type, name: row.name, phone: row.phone, email: row.email, rows: adminRows, photoCount: photos.length });
+    // Lead tracking: which form, which vehicle, which page (no personal data)
+    await recordLead({ kind: "form", source: row.type, vehicleId: row.vehicle_id ?? null, page });
+  });
   return { token: data.token as string };
 }
 

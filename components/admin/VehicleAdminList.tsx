@@ -18,6 +18,11 @@ export type AdminVehicleItem = {
   published: boolean;
   days: number;
   mileage: number;
+  views: number;
+  views7d: number;
+  inquiries: number;
+  /** long in stock with few views */
+  slow: boolean;
 };
 
 const FILTERS = [
@@ -26,6 +31,7 @@ const FILTERS = [
   { key: "sold", label: "Sold" },
   { key: "featured", label: "Featured" },
   { key: "hidden", label: "Hidden" },
+  { key: "slow", label: "Slow sellers" },
 ] as const;
 
 type Change = { id: string; flag: VehicleFlag; value: boolean } | { id: string; deleted: true };
@@ -50,6 +56,7 @@ export default function VehicleAdminList({ items, initialFilter }: { items: Admi
       if (filter === "sold" && !v.sold) return false;
       if (filter === "featured" && !v.featured) return false;
       if (filter === "hidden" && v.published) return false;
+      if (filter === "slow" && !v.slow) return false;
       const hay = `${v.title} ${v.slug}`.toLowerCase();
       return words.every((w) => hay.includes(w));
     });
@@ -79,7 +86,7 @@ export default function VehicleAdminList({ items, initialFilter }: { items: Admi
     key === "all"
       ? list.length
       : list.filter((v) =>
-          key === "available" ? !v.sold && v.published : key === "sold" ? v.sold : key === "featured" ? v.featured : !v.published,
+          key === "available" ? !v.sold && v.published : key === "sold" ? v.sold : key === "featured" ? v.featured : key === "slow" ? v.slow : !v.published,
         ).length;
 
   return (
@@ -135,9 +142,16 @@ export default function VehicleAdminList({ items, initialFilter }: { items: Admi
                   <p className="mt-1 text-sm text-gold-light">Rs. {formatNumber(v.price)}</p>
                   <p className="mt-1 flex flex-wrap gap-x-2 text-xs text-mist">
                     <span>{formatNumber(v.mileage)} km</span>
-                    <span>· {v.days} days in stock</span>
+                    <span className={v.slow ? "text-amber-200" : undefined}>· {v.days} days in stock</span>
                     {v.featured && <span className="text-gold">· Featured</span>}
                     {!v.published && <span className="text-amber-300">· Hidden</span>}
+                  </p>
+                  <p className="mt-1 flex flex-wrap items-center gap-x-2 text-xs text-mist">
+                    <span title={`${v.views7d} this week`}>{formatNumber(v.views)} {v.views === 1 ? "view" : "views"}</span>
+                    <span>· {formatNumber(v.inquiries)} {v.inquiries === 1 ? "inquiry" : "inquiries"}</span>
+                    {v.slow && (
+                      <span className="rounded-full border border-amber-300/40 px-2 py-px text-[0.65rem] text-amber-200">Slow seller</span>
+                    )}
                   </p>
                 </div>
               </Link>

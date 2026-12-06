@@ -16,6 +16,7 @@ import VehicleCard from "@/components/vehicles/VehicleCard";
 import SaveButton from "@/components/vehicles/SaveButton";
 import TestDriveBooking from "@/components/vehicles/TestDriveBooking";
 import PriceAlertForm from "@/components/forms/PriceAlertForm";
+import { VehicleView } from "@/components/layout/LeadTracker";
 import Reveal from "@/components/ui/Reveal";
 import { ArrowLeft, Phone, WhatsApp } from "@/components/ui/icons";
 
@@ -130,6 +131,7 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <VehicleView slug={v.slug} />
 
       <div className="mx-auto max-w-[1400px] px-5 pt-28 pb-20 sm:px-8 sm:pt-36">
         <Link href="/inventory" className="group mb-8 inline-flex items-center gap-2 text-sm text-mist transition-colors hover:text-gold">

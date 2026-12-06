@@ -15,7 +15,7 @@ export default function Footer() {
   const heading = "eyebrow mb-5 block";
 
   return (
-    <footer id="contact" className="relative scroll-mt-24 border-t border-line bg-ink">
+    <footer id="contact" data-lead="footer" className="relative scroll-mt-24 border-t border-line bg-ink">
       <div className="hairline" />
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12 lg:gap-10">
         {/* Brand */}

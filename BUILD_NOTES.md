@@ -118,3 +118,33 @@ to fill in. Newest phase last.
   the language the customer used on the website.
 - **Restart needed:** the request size limit for photo uploads is now 4.5 MB
   (`next.config.ts`). A running dev server must be restarted to pick it up.
+
+## Phase 5: Inbox, lead tracking and dashboard
+
+- **Inbox** (`/admin/inbox`) lists every Find a Vehicle, Sell, auction
+  translation and test drive request. It opens on "Open" requests (New,
+  Contacted, In progress); "All" also shows Done and Rejected. Each request has
+  one-click Call and WhatsApp buttons, a status, private notes and Delete (which
+  also deletes the customer's photos). The menu shows the number of new
+  requests, and Test drives shows the number waiting for confirmation.
+- **Lead tracking** (`leads` table): every click on a WhatsApp or phone link
+  anywhere on the site, plus every form sent. Only the kind, where it was
+  clicked (vehicle page, floating button, footer…), the vehicle and the page
+  are stored. No IP address, name or number.
+- **Vehicle views** (`vehicle_views` table): one per visitor per vehicle per
+  day. The visitor is stored as a one-way hash of IP + browser + the date +
+  a secret (`ANALYTICS_SALT`, optional), so the same person can't be followed
+  across days. Bots (by user agent) and anyone logged in to the admin panel are
+  not counted. Ad blockers may block a few of these counts.
+- **"Inquiries"** on the dashboard and vehicle list = WhatsApp clicks + call
+  clicks + form submissions about that vehicle.
+- **Slow seller:** available, in stock 45+ days and fewer than 5 views in the
+  last 7 days. These vehicles are highlighted in the vehicle list (with a "Slow
+  sellers" filter) and listed on the dashboard. The limits are in
+  `lib/admin/dashboard.ts`.
+- **Dashboard charts:** views and inquiries are two separate charts (they have
+  very different sizes), each with a "Show table" view. "Most viewed" is all
+  time; the search charts cover the last 30 days. Models count searches from
+  Grade comparison, Vehicle comparison (both sides) and the Fuel calculator;
+  chassis codes come from the Manufacture Year check. The chart color is the
+  brand gold made slightly stronger so it reads well on the dark background.
