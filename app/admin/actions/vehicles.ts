@@ -1,6 +1,7 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import { updateTag } from "next/cache";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/admin/auth";
@@ -9,6 +10,7 @@ import { createSessionClient } from "@/lib/supabase/server";
 import { MEDIA_BUCKET } from "@/lib/supabase/env";
 import { VEHICLES_TAG } from "@/lib/data/vehicles";
 import { FUELS, TRANSMISSIONS, slugify } from "@/lib/vehicles";
+import { notifyVehicleChange } from "@/lib/alerts";
 
 export type FormState = {
   ok?: boolean;
@@ -43,6 +45,10 @@ const vehicleSchema = z
     registration_year: optionalInt(1950, thisYear + 1),
     mileage_km: requiredInt(0, 2_000_000, "Enter the mileage in km"),
     engine_cc: optionalInt(1, 20_000),
+    fuel_economy_kmpl: z.preprocess(
+      (v) => (v === "" || v == null ? null : Number(String(v).replace(",", "."))),
+      z.number("Enter km per litre, e.g. 18.5").positive("Enter km per litre, e.g. 18.5").max(199, "Enter km per litre, e.g. 18.5").nullable(),
+    ),
     fuel: z.enum(FUELS as [string, ...string[]], "Choose a fuel type"),
     transmission: z.enum(TRANSMISSIONS as [string, ...string[]], "Choose a transmission"),
     colour: localized(true, "Colour"),
@@ -81,6 +87,7 @@ function readForm(fd: FormData) {
     registration_year: s("registration_year"),
     mileage_km: s("mileage_km"),
     engine_cc: s("engine_cc"),
+    fuel_economy_kmpl: s("fuel_economy_kmpl"),
     fuel: s("fuel"),
     transmission: s("transmission"),
     colour: loc("colour"),
@@ -130,10 +137,15 @@ export async function saveVehicle(id: string | null, _prev: FormState, fd: FormD
 
   let previousImages: string[] = [];
   if (id) {
-    const { data: before } = await supabase.from("vehicles").select("images").eq("id", id).single();
+    const { data: before } = await supabase.from("vehicles").select("images, price, sold").eq("id", id).single();
     previousImages = before?.images ?? [];
     const { error } = await supabase.from("vehicles").update(row).eq("id", id);
     if (error) return dbError(error);
+    if (before) {
+      // Price drop / sold emails to people who asked for alerts
+      const name = `${v.manufacture_year} ${v.brand} ${v.model}`;
+      after(() => notifyVehicleChange(id, { price: Number(before.price), sold: before.sold }, { price: v.price, sold: v.sold, slug, name }));
+    }
   } else {
     const { error } = await supabase.from("vehicles").insert(row);
     if (error) return dbError(error);
@@ -174,8 +186,18 @@ export async function setVehicleFlag(id: string, flag: VehicleFlag, value: boole
     const { data } = await supabase.from("vehicles").select("images").eq("id", id).single();
     if (!data?.images?.length) return { ok: false, message: "Add at least one photo before publishing." };
   }
-  const { error } = await supabase.from("vehicles").update({ [flag]: value }).eq("id", id);
+  const { data: before } = await supabase.from("vehicles").select("price, sold").eq("id", id).single();
+  const { data: updated, error } = await supabase
+    .from("vehicles")
+    .update({ [flag]: value })
+    .eq("id", id)
+    .select("slug, brand, model, manufacture_year, price, sold")
+    .single();
   if (error) return { ok: false, message: error.message };
+  if (flag === "sold" && before && updated) {
+    const name = `${updated.manufacture_year} ${updated.brand} ${updated.model}`;
+    after(() => notifyVehicleChange(id, { price: Number(before.price), sold: before.sold }, { price: Number(updated.price), sold: updated.sold, slug: updated.slug, name }));
+  }
   refreshPublicVehicles();
   return { ok: true };
 }

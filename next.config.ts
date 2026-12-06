@@ -25,9 +25,10 @@ const nextConfig: NextConfig = {
     dangerouslyAllowLocalIP: isLocalSupabase,
   },
   experimental: {
-    // Vehicle photos are uploaded straight to Supabase Storage from the browser,
-    // so Server Actions only carry form data.
-    serverActions: { bodySizeLimit: "2mb" },
+    // Admin photos go straight to Supabase Storage from the browser. Public forms
+    // (Sell your vehicle, auction sheets) send up to 8 photos compressed in the
+    // browser to ~4 MB in total: Vercel accepts at most 4.5 MB per request.
+    serverActions: { bodySizeLimit: "4.5mb" },
   },
   turbopack: {
     rules: {

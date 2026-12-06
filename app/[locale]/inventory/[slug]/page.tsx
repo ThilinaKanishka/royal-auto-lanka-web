@@ -8,10 +8,14 @@ import { siteConfig, whatsappLink } from "@/config/site";
 import { localeAlternates, localeUrl, ogLocale } from "@/lib/seo";
 import { formatNumber, vehicleName, type Vehicle } from "@/lib/vehicles";
 import { getAllVehicles, getRelatedVehicles, getVehicle } from "@/lib/data/vehicles";
+import { getTestDriveSettings } from "@/lib/data/calculators";
 import { tr } from "@/lib/i18n-content";
 import { absoluteImageUrl } from "@/lib/images";
 import VehicleGallery from "@/components/vehicles/VehicleGallery";
 import VehicleCard from "@/components/vehicles/VehicleCard";
+import SaveButton from "@/components/vehicles/SaveButton";
+import TestDriveBooking from "@/components/vehicles/TestDriveBooking";
+import PriceAlertForm from "@/components/forms/PriceAlertForm";
 import Reveal from "@/components/ui/Reveal";
 import { ArrowLeft, Phone, WhatsApp } from "@/components/ui/icons";
 
@@ -93,6 +97,7 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
   ];
 
   const related = await getRelatedVehicles(v, 3);
+  const testDrive = v.sold ? null : await getTestDriveSettings();
   const description = tr(v.description, locale);
   const conditionNotes = tr(v.conditionNotes, locale);
 
@@ -173,8 +178,20 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
                   <span className="btn-label">{t("call")}</span>
                   <span className="text-mist">{siteConfig.phoneDisplay}</span>
                 </a>
+                <SaveButton slug={v.slug} variant="page" />
               </div>
             </div>
+
+            {testDrive && (
+              <div className="mt-4">
+                <TestDriveBooking vehicleId={v.id} vehicleName={`${v.manufactureYear} ${name}`} settings={testDrive} />
+              </div>
+            )}
+            {!v.sold && (
+              <div className="mt-4">
+                <PriceAlertForm vehicleId={v.id} />
+              </div>
+            )}
           </aside>
         </div>
 

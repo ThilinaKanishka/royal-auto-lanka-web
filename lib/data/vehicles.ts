@@ -16,6 +16,7 @@ export type VehicleRow = {
   registration_year: number | null;
   mileage_km: number;
   engine_cc: number | null;
+  fuel_economy_kmpl: number | string | null;
   fuel: Fuel;
   transmission: Transmission;
   colour: unknown;
@@ -35,7 +36,7 @@ export type VehicleRow = {
 };
 
 export const VEHICLE_COLUMNS =
-  "id, slug, brand, model, manufacture_year, registration_year, mileage_km, engine_cc, fuel, transmission, colour, owners, price, negotiable, sold, sold_at, featured, published, added_date, images, condition_notes, description, created_at, updated_at";
+  "id, slug, brand, model, manufacture_year, registration_year, mileage_km, engine_cc, fuel_economy_kmpl, fuel, transmission, colour, owners, price, negotiable, sold, sold_at, featured, published, added_date, images, condition_notes, description, created_at, updated_at";
 
 export function rowToVehicle(r: VehicleRow): Vehicle {
   return {
@@ -47,6 +48,7 @@ export function rowToVehicle(r: VehicleRow): Vehicle {
     registrationYear: r.registration_year,
     mileageKm: r.mileage_km,
     engineCc: r.engine_cc,
+    fuelEconomyKmpl: r.fuel_economy_kmpl === null ? null : Number(r.fuel_economy_kmpl),
     fuel: r.fuel,
     transmission: r.transmission,
     colour: toLocalized(r.colour),

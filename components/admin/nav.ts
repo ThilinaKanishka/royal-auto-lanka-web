@@ -18,6 +18,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin", label: "Dashboard", icon: "dashboard", exact: true, primary: true },
       { href: "/admin/vehicles", label: "Vehicles", icon: "car", primary: true },
       { href: "/admin/articles", label: "Articles", icon: "article", primary: true },
+      { href: "/admin/test-drives", label: "Test drives", icon: "calendar" },
     ],
   },
   {
@@ -26,6 +27,9 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin/tools/models", label: "Models & grades", icon: "tools" },
       { href: "/admin/tools/shipping", label: "Shipping schedule", icon: "ship" },
       { href: "/admin/tools/production", label: "Production ranges", icon: "calendar" },
+      { href: "/admin/tools/tax", label: "Tax rates", icon: "tag" },
+      { href: "/admin/tools/fuel-prices", label: "Fuel prices", icon: "gauge" },
+      { href: "/admin/tools/auction-codes", label: "Auction sheet codes", icon: "article" },
     ],
   },
 ];

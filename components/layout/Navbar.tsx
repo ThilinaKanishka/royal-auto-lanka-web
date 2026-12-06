@@ -8,7 +8,8 @@ import { TOOLS } from "@/lib/tools";
 import Logo from "./Logo";
 import LanguageSwitcher from "./LanguageSwitcher";
 import ToolIcon from "@/components/tools/ToolIcon";
-import { ArrowRight, ChevronDown, Close, Menu } from "@/components/ui/icons";
+import { useSavedList } from "@/lib/local-list";
+import { ArrowRight, ChevronDown, Close, Menu, Heart, Search, Upload } from "@/components/ui/icons";
 
 type NavItem = { key: "inventory" | "articles" | "tools" | "about" | "whyUs" | "contact"; href: string; section?: string };
 
@@ -20,6 +21,25 @@ const NAV: NavItem[] = [
   { key: "whyUs", href: "/#why-us", section: "why-us" },
   { key: "contact", href: "#contact", section: "contact" },
 ];
+
+/** Services listed under "Tools" (they are forms, not tools). */
+const SERVICES = [
+  { key: "findVehicle" as const, href: "/find-a-vehicle", Icon: Search },
+  { key: "sellVehicle" as const, href: "/sell-your-vehicle", Icon: Upload },
+];
+
+/** Heart with the number of saved vehicles. */
+function SavedLink({ label }: { label: string }) {
+  const { list } = useSavedList();
+  return (
+    <Link href="/saved" aria-label={list.length ? `${label} (${list.length})` : label} title={label} className="relative grid h-11 w-11 place-items-center rounded-full border border-line text-cream transition-colors hover:border-gold hover:text-gold">
+      <Heart filled={list.length > 0} width={19} height={19} className={list.length ? "text-gold" : ""} />
+      {list.length > 0 && (
+        <span className="absolute -top-1 -right-1 grid h-5 min-w-5 place-items-center rounded-full bg-gold px-1 text-[0.68rem] font-semibold text-ink">{list.length}</span>
+      )}
+    </Link>
+  );
+}
 
 export default function Navbar() {
   const t = useTranslations("nav");
@@ -131,6 +151,14 @@ export default function Navbar() {
                         </Link>
                       ))}
                     </div>
+                    <div className="mt-1 grid grid-cols-2 gap-1 border-t border-line pt-1">
+                      {SERVICES.map((sv) => (
+                        <Link key={sv.key} href={sv.href} tabIndex={toolsOpen ? 0 : -1} className={`flex items-center gap-3 rounded-xl p-3 text-sm text-cream transition-colors hover:bg-cream/5 ${pathname === sv.href ? "bg-gold/10" : ""}`}>
+                          <sv.Icon className="shrink-0 text-gold" />
+                          {t(sv.key)}
+                        </Link>
+                      ))}
+                    </div>
                     <Link href="/tools" tabIndex={toolsOpen ? 0 : -1} className="mt-1 flex items-center justify-center gap-2 rounded-xl border-t border-line p-3 text-sm text-gold hover:text-gold-light">
                       {tt("all")} <ArrowRight />
                     </Link>
@@ -148,6 +176,7 @@ export default function Navbar() {
 
           <div className="flex items-center gap-3 sm:gap-5">
             <LanguageSwitcher className="hidden sm:flex" />
+            <SavedLink label={t("saved")} />
             <Link href="/inventory" className="btn btn-gold hidden min-h-0 px-5 py-2.5 md:inline-flex">
               <span className="btn-label whitespace-nowrap">{t("browse")}</span>
             </Link>
@@ -201,6 +230,14 @@ export default function Navbar() {
                             <Link href={tool.path} tabIndex={open ? 0 : -1} onClick={() => setOpen(false)} className="flex items-center gap-3 py-3 pl-1 text-base text-cream/85">
                               <ToolIcon tool={tool.key} className="shrink-0 text-gold" />
                               {tt(`items.${tool.key}.title`)}
+                            </Link>
+                          </li>
+                        ))}
+                        {SERVICES.map((sv) => (
+                          <li key={sv.key}>
+                            <Link href={sv.href} tabIndex={open ? 0 : -1} onClick={() => setOpen(false)} className="flex items-center gap-3 py-3 pl-1 text-base text-cream/85">
+                              <sv.Icon className="shrink-0 text-gold" />
+                              {t(sv.key)}
                             </Link>
                           </li>
                         ))}

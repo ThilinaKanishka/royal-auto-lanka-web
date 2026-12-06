@@ -19,6 +19,8 @@ export type Vehicle = {
   mileageKm: number;
   /** null for electric vehicles */
   engineCc: number | null;
+  /** km per litre, for the fuel cost calculator (optional) */
+  fuelEconomyKmpl: number | null;
   fuel: Fuel;
   transmission: Transmission;
   colour: Localized;

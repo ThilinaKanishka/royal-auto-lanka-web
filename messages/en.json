@@ -25,7 +25,10 @@
     "closeMenu": "Close menu",
     "language": "Language",
     "articles": "Articles",
-    "tools": "Tools"
+    "tools": "Tools",
+    "saved": "Saved vehicles",
+    "findVehicle": "Find me a vehicle",
+    "sellVehicle": "Sell your vehicle"
   },
   "splash": {
     "skip": "Skip"
@@ -187,7 +190,8 @@
     "facebook": "Facebook",
     "directions": "Get directions",
     "mapTitle": "Map showing the Royal Auto Lanka showroom",
-    "rights": "© {year} Royal Auto Lanka. All rights reserved."
+    "rights": "© {year} Royal Auto Lanka. All rights reserved.",
+    "privacy": "Privacy Policy"
   },
   "whatsapp": {
     "float": "Chat with us on WhatsApp",
@@ -264,6 +268,30 @@
         "metaTitle": "Manufacture Year Check by Chassis Number",
         "metaDescription": "Find the estimated year and month of manufacture of a Japanese vehicle from its chassis number. Free tool for vehicle buyers in Sri Lanka.",
         "wa": "Hello Royal Auto Lanka, can you help me check the manufacture year of a vehicle?"
+      },
+      "taxCalculator": {
+        "title": "Import Tax Calculator",
+        "short": "Estimate the taxes on an imported vehicle.",
+        "intro": "Choose the vehicle type, fuel, engine size and age, then enter the CIF value in yen or rupees. You get an estimate of each tax and the final price in LKR. Taxes change often, so always confirm the final amount with us.",
+        "metaTitle": "Vehicle Import Tax Calculator Sri Lanka",
+        "metaDescription": "Estimate customs duty, excise duty, luxury tax, VAT and the final LKR price of an imported vehicle in Sri Lanka.",
+        "wa": "Hello Royal Auto Lanka, I used the tax calculator on your website. Can you help me with the exact taxes for a vehicle?"
+      },
+      "fuelCalculator": {
+        "title": "Fuel Cost Calculator",
+        "short": "Compare the fuel cost of two vehicles.",
+        "intro": "Pick two vehicles (or enter their km per litre) and how far you drive each month. You see what each one costs in fuel per month and per year, and how much you would save.",
+        "metaTitle": "Fuel Cost Calculator: Compare Two Vehicles",
+        "metaDescription": "See the monthly and yearly fuel cost of two vehicles with current Sri Lankan fuel prices.",
+        "wa": "Hello Royal Auto Lanka, I compared fuel costs on your website. Can you recommend an economical vehicle?"
+      },
+      "auctionSheet": {
+        "title": "Auction Sheet Help",
+        "short": "Understand a Japanese auction sheet.",
+        "intro": "Japanese auction sheets describe a vehicle’s grade, mileage and every mark on its body. Here is how to read one. Send us a photo of a sheet and we’ll translate it for you.",
+        "metaTitle": "How to Read a Japanese Auction Sheet",
+        "metaDescription": "Japanese auction sheet explained: grades, interior and exterior grades, damage codes like A1, U2 and W1, and a free translation service.",
+        "wa": "Hello Royal Auto Lanka, can you help me understand a Japanese auction sheet?"
       }
     },
     "grade": {
@@ -365,6 +393,465 @@
       "wa": "Hello Royal Auto Lanka, can you check the manufacture year of chassis number {chassis}?",
       "askWhatsApp": "Ask us on WhatsApp",
       "disclaimer": "This result is an estimate from our own database of production ranges. Always confirm the manufacture date with official documents such as the export certificate or the auction sheet."
+    },
+    "tax": {
+      "vehicleType": "Vehicle type",
+      "types": {
+        "car": "Car",
+        "suv": "SUV / Jeep",
+        "van": "Van",
+        "pickup": "Pickup / Double cab"
+      },
+      "fuel": "Fuel",
+      "engine": "Engine capacity (cc)",
+      "power": "Motor power (kW)",
+      "age": "Vehicle age",
+      "ages": {
+        "0": "Less than 1 year",
+        "1": "1 to 2 years",
+        "2": "2 to 3 years",
+        "3": "3 years or more"
+      },
+      "cif": "CIF value (cost, insurance and freight)",
+      "currency": "Currency",
+      "cifHint": "The price of the vehicle in Japan plus shipping and insurance to Colombo.",
+      "rate": "1 JPY = {rate} LKR",
+      "effective": "from {date}",
+      "empty": "Enter the engine size and the CIF value to see the estimate.",
+      "breakdown": "Tax breakdown",
+      "component": "Item",
+      "amount": "Amount",
+      "cifLkr": "CIF value in LKR",
+      "explain": {
+        "perUnit": "LKR {rate} × {capacity} {unit}",
+        "minimum": "minimum {amount}",
+        "fixed": "Fixed amount",
+        "percent": "{rate} of {base}",
+        "percentAbove": "{rate} of the amount above {threshold} (base {base})"
+      },
+      "totalTax": "Total taxes",
+      "total": "Estimated price",
+      "totalHint": "CIF value plus all taxes, before clearing and registration charges",
+      "disclaimer": "This is an estimate only. Tax rates, exchange rates and Customs valuations change, and other charges (clearing, port, registration) are not included. Contact us for the exact amount before you decide.",
+      "updated": "Rates last updated {date}"
+    },
+    "fuel": {
+      "vehicleN": "Vehicle {n}",
+      "source": "Choose from",
+      "sources": {
+        "model": "Models",
+        "inventory": "Our vehicles",
+        "manual": "Enter km/l"
+      },
+      "name": "Name (optional)",
+      "namePlaceholder": "My current car",
+      "kmpl": "Fuel economy (km per litre)",
+      "chooseModel": "Model",
+      "chooseVehicle": "Vehicle",
+      "choose": "Choose…",
+      "grade": "Fuel",
+      "grades": {
+        "petrol92": "Petrol 92",
+        "petrol95": "Petrol 95",
+        "autoDiesel": "Auto Diesel",
+        "superDiesel": "Super Diesel"
+      },
+      "electric": "Electric vehicles use electricity, not fuel, so they aren’t included in this calculator.",
+      "noEconomy": "We don’t have the fuel economy for this vehicle yet. Choose “Enter km/l” and type it in.",
+      "monthly": "Per month",
+      "yearly": "Per year",
+      "litres": "About {litres} litres a month at {kmpl} km/l",
+      "pick": "Choose a vehicle to see its fuel cost.",
+      "distance": "Distance you drive per month",
+      "distanceHint": "Most people in Sri Lanka drive 1,000 – 2,000 km a month.",
+      "diffPrompt": "Choose two vehicles to see the difference.",
+      "same": "Both vehicles cost about the same to run.",
+      "cheaper": "{name} saves you {amount} a year",
+      "perMonth": "That is about {amount} a month.",
+      "disclaimer": "An estimate based on the fuel economy figures and today’s fuel prices. Real fuel use depends on traffic, driving style and the vehicle’s condition.",
+      "updated": "Fuel prices last updated {date}"
+    },
+    "auction": {
+      "sampleHeading": "Reading the sheet",
+      "sampleIntro": "Every auction house uses its own layout, but they all show the same information. The numbers on this sample match the explanations.",
+      "sampleAlt": "A sample Japanese auction sheet with numbered areas",
+      "sampleNote": "A simplified example, not a real auction sheet.",
+      "areas": {
+        "1": {
+          "title": "Lot number",
+          "text": "The vehicle’s number in that day’s auction. Use it with the auction name and date to find the vehicle."
+        },
+        "2": {
+          "title": "Year and model",
+          "text": "The year of first registration in Japan (often in the Japanese era, e.g. R2 = 2020), and the model and grade."
+        },
+        "3": {
+          "title": "Auction grade",
+          "text": "The overall grade given by the inspector, from S (almost new) down to 3 or lower. R or RA means the vehicle has had accident repairs."
+        },
+        "4": {
+          "title": "Interior and exterior grades",
+          "text": "Letters for the inside and the body: A is excellent, B good, C average, D and E below average."
+        },
+        "5": {
+          "title": "Mileage",
+          "text": "The distance on the odometer in kilometres. A mileage that can’t be confirmed is marked separately."
+        },
+        "6": {
+          "title": "Chassis number",
+          "text": "The frame number, e.g. RU3-1312345. Use it to check the manufacture date with our Manufacture Year Check."
+        },
+        "7": {
+          "title": "Inspector’s comments",
+          "text": "Handwritten notes in Japanese: extras such as navigation or a reverse camera, and any problems found. This is the part most worth translating."
+        },
+        "8": {
+          "title": "Damage diagram",
+          "text": "A drawing of the car with codes on each mark. A letter shows the type of damage and a number its size (1 small, 3 large). See the table below."
+        }
+      },
+      "tables": {
+        "damage": {
+          "title": "Damage codes",
+          "intro": "The letter is the type of damage, the number its size: 1 is small, 2 medium, 3 large."
+        },
+        "grade": {
+          "title": "Auction grades",
+          "intro": "The overall grade of the vehicle."
+        },
+        "interior": {
+          "title": "Interior grades",
+          "intro": "How clean and worn the inside is."
+        }
+      },
+      "code": "Code",
+      "meaning": "Meaning",
+      "requestHeading": "Request a translation",
+      "requestIntro": "Send us clear photos of an auction sheet. We’ll explain the grade, the damage and the inspector’s comments in your language, free of charge.",
+      "sheetPhotos": "Photos of the auction sheet",
+      "lotNumber": "Lot or chassis number",
+      "messagePlaceholder": "Anything you’d like us to check?",
+      "submit": "Send for translation",
+      "success": "Thank you! We’ve received your auction sheet. We’ll contact you on WhatsApp or by phone with the translation, usually within one working day.",
+      "wa": "Hello Royal Auto Lanka, I sent an auction sheet for translation on your website.\nLot / chassis: {lot}\nName: {name}"
+    }
+  },
+  "forms": {
+    "optional": "optional",
+    "sending": "Sending…",
+    "privacy": "By sending this form you agree to our <link>Privacy Policy</link>.",
+    "choose": "Choose…",
+    "contactSection": "Your contact details",
+    "brand": "Brand",
+    "model": "Model",
+    "year": "Manufacture year",
+    "yearFrom": "Year from",
+    "yearTo": "Year to",
+    "budgetMin": "Budget from (LKR)",
+    "budgetMax": "Budget up to (LKR)",
+    "fuel": "Fuel",
+    "anyFuel": "Any fuel",
+    "colour": "Colour",
+    "colourPlaceholder": "e.g. White or black",
+    "notes": "Notes",
+    "name": "Your name",
+    "phone": "Phone / WhatsApp number",
+    "phoneHint": "We’ll call or WhatsApp you on this number.",
+    "email": "Email",
+    "mileage": "Mileage (km)",
+    "registration": "Registration number",
+    "registrationHint": "As on the number plate, e.g. CAR-1234",
+    "condition": "Condition",
+    "conditions": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair",
+      "needsWork": "Needs repairs"
+    },
+    "expectedPrice": "Expected price (LKR)",
+    "photos": "Photos",
+    "message": "Message",
+    "addPhotos": "Add photos",
+    "compressing": "Preparing…",
+    "photosCount": "{count} of {max} photos",
+    "photosLimit": "You can add up to {max} photos.",
+    "photoUnreadable": "One photo could not be read. Please try another photo.",
+    "photosTooBig": "The photos are too large together. Some were not added.",
+    "photoN": "Photo {n}",
+    "removePhoto": "Remove photo {n}",
+    "errors": {
+      "required": "Please fill this in.",
+      "tooLong": "This is too long.",
+      "phone": "Enter a valid phone number, e.g. 077 123 4567.",
+      "email": "Enter a valid email address.",
+      "number": "Enter a valid number.",
+      "year": "Enter a valid year.",
+      "yearRange": "This year is before the “from” year.",
+      "budgetRange": "This amount is less than the “from” budget.",
+      "photosRequired": "Add at least one photo.",
+      "photosTooMany": "Too many photos.",
+      "photoInvalid": "Use JPG, PNG or WebP photos.",
+      "date": "Choose a date.",
+      "slot": "Choose a time."
+    },
+    "formErrors": {
+      "fix": "Please check the highlighted fields.",
+      "captcha": "Please complete the security check and send again.",
+      "server": "Sorry, something went wrong. Please try again, or contact us on WhatsApp.",
+      "tooMany": "You’ve sent this form several times. Please wait a few minutes, or contact us on WhatsApp.",
+      "slotTaken": "Sorry, that time was just booked. Please choose another time.",
+      "unavailable": "Sorry, this vehicle is no longer available."
+    },
+    "success": {
+      "title": "Thank you!",
+      "whatsapp": "Send on WhatsApp",
+      "another": "Send another",
+      "whatsappHint": "Want a faster reply? Send the details to us on WhatsApp too."
+    }
+  },
+  "findVehicle": {
+    "metaTitle": "Find Me a Vehicle: Tell Us What You Want",
+    "metaDescription": "Can’t find the vehicle you want? Tell Royal Auto Lanka the brand, model, year and budget, and we’ll find it for you.",
+    "eyebrow": "Vehicle search service",
+    "heading": "Find me a vehicle",
+    "intro": "Tell us the vehicle you’re looking for and your budget. We’ll search for it and contact you with the best options.",
+    "vehicleSection": "The vehicle you want",
+    "notesPlaceholder": "e.g. Must have a reverse camera, low mileage, used for family trips",
+    "submit": "Find my vehicle",
+    "success": "We’ve received your request. Our team will start searching and contact you soon, usually within one working day.",
+    "wa": "Hello Royal Auto Lanka, I sent a “Find me a vehicle” request on your website.\nVehicle: {vehicle}\nYears: {years}\nBudget up to: LKR {budget}\nName: {name}",
+    "howTitle": "How it works",
+    "how": {
+      "1": {
+        "title": "Tell us what you want",
+        "text": "Brand, model, year and budget. Add anything else that matters to you."
+      },
+      "2": {
+        "title": "We search for it",
+        "text": "We check our stock and our network of trusted sources."
+      },
+      "3": {
+        "title": "We contact you",
+        "text": "We send you the best options with photos and prices."
+      }
+    },
+    "preferWhatsApp": "Prefer to chat? Tell us on WhatsApp.",
+    "waGeneral": "Hello Royal Auto Lanka, can you help me find a vehicle?",
+    "chat": "Chat on WhatsApp",
+    "banner": {
+      "title": "Can’t find what you want?",
+      "text": "Tell us the vehicle and your budget. We’ll find it for you.",
+      "button": "Ask us to find it"
+    }
+  },
+  "sell": {
+    "metaTitle": "Sell Your Vehicle to Royal Auto Lanka",
+    "metaDescription": "Sell your used vehicle quickly. Send the details and photos and get a fair offer from Royal Auto Lanka.",
+    "eyebrow": "Sell or trade in",
+    "heading": "Sell your vehicle",
+    "intro": "Send us your vehicle’s details and a few photos. We’ll look at them and contact you with an offer.",
+    "vehicleSection": "Your vehicle",
+    "notesPlaceholder": "e.g. Full service record, new tyres, one owner",
+    "submit": "Send my vehicle details",
+    "success": "We’ve received your vehicle’s details. We’ll look at them and contact you soon, usually within one working day.",
+    "wa": "Hello Royal Auto Lanka, I sent my vehicle’s details on your website.\nVehicle: {vehicle}\nRegistration: {registration}\nMileage: {mileage} km\nExpected price: LKR {price}\nName: {name}",
+    "howTitle": "How it works",
+    "how": {
+      "1": {
+        "title": "Send the details",
+        "text": "Tell us about your vehicle and add up to 8 photos."
+      },
+      "2": {
+        "title": "We review it",
+        "text": "We check the market value and your vehicle’s condition."
+      },
+      "3": {
+        "title": "Get an offer",
+        "text": "We call you with an offer and arrange an inspection."
+      }
+    },
+    "preferWhatsApp": "Prefer to chat? Send your vehicle’s details on WhatsApp.",
+    "waGeneral": "Hello Royal Auto Lanka, I’d like to sell my vehicle.",
+    "chat": "Chat on WhatsApp"
+  },
+  "testDrive": {
+    "button": "Book a Test Drive",
+    "intro": "Choose a day and time. Your booking is pending until we confirm it.",
+    "date": "Date",
+    "time": "Time",
+    "loadingSlots": "Loading available times…",
+    "noSlots": "No times are free on this day. Please choose another day.",
+    "noDates": "Test drive booking isn’t available right now. Please call or WhatsApp us.",
+    "emailHint": "Add your email to get the confirmation by email.",
+    "pendingNote": "We’ll confirm your booking by phone or WhatsApp.",
+    "submit": "Book the test drive",
+    "successTitle": "Booking received",
+    "success": "Your test drive of the {vehicle} on {when} is pending. We’ll confirm it soon.",
+    "wa": "Hello Royal Auto Lanka, I booked a test drive on your website.\nVehicle: {vehicle}\nWhen: {when}\nName: {name}\nBooking: {url}",
+    "statusLinkText": "Check your booking status any time here:",
+    "statusEyebrow": "Test drive booking",
+    "statusTitle": "Hello {name}",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled"
+    },
+    "statusText": {
+      "pending": "We’ve received your booking and will confirm it soon.",
+      "confirmed": "Your test drive is confirmed. We look forward to seeing you. Please bring your driving licence.",
+      "cancelled": "This booking has been cancelled. Contact us to choose another time."
+    },
+    "vehicle": "Vehicle",
+    "when": "Date and time",
+    "where": "Address",
+    "statusWa": "Hello Royal Auto Lanka, about my test drive of the {vehicle} on {when}:",
+    "change": "Change or ask on WhatsApp",
+    "bookmark": "Keep this link: it always shows the latest status of your booking."
+  },
+  "saved": {
+    "save": "Save",
+    "unsave": "Remove from saved",
+    "savedLabel": "Saved",
+    "full": "Your saved list is full. Remove a vehicle first.",
+    "eyebrow": "Your shortlist",
+    "title": "Saved vehicles",
+    "intro": "Vehicles you saved with the heart. They are kept on this device and browser only.",
+    "metaTitle": "Saved vehicles",
+    "empty": "No saved vehicles yet",
+    "emptyText": "Tap the heart on any vehicle to keep it here.",
+    "browse": "Browse vehicles",
+    "count": "{count, plural, one {# saved vehicle} other {# saved vehicles}}",
+    "clear": "Clear all",
+    "clearConfirm": "Remove all saved vehicles?",
+    "removed": "{count, plural, one {# saved vehicle is no longer listed.} other {# saved vehicles are no longer listed.}}",
+    "alertHint": "Want to know when a price drops? Open a vehicle and add your email under “Price drop alerts”."
+  },
+  "alerts": {
+    "heading": "Price drop alerts",
+    "intro": "We’ll email you if the price of this vehicle goes down or if it’s sold.",
+    "placeholder": "Your email",
+    "subscribe": "Alert me",
+    "checkEmail": "Almost done! Check your email and press the button to confirm your alert.",
+    "confirm": {
+      "eyebrow": "Price drop alerts",
+      "title": "Confirm your alert",
+      "text": "Press the button to start getting emails when this vehicle’s price drops.",
+      "button": "Confirm my alert",
+      "done": "Your alert is on. We’ll email you if the price drops. Every email has an unsubscribe link.",
+      "browse": "Browse vehicles",
+      "invalid": "This link is not valid or has expired."
+    },
+    "unsubscribe": {
+      "eyebrow": "Price drop alerts",
+      "title": "Unsubscribe",
+      "text": "Press the button to stop price drop emails for this vehicle.",
+      "button": "Unsubscribe",
+      "done": "You’re unsubscribed. You won’t get more emails about this vehicle.",
+      "browse": "Browse vehicles",
+      "invalid": "This link is not valid, or you’re already unsubscribed."
+    }
+  },
+  "privacy": {
+    "metaTitle": "Privacy Policy",
+    "metaDescription": "How Royal Auto Lanka collects, uses and protects your personal information.",
+    "eyebrow": "Your privacy",
+    "title": "Privacy Policy",
+    "intro": "{business} respects your privacy. This page explains what information we collect on this website, why, and how you can contact us about it.",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "heading": "What we collect",
+        "body": [
+          "When you send a form (Find me a vehicle, Sell your vehicle, test drive booking, auction sheet translation) we save the details you type in: your name, phone or WhatsApp number, email address if you give it, details of the vehicle, and any photos you add.",
+          "When you ask for a price drop alert we save your email address and the vehicle.",
+          "We also count page visits and clicks on the call and WhatsApp buttons to understand which vehicles are popular. These counts do not include your name, phone number or email address."
+        ]
+      },
+      {
+        "heading": "How we use it",
+        "body": [
+          "- To answer your request and contact you by phone, WhatsApp or email\n- To arrange test drives and send you updates about your booking\n- To send price drop alerts you asked for\n- To improve our website and our service"
+        ]
+      },
+      {
+        "heading": "What we don’t do",
+        "body": [
+          "We don’t sell or rent your personal information. We don’t send you marketing messages you didn’t ask for."
+        ]
+      },
+      {
+        "heading": "Saved vehicles",
+        "body": [
+          "Saved vehicles and your comparison list are stored only in your own browser, not on our servers. Clearing your browser data removes them."
+        ]
+      },
+      {
+        "heading": "Services we use",
+        "body": [
+          "Our website is hosted by Vercel and our data is stored with Supabase. Emails are sent with Resend. Forms are protected from spam with Cloudflare Turnstile. These companies process data only to provide their service to us."
+        ]
+      },
+      {
+        "heading": "How long we keep it",
+        "body": [
+          "We keep requests for as long as we need them to help you and for our records, and then delete them. Price alerts are removed when you unsubscribe or when the vehicle is sold."
+        ]
+      },
+      {
+        "heading": "Your choices",
+        "body": [
+          "You can ask us to show, correct or delete the information we hold about you. Every price alert email has an unsubscribe link.",
+          "Contact us on {phone} or visit us at {address}."
+        ]
+      }
+    ]
+  },
+  "email": {
+    "testDrive": {
+      "greeting": "Hello {name},",
+      "vehicle": "Vehicle",
+      "when": "Date and time",
+      "address": "Address",
+      "viewStatus": "View your booking",
+      "footer": "Questions? Call or WhatsApp us on {phone}.",
+      "pending": {
+        "subject": "We received your test drive booking: {vehicle}",
+        "heading": "Booking received",
+        "body": "Thank you for booking a test drive. Your booking is pending: we’ll confirm it soon by phone, WhatsApp or email."
+      },
+      "confirmed": {
+        "subject": "Your test drive is confirmed: {vehicle}",
+        "heading": "Your test drive is confirmed",
+        "body": "We look forward to seeing you. Please bring your driving licence."
+      },
+      "cancelled": {
+        "subject": "Your test drive was cancelled: {vehicle}",
+        "heading": "Test drive cancelled",
+        "body": "Your test drive booking has been cancelled. Contact us to choose another time."
+      }
+    },
+    "alerts": {
+      "confirm": {
+        "subject": "Confirm your price alert: {vehicle}",
+        "heading": "Confirm your price alert",
+        "body": "You asked us to email you if the price of the {vehicle} drops. Press the button to confirm.",
+        "button": "Confirm my alert",
+        "ignore": "Didn’t ask for this? Just ignore this email and you won’t get any alerts."
+      },
+      "unsubscribe": "Stop these emails: {url}",
+      "why": "You get this email because you asked for price alerts for the {vehicle}.",
+      "drop": {
+        "subject": "Price drop: {vehicle}",
+        "heading": "Good news: the price dropped",
+        "body": "The price of the {vehicle} has dropped from {old} to {new}. That’s {saving} less.",
+        "button": "View the vehicle"
+      },
+      "sold": {
+        "subject": "Sold: {vehicle}",
+        "heading": "This vehicle has been sold",
+        "body": "The {vehicle} you were watching has been sold. Have a look at our other vehicles, or ask us to find a similar one for you.",
+        "button": "Browse vehicles"
+      }
     }
   }
 }
