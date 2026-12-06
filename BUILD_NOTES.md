@@ -148,3 +148,44 @@ to fill in. Newest phase last.
   Grade comparison, Vehicle comparison (both sides) and the Fuel calculator;
   chassis codes come from the Manufacture Year check. The chart color is the
   brand gold made slightly stronger so it reads well on the dark background.
+
+## Vehicle specs (Brand → Model → Generation → Grade)
+
+This replaces the Phase 3 model and grade tables.
+
+- **The old model tables were removed** (`car_models`, `model_grades`,
+  `model_features`, `grade_feature_values`). They only held test data. The
+  Phase 3 link `?models=…` no longer exists. Vehicle comparison now compares
+  2–3 *grades* (`?grades=nissan-sunny-b15.1-5-ex-saloon,…`).
+- **Boot space** (litres) is a grade field. **Price range in Sri Lanka**
+  (from / to, in rupees, with a "last updated" date) and **pros and cons**
+  (EN / SI / TA, up to 20 each) belong to the generation and are edited on its
+  admin page under Details. The date changes to today by itself when the price
+  changes, unless you set a different date. In Vehicle comparison the lowest
+  price is marked "Best". The price is a guide to the market price, and the
+  page says so.
+- **The import does not touch the price, pros or cons** unless the file has
+  them, so prices kept up to date in the admin panel aren't overwritten.
+- **Generations** have their own page at `/tools/grade-comparison/<slug>`,
+  e.g. `nissan-sunny-b15`, with a photo gallery and every grade side by side.
+- **Published / Needs review:** models, generations and grades each have a
+  status. Only Published ones show on the website, and a grade shows only when
+  its generation and model are published too. New and imported data starts as
+  Needs review. The admin dashboard lists it, and "Publish" there publishes the
+  generation with all its grades (and the model, if needed).
+- **Feature keys** (`abs`, `airbags`, `navigation`…) line up features across
+  generations in Vehicle comparison. Use the same key for the same feature
+  everywhere. The key is made from the English name when a feature is added in
+  the admin, and it never changes after that.
+- **Power is stored in kW.** PS is worked out on the website.
+- **Fuel economy always has its test** (10-15, JC08 or WLTC). "Best" is only
+  marked when every vehicle being compared uses the same test.
+- **Photos** are compressed before upload (in the browser in the admin, with
+  sharp in the import) and stored in the `media` bucket under `specs/`. A photo
+  file is deleted from storage when nothing uses it any more. Credit and licence
+  show under the photo and in the full-screen viewer.
+- **Duplicate grade** copies the specs and feature values, but not the photos.
+  The copy is named "… (copy)" and needs review.
+- **Import** (`npm run import-specs`, see `data/vehicle-specs/README.md`)
+  uses the service role key and runs only on your computer, never on the
+  website. It never deletes anything and never publishes anything.

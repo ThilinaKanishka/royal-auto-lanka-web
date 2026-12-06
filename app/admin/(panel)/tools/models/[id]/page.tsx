@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin/auth";
-import { getModelForAdmin, listBrandsWithModels } from "@/lib/admin/tools";
+import { getModelAdmin, listSpecTree } from "@/lib/admin/specs";
 import { isUuid } from "@/lib/admin/forms";
-import { toLocalized } from "@/lib/i18n-content";
-import ModelForm from "@/components/admin/tools/ModelForm";
-import GradesEditor from "@/components/admin/tools/GradesEditor";
-import GradeGridEditor from "@/components/admin/tools/GradeGridEditor";
+import { BODY_LABEL, generationLabel, yearRange, type BodyType, type DataStatus } from "@/lib/specs";
+import { ModelForm } from "@/components/admin/specs/SpecForms";
+import { DeleteSpecButton, StatusBadge, StatusControl } from "@/components/admin/specs/SpecControls";
 import { Notice, Section } from "@/components/admin/ui";
-import { IconExternal } from "@/components/admin/icons";
+import { IconPlus } from "@/components/admin/icons";
 
 export const metadata: Metadata = { title: "Edit model" };
 
@@ -18,73 +18,68 @@ export default async function EditModelPage({ params, searchParams }: PageProps<
   const { id } = await params;
   const { saved } = await searchParams;
   if (!isUuid(id)) notFound();
-  const [found, brands] = await Promise.all([getModelForAdmin(id), listBrandsWithModels()]);
+  const [found, brands] = await Promise.all([getModelAdmin(id), listSpecTree()]);
   if (!found) notFound();
-  const { model: m, grid } = found;
-  const brand = brands.find((b) => b.id === m.brand_id)?.name ?? "";
-  const num = (v: unknown) => (v === null || v === undefined ? null : Number(v));
+  const { model: m, brand, generations } = found;
 
   return (
-    <div className="mx-auto max-w-6xl space-y-8">
+    <div className="mx-auto max-w-6xl space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="font-display text-2xl tracking-[0.06em] uppercase sm:text-3xl">{brand} {m.name}</h1>
-        <div className="flex gap-2 text-sm">
-          <Link href="/admin/tools/models" className="btn btn-ghost min-h-10 px-4"><span className="btn-label">All models</span></Link>
-          {m.published && grid.grades.length > 0 && (
-            <a href={`/en/tools/grade-comparison/${m.slug}`} target="_blank" className="btn btn-ghost min-h-10 px-4">
-              <IconExternal width={16} height={16} /> <span className="btn-label">View</span>
-            </a>
-          )}
+        <div>
+          <Link href="/admin/tools/models" className="text-sm text-mist hover:text-cream">
+            ← Models & grades
+          </Link>
+          <h1 className="font-display text-2xl tracking-[0.06em] uppercase sm:text-3xl">
+            {brand.name} {m.name}
+          </h1>
         </div>
+        <StatusControl kind="model" id={m.id} status={m.data_status} />
       </div>
-      {saved && <Notice>Model saved. The website is updated.</Notice>}
+      {saved && <Notice>Model saved.</Notice>}
 
-      <nav className="flex gap-2 overflow-x-auto text-sm">
-        <a href="#grades" className="rounded-full border border-line px-3.5 py-1.5 whitespace-nowrap">Grades</a>
-        <a href="#grid" className="rounded-full border border-line px-3.5 py-1.5 whitespace-nowrap">Feature grid</a>
-        <a href="#details" className="rounded-full border border-line px-3.5 py-1.5 whitespace-nowrap">Details & specs</a>
-      </nav>
+      <Section
+        title="Generations"
+        description="Newest first. Open one to edit its grades, features and photos."
+        action={
+          <Link href={`/admin/tools/generations/new?model=${m.id}`} className="btn btn-ghost min-h-9 px-3.5 py-1.5 text-xs">
+            <IconPlus width={16} height={16} /> Generation
+          </Link>
+        }
+      >
+        {generations.length === 0 ? (
+          <p className="text-sm text-mist">No generations yet.</p>
+        ) : (
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {generations.map((g) => (
+              <li key={g.id}>
+                <Link href={`/admin/tools/generations/${g.id}`} className="flex items-center gap-3 rounded-xl border border-line bg-panel p-2.5 transition-colors hover:border-gold/40">
+                  <div className="relative h-14 w-20 shrink-0 overflow-hidden rounded-lg bg-ink">
+                    {g.cover && <Image src={g.cover} alt="" fill sizes="80px" className="object-cover" />}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm font-medium">{generationLabel({ code: g.code, localName: g.local_name })}</p>
+                    <p className="truncate text-xs text-mist">
+                      {[yearRange(g.production_start, g.production_end, "now"), g.body_type ? BODY_LABEL[g.body_type as BodyType] : "", g.chassis_codes.join(", ")].filter(Boolean).join(" · ")}
+                    </p>
+                    <p className="text-xs text-mist">
+                      {g.grades} grades{g.needsReview > 0 && <span className="text-amber-200"> · {g.needsReview} to review</span>}
+                    </p>
+                  </div>
+                  <StatusBadge status={g.data_status as DataStatus} />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Section>
 
-      <div id="grades" className="scroll-mt-20">
-        <Section title="Grades" description="The columns of the Grade Comparison, left to right.">
-          <GradesEditor key={grid.grades.map((g) => g.id).join()} modelId={m.id} initial={grid.grades} />
-        </Section>
-      </div>
-
-      <div id="grid" className="scroll-mt-20">
-        <Section title="Feature grid" description="Add the features to compare, then tick, cross or type a value for each grade.">
-          <GradeGridEditor key={grid.grades.map((g) => g.id).join()} modelId={m.id} data={grid} />
-        </Section>
-      </div>
-
-      <div id="details" className="scroll-mt-20">
-        <ModelForm
-          key={m.updated_at}
-          brands={brands.map((b) => ({ id: b.id, name: b.name }))}
-          initial={{
-            id: m.id,
-            folder: `models/${m.id}`,
-            brand_id: m.brand_id,
-            name: m.name,
-            slug: m.slug,
-            image: m.image,
-            published: m.published,
-            price_min: num(m.price_min),
-            price_max: num(m.price_max),
-            engine: toLocalized(m.engine),
-            fuel: m.fuel,
-            fuel_economy_kmpl: num(m.fuel_economy_kmpl),
-            length_mm: m.length_mm,
-            width_mm: m.width_mm,
-            height_mm: m.height_mm,
-            boot_litres: m.boot_litres,
-            seats: m.seats,
-            safety: toLocalized(m.safety),
-            pros: toLocalized(m.pros),
-            cons: toLocalized(m.cons),
-          }}
-        />
-      </div>
+      <ModelForm
+        key={m.updated_at}
+        brands={brands.map((b) => ({ id: b.id, name: b.name }))}
+        brandSlugs={Object.fromEntries(brands.map((b) => [b.id, b.slug]))}
+        initial={{ id: m.id, brand_id: m.brand_id, name: m.name, slug: m.slug, data_status: m.data_status }}
+      />
+      <DeleteSpecButton kind="model" id={m.id} label={`${brand.name} ${m.name}`} after="/admin/tools/models" />
     </div>
   );
 }
