@@ -3,15 +3,19 @@ import { requireAdmin } from "@/lib/admin/auth";
 import { daysInStock, listVehiclesForAdmin } from "@/lib/admin/vehicles";
 import VehicleAdminList, { type AdminVehicleItem } from "@/components/admin/VehicleAdminList";
 import { PageHeader } from "@/components/admin/ui";
+import { getVehicleStats, isSlowSeller } from "@/lib/admin/dashboard";
 
 export const metadata: Metadata = { title: "Vehicles" };
 
 export default async function AdminVehiclesPage({ searchParams }: PageProps<"/admin/vehicles">) {
   await requireAdmin();
   const { saved, filter } = await searchParams;
-  const rows = await listVehiclesForAdmin();
+  const [rows, stats] = await Promise.all([listVehiclesForAdmin(), getVehicleStats().catch(() => new Map())]);
 
-  const items: AdminVehicleItem[] = rows.map((v) => ({
+  const items: AdminVehicleItem[] = rows.map((v) => {
+    const s = stats.get(v.id) ?? { views: 0, views7d: 0, inquiries: 0 };
+    const days = daysInStock(v);
+    return {
     id: v.id,
     slug: v.slug,
     title: `${v.manufacture_year} ${v.brand} ${v.model}`,
@@ -20,9 +24,14 @@ export default async function AdminVehiclesPage({ searchParams }: PageProps<"/ad
     sold: v.sold,
     featured: v.featured,
     published: v.published,
-    days: daysInStock(v),
+    days,
     mileage: v.mileage_km,
-  }));
+    views: s.views,
+    views7d: s.views7d,
+    inquiries: s.inquiries,
+    slow: !v.sold && v.published && isSlowSeller(days, s.views7d),
+    };
+  });
 
   return (
     <div className="mx-auto max-w-6xl">

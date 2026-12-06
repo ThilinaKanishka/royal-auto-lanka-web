@@ -8,6 +8,9 @@ export const TOOLS = [
   { key: "vehicleComparison", path: "/tools/vehicle-comparison" },
   { key: "shippingSchedule", path: "/tools/shipping-schedule" },
   { key: "manufactureYear", path: "/tools/manufacture-year" },
+  { key: "taxCalculator", path: "/tools/tax-calculator" },
+  { key: "fuelCalculator", path: "/tools/fuel-calculator" },
+  { key: "auctionSheet", path: "/tools/auction-sheet" },
 ] as const;
 export type ToolKey = (typeof TOOLS)[number]["key"];
 

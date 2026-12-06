@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { defaultOgImage, localeAlternates, ogLocale } from "@/lib/seo";
 import { getAllVehicles } from "@/lib/data/vehicles";
+import FindBanner from "@/components/vehicles/FindBanner";
 import InventoryBrowser from "@/components/vehicles/InventoryBrowser";
 import Reveal from "@/components/ui/Reveal";
 
@@ -44,6 +45,7 @@ export default async function InventoryPage({ params }: PageProps<"/[locale]/inv
       </section>
       <div className="mx-auto max-w-[1400px] px-5 py-14 sm:px-8 sm:py-20">
         <InventoryBrowser vehicles={await getAllVehicles()} />
+        <FindBanner />
       </div>
     </>
   );

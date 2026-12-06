@@ -4,9 +4,10 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useCompareList } from "@/lib/local-list";
 import { Check, Compare } from "@/components/ui/icons";
+import SaveButton from "./SaveButton";
 
-/** Buttons over a vehicle card's photo: "Compare" (and "Save" in a later step). */
-export default function CardActions({ slug, children }: { slug: string; children?: React.ReactNode }) {
+/** Buttons over a vehicle card's photo: "Save" (heart) and "Compare". */
+export default function CardActions({ slug }: { slug: string }) {
   const t = useTranslations("tools.compare");
   const compare = useCompareList();
   const [full, setFull] = useState(false);
@@ -15,7 +16,7 @@ export default function CardActions({ slug, children }: { slug: string; children
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-10 aspect-[16/10]">
       <div className="pointer-events-auto absolute right-3 bottom-3 flex items-center gap-2">
-        {children}
+        <SaveButton slug={slug} />
         <button
           type="button"
           aria-pressed={on}

@@ -6,7 +6,7 @@ export const TIME_ZONE = "Asia/Colombo";
 const intlLocale = (locale: AppLocale) => `${locale}-LK`;
 
 /** "5 December 2026" in the visitor's language. Accepts "YYYY-MM-DD" or an ISO time. */
-export function formatDate(value: string | Date, locale: AppLocale, style: "long" | "medium" | "short" = "long") {
+export function formatDate(value: string | Date, locale: AppLocale, style: "full" | "long" | "medium" | "short" = "long") {
   const date = typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) ? new Date(value + "T12:00:00+05:30") : new Date(value);
   return new Intl.DateTimeFormat(intlLocale(locale), { dateStyle: style, timeZone: TIME_ZONE }).format(date);
 }

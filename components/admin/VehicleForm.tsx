@@ -18,6 +18,7 @@ export type VehicleFormValues = {
   registration_year: number | null;
   mileage_km: number | "";
   engine_cc: number | null;
+  fuel_economy_kmpl: number | null;
   fuel: string;
   transmission: string;
   colour: Localized;
@@ -138,6 +139,9 @@ export default function VehicleForm({ initial, folder }: { initial: VehicleFormV
           </Field>
           <Field label="Engine capacity (cc)" required={fuel !== "electric"} error={err.engine_cc} hint={fuel === "electric" ? "Not needed for electric vehicles" : undefined}>
             <input name="engine_cc" inputMode="numeric" defaultValue={initial.engine_cc ?? ""} className="field" aria-invalid={!!err.engine_cc || undefined} />
+          </Field>
+          <Field label="Fuel economy (km per litre)" error={err.fuel_economy_kmpl} hint="Optional. Used by the fuel cost calculator">
+            <input name="fuel_economy_kmpl" inputMode="decimal" defaultValue={initial.fuel_economy_kmpl ?? ""} placeholder="e.g. 18.5" className="field" aria-invalid={!!err.fuel_economy_kmpl || undefined} />
           </Field>
           <Field label="Arrival date" required error={err.added_date} hint="Newest arrivals are shown first">
             <input name="added_date" type="date" defaultValue={initial.added_date} className="field" />

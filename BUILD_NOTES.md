@@ -66,3 +66,85 @@ to fill in. Newest phase last.
   checked, and whether it matched) for the Phase 5 dashboard. No personal
   data is stored. Anyone could send fake searches, which would only affect
   those statistics.
+
+## Phase 4: Calculators, forms, test drives, saved vehicles and alerts
+
+- **Things only you can set up** (everything works safely without them):
+  - **Resend** (`RESEND_API_KEY`, `EMAIL_FROM`, `ADMIN_NOTIFY_EMAIL`). Without
+    them no email is sent: forms are still saved, and the emails are written
+    to the server log. Price drop alert sign-ups still work, but nobody can
+    confirm them until email is set up.
+  - **Cloudflare Turnstile** (`NEXT_PUBLIC_TURNSTILE_SITE_KEY`,
+    `TURNSTILE_SECRET_KEY`). Without them, forms are protected by a hidden
+    "honeypot" field, a minimum fill-in time and a limit of 3 requests per
+    phone number per 15 minutes. If Cloudflare can't be reached, the form is
+    accepted rather than losing a customer.
+- **Tax calculator rates are examples.** The migration adds sample Sri Lankan
+  rates (customs duty 20%, surcharge 50%, excise per cc by fuel, luxury tax
+  above a threshold, SSCL 2.5%, VAT 18%) and 1 JPY = 2.00 LKR. Please check
+  every rate before telling customers about the calculator. In the admin
+  (Tools › Tax rates) each tax is a "component" with "bands": the first band
+  that matches the vehicle type, fuel, age and engine size is used. Electric
+  vehicles use motor power (kW) instead of cc. Vehicle types offered: car,
+  SUV/jeep, van, pickup/double cab. Age choices: under 1, 1–2, 2–3, 3+ years.
+- **Fuel calculator:** fuel economy comes from Models & grades (km/l), from a
+  new optional "Fuel economy" field on each vehicle, or typed in by the
+  visitor. Electric vehicles aren't included (no fuel price). Diesel vehicles
+  default to Auto Diesel, the rest to Petrol 92.
+- **Customer requests** (Find a Vehicle, Sell, auction translation, test
+  drives) are stored in one `requests` table, so Phase 5's Inbox shows them all.
+  Only admins can read them; the website saves them on the server.
+- **Photos sent by customers** are compressed in the browser and kept in a
+  PRIVATE storage bucket (`requests`). Admins see them through short-lived
+  links. Up to 8 photos (Sell) or 4 (auction sheet), about 4 MB in total,
+  because Vercel accepts at most 4.5 MB per request.
+- **Test drives:** one booking per time slot (the database prevents double
+  booking). Default hours: Monday–Friday 9.00–17.00, Saturday 9.00–13.00,
+  Sunday closed, 60-minute slots, bookable 21 days ahead, and same-day slots
+  must start at least an hour from now. Change these in Admin › Test drives.
+  The customer gets a private status link (on screen, in the WhatsApp message
+  and by email if they gave one). Email is optional on the booking form;
+  without it you confirm by phone or WhatsApp.
+- **Saved vehicles** are kept in the visitor's browser (up to 50), as asked.
+  The navbar heart shows how many are saved.
+- **Price drop alerts:** double opt-in. The confirm and unsubscribe links open
+  a page with a button (so email security scanners that open links can't
+  confirm or unsubscribe by themselves). Emails also carry a one-click
+  "List-Unsubscribe" header. An email goes out when an admin lowers the price
+  or marks the vehicle sold; alerts for a sold vehicle are then deleted.
+- **Privacy Policy** (`/privacy`) is a general template in three languages.
+  Please have it checked; it names Vercel, Supabase, Resend and Cloudflare.
+- **Admin emails are in English**, like the admin panel. Customer emails are in
+  the language the customer used on the website.
+- **Restart needed:** the request size limit for photo uploads is now 4.5 MB
+  (`next.config.ts`). A running dev server must be restarted to pick it up.
+
+## Phase 5: Inbox, lead tracking and dashboard
+
+- **Inbox** (`/admin/inbox`) lists every Find a Vehicle, Sell, auction
+  translation and test drive request. It opens on "Open" requests (New,
+  Contacted, In progress); "All" also shows Done and Rejected. Each request has
+  one-click Call and WhatsApp buttons, a status, private notes and Delete (which
+  also deletes the customer's photos). The menu shows the number of new
+  requests, and Test drives shows the number waiting for confirmation.
+- **Lead tracking** (`leads` table): every click on a WhatsApp or phone link
+  anywhere on the site, plus every form sent. Only the kind, where it was
+  clicked (vehicle page, floating button, footer…), the vehicle and the page
+  are stored. No IP address, name or number.
+- **Vehicle views** (`vehicle_views` table): one per visitor per vehicle per
+  day. The visitor is stored as a one-way hash of IP + browser + the date +
+  a secret (`ANALYTICS_SALT`, optional), so the same person can't be followed
+  across days. Bots (by user agent) and anyone logged in to the admin panel are
+  not counted. Ad blockers may block a few of these counts.
+- **"Inquiries"** on the dashboard and vehicle list = WhatsApp clicks + call
+  clicks + form submissions about that vehicle.
+- **Slow seller:** available, in stock 45+ days and fewer than 5 views in the
+  last 7 days. These vehicles are highlighted in the vehicle list (with a "Slow
+  sellers" filter) and listed on the dashboard. The limits are in
+  `lib/admin/dashboard.ts`.
+- **Dashboard charts:** views and inquiries are two separate charts (they have
+  very different sizes), each with a "Show table" view. "Most viewed" is all
+  time; the search charts cover the last 30 days. Models count searches from
+  Grade comparison, Vehicle comparison (both sides) and the Fuel calculator;
+  chassis codes come from the Manufacture Year check. The chart color is the
+  brand gold made slightly stronger so it reads well on the dark background.

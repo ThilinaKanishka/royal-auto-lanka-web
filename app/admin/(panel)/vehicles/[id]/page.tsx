@@ -29,6 +29,7 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
           registration_year: v.registration_year,
           mileage_km: v.mileage_km,
           engine_cc: v.engine_cc,
+          fuel_economy_kmpl: v.fuel_economy_kmpl === null ? null : Number(v.fuel_economy_kmpl),
           fuel: v.fuel,
           transmission: v.transmission,
           colour: toLocalized(v.colour),

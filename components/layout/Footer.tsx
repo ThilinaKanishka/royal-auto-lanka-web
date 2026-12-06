@@ -15,7 +15,7 @@ export default function Footer() {
   const heading = "eyebrow mb-5 block";
 
   return (
-    <footer id="contact" className="relative scroll-mt-24 border-t border-line bg-ink">
+    <footer id="contact" data-lead="footer" className="relative scroll-mt-24 border-t border-line bg-ink">
       <div className="hairline" />
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12 lg:gap-10">
         {/* Brand */}
@@ -52,6 +52,9 @@ export default function Footer() {
             <li><Link href="/inventory" className="text-cream/80 transition-colors hover:text-gold">{nav("inventory")}</Link></li>
             <li><Link href="/articles" className="text-cream/80 transition-colors hover:text-gold">{nav("articles")}</Link></li>
             <li><Link href="/tools" className="text-cream/80 transition-colors hover:text-gold">{nav("tools")}</Link></li>
+            <li><Link href="/find-a-vehicle" className="text-cream/80 transition-colors hover:text-gold">{nav("findVehicle")}</Link></li>
+            <li><Link href="/sell-your-vehicle" className="text-cream/80 transition-colors hover:text-gold">{nav("sellVehicle")}</Link></li>
+            <li><Link href="/saved" className="text-cream/80 transition-colors hover:text-gold">{nav("saved")}</Link></li>
             <li><Link href="/#about" className="text-cream/80 transition-colors hover:text-gold">{nav("about")}</Link></li>
             <li><Link href="/#why-us" className="text-cream/80 transition-colors hover:text-gold">{nav("whyUs")}</Link></li>
           </ul>
@@ -126,6 +129,7 @@ export default function Footer() {
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-2 px-5 py-6 pr-24 text-xs text-mist sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:pr-28">
           <p>{t("rights", { year })}</p>
+          <Link href="/privacy" className="hover:text-gold">{t("privacy")}</Link>
         </div>
       </div>
     </footer>

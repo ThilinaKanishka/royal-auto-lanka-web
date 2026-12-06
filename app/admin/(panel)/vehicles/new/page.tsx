@@ -16,6 +16,7 @@ export default async function NewVehiclePage() {
     registration_year: null,
     mileage_km: "",
     engine_cc: null,
+    fuel_economy_kmpl: null,
     fuel: "petrol",
     transmission: "automatic",
     colour: { en: "", si: "", ta: "" },
