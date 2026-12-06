@@ -155,9 +155,17 @@ This replaces the Phase 3 model and grade tables.
 
 - **The old model tables were removed** (`car_models`, `model_grades`,
   `model_features`, `grade_feature_values`). They only held test data. The
-  fields price range, pros and cons, and boot space were dropped with them,
-  and the Phase 3 link `?models=…` no longer exists. Vehicle comparison now
-  compares 2–3 *grades* (`?grades=nissan-sunny-b15.1-5-ex-saloon,…`).
+  Phase 3 link `?models=…` no longer exists. Vehicle comparison now compares
+  2–3 *grades* (`?grades=nissan-sunny-b15.1-5-ex-saloon,…`).
+- **Boot space** (litres) is a grade field. **Price range in Sri Lanka**
+  (from / to, in rupees, with a "last updated" date) and **pros and cons**
+  (EN / SI / TA, up to 20 each) belong to the generation and are edited on its
+  admin page under Details. The date changes to today by itself when the price
+  changes, unless you set a different date. In Vehicle comparison the lowest
+  price is marked "Best". The price is a guide to the market price, and the
+  page says so.
+- **The import does not touch the price, pros or cons** unless the file has
+  them, so prices kept up to date in the admin panel aren't overwritten.
 - **Generations** have their own page at `/tools/grade-comparison/<slug>`,
   e.g. `nissan-sunny-b15`, with a photo gallery and every grade side by side.
 - **Published / Needs review:** models, generations and grades each have a
