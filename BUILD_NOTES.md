@@ -149,7 +149,7 @@ to fill in. Newest phase last.
   chassis codes come from the Manufacture Year check. The chart color is the
   brand gold made slightly stronger so it reads well on the dark background.
 
-## Vehicle specs (Brand → Model → Generation → Grade)
+## Vehicle specs (Brand → Model → Generation → Grade → Variant)
 
 This replaces the Phase 3 model and grade tables.
 
@@ -166,8 +166,25 @@ This replaces the Phase 3 model and grade tables.
   page says so.
 - **The import does not touch the price, pros or cons** unless the file has
   them, so prices kept up to date in the admin panel aren't overwritten.
-- **Generations** have their own page at `/tools/grade-comparison/<slug>`,
-  e.g. `nissan-sunny-b15`, with a photo gallery and every grade side by side.
+- **Grades are the main trims** as the maker sells them (usually 3 to 7 per
+  generation, e.g. X, G, Z, Hybrid Z). Engine, gearbox and 2WD / 4WD options
+  are **variants** inside a grade and carry the specs (`car_grade_variants`).
+  Packages and special editions are not grades. Each grade has a one-line
+  description (EN / SI / TA); each model has a tagline.
+- **Pages:** `/tools/grade-comparison` lists every model as a card, grouped by
+  brand, with a search box (brand, model or chassis code). A model's page is
+  `/tools/grade-comparison/<model>` (newest generation) or
+  `/tools/grade-comparison/<model>/<generation>` (e.g. `toyota-vitz/xp90`).
+  Visitors tick 2 to 4 grade cards and the table appears: grade photos at the
+  top (header stays on screen while scrolling the table), rows grouped as
+  Engine and performance, Size and weight, Safety, Comfort and interior,
+  Exterior, Technology; "Show only differences"; a help box with phone and
+  WhatsApp at the bottom. Old generation links
+  (`/tools/grade-comparison/toyota-vitz-xp90`) redirect to the new address.
+- **Admin:** a model's page lists its generations, each with grade cards
+  (photo, name, description, status, Publish). A grade's page has everything in
+  one form: name, description, variants, features, photos. Publish buttons
+  exist for a grade, a generation with all grades, and a whole model.
 - **Published / Needs review:** models, generations and grades each have a
   status. Only Published ones show on the website, and a grade shows only when
   its generation and model are published too. New and imported data starts as
@@ -188,4 +205,16 @@ This replaces the Phase 3 model and grade tables.
   The copy is named "… (copy)" and needs review.
 - **Import** (`npm run import-specs`, see `data/vehicle-specs/README.md`)
   uses the service role key and runs only on your computer, never on the
-  website. It never deletes anything and never publishes anything.
+  website. It never publishes anything, and deletes only with `--prune`.
+
+### Vehicle specs data (research progress)
+
+- Sources: Carsensor catalogue pages (manufacturer catalogue data) for the
+  Japanese-market specs and equipment. Goo-net refused connections and the
+  Toyota GAZOO catalogue returned 403, so they were not used. Values not found
+  are left empty, never guessed. Rounded catalogue dimensions are left empty.
+- Photos: Wikimedia Commons only, CC BY / BY-SA / CC0 / public domain, with
+  author and licence saved as credit.
+- Done: Toyota Vitz, Yaris, Aqua, Passo converted to main grades + variants
+  (data in "Needs review", no photos yet). The full trim lists they came from
+  are kept in `data/vehicle-specs/_all-trims/`.

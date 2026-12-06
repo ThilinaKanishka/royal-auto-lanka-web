@@ -62,7 +62,9 @@ export const SECTION_LABEL: Record<SpecFeatureSection, string> = {
 export const STATUS_LABEL: Record<DataStatus, string> = { needs_review: "Needs review", published: "Published" };
 
 // ---------------------------------------------------------------------------
-// Grade fields: one list drives the admin grid, the grade form and validation
+// Variant fields: a grade (X, G, Z…) has one or more variants (engine, fuel,
+// gearbox, 2WD / 4WD) that carry the specs. One list drives the admin form,
+// validation and the import.
 // ---------------------------------------------------------------------------
 
 export type GradeFieldKey =
@@ -115,6 +117,7 @@ export const GRADE_FIELDS: GradeField[] = [
 ];
 
 export type GradeSpecRow = { [K in GradeFieldKey]: string | number | null };
+export const VARIANT_FIELDS = GRADE_FIELDS;
 
 // ---------------------------------------------------------------------------
 // Public data shapes
@@ -141,7 +144,8 @@ export type GradeSpecs = {
   bootL: number | null;
 };
 
-export type SpecGrade = { id: string; slug: string; name: string; specs: GradeSpecs; images: SpecImage[] };
+export type SpecVariant = { id: string; name: string; specs: GradeSpecs };
+export type SpecGrade = { id: string; slug: string; name: string; description: Localized; images: SpecImage[]; variants: SpecVariant[] };
 export type SpecFeature = { id: string; key: string; section: SpecFeatureSection; label: Localized };
 export type SpecCell = { kind: "yes" | "no" | "text"; text: Localized };
 
@@ -174,8 +178,8 @@ export type GenerationDetail = {
   values: Record<string, SpecCell>;
 };
 
-export type CatalogGeneration = GenerationInfo & { gradeCount: number; cover: string | null };
-export type CatalogModel = { name: string; slug: string; generations: CatalogGeneration[] };
+export type CatalogGeneration = GenerationInfo & { gradeCount: number; cover: string | null; updatedAt: string };
+export type CatalogModel = { name: string; slug: string; tagline: Localized; cover: string | null; generations: CatalogGeneration[] };
 export type CatalogBrand = { name: string; slug: string; models: CatalogModel[] };
 
 // ---------------------------------------------------------------------------
@@ -213,6 +217,47 @@ export function featureKey(text: string) {
     .replace(/[^a-z0-9]+/g, "_")
     .replace(/^_+|_+$/g, "")
     .slice(0, 60);
+}
+
+/**
+ * "1.5 Hybrid CVT 2WD": a variant's default name from its specs (English, as
+ * engine options are written in Japanese catalogues too).
+ */
+export function autoVariantName(s: Partial<Pick<GradeSpecs, "engineCc" | "fuelType" | "transmission" | "driveType">>) {
+  const short: Record<SpecTransmission, string> = { manual: "MT", automatic: "AT", cvt: "CVT", dct: "DCT", amt: "AMT" };
+  return (
+    [
+      s.engineCc ? (s.engineCc / 1000).toFixed(1) : null,
+      s.fuelType && s.fuelType !== "petrol" ? FUEL_LABEL[s.fuelType] : null,
+      s.transmission ? short[s.transmission] : null,
+      s.driveType ? DRIVE_LABEL[s.driveType] : null,
+    ]
+      .filter(Boolean)
+      .join(" ") || "Standard"
+  );
+}
+
+/** The part of a generation's slug after its model's: "toyota-vitz-xp90" → "xp90". */
+export function generationPath(modelSlug: string, generationSlug: string) {
+  return generationSlug.startsWith(`${modelSlug}-`) ? generationSlug.slice(modelSlug.length + 1) : generationSlug;
+}
+
+/**
+ * One spec row for one grade: the value of each variant. When every variant
+ * has the same value it is shown once.
+ */
+export function variantValues(grade: SpecGrade, value: (s: GradeSpecs) => string | null): { label: string | null; value: string | null }[] {
+  const all = grade.variants.map((v) => ({ label: v.name, value: value(v.specs) }));
+  if (all.length === 0) return [{ label: null, value: null }];
+  const distinct = new Set(all.map((x) => x.value));
+  if (distinct.size === 1) return [{ label: null, value: all[0].value }];
+  return all.filter((x, i) => all.findIndex((y) => y.label === x.label) === i);
+}
+
+/** The single number of a row for "best" marking, or null when the variants differ. */
+export function singleNumber(grade: SpecGrade, number: (s: GradeSpecs) => number | null): number | null {
+  const nums = new Set(grade.variants.map((v) => number(v.specs)));
+  return nums.size === 1 ? [...nums][0] : null;
 }
 
 /** Grade value key used in links: "nissan-sunny-b15.1-5-ex-saloon" */

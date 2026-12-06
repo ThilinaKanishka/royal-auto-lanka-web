@@ -3,6 +3,7 @@ import { routing } from "@/i18n/routing";
 import { localeUrl } from "@/lib/seo";
 import { getAllVehicles } from "@/lib/data/vehicles";
 import { getArticleSummaries } from "@/lib/data/articles";
+import { generationPath } from "@/lib/specs";
 import { getSpecCatalog } from "@/lib/data/specs";
 import { TOOLS } from "@/lib/tools";
 
@@ -27,7 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entry("/sell-your-vehicle", 0.7),
     ...entry("/tools", 0.7),
     ...TOOLS.flatMap((t) => entry(t.path, 0.7)),
-    ...(await getSpecCatalog().catch(() => [])).flatMap((b) => b.models.flatMap((m) => m.generations.flatMap((g) => entry(`/tools/grade-comparison/${g.slug}`, 0.6)))),
+    ...(await getSpecCatalog().catch(() => [])).flatMap((b) => b.models.flatMap((m) => m.generations.flatMap((g, i) => entry(i === 0 ? `/tools/grade-comparison/${m.slug}` : `/tools/grade-comparison/${m.slug}/${generationPath(m.slug, g.slug)}`, i === 0 ? 0.6 : 0.5, g.updatedAt)))),
     ...entry("/articles", 0.7),
     ...(await getArticleSummaries().catch(() => [])).flatMap((a) => entry(`/articles/${a.slug}`, 0.6, a.updatedAt)),
     ...entry("/privacy", 0.2),

@@ -1,10 +1,10 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import { saveGeneration, saveGrade, saveModel } from "@/app/admin/actions/specs";
+import { saveGeneration, saveModel } from "@/app/admin/actions/specs";
 import type { FormState } from "@/lib/admin/forms";
 import { slugify } from "@/lib/vehicles";
-import { BODY_LABEL, BODY_TYPES, GRADE_FIELDS, STATUS_LABEL, DATA_STATUSES, type DataStatus, type GradeField } from "@/lib/specs";
+import { BODY_LABEL, BODY_TYPES, STATUS_LABEL, DATA_STATUSES, type DataStatus } from "@/lib/specs";
 import type { Localized } from "@/lib/i18n-content";
 import { Field, Notice, SaveBar, Section } from "../ui";
 import { IconPlus, IconTrash } from "../icons";
@@ -26,7 +26,7 @@ function StatusSelect({ value, error }: { value: DataStatus; error?: string }) {
 
 // ---------------------------------------------------------------------------
 
-export type ModelValues = { id: string | null; brand_id: string; name: string; slug: string; data_status: DataStatus };
+export type ModelValues = { id: string | null; brand_id: string; name: string; slug: string; tagline: Localized; data_status: DataStatus };
 
 export function ModelForm({ initial, brands, brandSlugs }: { initial: ModelValues; brands: { id: string; name: string }[]; brandSlugs: Record<string, string> }) {
   const [state, formAction, saving] = useActionState<FormState, FormData>(saveModel.bind(null, initial.id), {});
@@ -69,6 +69,19 @@ export function ModelForm({ initial, brands, brandSlugs }: { initial: ModelValue
             />
           </Field>
           <StatusSelect value={initial.data_status} error={err.data_status} />
+        </div>
+      </Section>
+      <Section title="Tagline" description="One short line under the model name on the website, e.g. “Compact hybrid hatchback”. Empty Sinhala or Tamil shows the English.">
+        <div className="grid gap-4 sm:grid-cols-3">
+          <Field label="English" error={err["tagline.en"]}>
+            <input name="tagline_en" defaultValue={initial.tagline.en} maxLength={120} className="field" />
+          </Field>
+          <Field label="Sinhala" error={err["tagline.si"]}>
+            <input name="tagline_si" defaultValue={initial.tagline.si ?? ""} maxLength={120} lang="si" className="field" />
+          </Field>
+          <Field label="Tamil" error={err["tagline.ta"]}>
+            <input name="tagline_ta" defaultValue={initial.tagline.ta ?? ""} maxLength={120} lang="ta" className="field" />
+          </Field>
         </div>
       </Section>
       <SaveBar cancelHref={initial.id ? `/admin/tools/models/${initial.id}` : "/admin/tools/models"} saving={saving} label={initial.id ? "Save model" : "Add model"} />
@@ -237,45 +250,3 @@ export function GenerationForm({ initial, cancelHref }: { initial: GenerationVal
 }
 
 // ---------------------------------------------------------------------------
-
-export function GradeFieldInput({ f, defaultValue, error, compact }: { f: GradeField; defaultValue: string; error?: string; compact?: boolean }) {
-  const cls = `field ${compact ? "min-h-9 px-2 py-1.5 text-sm" : ""} ${error ? "border-red-400/60" : ""}`;
-  if (f.type === "select")
-    return (
-      <select name={f.key} defaultValue={defaultValue} className={cls} aria-invalid={!!error || undefined}>
-        <option value="">–</option>
-        {f.options!.map((o) => (
-          <option key={o} value={o}>
-            {f.optionLabels?.[o] ?? o}
-          </option>
-        ))}
-      </select>
-    );
-  return <input name={f.key} defaultValue={defaultValue} inputMode={f.type === "text" ? undefined : "decimal"} className={cls} aria-invalid={!!error || undefined} />;
-}
-
-export type GradeValues = { id: string; name: string; data_status: DataStatus; fields: Record<string, string> };
-
-export function GradeForm({ initial, cancelHref }: { initial: GradeValues; cancelHref: string }) {
-  const [state, formAction, saving] = useActionState<FormState, FormData>(saveGrade.bind(null, initial.id), {});
-  const { errors: err, formProps } = useAdminForm(state, formAction);
-  return (
-    <form {...formProps} className="space-y-6">
-      {state.message && <Notice tone={state.ok ? "ok" : "error"}>{state.message}</Notice>}
-      <Section title="Grade" description="Leave empty what you don’t know: it shows as “–” on the website.">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <Field label="Grade name" required error={err.name} hint="e.g. 1.5 EX Saloon">
-            <input name="name" defaultValue={initial.name} className="field" aria-invalid={!!err.name || undefined} />
-          </Field>
-          <StatusSelect value={initial.data_status} />
-          {GRADE_FIELDS.map((f) => (
-            <Field key={f.key} label={f.label} error={err[f.key]}>
-              <GradeFieldInput f={f} defaultValue={initial.fields[f.key] ?? ""} error={err[f.key]} />
-            </Field>
-          ))}
-        </div>
-      </Section>
-      <SaveBar cancelHref={cancelHref} saving={saving} label="Save grade" />
-    </form>
-  );
-}

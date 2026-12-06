@@ -15,11 +15,15 @@ import {
   BODY_TYPES,
   DATA_STATUSES,
   featureKey,
-  GRADE_FIELDS,
+  autoVariantName,
   IMAGE_CATEGORIES,
+  VARIANT_FIELDS,
   SPEC_FEATURE_SECTIONS,
   type DataStatus,
+  type DriveType,
   type GradeFieldKey,
+  type SpecFuel,
+  type SpecTransmission,
 } from "@/lib/specs";
 
 type Result = FormState & { id?: string };
@@ -99,18 +103,26 @@ export async function deleteBrand(id: string): Promise<Result> {
 // ---------------------------------------------------------------------------
 
 const statusField = z.enum(DATA_STATUSES);
+const loc = z.object({ en: z.string().trim().max(200), si: z.string().trim().max(200).default(""), ta: z.string().trim().max(200).default("") });
 
 const modelSchema = z.object({
   brand_id: z.uuid("Choose a brand"),
   name: z.string().trim().min(1, "Enter the model name").max(80),
   slug: z.string().trim().max(80),
+  tagline: z.object({ en: z.string().trim().max(120), si: z.string().trim().max(120), ta: z.string().trim().max(120) }),
   data_status: statusField,
 });
 
 export async function saveModel(id: string | null, _prev: FormState, fd: FormData): Promise<FormState> {
   await requireAdmin();
   const s = (k: string) => String(fd.get(k) ?? "");
-  const parsed = modelSchema.safeParse({ brand_id: s("brand_id"), name: s("name"), slug: s("slug"), data_status: s("data_status") || "needs_review" });
+  const parsed = modelSchema.safeParse({
+    brand_id: s("brand_id"),
+    name: s("name"),
+    slug: s("slug"),
+    tagline: { en: s("tagline_en"), si: s("tagline_si"), ta: s("tagline_ta") },
+    data_status: s("data_status") || "needs_review",
+  });
   if (!parsed.success) return zodErrors(parsed.error);
   const v = parsed.data;
   const db = await createSessionClient();
@@ -270,11 +282,11 @@ export async function deleteGeneration(id: string): Promise<Result> {
 // Grades
 // ---------------------------------------------------------------------------
 
-/** Validates one grade's spec fields (strings from inputs) into database values. */
-function parseGradeFields(input: Record<string, unknown>): { values?: Record<GradeFieldKey, string | number | null>; errors?: Record<string, string> } {
+/** Validates one variant's spec fields (strings from inputs) into database values. */
+function parseVariantFields(input: Record<string, unknown>): { values?: Record<GradeFieldKey, string | number | null>; errors?: Record<string, string> } {
   const values = {} as Record<GradeFieldKey, string | number | null>;
   const errors: Record<string, string> = {};
-  for (const f of GRADE_FIELDS) {
+  for (const f of VARIANT_FIELDS) {
     const raw = input[f.key];
     const text = raw === null || raw === undefined ? "" : String(raw).trim();
     if (!text) {
@@ -299,67 +311,100 @@ function parseGradeFields(input: Record<string, unknown>): { values?: Record<Gra
   return Object.keys(errors).length ? { errors } : { values };
 }
 
-const gradeRow = z.object({
-  id: z.uuid(),
-  name: z.string().trim().min(1, "Every grade needs a name").max(80),
-  data_status: statusField,
-  fields: z.record(z.string(), z.union([z.string(), z.number(), z.null()])),
-});
-
-/** Saves the grade grid: every grade of a generation, with all spec fields. */
-export async function saveGradeGrid(generationId: string, rows: unknown): Promise<Result & { rowErrors?: Record<string, Record<string, string>> }> {
+/** Adds a main grade (e.g. "Z") to a generation and opens it. */
+export async function addGrade(generationId: string, name: string): Promise<Result> {
   await requireAdmin();
   if (!isUuid(generationId)) return fail("Invalid generation");
-  const parsed = z.array(gradeRow).max(60).safeParse(rows);
-  if (!parsed.success) return fail(parsed.error.issues[0]?.message ?? "Check the grades");
-
-  const rowErrors: Record<string, Record<string, string>> = {};
-  const used = new Set<string>();
-  const names = new Set<string>();
-  const out = [];
-  for (const [i, r] of parsed.data.entries()) {
-    const { values, errors } = parseGradeFields(r.fields);
-    if (names.has(r.name.toLowerCase())) (rowErrors[r.id] ??= {}).name = "Two grades have this name";
-    names.add(r.name.toLowerCase());
-    if (errors) {
-      rowErrors[r.id] = { ...rowErrors[r.id], ...errors };
-      continue;
-    }
-    let slug = slugify(r.name) || "grade";
-    for (let n = 2; used.has(slug); n++) slug = `${slugify(r.name) || "grade"}-${n}`;
-    used.add(slug);
-    out.push({ id: r.id, generation_id: generationId, name: r.name, slug, data_status: r.data_status, sort_order: i + 1, ...values });
-  }
-  if (Object.keys(rowErrors).length) return { ok: false, message: "Please fix the highlighted cells.", rowErrors };
-
+  const clean = String(name ?? "").trim().slice(0, 80);
+  if (!clean) return fail("Enter the grade name, e.g. Z or Hybrid G");
   const db = await createSessionClient();
-  if (out.length) {
-    const { error } = await db.from("car_grades").upsert(out);
-    if (error) return dbError(error, "Two grades would get the same name. Rename one, save, then rename the other.");
-  }
-  return done("Grades saved. The website is updated.");
+  const { data: siblings } = await db.from("car_grades").select("slug, sort_order").eq("generation_id", generationId);
+  const slugs = new Set((siblings ?? []).map((x) => x.slug));
+  let slug = slugify(clean) || "grade";
+  for (let n = 2; slugs.has(slug); n++) slug = `${slugify(clean) || "grade"}-${n}`;
+  const { data, error } = await db
+    .from("car_grades")
+    .insert({ generation_id: generationId, name: clean, slug, sort_order: Math.max(0, ...(siblings ?? []).map((x) => x.sort_order)) + 1 })
+    .select("id")
+    .single();
+  if (error) return dbError(error, "This generation already has a grade with this name.");
+  return done("Grade added.", data.id);
 }
 
-export async function saveGrade(id: string, _prev: FormState, fd: FormData): Promise<FormState> {
+const gradeSchema = z.object({
+  name: z.string().trim().min(1, "Enter the grade name").max(80),
+  description: z.object({ en: z.string().trim().max(160), si: z.string().trim().max(160), ta: z.string().trim().max(160) }),
+  data_status: statusField,
+  variants: z
+    .array(z.object({ id: z.union([z.uuid(), z.literal("")]), name: z.string().trim().max(80), fields: z.record(z.string(), z.union([z.string(), z.number(), z.null()])) }))
+    .max(40),
+  features: z.array(z.object({ featureId: z.uuid(), kind: z.enum(["yes", "no", "text", ""]), text: loc })).max(400),
+});
+
+export type GradeSaveResult = Result & { errors?: Record<string, string> };
+
+/** Saves one grade: name, description, status, all variants and its feature values. */
+export async function saveGrade(id: string, payload: unknown): Promise<GradeSaveResult> {
   await requireAdmin();
   if (!isUuid(id)) return fail("Invalid grade");
-  const name = String(fd.get("name") ?? "").trim();
-  if (!name || name.length > 80) return { ok: false, message: "Please fix the highlighted fields.", errors: { name: "Enter the grade name" } };
-  const input: Record<string, unknown> = {};
-  for (const f of GRADE_FIELDS) input[f.key] = fd.get(f.key);
-  const { values, errors } = parseGradeFields(input);
-  if (errors) return { ok: false, message: "Please fix the highlighted fields.", errors };
-  const status = statusField.safeParse(fd.get("data_status"));
+  const parsed = gradeSchema.safeParse(payload);
+  if (!parsed.success) {
+    const errors: Record<string, string> = {};
+    for (const i of parsed.error.issues) errors[i.path.join(".")] ??= i.message;
+    return { ok: false, message: "Please fix the highlighted fields.", errors };
+  }
+  const v = parsed.data;
+  const errors: Record<string, string> = {};
+  const variants = [];
+  const names = new Set<string>();
+  for (const [i, row] of v.variants.entries()) {
+    const { values, errors: e } = parseVariantFields(row.fields);
+    if (e) for (const [k, m] of Object.entries(e)) errors[`variants.${i}.${k}`] = m;
+    const name = row.name || (values ? autoVariantName({ engineCc: values.engine_cc as number | null, fuelType: values.fuel_type as SpecFuel | null, transmission: values.transmission as SpecTransmission | null, driveType: values.drive_type as DriveType | null }) : "");
+    if (names.has(name.toLowerCase())) errors[`variants.${i}.name`] = "Two variants have this name";
+    names.add(name.toLowerCase());
+    if (values) variants.push({ ...(row.id ? { id: row.id } : {}), grade_id: id, name, sort_order: i + 1, ...values });
+  }
+  if (Object.keys(errors).length) return { ok: false, message: "Please fix the highlighted fields.", errors };
+
   const db = await createSessionClient();
-  const { error } = await db
-    .from("car_grades")
-    .update({ name, slug: slugify(name) || "grade", ...values, ...(status.success ? { data_status: status.data } : {}) })
-    .eq("id", id);
+  const { data: grade } = await db.from("car_grades").select("generation_id").eq("id", id).single();
+  if (!grade) return fail("Grade not found");
+  const { error } = await db.from("car_grades").update({ name: v.name, slug: slugify(v.name) || "grade", description: v.description, data_status: v.data_status }).eq("id", id);
   if (error) return dbError(error, "This generation already has a grade with this name.");
+
+  // Variants: remove the ones taken out, then save the rest (new ones get an id)
+  const { data: old } = await db.from("car_grade_variants").select("id").eq("grade_id", id);
+  const keep = new Set(variants.map((x) => x.id).filter(Boolean));
+  const gone = (old ?? []).map((x) => x.id).filter((x) => !keep.has(x));
+  if (gone.length) {
+    const { error: e } = await db.from("car_grade_variants").delete().in("id", gone);
+    if (e) return fail(e.message);
+  }
+  // Two passes so renaming one variant to another's old name can't clash
+  for (const row of variants.filter((x) => x.id)) {
+    const { error: e } = await db.from("car_grade_variants").update({ name: `~${row.id}` }).eq("id", row.id!);
+    if (e) return fail(e.message);
+  }
+  for (const row of variants) {
+    const { error: e } = row.id ? await db.from("car_grade_variants").update(row).eq("id", row.id) : await db.from("car_grade_variants").insert(row);
+    if (e) return dbError(e, "Two variants have the same name.");
+  }
+
+  // Feature values of this grade (only features of its generation)
+  const { data: feats } = await db.from("car_features").select("id").eq("generation_id", grade.generation_id);
+  const valid = new Set((feats ?? []).map((f) => f.id));
+  const cells = v.features.filter((f) => valid.has(f.featureId) && f.kind && (f.kind !== "text" || f.text.en));
+  const { error: e1 } = await db.from("car_grade_features").delete().eq("grade_id", id);
+  if (e1) return fail(e1.message);
+  if (cells.length) {
+    const { error: e2 } = await db.from("car_grade_features").insert(cells.map((c) => ({ grade_id: id, feature_id: c.featureId, kind: c.kind, text: c.kind === "text" ? c.text : { en: "" } })));
+    if (e2) return fail(e2.message);
+  }
   return done("Grade saved. The website is updated.");
 }
 
-/** Copies a grade (specs and feature values, not photos) as "… (copy)", waiting for review. */
+/** Copies a grade (description, variants and feature values; not photos) as "… (copy)", waiting for review. */
 export async function duplicateGrade(id: string): Promise<Result> {
   await requireAdmin();
   if (!isUuid(id)) return fail("Invalid grade");
@@ -383,7 +428,21 @@ export async function duplicateGrade(id: string): Promise<Result> {
     .select("id")
     .single();
   if (error) return dbError(error);
-  const { data: cells } = await db.from("car_grade_features").select("feature_id, kind, text").eq("grade_id", id);
+  const [{ data: variants }, { data: cells }] = await Promise.all([
+    db.from("car_grade_variants").select("*").eq("grade_id", id),
+    db.from("car_grade_features").select("feature_id, kind, text").eq("grade_id", id),
+  ]);
+  if (variants?.length) {
+    const { error: e } = await db.from("car_grade_variants").insert(
+      variants.map(({ id: _i, created_at: _a, updated_at: _b, ...v }) => {
+        void _i;
+        void _a;
+        void _b;
+        return { ...v, grade_id: copy.id };
+      }),
+    );
+    if (e) return fail(e.message);
+  }
   if (cells?.length) {
     const { error: e2 } = await db.from("car_grade_features").insert(cells.map((c) => ({ ...c, grade_id: copy.id })));
     if (e2) return fail(e2.message);
@@ -406,7 +465,6 @@ export async function deleteGrade(id: string): Promise<Result> {
 // Feature grid
 // ---------------------------------------------------------------------------
 
-const loc = z.object({ en: z.string().trim().max(200), si: z.string().trim().max(200).default(""), ta: z.string().trim().max(200).default("") });
 const featureGridSchema = z.object({
   features: z.array(z.object({ id: z.uuid(), key: z.string().max(60).default(""), section: z.enum(SPEC_FEATURE_SECTIONS), label: loc })).max(300),
   values: z.array(z.object({ featureId: z.uuid(), gradeId: z.uuid(), kind: z.enum(["yes", "no", "text"]), text: loc })).max(10000),
@@ -542,4 +600,21 @@ export async function publishGenerationAll(id: string): Promise<Result> {
   const error = results.find((r) => r.error)?.error;
   if (error) return fail(error.message);
   return done("Published with all its grades.");
+}
+
+/** Publishes a model with all its generations and grades. */
+export async function publishModelAll(id: string): Promise<Result> {
+  await requireAdmin();
+  if (!isUuid(id)) return fail("Invalid model");
+  const db = await createSessionClient();
+  const { data: gens } = await db.from("car_generations").select("id").eq("model_id", id);
+  const genIds = (gens ?? []).map((g) => g.id);
+  const results = await Promise.all([
+    db.from("car_models").update({ data_status: "published" }).eq("id", id),
+    genIds.length ? db.from("car_generations").update({ data_status: "published" }).in("id", genIds) : Promise.resolve({ error: null }),
+    genIds.length ? db.from("car_grades").update({ data_status: "published" }).in("generation_id", genIds) : Promise.resolve({ error: null }),
+  ]);
+  const error = results.find((r) => r.error)?.error;
+  if (error) return fail(error.message);
+  return done("Published: the model with all its generations and grades.");
 }

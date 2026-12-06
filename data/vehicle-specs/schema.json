@@ -2,29 +2,93 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://royalautolanka.lk/schemas/vehicle-specs.json",
   "title": "Vehicle specs for one model",
-  "description": "One file per model, e.g. nissan-sunny.json. Brand → Model → Generation → Grade. Leave out (or set null) anything you don't know: it shows as \"–\" on the website.",
+  "description": "One file per model, e.g. nissan-sunny.json. Brand → Model → Generation → Grade → Variant. A grade is a main trim as the maker sells it (X, G, Z, Hybrid Z); its engine, gearbox and 2WD / 4WD options are variants. Leave out (or set null) anything you don't know: it shows as \"–\" on the website.",
   "type": "object",
   "additionalProperties": false,
   "required": ["brand", "model", "generations"],
   "properties": {
-    "$schema": { "type": "string" },
-    "brand": { "type": "string", "minLength": 1, "maxLength": 60, "examples": ["Toyota", "Nissan", "Honda", "Mitsubishi", "Suzuki", "Mazda", "Daihatsu", "Subaru"] },
-    "model": { "type": "string", "minLength": 1, "maxLength": 80, "examples": ["Sunny"] },
-    "slug": { "$ref": "#/$defs/slug", "description": "URL name. Default: brand + model, e.g. nissan-sunny" },
-    "generations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/generation" } }
+    "$schema": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "examples": [
+        "Toyota",
+        "Nissan",
+        "Honda",
+        "Mitsubishi",
+        "Suzuki",
+        "Mazda",
+        "Daihatsu",
+        "Subaru"
+      ]
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "examples": ["Sunny"]
+    },
+    "slug": {
+      "$ref": "#/$defs/slug",
+      "description": "URL name. Default: brand + model, e.g. nissan-sunny"
+    },
+    "tagline": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        {
+          "$ref": "#/$defs/shortLocalized"
+        }
+      ],
+      "description": "One short line about the model, e.g. \"Compact hybrid hatchback\". Leave out to keep the tagline entered in the admin panel."
+    },
+    "generations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/generation"
+      }
+    }
   },
   "$defs": {
-    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 120 },
-    "year": { "type": ["integer", "null"], "minimum": 1950, "maximum": 2100 },
-    "text": { "type": ["string", "null"], "maxLength": 80 },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 120
+    },
+    "year": {
+      "type": ["integer", "null"],
+      "minimum": 1950,
+      "maximum": 2100
+    },
+    "text": {
+      "type": ["string", "null"],
+      "maxLength": 80
+    },
     "localized": {
       "type": "object",
       "additionalProperties": false,
       "required": ["en"],
       "properties": {
-        "en": { "type": "string", "minLength": 1, "maxLength": 200 },
-        "si": { "type": "string", "maxLength": 200 },
-        "ta": { "type": "string", "maxLength": 200 }
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "si": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "ta": {
+          "type": "string",
+          "maxLength": 200
+        }
       }
     },
     "image": {
@@ -39,18 +103,53 @@
           "maxLength": 1000,
           "description": "Direct image URL, or a Wikimedia Commons file page (https://commons.wikimedia.org/wiki/File:...)"
         },
-        "category": { "enum": ["exterior_front", "exterior_side", "exterior_rear", "interior", "dashboard", "seats", "boot"] },
-        "credit": { "type": "string", "maxLength": 300, "description": "Shown under the photo, e.g. \"Photo: Jane Doe / Wikimedia Commons\"" },
-        "license": { "type": "string", "maxLength": 120, "description": "e.g. \"CC BY-SA 4.0\"" }
+        "category": {
+          "enum": [
+            "exterior_front",
+            "exterior_side",
+            "exterior_rear",
+            "interior",
+            "dashboard",
+            "seats",
+            "boot"
+          ]
+        },
+        "credit": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "Shown under the photo, e.g. \"Photo: Jane Doe / Wikimedia Commons\""
+        },
+        "license": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "e.g. \"CC BY-SA 4.0\""
+        }
       }
     },
     "points": {
       "type": "array",
       "maxItems": 20,
-      "items": { "oneOf": [{ "type": "string", "minLength": 1, "maxLength": 200 }, { "$ref": "#/$defs/localized" }] },
+      "items": {
+        "oneOf": [
+          {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          {
+            "$ref": "#/$defs/localized"
+          }
+        ]
+      },
       "description": "Short points: English text, or {\"en\", \"si\", \"ta\"}"
     },
-    "images": { "type": "array", "maxItems": 40, "items": { "$ref": "#/$defs/image" } },
+    "images": {
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "$ref": "#/$defs/image"
+      }
+    },
     "feature": {
       "type": "object",
       "additionalProperties": false,
@@ -62,9 +161,20 @@
           "maxLength": 60,
           "description": "Same key in every file for the same feature (abs, airbags, alloy_wheels…), so Vehicle Comparisons can line them up"
         },
-        "section": { "enum": ["safety", "comfort", "exterior", "technology"] },
+        "section": {
+          "enum": ["safety", "comfort", "exterior", "technology"]
+        },
         "label": {
-          "oneOf": [{ "type": "string", "minLength": 1, "maxLength": 200 }, { "$ref": "#/$defs/localized" }],
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            {
+              "$ref": "#/$defs/localized"
+            }
+          ],
           "description": "English text, or {\"en\", \"si\", \"ta\"}"
         }
       }
@@ -72,54 +182,175 @@
     "featureValue": {
       "description": "true = tick, false = cross, text = a short value, null = unknown",
       "oneOf": [
-        { "type": "boolean" },
-        { "type": "null" },
-        { "type": "string", "minLength": 1, "maxLength": 200 },
-        { "$ref": "#/$defs/localized" }
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        {
+          "$ref": "#/$defs/localized"
+        }
       ]
     },
-    "grade": {
+    "variant": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name"],
+      "description": "One engine / gearbox / drive option of a grade, with its specs.",
       "properties": {
-        "name": { "type": "string", "minLength": 1, "maxLength": 80, "examples": ["1.5 EX Saloon"] },
-        "engineCode": { "$ref": "#/$defs/text", "examples": ["QG15DE"] },
-        "engineCc": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000 },
-        "fuelType": { "enum": ["petrol", "diesel", "hybrid", "plugin_hybrid", "electric", null] },
-        "transmission": { "enum": ["manual", "automatic", "cvt", "dct", "amt", null] },
-        "driveType": { "enum": ["2wd", "4wd", null] },
-        "powerKw": { "type": ["number", "null"], "exclusiveMinimum": 0, "maximum": 9999 },
-        "torqueNm": { "type": ["number", "null"], "exclusiveMinimum": 0, "maximum": 9999 },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Default: made from the specs, e.g. \"1.5 Hybrid CVT 2WD\"",
+          "examples": ["1.5 Hybrid 2WD"]
+        },
+        "engineCode": {
+          "$ref": "#/$defs/text",
+          "examples": ["QG15DE"]
+        },
+        "engineCc": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "fuelType": {
+          "enum": [
+            "petrol",
+            "diesel",
+            "hybrid",
+            "plugin_hybrid",
+            "electric",
+            null
+          ]
+        },
+        "transmission": {
+          "enum": ["manual", "automatic", "cvt", "dct", "amt", null]
+        },
+        "driveType": {
+          "enum": ["2wd", "4wd", null]
+        },
+        "powerKw": {
+          "type": ["number", "null"],
+          "exclusiveMinimum": 0,
+          "maximum": 9999
+        },
+        "torqueNm": {
+          "type": ["number", "null"],
+          "exclusiveMinimum": 0,
+          "maximum": 9999
+        },
         "fuelEconomy": {
           "type": ["object", "null"],
           "additionalProperties": false,
           "required": ["kmpl", "mode"],
           "properties": {
-            "kmpl": { "type": "number", "exclusiveMinimum": 0, "maximum": 999 },
-            "mode": { "enum": ["10-15", "JC08", "WLTC"], "description": "The Japanese test the figure comes from" }
+            "kmpl": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 999
+            },
+            "mode": {
+              "enum": ["10-15", "JC08", "WLTC"],
+              "description": "The Japanese test the figure comes from"
+            }
           }
         },
         "dimensions": {
           "type": ["object", "null"],
           "additionalProperties": false,
           "properties": {
-            "lengthMm": { "type": ["integer", "null"], "minimum": 1000, "maximum": 20000 },
-            "widthMm": { "type": ["integer", "null"], "minimum": 500, "maximum": 5000 },
-            "heightMm": { "type": ["integer", "null"], "minimum": 500, "maximum": 5000 },
-            "wheelbaseMm": { "type": ["integer", "null"], "minimum": 500, "maximum": 10000 }
+            "lengthMm": {
+              "type": ["integer", "null"],
+              "minimum": 1000,
+              "maximum": 20000
+            },
+            "widthMm": {
+              "type": ["integer", "null"],
+              "minimum": 500,
+              "maximum": 5000
+            },
+            "heightMm": {
+              "type": ["integer", "null"],
+              "minimum": 500,
+              "maximum": 5000
+            },
+            "wheelbaseMm": {
+              "type": ["integer", "null"],
+              "minimum": 500,
+              "maximum": 10000
+            }
           }
         },
-        "weightKg": { "type": ["integer", "null"], "minimum": 100, "maximum": 50000 },
-        "seats": { "type": ["integer", "null"], "minimum": 1, "maximum": 60 },
-        "bootL": { "type": ["integer", "null"], "minimum": 0, "maximum": 5000, "description": "Boot space in litres" },
+        "weightKg": {
+          "type": ["integer", "null"],
+          "minimum": 100,
+          "maximum": 50000
+        },
+        "seats": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 60
+        },
+        "bootL": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 5000,
+          "description": "Boot space in litres"
+        }
+      }
+    },
+    "grade": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "variants"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "examples": ["Hybrid Z"],
+          "description": "The main grade name as the maker sells it"
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            {
+              "$ref": "#/$defs/shortLocalized"
+            }
+          ],
+          "description": "One line written by us, e.g. \"Top grade with LED lamps and 16-inch alloys\""
+        },
+        "variants": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 30,
+          "items": {
+            "$ref": "#/$defs/variant"
+          }
+        },
         "features": {
           "type": "object",
           "description": "Feature key → value. Keys must be in the generation's feature list.",
-          "propertyNames": { "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$" },
-          "additionalProperties": { "$ref": "#/$defs/featureValue" }
+          "propertyNames": {
+            "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/featureValue"
+          }
         },
-        "images": { "$ref": "#/$defs/images" }
+        "images": {
+          "$ref": "#/$defs/images"
+        }
       }
     },
     "generation": {
@@ -127,34 +358,121 @@
       "additionalProperties": false,
       "required": ["code", "grades"],
       "properties": {
-        "code": { "type": "string", "minLength": 1, "maxLength": 40, "examples": ["B15"] },
-        "slug": { "$ref": "#/$defs/slug", "description": "Default: model slug + code, e.g. nissan-sunny-b15" },
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "examples": ["B15"]
+        },
+        "slug": {
+          "$ref": "#/$defs/slug",
+          "description": "Default: model slug + code, e.g. nissan-sunny-b15"
+        },
         "chassisCodes": {
           "type": "array",
           "maxItems": 30,
           "uniqueItems": true,
-          "items": { "type": "string", "pattern": "^[A-Z0-9-]{1,20}$" },
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z0-9-]{1,20}$"
+          },
           "examples": [["FB15", "QB15", "JB15"]]
         },
-        "localName": { "type": ["string", "null"], "minLength": 1, "maxLength": 60, "description": "Name used in Sri Lanka if different, e.g. FB15" },
-        "productionStart": { "$ref": "#/$defs/year" },
-        "productionEnd": { "$ref": "#/$defs/year", "description": "null = still made" },
-        "bodyType": { "enum": ["sedan", "hatchback", "wagon", "suv", "minivan", "van", "pickup", "coupe", "convertible", null] },
+        "localName": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "Name used in Sri Lanka if different, e.g. FB15"
+        },
+        "productionStart": {
+          "$ref": "#/$defs/year"
+        },
+        "productionEnd": {
+          "$ref": "#/$defs/year",
+          "description": "null = still made"
+        },
+        "bodyType": {
+          "enum": [
+            "sedan",
+            "hatchback",
+            "wagon",
+            "suv",
+            "minivan",
+            "van",
+            "pickup",
+            "coupe",
+            "convertible",
+            null
+          ]
+        },
         "priceRange": {
           "type": ["object", "null"],
           "additionalProperties": false,
           "description": "Usual price in Sri Lanka, in rupees. Leave out to keep the price entered in the admin panel; null removes it.",
           "properties": {
-            "minLkr": { "type": ["integer", "null"], "minimum": 1, "maximum": 999999999999 },
-            "maxLkr": { "type": ["integer", "null"], "minimum": 1, "maximum": 999999999999 },
-            "updated": { "type": "string", "format": "date", "description": "When the price was checked, e.g. 2026-12-06. Default: the day of the import." }
+            "minLkr": {
+              "type": ["integer", "null"],
+              "minimum": 1,
+              "maximum": 999999999999
+            },
+            "maxLkr": {
+              "type": ["integer", "null"],
+              "minimum": 1,
+              "maximum": 999999999999
+            },
+            "updated": {
+              "type": "string",
+              "format": "date",
+              "description": "When the price was checked, e.g. 2026-12-06. Default: the day of the import."
+            }
           }
         },
-        "pros": { "$ref": "#/$defs/points", "description": "Leave out to keep the pros entered in the admin panel" },
-        "cons": { "$ref": "#/$defs/points", "description": "Leave out to keep the cons entered in the admin panel" },
-        "images": { "$ref": "#/$defs/images" },
-        "features": { "type": "array", "maxItems": 300, "items": { "$ref": "#/$defs/feature" } },
-        "grades": { "type": "array", "maxItems": 60, "items": { "$ref": "#/$defs/grade" } }
+        "pros": {
+          "$ref": "#/$defs/points",
+          "description": "Leave out to keep the pros entered in the admin panel"
+        },
+        "cons": {
+          "$ref": "#/$defs/points",
+          "description": "Leave out to keep the cons entered in the admin panel"
+        },
+        "images": {
+          "$ref": "#/$defs/images"
+        },
+        "features": {
+          "type": "array",
+          "maxItems": 300,
+          "items": {
+            "$ref": "#/$defs/feature"
+          }
+        },
+        "grades": {
+          "type": "array",
+          "maxItems": 30,
+          "items": {
+            "$ref": "#/$defs/grade"
+          },
+          "description": "The main grades, usually 3 to 7"
+        }
+      }
+    },
+    "shortLocalized": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en"],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "si": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "ta": {
+          "type": "string",
+          "maxLength": 160
+        }
       }
     }
   }

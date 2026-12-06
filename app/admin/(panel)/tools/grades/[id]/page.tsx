@@ -4,8 +4,8 @@ import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin/auth";
 import { getGradeAdmin } from "@/lib/admin/specs";
 import { isUuid } from "@/lib/admin/forms";
-import { GRADE_FIELDS } from "@/lib/specs";
-import { GradeForm } from "@/components/admin/specs/SpecForms";
+import { VARIANT_FIELDS } from "@/lib/specs";
+import GradeEditor from "@/components/admin/specs/GradeEditor";
 import { DeleteSpecButton, DuplicateGradeButton, StatusControl } from "@/components/admin/specs/SpecControls";
 import SpecImageManager from "@/components/admin/specs/SpecImageManager";
 import { Notice, Section } from "@/components/admin/ui";
@@ -20,7 +20,8 @@ export default async function EditGradePage({ params, searchParams }: PageProps<
   const d = await getGradeAdmin(id);
   if (!d) notFound();
   const gr = d.grade;
-  const back = `/admin/tools/generations/${d.generation.id}`;
+  const back = `/admin/tools/models/${d.model.id}`;
+  const str = (v: unknown) => (v === null || v === undefined ? "" : String(v));
 
   return (
     <div className="mx-auto max-w-6xl space-y-6">
@@ -38,18 +39,21 @@ export default async function EditGradePage({ params, searchParams }: PageProps<
       </div>
       {copied && <Notice>This is the copy. Rename it and change what is different. Photos are not copied.</Notice>}
 
-      <GradeForm
+      <GradeEditor
         key={gr.updated_at}
-        cancelHref={back}
+        id={gr.id}
+        featuresHref={`/admin/tools/generations/${d.generation.id}#features`}
+        features={d.features}
         initial={{
-          id: gr.id,
           name: gr.name,
+          description: gr.description,
           data_status: gr.data_status,
-          fields: Object.fromEntries(GRADE_FIELDS.map((f) => [f.key, gr[f.key] === null || gr[f.key] === undefined ? "" : String(gr[f.key])])),
+          variants: d.variants.map((v) => ({ id: v.id, name: v.name, fields: Object.fromEntries(VARIANT_FIELDS.map((f) => [f.key, str(v[f.key])])) })),
+          cells: d.cells,
         }}
       />
 
-      <Section title="Grade photos" description="Photos of this grade only (e.g. its wheels or interior colour). The generation's photos are used when a grade has none.">
+      <Section title="Grade photos" description="The first exterior photo is the grade's card photo. The generation's photos are used when a grade has none.">
         <SpecImageManager owner={{ kind: "grade", id: gr.id }} initial={d.images} />
       </Section>
       <DeleteSpecButton kind="grade" id={gr.id} label={`${d.title} ${gr.name}`} after={back} />

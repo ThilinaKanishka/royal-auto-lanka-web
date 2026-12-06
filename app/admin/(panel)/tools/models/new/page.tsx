@@ -15,7 +15,7 @@ export default async function NewModelPage({ searchParams }: PageProps<"/admin/t
       <ModelForm
         brands={brands.map((b) => ({ id: b.id, name: b.name }))}
         brandSlugs={Object.fromEntries(brands.map((b) => [b.id, b.slug]))}
-        initial={{ id: null, brand_id: typeof brand === "string" ? brand : "", name: "", slug: "", data_status: "needs_review" }}
+        initial={{ id: null, brand_id: typeof brand === "string" ? brand : "", name: "", slug: "", tagline: { en: "" }, data_status: "needs_review" }}
       />
     </div>
   );
