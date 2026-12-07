@@ -1,0 +1,2070 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Wish",
+  "tagline": {
+    "en": "Seven-seat family car",
+    "si": "ආසන හතක පවුලේ රථය",
+    "ta": "ஏழு இருக்கை குடும்ப கார்"
+  },
+  "generations": [
+    {
+      "code": "AE10",
+      "chassisCodes": [
+        "ANE10G",
+        "ANE11W",
+        "ZNE10G",
+        "ZNE14G"
+      ],
+      "localName": "ZNE10G",
+      "productionStart": 2003,
+      "productionEnd": 2009,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "X E Package",
+          "variants": [
+            {
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "E Package",
+          "variants": [
+            {
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X Neo Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X L Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X S Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X Aero Sport Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X Aero Sport Package Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X Aero Sport Package L Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Neo Edition",
+          "variants": [
+            {
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 114,
+              "torqueNm": 192,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G",
+          "variants": [
+            {
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 114,
+              "torqueNm": 192,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Z",
+          "variants": [
+            {
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 114,
+              "torqueNm": 192,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "AE20",
+      "chassisCodes": [
+        "ZGE20G",
+        "ZGE20W",
+        "ZGE21G",
+        "ZGE22W",
+        "ZGE25G",
+        "ZGE25W"
+      ],
+      "localName": "ZGE20G",
+      "productionStart": 2009,
+      "productionEnd": 2017,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 X HID Selection",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.9,
+              "torqueNm": 176,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 97.8,
+              "torqueNm": 164,
+              "fuelEconomy": {
+                "kmpl": 15.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1350,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "1.8 A",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1350,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "1.8 S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1370,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "1.8 A Aero Tourer",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "weightKg": 1350,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "1.8 S Monotone",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1370,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "1.8 G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1350,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "1.8 S Aero Tourer",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 105.2,
+              "torqueNm": 173,
+              "weightKg": 1370,
+              "seats": 7
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 161,
+              "weightKg": 1450,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "2.0 G",
+          "variants": [
+            {
+              "engineCode": "3ZR-FAE",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 116.2,
+              "torqueNm": 196,
+              "fuelEconomy": {
+                "kmpl": 15.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 7
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 Z",
+          "variants": [
+            {
+              "engineCode": "3ZR-FAE",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 111.8,
+              "torqueNm": 193,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1430,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "2.0 Z Aero Tourer",
+          "variants": [
+            {
+              "engineCode": "3ZR-FAE",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 111.8,
+              "torqueNm": 193,
+              "weightKg": 1430,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "parking_assist": false
+          }
+        }
+      ]
+    }
+  ]
+}

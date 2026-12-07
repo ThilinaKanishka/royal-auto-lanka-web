@@ -299,3 +299,52 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 6
+MODELS.push(
+  {
+    file: "toyota-wish",
+    model: "Wish",
+    tagline: t("Seven-seat family car", "ආසන හතක පවුලේ රථය", "ஏழு இருக்கை குடும்ப கார்"),
+    gens: [
+      { code: "AE10", src: ["wish/F001"], bodyType: "minivan", localName: "ZNE10G", commons: ["Toyota Wish (AE10)", "Toyota Wish"] },
+      { code: "AE20", src: ["wish/F002"], bodyType: "minivan", localName: "ZGE20G", commons: ["Toyota Wish (AE20)", "Toyota Wish"] },
+    ],
+  },
+  {
+    file: "toyota-prius-alpha",
+    model: "Prius Alpha",
+    slug: "toyota-prius-alpha",
+    tagline: t("Roomy hybrid wagon, five or seven seats", "ආසන පහක් හෝ හතක් සහිත ඉඩකඩ හයිබ්‍රිඩ් වැගන් රථය", "ஐந்து அல்லது ஏழு இருக்கை விசாலமான ஹைப்ரிட் வேகன்"),
+    aliases: ["Prius α", "Prius v", "Prius+"],
+    gens: [{ code: "XW40", src: ["prius_alpha/F001"], bodyType: "wagon", localName: "ZVW41W", commons: ["Toyota Prius α", "Toyota Prius v"] }],
+  },
+  {
+    file: "toyota-caldina",
+    model: "Caldina",
+    tagline: t("Sporty station wagon", "ක්‍රීඩාමය ස්ටේෂන් වැගන් රථය", "ஸ்போர்ட்டி ஸ்டேஷன் வேகன்"),
+    gens: [
+      { code: "T190", src: ["caldina/F001"], bodyType: "wagon", localName: "ST191G", commons: ["Toyota Caldina (T190)"] },
+      { code: "T210", src: ["caldina/F002"], bodyType: "wagon", localName: "ST210G", commons: ["Toyota Caldina (T210)"] },
+      { code: "T240", src: ["caldina/F003"], bodyType: "wagon", localName: "AZT241W", commons: ["Toyota Caldina (T240)"] },
+    ],
+  },
+  {
+    file: "toyota-corsa",
+    model: "Corsa",
+    tagline: t("Small, simple and economical car", "කුඩා, සරල සහ ඉන්ධන පිරිමසින රථය", "சிறிய, எளிய, சிக்கனமான கார்"),
+    gens: [
+      { code: "L40", src: ["corsa/F001"], bodyType: "sedan", localName: "EL41", commons: ["Toyota Corsa (L40)"] },
+      { code: "L50", src: ["corsa/F002"], bodyType: "sedan", localName: "EL51", commons: ["Toyota Corsa (L50)"] },
+    ],
+  },
+  {
+    file: "toyota-tercel",
+    model: "Tercel",
+    tagline: t("Small, economical sedan", "කුඩා, ඉන්ධන පිරිමසින සෙඩාන් රථය", "சிறிய, சிக்கனமான செடான்"),
+    gens: [
+      { code: "L40", src: ["tercel/F001"], bodyType: "sedan", localName: "EL41", commons: ["Toyota Tercel (L40)"] },
+      { code: "L50", src: ["tercel/F002"], bodyType: "sedan", localName: "EL51", commons: ["Toyota Tercel (L50)"] },
+    ],
+  },
+);

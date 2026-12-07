@@ -315,6 +315,7 @@ export const NAMES_JA = {
   "シャア専用オーリス": "Char's Custom Auris",
   "モカセレクション": "Mocha Selection",
   "ブラッキッシュ": "Blackish",
+  "モノトーン": "Monotone",
 };
 
 /** Welfare (Welcab) and driving-school conversions are not grades: they are left out. */

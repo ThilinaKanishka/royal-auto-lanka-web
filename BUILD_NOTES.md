@@ -295,3 +295,6 @@ listed at the end of the Toyota work below.
   imported as "Needs review". The three WiLL cars are separate models.
   Uncertain names: Porte "à la Mode Deux / Trois", Auris "Char's Custom
   Auris" (Gundam tie-in).
+- Batch 6 (Wish, Prius Alpha, Caldina, Corsa, Tercel): built, imported as
+  "Needs review". Where a grade's 4WD was sold with two gearboxes but its 2WD
+  with one, the second 4WD is its own grade ("2.0 CZ 4WD" next to "2.0 CZ").
