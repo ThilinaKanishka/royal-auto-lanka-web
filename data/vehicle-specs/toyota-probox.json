@@ -1,0 +1,2319 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Probox",
+  "tagline": {
+    "en": "Tough, economical business van",
+    "si": "ශක්තිමත්, ඉන්ධන පිරිමසින ව්‍යාපාරික වෑන් රථය",
+    "ta": "உறுதியான, சிக்கனமான வணிக வேன்"
+  },
+  "generations": [
+    {
+      "code": "XP50",
+      "chassisCodes": [
+        "NCP50V",
+        "NCP51V",
+        "NCP52V",
+        "NCP55V",
+        "NCP58G",
+        "NCP59G",
+        "NLP51V"
+      ],
+      "localName": "NCP51V",
+      "productionStart": 2002,
+      "productionEnd": 2014,
+      "bodyType": "van",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.3 DX-J (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 17.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.3 DX-J (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.3 DX (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 DX Comfort Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 DX (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 GL (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 DX Comfort Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 GL (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 DX (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16.5,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 Wagon F (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 DX Comfort Package (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16.5,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 DX-J 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.5 DX (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 Wagon F (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 GL (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 DX Comfort Package (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 DX-J 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.5 Wagon F Extra Package (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 Wagon F Extra Package Limited (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 GL (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 Wagon F Extra Package (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 Wagon F Extra Package Limited (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.4 DX-J Diesel Turbo",
+          "variants": [
+            {
+              "engineCode": "1ND-TV",
+              "engineCc": 1362,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.4 DX Diesel Turbo",
+          "variants": [
+            {
+              "engineCode": "1ND-TV",
+              "engineCc": 1362,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.4 DX Comfort Package Diesel Turbo",
+          "variants": [
+            {
+              "engineCode": "1ND-TV",
+              "engineCc": 1362,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.4 GL Diesel Turbo",
+          "variants": [
+            {
+              "engineCode": "1ND-TV",
+              "engineCc": 1362,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 CNG",
+          "variants": [
+            {
+              "engineCode": "1NZ-FNE",
+              "engineCc": 1496,
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 67.7,
+              "torqueNm": 125,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "XP160",
+      "chassisCodes": [
+        "NCP160V",
+        "NCP165V",
+        "NHP160V",
+        "NSP160V"
+      ],
+      "localName": "NCP160V",
+      "productionStart": 2014,
+      "productionEnd": null,
+      "bodyType": "van",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.3 DX",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 DX Comfort",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 GL",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 G",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": true,
+            "rear_camera": true,
+            "parking_sensors": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.5 DX",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 DX Comfort",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 GL",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": false,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": false,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 Hybrid DX",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54.4,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 27.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 Hybrid DX Comfort",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54.4,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 27.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 Hybrid GX",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 29.3,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 Hybrid GL",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 29.3,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 Hybrid F",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 29.3,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ]
+    }
+  ]
+}

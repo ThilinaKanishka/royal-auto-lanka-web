@@ -186,3 +186,54 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 4
+const P50 = /^N[A-Z]P5/;
+const P160 = /^N[A-Z]P16/;
+MODELS.push(
+  {
+    file: "toyota-chaser",
+    model: "Chaser",
+    tagline: t("Sporty rear-wheel-drive sedan", "ක්‍රීඩාමය පසු රෝද ධාවන සෙඩාන් රථය", "ஸ்போர்ட்டி பின் சக்கர இயக்க செடான்"),
+    gens: [
+      { code: "X80", src: ["chaser/F001"], bodyType: "sedan", commons: ["Toyota Chaser (X80)"] },
+      { code: "X90", src: ["chaser/F002"], bodyType: "sedan", commons: ["Toyota Chaser (X90)"] },
+      { code: "X100", src: ["chaser/F003"], bodyType: "sedan", commons: ["Toyota Chaser (X100)"] },
+    ],
+  },
+  {
+    file: "toyota-cresta",
+    model: "Cresta",
+    tagline: t("Comfortable rear-wheel-drive sedan", "සුවපහසු පසු රෝද ධාවන සෙඩාන් රථය", "வசதியான பின் சக்கர இயக்க செடான்"),
+    gens: [
+      { code: "X80", src: ["cresta/F001"], bodyType: "sedan", commons: ["Toyota Cresta (X80)"] },
+      { code: "X90", src: ["cresta/F002"], bodyType: "sedan", commons: ["Toyota Cresta (X90)"] },
+      { code: "X100", src: ["cresta/F003"], bodyType: "sedan", commons: ["Toyota Cresta (X100)"] },
+    ],
+  },
+  {
+    file: "toyota-platz",
+    model: "Platz",
+    tagline: t("Small, economical sedan", "කුඩා, ඉන්ධන පිරිමසින සෙඩාන් රථය", "சிறிய, சிக்கனமான செடான்"),
+    aliases: ["Echo", "Yaris sedan"],
+    gens: [{ code: "XP10", src: ["platz/F001"], bodyType: "sedan", commons: ["Toyota Platz", "Toyota Echo sedan"] }],
+  },
+  {
+    file: "toyota-probox",
+    model: "Probox",
+    tagline: t("Tough, economical business van", "ශක්තිමත්, ඉන්ධන පිරිමසින ව්‍යාපාරික වෑන් රථය", "உறுதியான, சிக்கனமான வணிக வேன்"),
+    gens: [
+      { code: "XP50", src: [{ s: "probox_van/F001", chassis: P50 }, { s: "probox/F001", prefix: "Wagon" }], bodyType: "van", localName: "NCP51V", commons: ["Toyota Probox"] },
+      { code: "XP160", src: [{ s: "probox_van/F001", chassis: P160 }], bodyType: "van", localName: "NCP160V", commons: ["Toyota Probox (XP160)", "Toyota Probox"] },
+    ],
+  },
+  {
+    file: "toyota-succeed",
+    model: "Succeed",
+    tagline: t("Roomy, economical business van", "ඉඩකඩ සහිත, ඉන්ධන පිරිමසින ව්‍යාපාරික වෑන් රථය", "விசாலமான, சிக்கனமான வணிக வேன்"),
+    gens: [
+      { code: "XP50", src: [{ s: "succeed_van/F001", chassis: P50 }, { s: "succeed/F001", prefix: "Wagon" }], bodyType: "van", localName: "NCP51V", commons: ["Toyota Succeed"] },
+      { code: "XP160", src: [{ s: "succeed_van/F001", chassis: P160 }], bodyType: "van", localName: "NCP160V", commons: ["Toyota Succeed (XP160)", "Toyota Succeed"] },
+    ],
+  },
+);

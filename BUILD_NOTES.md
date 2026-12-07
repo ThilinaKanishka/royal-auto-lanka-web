@@ -284,3 +284,10 @@ listed at the end of the Toyota work below.
   bodies (Crossover, Sedan, Sport, Estate) are their own generations. Crown
   Majesta comes later as its own model. Not in the catalogue: Camry V10,
   Mark II X60 / X70, Crown S110 / S120.
+- Batch 4 (Chaser, Cresta, Platz, Probox, Succeed): built, imported as "Needs
+  review". Probox / Succeed: the van and the 2002–2014 wagon ("Wagon …"
+  grades) are one model; the 2014 facelift (NCP160, hybrid from 2018) is its
+  own generation XP160. Platz 1.3 was sold only with 4WD. Not in the
+  catalogue: Chaser / Cresta X60 / X70.
+- Grade names always start with the engine size ("1.5 Hybrid DX", not
+  "Hybrid 1.5 DX").

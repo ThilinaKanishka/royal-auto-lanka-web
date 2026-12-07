@@ -70,6 +70,9 @@ export function translator(dictObj) {
       .replace(/\s+\)/g, ")")
       .replace(/\(\s+/g, "(")
       .replace(/^(\d\.\d)(?=[A-Za-z])/, "$1 ")
+      .trim()
+      // "Hybrid 1.5 DX" → "1.5 Hybrid DX": the engine size always comes first
+      .replace(/^([A-Za-z][A-Za-z+ -]*?) (\d\.\d)\b ?/, "$2 $1 ")
       .trim();
   };
 }
