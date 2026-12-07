@@ -541,3 +541,120 @@ MODELS.push(
     ],
   },
 );
+
+// ----------------------------------------------------------------- Batch 11
+MODELS.push(
+  {
+    file: "toyota-land-cruiser",
+    model: "Land Cruiser",
+    tagline: t("Toyota's toughest full-size 4x4", "ටොයොටාහි ශක්තිමත්ම පූර්ණ ප්‍රමාණයේ 4x4 රථය", "டொயோட்டாவின் மிக உறுதியான முழு அளவு 4x4"),
+    gens: [
+      { code: "J60", src: ["land_cruiser_60/F001"], start: 1980, end: 1990, bodyType: "suv", localName: "HJ61", commons: ["Toyota Land Cruiser (J60)"] },
+      { code: "J70", src: [{ s: "land_cruiser_70/F001", chassis: /^(BJ|PZJ|HZJ|LJ)7/ }], end: 2004, bodyType: "suv", localName: "HZJ76", commons: ["Toyota Land Cruiser (J70)"] },
+      { code: "J70 2014", src: [{ s: "land_cruiser_70/F001", chassis: /^GRJ7/ }, "land_cruiser_70_pick_up/F001"], start: 2014, end: 2015, bodyType: "suv", localName: "GRJ76", commons: ["Toyota Land Cruiser (J70)"] },
+      { code: "J70 2023", src: [{ s: "land_cruiser_70/F001", chassis: /^GDJ7/ }], start: 2023, bodyType: "suv", localName: "GDJ76", commons: ["Toyota Land Cruiser (J70)"] },
+      { code: "J80", src: ["land_cruiser_80/F001"], start: 1989, end: 1997, bodyType: "suv", localName: "HDJ81", commons: ["Toyota Land Cruiser (J80)"] },
+      { code: "J100", src: ["land_cruiser/F002"], bodyType: "suv", localName: "HDJ101", commons: ["Toyota Land Cruiser (J100)"] },
+      { code: "J200", src: ["land_cruiser_200/F001"], bodyType: "suv", localName: "URJ202", commons: ["Toyota Land Cruiser (J200)"] },
+      { code: "J300", src: ["land_cruiser_300/F001"], bodyType: "suv", localName: "VJA300", commons: ["Toyota Land Cruiser (J300)"] },
+    ],
+  },
+  {
+    file: "toyota-land-cruiser-prado",
+    model: "Land Cruiser Prado",
+    tagline: t("Mid-size Land Cruiser for family and off-road use", "පවුලට සහ මාර්ගයෙන් පිටත ගමනට මධ්‍යම ප්‍රමාණයේ ලෑන්ඩ් ක්‍රූසර්", "குடும்பத்திற்கும் ஆஃப்-ரோடுக்கும் நடுத்தர அளவு லேண்ட் க்ரூசர்"),
+    aliases: ["Land Cruiser"],
+    gens: [
+      { code: "J70", src: ["land_cruiser_prado/F001"], bodyType: "suv", localName: "KZJ78", commons: ["Toyota Land Cruiser Prado (J70)"] },
+      { code: "J90", src: ["land_cruiser_prado/F002"], bodyType: "suv", localName: "KZJ95", commons: ["Toyota Land Cruiser Prado (J90)"] },
+      { code: "J120", src: ["land_cruiser_prado/F003"], bodyType: "suv", localName: "TRJ120", commons: ["Toyota Land Cruiser Prado (J120)"] },
+      { code: "J150", src: ["land_cruiser_prado/F004"], end: 2024, bodyType: "suv", localName: "TRJ150", commons: ["Toyota Land Cruiser Prado (J150)"] },
+      { code: "J250", src: ["land_cruiser_250/F001"], start: 2024, bodyType: "suv", localName: "GDJ250", commons: ["Toyota Land Cruiser (J250)"] },
+    ],
+  },
+);
+
+// ----------------------------------------------------------------- Batch 12
+MODELS.push(
+  {
+    file: "toyota-rav4",
+    model: "RAV4",
+    tagline: t("Compact SUV, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් සංයුක්ත SUV රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் சிறிய SUV"),
+    gens: [
+      { code: "XA10", src: ["rav4/F001"], bodyType: "suv" },
+      { code: "XA20", src: ["rav4/F002"], bodyType: "suv" },
+      { code: "XA30", src: ["rav4/F003"], bodyType: "suv" },
+      { code: "XA50", src: ["rav4/F004"], bodyType: "suv" },
+      { code: "XA60", src: ["rav4/F005"], bodyType: "suv" },
+    ],
+  },
+  {
+    file: "toyota-harrier",
+    model: "Harrier",
+    tagline: t("Comfortable luxury SUV, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් සුවපහසු සුඛෝපභෝගී SUV රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் வசதியான சொகுசு SUV"),
+    aliases: ["Lexus RX"],
+    gens: [
+      { code: "XU10", src: ["harrier/F001"], bodyType: "suv" },
+      { code: "XU30", src: ["harrier/F002", { s: "harrier_hybrid/F001", prefix: "Hybrid" }], bodyType: "suv" },
+      { code: "XU60", src: ["harrier/F003"], bodyType: "suv" },
+      { code: "XU80", src: ["harrier/F004"], bodyType: "suv" },
+    ],
+  },
+  {
+    file: "toyota-c-hr",
+    model: "C-HR",
+    tagline: t("Coupe-styled compact crossover, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් කූපේ හැඩැති සංයුක්ත ක්‍රොස්ඕවර්", "பெட்ரோல் அல்லது ஹைப்ரிட் கூபே பாணி சிறிய கிராஸ்ஓவர்"),
+    gens: [{ code: "AX10", src: ["c_hr/F001"], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-raize",
+    model: "Raize",
+    tagline: t("Small, light SUV for town and country", "නගරයට සහ ගමට කුඩා, සැහැල්ලු SUV රථය", "நகரத்திற்கும் கிராமத்திற்கும் சிறிய, இலகுவான SUV"),
+    aliases: ["Daihatsu Rocky"],
+    gens: [{ code: "A200", src: ["raize/F001"], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-yaris-cross",
+    model: "Yaris Cross",
+    tagline: t("Small SUV, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් කුඩා SUV රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் சிறிய SUV"),
+    gens: [{ code: "XP210", src: ["yariscross/F001"], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-corolla-cross",
+    model: "Corolla Cross",
+    tagline: t("Compact family SUV, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් සංයුක්ත පවුලේ SUV රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் சிறிய குடும்ப SUV"),
+    gens: [{ code: "XG10", src: ["corolla_cross/F001"], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-vanguard",
+    model: "Vanguard",
+    tagline: t("Roomy SUV with up to seven seats", "ආසන හතක් දක්වා ඉඩකඩ සහිත SUV රථය", "ஏழு இருக்கைகள் வரை கொண்ட விசாலமான SUV"),
+    aliases: ["RAV4"],
+    gens: [{ code: "XA30", src: ["vanguard/F001"], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-kluger",
+    model: "Kluger",
+    tagline: t("Seven-seat SUV, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් ආසන හතේ SUV රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் ஏழு இருக்கை SUV"),
+    aliases: ["Highlander"],
+    gens: [{ code: "XU20", src: ["kluger/F001", { s: "kluger_hybrid/F001", prefix: "Hybrid" }], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-rush",
+    model: "Rush",
+    tagline: t("Small, tough SUV", "කුඩා, ශක්තිමත් SUV රථය", "சிறிய, உறுதியான SUV"),
+    aliases: ["Daihatsu Be-go", "Daihatsu Terios"],
+    gens: [{ code: "J200", src: ["rash/F001"], bodyType: "suv" }],
+  },
+  {
+    file: "toyota-hilux-surf",
+    model: "Hilux Surf",
+    tagline: t("Hilux-based off-road SUV", "හයිලක්ස් මත පදනම් වූ මාර්ගයෙන් පිටත SUV රථය", "ஹைலக்ஸ் அடிப்படையிலான ஆஃப்-ரோடு SUV"),
+    aliases: ["4Runner"],
+    gens: [
+      { code: "N130", src: ["hilux_surf/F001"], bodyType: "suv" },
+      { code: "N180", src: ["hilux_surf/F002"], bodyType: "suv" },
+      { code: "N210", src: ["hilux_surf/F003"], bodyType: "suv" },
+    ],
+  },
+);
