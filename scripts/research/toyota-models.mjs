@@ -348,3 +348,49 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 7
+MODELS.push(
+  {
+    file: "toyota-ist",
+    model: "ist",
+    slug: "toyota-ist",
+    tagline: t("Small hatchback with a raised, SUV-like look", "උස් SUV පෙනුමක් ඇති කුඩා හැච්බැක් රථය", "SUV போன்ற உயர்ந்த தோற்ற சிறிய ஹேட்ச்பேக்"),
+    aliases: ["Scion xA", "Urban Cruiser"],
+    gens: [
+      { code: "XP60", src: ["ist/F001"], bodyType: "hatchback", localName: "NCP61", commons: ["Toyota ist (XP60)", "Toyota ist"] },
+      { code: "XP110", src: ["ist/F002"], bodyType: "hatchback", localName: "NCP110", commons: ["Toyota ist (XP110)", "Toyota Urban Cruiser"] },
+    ],
+  },
+  {
+    file: "toyota-bb",
+    model: "bB",
+    slug: "toyota-bb",
+    tagline: t("Boxy, roomy small car", "කොටු හැඩැති, ඉඩකඩ සහිත කුඩා රථය", "பெட்டி வடிவ, விசாலமான சிறிய கார்"),
+    aliases: ["Scion xB"],
+    gens: [
+      { code: "XP30", src: ["bb/F001"], bodyType: "hatchback", localName: "NCP31", commons: ["Toyota bB (XP30)", "Toyota bB"] },
+      { code: "QNC20", src: ["bb/F002"], bodyType: "hatchback", localName: "QNC21", commons: ["Toyota bB (QNC20)", "Toyota bB"] },
+    ],
+  },
+  {
+    file: "toyota-corolla-rumion",
+    model: "Corolla Rumion",
+    tagline: t("Boxy, roomy Corolla hatchback", "කොටු හැඩැති, ඉඩකඩ සහිත කොරොලා හැච්බැක් රථය", "பெட்டி வடிவ, விசாலமான கொரோலா ஹேட்ச்பேக்"),
+    aliases: ["Scion xB", "Rumion"],
+    gens: [{ code: "E150", src: ["corolla_rumion/F001"], bodyType: "hatchback", localName: "NZE151N", commons: ["Toyota Corolla Rumion"] }],
+  },
+  {
+    file: "toyota-corolla-runx",
+    model: "Corolla Runx",
+    tagline: t("Corolla hatchback", "කොරොලා හැච්බැක් රථය", "கொரோலா ஹேட்ச்பேக்"),
+    aliases: ["Corolla", "Runx"],
+    gens: [{ code: "E120", src: ["corolla_runx/F001"], bodyType: "hatchback", localName: "NZE121", commons: ["Toyota Corolla Runx", "Toyota Corolla (E120) hatchback"] }],
+  },
+  {
+    file: "toyota-allex",
+    model: "Allex",
+    tagline: t("Sporty Corolla hatchback", "ක්‍රීඩාමය කොරොලා හැච්බැක් රථය", "ஸ்போர்ட்டி கொரோலா ஹேட்ச்பேக்"),
+    gens: [{ code: "E120", src: ["alex/F001"], bodyType: "hatchback", localName: "NZE121", commons: ["Toyota Allex"] }],
+  },
+);

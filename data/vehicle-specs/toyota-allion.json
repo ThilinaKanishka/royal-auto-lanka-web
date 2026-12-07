@@ -20,6 +20,26 @@
       "productionStart": 2001,
       "productionEnd": 2007,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_T240,_Bangladesh._(39052532700).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Shadman Samee from Dhaka, Bangladesh / Wikimedia Commons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2004-2007_Toyota_Allion_A18_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_ZZT_240_60th_Annivesary.jpg",
+          "category": "interior",
+          "credit": "Photo: Chands99 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -1140,26 +1160,6 @@
             }
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_T240,_Bangladesh._(39052532700).jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Shadman Samee from Dhaka, Bangladesh / Wikimedia Commons",
-          "license": "CC BY-SA 2.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:2004-2007_Toyota_Allion_A18_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: TTTNIS / Wikimedia Commons",
-          "license": "Public domain"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_ZZT_240_60th_Annivesary.jpg",
-          "category": "interior",
-          "credit": "Photo: Chands99 / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        }
       ]
     },
     {
@@ -1174,6 +1174,26 @@
       "productionStart": 2007,
       "productionEnd": 2021,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_A18_(T260,_facelift)_(front_three-quarter_view)_patrol_car_of_Imperial_Guard_Headquarters_at_Kyoto_Imperial_Palace_(1).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Aos.1905 / Wikimedia Commons",
+          "license": "CC BY 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_A18_(T260,_facelift)_(rear_three-quarter_view)_patrol_car_of_Imperial_Guard_Headquarters_at_Kyoto_Imperial_Palace_(1).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Aos.1905 / Wikimedia Commons",
+          "license": "CC BY 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Allioninterior.jpg",
+          "category": "interior",
+          "credit": "Photo: Ypy31 / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -3003,26 +3023,6 @@
             "parking_assist": false,
             "idle_stop": false
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_A18_(T260,_facelift)_(front_three-quarter_view)_patrol_car_of_Imperial_Guard_Headquarters_at_Kyoto_Imperial_Palace_(1).jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Aos.1905 / Wikimedia Commons",
-          "license": "CC BY 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Allion_A18_(T260,_facelift)_(rear_three-quarter_view)_patrol_car_of_Imperial_Guard_Headquarters_at_Kyoto_Imperial_Palace_(1).jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: Aos.1905 / Wikimedia Commons",
-          "license": "CC BY 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Allioninterior.jpg",
-          "category": "interior",
-          "credit": "Photo: Ypy31 / Wikimedia Commons",
-          "license": "Public domain"
         }
       ]
     }

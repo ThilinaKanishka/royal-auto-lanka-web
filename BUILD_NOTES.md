@@ -298,3 +298,6 @@ listed at the end of the Toyota work below.
 - Batch 6 (Wish, Prius Alpha, Caldina, Corsa, Tercel): built, imported as
   "Needs review". Where a grade's 4WD was sold with two gearboxes but its 2WD
   with one, the second 4WD is its own grade ("2.0 CZ 4WD" next to "2.0 CZ").
+- Batch 7 (ist, bB, Corolla Rumion, Corolla Runx, Allex): built, imported as
+  "Needs review". Photos for batches 1 and 2 imported (Corona Premio T210 has
+  none on Commons).
