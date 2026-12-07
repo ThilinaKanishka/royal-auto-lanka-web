@@ -19,6 +19,26 @@
       "productionStart": 2011,
       "productionEnd": 2021,
       "bodyType": "hatchback",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AQUA_NHP10_S_Style_Black_Front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Bluesword / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AQUA_NHP10_S_Style_Black_Back.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Bluesword / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_AQUA_G_(DAA-NHP10-AHXEB)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -1532,6 +1552,26 @@
       "productionStart": 2021,
       "productionEnd": null,
       "bodyType": "hatchback",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_AQUA_G_2WD_(6AA-MXPK11-AHXGB)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_AQUA_G_2WD_(6AA-MXPK11-AHXGB)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_AQUA_GR_SPORT_(6AA-MXPK11-AHXVB)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",

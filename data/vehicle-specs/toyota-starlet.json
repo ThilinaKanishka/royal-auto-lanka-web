@@ -1,0 +1,5366 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Starlet",
+  "tagline": {
+    "en": "Small, light hatchback",
+    "si": "කුඩා, සැහැල්ලු හැච්බැක් රථය",
+    "ta": "சிறிய, இலகுவான ஹேட்ச்பேக்"
+  },
+  "generations": [
+    {
+      "code": "P80",
+      "chassisCodes": [
+        "EP82",
+        "EP85",
+        "NP80"
+      ],
+      "localName": "EP82",
+      "productionStart": 1989,
+      "productionEnd": 1995,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Soleil (3-door, 4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 740,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Safety Package (3-door, 4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 740,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil (5-door, 4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 760,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Safety Package (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil (3-door, 3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Safety Package (5-door, 4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 760,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 790,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Safety Package (3-door, 3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil (5-door, 3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 790,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 800,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Safety Package (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 790,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Safety Package (5-door, 3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 790,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Safety Package (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 800,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 820,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 110,
+              "weightKg": 780,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Memorial Package (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Safety Package (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 820,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Can (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Memorial Package (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 790,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 110,
+              "weightKg": 810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Can (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 790,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Memorial Package (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 800,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Jeans Package (4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "10-15"
+              },
+              "weightKg": 770,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Can (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 800,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Memorial Package (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 820,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Can (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 820,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Si (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "weightKg": 770,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil L Jeans Package (3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 800,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Si (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "weightKg": 790,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Canvas Top (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 830,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X- Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 110,
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Si (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "weightKg": 810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "S (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.8,
+                "mode": "10-15"
+              },
+              "weightKg": 810,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Si (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "weightKg": 830,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Canvas Top (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X- Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 110,
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "S (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 850,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X- Limited (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 840,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X Limited (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.8,
+                "mode": "10-15"
+              },
+              "weightKg": 820,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Canvas Top Si (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "weightKg": 800,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X- Limited (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-F",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X Limited (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 860,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 114,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Canvas Top Si (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "weightKg": 840,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Gi (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 830,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FTE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "10-15"
+              },
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FTE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "10-15"
+              },
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT Advance (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FTE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "10-15"
+              },
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Gi (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FTE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FTE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT Advance (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FTE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Soleil Diesel (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 800,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Diesel (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 820,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Diesel (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 840,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Soleil Diesel (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 850,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X Limited Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 850,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X Limited Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "1N",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 91,
+              "weightKg": 890,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        }
+      ]
+    },
+    {
+      "code": "P90",
+      "chassisCodes": [
+        "EP91",
+        "EP95",
+        "NP90"
+      ],
+      "localName": "EP91",
+      "productionStart": 1996,
+      "productionEnd": 1998,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Remix (3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "Remix (4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "Reflet (3-door, 4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 840,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet (5-door, 4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 890,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet (3-door, 3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet (5-door, 3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 890,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Limited (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 890,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Limited (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Limited (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Extra Package (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 860,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat Limited (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat Limited (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Limited (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat (3-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Extra Package (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza S (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat Limited (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat Limited (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Extra Package (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 890,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat (5-door, 4MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.8,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza S Excellent Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat (3-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x (3-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet f Extra Package (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza S (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x (5-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x Excellent Package (3-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Carat (5-door, 3AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza S Excellent Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x (3-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x Excellent Package (5-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x (5-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x Excellent Package (3-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza S Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 19.4,
+                "mode": "10-15"
+              },
+              "weightKg": 890,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet x Excellent Package (5-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza S Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 118,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza V (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza V Excellent Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.8,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza V (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Glanza V Excellent Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet Diesel (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "IN",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 89,
+              "weightKg": 890,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet Diesel (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "IN",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 89,
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet Diesel (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "IN",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 89,
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Reflet Diesel (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "IN",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 89,
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        }
+      ]
+    }
+  ]
+}

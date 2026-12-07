@@ -14,9 +14,41 @@ import { FEATURES, OPTION } from "./features.mjs";
 
 const JP = /[　-ヿ一-鿿＀-￯]/;
 
-/** Japanese words in grade names → English, longest first. */
-export function translator(dict) {
-  const entries = Object.entries(dict).sort((a, b) => b[0].length - a[0].length);
+const RUN = /[぀-ヿ一-鿿・ー]+/g;
+
+/**
+ * One run of Japanese text → English, made only of whole dictionary entries
+ * (fewest pieces), so "アドバンス" is never read as "アド" + "バン" (Van).
+ * Returns null when the run can't be covered.
+ */
+function segment(run, dict) {
+  const best = Array(run.length + 1).fill(null);
+  best[0] = [];
+  for (let i = 0; i < run.length; i++) {
+    if (!best[i]) continue;
+    if (run[i] === "・" || run[i] === "ー") {
+      if (!best[i + 1] || best[i + 1].length > best[i].length) best[i + 1] = best[i];
+      continue;
+    }
+    for (let j = i + 1; j <= run.length; j++) {
+      const en = dict.get(run.slice(i, j));
+      if (en === undefined) continue;
+      const next = en ? [...best[i], en] : best[i];
+      if (!best[j] || best[j].length > next.length) best[j] = next;
+    }
+  }
+  return best[run.length]?.join(" ") ?? null;
+}
+
+/** Unknown Japanese runs in a name (for building the dictionary). */
+export function unknownRuns(name, dictObj) {
+  const dict = new Map(Object.entries(dictObj));
+  return [...name.normalize("NFKC").matchAll(RUN)].map((m) => m[0]).filter((r) => segment(r, dict) === null);
+}
+
+/** Japanese words in grade names → English (see names-ja.mjs). */
+export function translator(dictObj) {
+  const dict = new Map(Object.entries(dictObj));
   return (name) => {
     let s = name.normalize("NFKC");
     // "Lパッケージ (L Package)": the English given next to the Japanese
@@ -24,11 +56,15 @@ export function translator(dict) {
     s = s.replace(/(?:^|\s)([^\s()]*[　-ヿ一-鿿][^()]*?)\s*\(([^()　-ヿ一-鿿]+)\)/g, (m, _jp, en) =>
       /^\s*(\d-door|\d?(AT|MT|CVT|DCT|AMT))\b/.test(en) ? m : ` ${en}`,
     );
-    for (const [jp, en] of entries) s = s.split(jp).join(` ${en} `);
+    s = s.replace(RUN, (run) => {
+      const en = segment(run, dict);
+      return en === null ? run : ` ${en} `;
+    });
     return s
       .replace(/[“”"]/g, "")
       .replace(/\s*・\s*/g, " ")
       .replace(/\s+/g, " ")
+      .replace(/(\d+) th\b/g, "$1th")
       .replace(/\s+\)/g, ")")
       .replace(/\(\s+/g, "(")
       .replace(/^(\d\.\d)(?=[A-Za-z])/, "$1 ")
@@ -85,6 +121,8 @@ export function buildGrades(trims, { translate, prefix = "" }) {
     const en = translate(t.name);
     if (untranslated(en)) problems.push(`untranslated: ${t.name} → ${en}`);
     const s = splitSuffix(en);
+    // A trim with no grade name ("1.5", "2.0 4WD"): the base model
+    if (/^\d\.\d( 4WD)?$/.test(s.base)) s.base = s.base.replace(/^(\d\.\d)/, "$1 Standard");
     const row = {
       ...t,
       order: t.order ?? order,
@@ -92,7 +130,8 @@ export function buildGrades(trims, { translate, prefix = "" }) {
       doors: t.doors ?? s.doors,
       transRaw: t.transRaw ?? s.trans ?? (t.transmission ? TRANS_SHORT[t.transmission] : null),
     };
-    const key = [row.en.toLowerCase(), row.doors, row.transmission, row.fuelType, row.engineCc, row.driveType].join("|");
+    // Engine size to the nearest 50 cc: catalogues list the same engine as 1494 and 1496 cc
+    const key = [row.en.toLowerCase(), row.doors, row.transmission, row.fuelType, row.engineCc ? Math.round(row.engineCc / 50) : null, row.driveType].join("|");
     if (seen.has(key)) return;
     seen.set(key, row);
     rows.push(row);
@@ -134,8 +173,10 @@ export function buildGrades(trims, { translate, prefix = "" }) {
       differs((m) => m.doors) && ((m) => (m.doors ? `${m.doors}-door` : null)),
       differs((m) => m.transRaw) && ((m) => m.transRaw),
       differs((m) => m.fuelType) && ((m) => (m.fuelType === "diesel" ? "Diesel" : m.fuelType === "petrol" ? "Petrol" : m.fuelType)),
-      differs((m) => m.engineCode) && !differs((m) => m.transRaw) && !differs((m) => m.doors) && ((m) => m.engineCode),
     ].filter(Boolean);
+    // Two engines sold under one name ("1.8" = 7A-FE and 4S-FE): the engine code too
+    const label = (u) => parts.map((p) => p(u.main)).join("|");
+    if (differs((m) => m.engineCode) && new Set(group.map(label)).size < group.length) parts.push((m) => m.engineCode);
     for (const u of group) {
       const extra = parts.map((p) => p(u.main)).filter(Boolean);
       if (extra.length) u.name = `${u.name} (${extra.join(", ")})`;

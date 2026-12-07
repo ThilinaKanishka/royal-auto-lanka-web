@@ -166,11 +166,19 @@ This replaces the Phase 3 model and grade tables.
   page says so.
 - **The import does not touch the price, pros or cons** unless the file has
   them, so prices kept up to date in the admin panel aren't overwritten.
-- **Grades are the main trims** as the maker sells them (usually 3 to 7 per
-  generation, e.g. X, G, Z, Hybrid Z). Engine, gearbox and 2WD / 4WD options
-  are **variants** inside a grade and carry the specs (`car_grade_variants`).
-  Packages and special editions are not grades. Each grade has a one-line
-  description (EN / SI / TA); each model has a tagline.
+- **Grades are every grade the maker sold** (changed from "main trims only"),
+  with the exact grade names, package grades and special editions included,
+  e.g. Allion 260: A15, A15 G Package, A18, A18 S Package, A20. Different
+  engines, fuels, gearboxes and door counts are separate grades; when two
+  share a name, the name says which one ("1.0 B (5-door, 5MT)"). Only the
+  **2WD and 4WD versions** of one grade are **variants** (`car_grade_variants`),
+  each with its own specs. The import and the admin refuse any other kind of
+  variant. Grade descriptions (EN / SI / TA) are optional; each model has a tagline.
+- **2WD / 4WD switch:** in the grade comparison table, a grade sold as 2WD and
+  4WD has a small 2WD / 4WD switch under its name; the spec rows show the
+  chosen version. Grade cards show "2WD / 4WD" or "4WD". When a generation has
+  more than 12 grades, a search box filters the grade cards (e.g. "1.3",
+  "Hybrid", "Package").
 - **Pages:** `/tools/grade-comparison` lists every model as a card, grouped by
   brand, with a search box (brand, model or chassis code). A model's page is
   `/tools/grade-comparison/<model>` (newest generation) or
@@ -215,6 +223,56 @@ This replaces the Phase 3 model and grade tables.
   are left empty, never guessed. Rounded catalogue dimensions are left empty.
 - Photos: Wikimedia Commons only, CC BY / BY-SA / CC0 / public domain, with
   author and licence saved as credit.
-- Done: Toyota Vitz, Yaris, Aqua, Passo converted to main grades + variants
-  (data in "Needs review", no photos yet). The full trim lists they came from
-  are kept in `data/vehicle-specs/_all-trims/`.
+- Toyota Vitz, Yaris, Aqua and Passo were rebuilt with the new grades rule
+  from their full trim lists in `data/vehicle-specs/_all-trims/` (not
+  researched again).
+
+#### How the Toyota data is made
+
+- **Tools** (in `scripts/research/`, run on a computer, not part of the
+  website): `carsensor-crawl.mjs` downloads catalogue pages into a cache
+  (politely: 3 at a time with pauses; robots.txt allows /catalog/);
+  `build-carsensor.mjs` turns the cache into spec files using the model list
+  in `toyota-models.mjs`; `commons-photos.mjs` adds Wikimedia Commons photos;
+  `names-ja.mjs` is the Japanese → English dictionary for grade names.
+- **Every trim on Carsensor is a grade.** A trim sold in several facelift
+  periods is kept once, with the specs of its latest period. Engine sizes are
+  compared to the nearest 50 cc (Carsensor lists the same engine as 1494 and
+  1496 cc). The engine size in front of grade names ("1.5 A15") is dropped when
+  every grade stays unique without it.
+- **Left out on purpose:** Welcab (wheelchair, swivel and lift-up seat)
+  conversions and driving-school cars. They are special-purpose conversions of
+  a grade, not grades customers compare, and would double some lists.
+- **Fuel economy:** one test per generation where possible (the one most of its
+  trims have), so "Best" can be marked. Cars from before 1991 used the old
+  "10 mode" test, which isn't stored, so their economy is empty.
+- **Dimensions are empty:** Carsensor rounds them to 10 mm (1695 mm shows as
+  1.70 m), and rounded values are not stored.
+- **Grade names:** Japanese names are translated with the dictionary, using
+  Toyota's English spelling where known. Names to check (spelling not
+  confirmed): Corolla Axio "Luxel Simplea", Starlet "Soleil L Can", Corolla
+  Fielder "X Light", Carina "Jun", Aqua "Lilvie", Vitz "F Amie".
+- **Photos:** the generation's Commons category is found automatically
+  (preferring categories named with the generation or chassis code; categories
+  of other models such as "Yaris Cross" are skipped), then one exterior front,
+  one exterior rear and one interior photo are chosen. Engine bays, details,
+  modified cars, prototypes and photos showing two cars are skipped. Where
+  Commons has only the twin model (Passo C10 = Daihatsu Boon), the twin's photo
+  is used. Please look over the photos before publishing.
+
+#### Not covered by the Japanese catalogues
+
+Carsensor's (and carview's) catalogue starts in about 1987–1989. These
+generations sold from 1980 are not in it and need another source; they are
+listed at the end of the Toyota work below.
+
+#### Toyota progress
+
+- Batch 1 (Starlet, Corolla, Corolla Axio, Corolla Fielder, Sprinter): built,
+  imported as "Needs review". Not in the catalogue: Starlet P60 / P70, Corolla
+  E70 / E80, Sprinter E70 / E80 / E90.
+- Batch 2 (Carina, Corona, Premio, Allion, Belta): built, imported as "Needs
+  review". Not in the catalogue: Carina A60 / T150, Corona T140 / T150.
+- Check a batch is in the database with
+  `npx tsx --env-file=.env.local scripts/research/check-db.mts <file> …`
+  (model, every generation, grade counts and status).

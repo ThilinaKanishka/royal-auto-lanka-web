@@ -23,6 +23,26 @@
       "productionStart": 2020,
       "productionEnd": null,
       "bodyType": "hatchback",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_YARiS_1.5_Z_(XP210_prototype)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Toyota_YARiS_1.5_Z_(XP210_prototype).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_YARIS_G_4WD_(5BA-MXPA10-AHFGB)_with_GR_PARTS.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
