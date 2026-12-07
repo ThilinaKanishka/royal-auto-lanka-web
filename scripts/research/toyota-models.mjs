@@ -490,3 +490,54 @@ MODELS.push(
     ],
   },
 );
+
+// ----------------------------------------------------------------- Batch 10
+MODELS.push(
+  {
+    file: "toyota-estima",
+    model: "Estima",
+    tagline: t("Egg-shaped eight-seat people carrier", "බිත්තර හැඩැති ආසන අටක මිනිස් ප්‍රවාහන රථය", "முட்டை வடிவ எட்டு இருக்கை மக்கள் வாகனம்"),
+    aliases: ["Previa"],
+    gens: [
+      { code: "XR10", src: ["estima/F001"], bodyType: "minivan", localName: "TCR10W", commons: ["Toyota Estima (XR10)", "Toyota Previa (XR10)"] },
+      { code: "XR30", src: ["estima/F002", { s: "estima_hybrid/F001", prefix: "Hybrid" }], bodyType: "minivan", localName: "ACR30W", commons: ["Toyota Estima (XR30)", "Toyota Previa (XR30)"] },
+      { code: "XR50", src: ["estima/F003", { s: "estima_hybrid/F002", prefix: "Hybrid" }], bodyType: "minivan", localName: "ACR50W", commons: ["Toyota Estima (XR50)", "Toyota Previa (XR50)"] },
+    ],
+  },
+  {
+    file: "toyota-estima-emina",
+    model: "Estima Emina",
+    tagline: t("Narrow-body Estima people carrier", "පටු සිරුරු සහිත එස්ටිමා මිනිස් ප්‍රවාහන රථය", "குறுகிய உடல் எஸ்டிமா மக்கள் வாகனம்"),
+    aliases: ["Estima", "Emina"],
+    gens: [{ code: "XR10", src: ["estima_emina/F001"], bodyType: "minivan", localName: "TCR10G", commons: ["Toyota Estima Emina"] }],
+  },
+  {
+    file: "toyota-estima-lucida",
+    model: "Estima Lucida",
+    tagline: t("Narrow-body Estima people carrier", "පටු සිරුරු සහිත එස්ටිමා මිනිස් ප්‍රවාහන රථය", "குறுகிய உடல் எஸ்டிமா மக்கள் வாகனம்"),
+    aliases: ["Estima", "Lucida"],
+    gens: [{ code: "XR10", src: ["estima_lucida/F001"], bodyType: "minivan", localName: "TCR10G", commons: ["Toyota Estima Lucida"] }],
+  },
+  {
+    file: "toyota-alphard",
+    model: "Alphard",
+    tagline: t("Large luxury people carrier", "විශාල සුඛෝපභෝගී මිනිස් ප්‍රවාහන රථය", "பெரிய சொகுசு மக்கள் வாகனம்"),
+    gens: [
+      { code: "AH10", src: ["alphard/F001", { s: "alphard_hybrid/F001", prefix: "Hybrid" }], bodyType: "minivan", localName: "ANH10W", commons: ["Toyota Alphard (AH10)"] },
+      { code: "AH20", src: ["alphard/F002", { s: "alphard_hybrid/F002", prefix: "Hybrid" }], bodyType: "minivan", localName: "ANH20W", commons: ["Toyota Alphard (AH20)"] },
+      { code: "AH30", src: ["alphard/F003"], bodyType: "minivan", localName: "AGH30W", commons: ["Toyota Alphard (AH30)"] },
+      { code: "AH40", src: ["alphard/F004"], bodyType: "minivan", localName: "AAHH40W", commons: ["Toyota Alphard (AH40)"] },
+    ],
+  },
+  {
+    file: "toyota-vellfire",
+    model: "Vellfire",
+    tagline: t("Large luxury people carrier, bolder styling", "නිර්භීත මෝස්තරයක් සහිත විශාල සුඛෝපභෝගී මිනිස් ප්‍රවාහන රථය", "துணிச்சலான வடிவில் பெரிய சொகுசு மக்கள் வாகனம்"),
+    aliases: ["Alphard"],
+    gens: [
+      { code: "AH20", src: ["vellfire/F001", { s: "vellfire_hybrid/F001", prefix: "Hybrid" }], bodyType: "minivan", localName: "ANH20W", commons: ["Toyota Vellfire (AH20)"] },
+      { code: "AH30", src: ["vellfire/F002"], bodyType: "minivan", localName: "AGH30W", commons: ["Toyota Vellfire (AH30)"] },
+      { code: "AH40", src: ["vellfire/F003"], bodyType: "minivan", localName: "TAHA40W", commons: ["Toyota Vellfire (AH40)", "Toyota Alphard (AH40)"] },
+    ],
+  },
+);

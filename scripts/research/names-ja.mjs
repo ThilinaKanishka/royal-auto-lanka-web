@@ -320,6 +320,12 @@ export const NAMES_JA = {
   "クエロ": "Cuero",
   "ダイス": "Dice",
   "ジュノ": "Juno",
+  "プレミア": "Premier",
+  "アルカンターラバージョン": "Alcantara Version",
+  "トレゾア": "Tresor",
+  "デュアル": "Dual",
+  "プレミアムシートパッケージ": "Premium Seat Package",
+  "スペーシャス": "Spacious",
 };
 
 /** Welfare (Welcab) and driving-school conversions are not grades: they are left out. */
