@@ -394,3 +394,45 @@ MODELS.push(
     gens: [{ code: "E120", src: ["alex/F001"], bodyType: "hatchback", localName: "NZE121", commons: ["Toyota Allex"] }],
   },
 );
+
+// ------------------------------------------------------------------ Batch 8
+MODELS.push(
+  {
+    file: "toyota-corolla-spacio",
+    model: "Corolla Spacio",
+    tagline: t("Compact Corolla people carrier", "සංයුක්ත කොරොලා මිනිස් ප්‍රවාහන රථය", "சிறிய கொரோலா மக்கள் வாகனம்"),
+    aliases: ["Corolla Verso"],
+    gens: [
+      { code: "E110", src: ["corolla_spacio/F001"], bodyType: "minivan", localName: "AE111N", commons: ["Toyota Corolla Spacio (E110)", "Toyota Corolla Spacio"] },
+      { code: "E120", src: ["corolla_spacio/F002"], bodyType: "minivan", localName: "NZE121N", commons: ["Toyota Corolla Spacio (E120)", "Toyota Corolla Verso (E120)"] },
+    ],
+  },
+  {
+    file: "toyota-spade",
+    model: "Spade",
+    tagline: t("Tall small car with a big sliding door", "විශාල ලිස්සන දොරක් සහිත උස කුඩා රථය", "பெரிய சறுக்கு கதவுடன் உயரமான சிறிய கார்"),
+    aliases: ["Porte"],
+    gens: [{ code: "XP140", src: ["spade/F001"], bodyType: "minivan", localName: "NCP141", commons: ["Toyota Spade"] }],
+  },
+  {
+    file: "toyota-funcargo",
+    model: "Funcargo",
+    tagline: t("Boxy small car with a huge load space", "විශාල බඩු ඉඩක් සහිත කොටු හැඩැති කුඩා රථය", "பெரிய சரக்கு இடம் கொண்ட பெட்டி வடிவ சிறிய கார்"),
+    aliases: ["Yaris Verso"],
+    gens: [{ code: "XP20", src: ["funcargo/F001"], bodyType: "minivan", localName: "NCP20", commons: ["Toyota Funcargo", "Toyota Yaris Verso"] }],
+  },
+  {
+    file: "toyota-corolla-wagon",
+    model: "Corolla Wagon",
+    tagline: t("Practical Corolla estate", "ප්‍රායෝගික කොරොලා වැගන් රථය", "நடைமுறை கொரோலா வேகன்"),
+    aliases: ["Corolla", "100 wagon"],
+    gens: [{ code: "E100", src: ["corolla_wgn/F001"], bodyType: "wagon", localName: "AE100G", commons: ["Toyota Corolla (E100) wagon", "Toyota Corolla Wagon (E100)"] }],
+  },
+  {
+    file: "toyota-corolla-touring",
+    model: "Corolla Touring",
+    tagline: t("Corolla station wagon, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් කොරොලා ස්ටේෂන් වැගන් රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் கொரோலா ஸ்டேஷன் வேகன்"),
+    aliases: ["Corolla Touring Sports", "Corolla wagon"],
+    gens: [{ code: "E210", src: ["corolla_touring/F001"], bodyType: "wagon", localName: "ZWE211W", commons: ["Toyota Corolla Touring", "Toyota Corolla (E210) wagon"] }],
+  },
+);

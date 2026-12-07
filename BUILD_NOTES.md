@@ -301,3 +301,6 @@ listed at the end of the Toyota work below.
 - Batch 7 (ist, bB, Corolla Rumion, Corolla Runx, Allex): built, imported as
   "Needs review". Photos for batches 1 and 2 imported (Corona Premio T210 has
   none on Commons).
+- Batch 8 (Corolla Spacio, Spade, Funcargo, Corolla Wagon, Corolla Touring):
+  built, imported as "Needs review". Corolla Wagon is the 1991–2002 E100
+  wagon; Corolla Touring the 2019– E210 wagon.
