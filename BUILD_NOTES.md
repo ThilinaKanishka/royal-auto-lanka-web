@@ -304,3 +304,6 @@ listed at the end of the Toyota work below.
 - Batch 8 (Corolla Spacio, Spade, Funcargo, Corolla Wagon, Corolla Touring):
   built, imported as "Needs review". Corolla Wagon is the 1991–2002 E100
   wagon; Corolla Touring the 2019– E210 wagon.
+- Batch 9 (Sienta, Isis, Roomy, Tank, FJ Cruiser, Crown Majesta): built,
+  imported as "Needs review". Roomy and Tank are the same car sold by two
+  Toyota dealer chains (Tank ended 2020); both are listed.

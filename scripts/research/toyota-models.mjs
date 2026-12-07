@@ -436,3 +436,57 @@ MODELS.push(
     gens: [{ code: "E210", src: ["corolla_touring/F001"], bodyType: "wagon", localName: "ZWE211W", commons: ["Toyota Corolla Touring", "Toyota Corolla (E210) wagon"] }],
   },
 );
+
+// ------------------------------------------------------------------ Batch 9
+MODELS.push(
+  {
+    file: "toyota-sienta",
+    model: "Sienta",
+    tagline: t("Compact seven-seater with sliding doors", "ලිස්සන දොරවල් සහිත සංයුක්ත ආසන හතක රථය", "சறுக்கு கதவுகளுடன் சிறிய ஏழு இருக்கை வாகனம்"),
+    gens: [
+      { code: "XP80", src: ["sienta/F001"], bodyType: "minivan", localName: "NCP81G", commons: ["Toyota Sienta (XP80)"] },
+      { code: "XP170", src: ["sienta/F002"], bodyType: "minivan", localName: "NHP170G", commons: ["Toyota Sienta (XP170)"] },
+      { code: "XP210", src: ["sienta/F003"], bodyType: "minivan", localName: "MXPL10G", commons: ["Toyota Sienta (XP210)"] },
+    ],
+  },
+  {
+    file: "toyota-isis",
+    model: "Isis",
+    tagline: t("Seven-seater with a pillarless sliding door", "කණුවක් නැති ලිස්සන දොරක් සහිත ආසන හතක රථය", "தூண் இல்லாத சறுக்கு கதவுடன் ஏழு இருக்கை வாகனம்"),
+    gens: [{ code: "XM10", src: ["isis/F001"], bodyType: "minivan", localName: "ANM10W", commons: ["Toyota Isis"] }],
+  },
+  {
+    file: "toyota-roomy",
+    model: "Roomy",
+    tagline: t("Small, tall car with sliding doors", "ලිස්සන දොරවල් සහිත කුඩා, උස රථය", "சறுக்கு கதவுகளுடன் சிறிய, உயரமான கார்"),
+    aliases: ["Daihatsu Thor"],
+    gens: [{ code: "M900", src: ["roomy/F001"], bodyType: "minivan", localName: "M900A", commons: ["Toyota Roomy", "Daihatsu Thor"] }],
+  },
+  {
+    file: "toyota-tank",
+    model: "Tank",
+    tagline: t("Small, tall car with sliding doors", "ලිස්සන දොරවල් සහිත කුඩා, උස රථය", "சறுக்கு கதவுகளுடன் சிறிய, உயரமான கார்"),
+    aliases: ["Roomy", "Daihatsu Thor"],
+    gens: [{ code: "M900", src: ["tank/F001"], bodyType: "minivan", localName: "M900A", commons: ["Toyota Tank", "Daihatsu Thor"] }],
+  },
+  {
+    file: "toyota-fj-cruiser",
+    model: "FJ Cruiser",
+    slug: "toyota-fj-cruiser",
+    tagline: t("Retro-style off-road SUV", "පැරණි මෝස්තරයේ මාර්ගයෙන් පිටත SUV රථය", "பழைய பாணி ஆஃப்-ரோடு SUV"),
+    gens: [{ code: "XJ10", src: ["fj_cruiser/F001"], bodyType: "suv", localName: "GSJ15W", commons: ["Toyota FJ Cruiser"] }],
+  },
+  {
+    file: "toyota-crown-majesta",
+    model: "Crown Majesta",
+    tagline: t("The largest, most luxurious Crown", "විශාලතම, වඩාත්ම සුඛෝපභෝගී ක්‍රවුන් රථය", "மிகப் பெரிய, மிகவும் சொகுசான கிரவுன்"),
+    gens: [
+      { code: "S140", src: ["crown_majesta/F001"], bodyType: "sedan", localName: "UZS141", commons: ["Toyota Crown Majesta (S140)"] },
+      { code: "S150", src: ["crown_majesta/F002"], bodyType: "sedan", localName: "UZS151", commons: ["Toyota Crown Majesta (S150)"] },
+      { code: "S170", src: ["crown_majesta/F003"], bodyType: "sedan", localName: "UZS171", commons: ["Toyota Crown Majesta (S170)"] },
+      { code: "S180", src: ["crown_majesta/F004"], bodyType: "sedan", localName: "UZS186", commons: ["Toyota Crown Majesta (S180)"] },
+      { code: "S200", src: ["crown_majesta/F005"], bodyType: "sedan", localName: "URS206", commons: ["Toyota Crown Majesta (S200)"] },
+      { code: "S210", src: ["crown_majesta/F006"], bodyType: "sedan", localName: "GWS214", commons: ["Toyota Crown Majesta (S210)"] },
+    ],
+  },
+);
