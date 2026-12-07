@@ -1,0 +1,156 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "WiLL Vi",
+  "slug": "toyota-will-vi",
+  "tagline": {
+    "en": "Quirky retro-style small sedan",
+    "si": "විශේෂ පැරණි මෝස්තරයේ කුඩා සෙඩාන් රථය",
+    "ta": "தனித்துவமான பழைய பாணி சிறிய செடான்"
+  },
+  "generations": [
+    {
+      "code": "XP10",
+      "chassisCodes": [
+        "NCP19"
+      ],
+      "localName": "NCP19",
+      "productionStart": 2000,
+      "productionEnd": 2001,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Standard",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 123,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Canvas Top",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 123,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

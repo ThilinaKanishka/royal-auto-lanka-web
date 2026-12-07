@@ -237,3 +237,65 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 5
+MODELS.push(
+  {
+    file: "toyota-will-vi",
+    model: "WiLL Vi",
+    slug: "toyota-will-vi",
+    tagline: t("Quirky retro-style small sedan", "විශේෂ පැරණි මෝස්තරයේ කුඩා සෙඩාන් රථය", "தனித்துவமான பழைய பாணி சிறிய செடான்"),
+    gens: [{ code: "XP10", src: ["will_vi/F001"], bodyType: "sedan", localName: "NCP19", commons: ["Toyota WiLL Vi"] }],
+  },
+  {
+    file: "toyota-will-vs",
+    model: "WiLL VS",
+    slug: "toyota-will-vs",
+    tagline: t("Sharp-styled sporty hatchback", "තියුණු මෝස්තරයේ ක්‍රීඩාමය හැච්බැක් රථය", "கூர்மையான வடிவ ஸ்போர்ட்டி ஹேட்ச்பேக்"),
+    gens: [{ code: "E120", src: ["will_vs/F001"], bodyType: "hatchback", localName: "ZZE127", commons: ["Toyota WiLL VS"] }],
+  },
+  {
+    file: "toyota-will-cypha",
+    model: "WiLL Cypha",
+    slug: "toyota-will-cypha",
+    tagline: t("Small, unusual-looking hatchback", "කුඩා, අසාමාන්‍ය පෙනුමක් ඇති හැච්බැක් රථය", "சிறிய, வித்தியாசமான தோற்ற ஹேட்ச்பேக்"),
+    gens: [{ code: "XP70", src: ["will_cypha/F001"], bodyType: "hatchback", localName: "NCP70", commons: ["Toyota WiLL Cypha"] }],
+  },
+  {
+    file: "toyota-raum",
+    model: "Raum",
+    tagline: t("Compact car with sliding doors", "ලිස්සන දොරවල් සහිත සංයුක්ත රථය", "சறுக்கு கதவுகளுடன் கூடிய சிறிய கார்"),
+    gens: [
+      { code: "XZ10", src: ["raum/F001"], bodyType: "minivan", localName: "EXZ10", commons: ["Toyota Raum (Z10)", "Toyota Raum"] },
+      { code: "XZ20", src: ["raum/F002"], bodyType: "minivan", localName: "NCZ20", commons: ["Toyota Raum (Z20)", "Toyota Raum"] },
+    ],
+  },
+  {
+    file: "toyota-porte",
+    model: "Porte",
+    tagline: t("Tall small car with a big sliding door", "විශාල ලිස්සන දොරක් සහිත උස කුඩා රථය", "பெரிய சறுக்கு கதவுடன் உயரமான சிறிய கார்"),
+    gens: [
+      { code: "XP10", src: ["porte/F001"], bodyType: "minivan", localName: "NNP10", commons: ["Toyota Porte (XP10)", "Toyota Porte"] },
+      { code: "XP140", src: ["porte/F002"], bodyType: "minivan", localName: "NCP141", commons: ["Toyota Porte (XP140)", "Toyota Porte"] },
+    ],
+  },
+  {
+    file: "toyota-ractis",
+    model: "Ractis",
+    tagline: t("Roomy, practical small hatchback", "ඉඩකඩ සහිත, ප්‍රායෝගික කුඩා හැච්බැක් රථය", "விசாலமான, நடைமுறை சிறிய ஹேட்ச்பேக்"),
+    aliases: ["Verso-S"],
+    gens: [
+      { code: "XP100", src: ["ractis/F001"], bodyType: "hatchback", localName: "NCP100", commons: ["Toyota Ractis (XP100)"] },
+      { code: "XP120", src: ["ractis/F002"], bodyType: "hatchback", localName: "NCP120", commons: ["Toyota Ractis (XP120)"] },
+    ],
+  },
+  {
+    file: "toyota-auris",
+    model: "Auris",
+    tagline: t("Practical Corolla-based hatchback", "කොරොලා මත පදනම් වූ ප්‍රායෝගික හැච්බැක් රථය", "கொரோலா அடிப்படையிலான நடைமுறை ஹேட்ச்பேக்"),
+    gens: [
+      { code: "E150", src: ["auris/F001"], bodyType: "hatchback", localName: "NZE151", commons: ["Toyota Auris (E150)"] },
+      { code: "E180", src: ["auris/F002"], bodyType: "hatchback", localName: "NZE181", commons: ["Toyota Auris (E180)"] },
+    ],
+  },
+);

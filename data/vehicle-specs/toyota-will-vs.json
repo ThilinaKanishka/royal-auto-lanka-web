@@ -1,0 +1,401 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "WiLL VS",
+  "slug": "toyota-will-vs",
+  "tagline": {
+    "en": "Sharp-styled sporty hatchback",
+    "si": "තියුණු මෝස්තරයේ ක්‍රීඩාමය හැච්බැක් රථය",
+    "ta": "கூர்மையான வடிவ ஸ்போர்ட்டி ஹேட்ச்பேக்"
+  },
+  "generations": [
+    {
+      "code": "E120",
+      "chassisCodes": [
+        "NZE127",
+        "ZZE127",
+        "ZZE128",
+        "ZZE129"
+      ],
+      "localName": "ZZE127",
+      "productionStart": 2001,
+      "productionEnd": 2004,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.5 VVT-i",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 143,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false
+          }
+        },
+        {
+          "name": "1.5 White Pearl Limited",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 143,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false
+          }
+        },
+        {
+          "name": "1.8 VVT-i",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 100,
+              "torqueNm": 171,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true
+          }
+        },
+        {
+          "name": "1.8 VVTL-i (6MT)",
+          "variants": [
+            {
+              "engineCode": "2ZZ-GE",
+              "engineCc": 1795,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 180,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true
+          }
+        },
+        {
+          "name": "1.8 Red Special",
+          "variants": [
+            {
+              "engineCode": "2ZZ-GE",
+              "engineCc": 1795,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 180,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true
+          }
+        },
+        {
+          "name": "1.8 White Special",
+          "variants": [
+            {
+              "engineCode": "2ZZ-GE",
+              "engineCc": 1795,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 180,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true
+          }
+        },
+        {
+          "name": "1.8 VVTL-i (4AT)",
+          "variants": [
+            {
+              "engineCode": "2ZZ-GE",
+              "engineCc": 1795,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 180,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true
+          }
+        }
+      ]
+    }
+  ]
+}

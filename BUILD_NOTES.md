@@ -291,3 +291,7 @@ listed at the end of the Toyota work below.
   catalogue: Chaser / Cresta X60 / X70.
 - Grade names always start with the engine size ("1.5 Hybrid DX", not
   "Hybrid 1.5 DX").
+- Batch 5 (WiLL Vi, WiLL VS, WiLL Cypha, Raum, Porte, Ractis, Auris): built,
+  imported as "Needs review". The three WiLL cars are separate models.
+  Uncertain names: Porte "à la Mode Deux / Trois", Auris "Char's Custom
+  Auris" (Gundam tie-in).

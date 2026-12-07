@@ -296,6 +296,25 @@ export const NAMES_JA = {
   "オフロードパッケージ": "Off-road Package",
   "ファイナル": "Final",
   "レッド": "Red",
+  // Batch 5: WiLL, Raum, Porte, Ractis, Auris
+  "セパレート": "Separate",
+  "ペア": "Pair",
+  "ベンチ": "Bench",
+  "レピス": "Lepis",
+  "アクアセレクション": "Aqua Selection",
+  "グレージュセレクション": "Greige Selection",
+  "ラ": "la",
+  "モード": "Mode",
+  "ドゥ": "Deux",
+  "トロワ": "Trois",
+  "パノラマパッケージ": "Panorama Package",
+  "エレガントエディション": "Elegant Edition",
+  "チェックデザインバージョン": "Check Design Version",
+  "ネイビーブルーバージョン": "Navy Blue Version",
+  "フラットデッキ": "Flat Deck",
+  "シャア専用オーリス": "Char's Custom Auris",
+  "モカセレクション": "Mocha Selection",
+  "ブラッキッシュ": "Blackish",
 };
 
 /** Welfare (Welcab) and driving-school conversions are not grades: they are left out. */
