@@ -298,3 +298,19 @@ listed at the end of the Toyota work below.
 - Batch 6 (Wish, Prius Alpha, Caldina, Corsa, Tercel): built, imported as
   "Needs review". Where a grade's 4WD was sold with two gearboxes but its 2WD
   with one, the second 4WD is its own grade ("2.0 CZ 4WD" next to "2.0 CZ").
+- Batch 7 (ist, bB, Corolla Rumion, Corolla Runx, Allex): built, imported as
+  "Needs review". Photos for batches 1 and 2 imported (Corona Premio T210 has
+  none on Commons).
+- Batch 8 (Corolla Spacio, Spade, Funcargo, Corolla Wagon, Corolla Touring):
+  built, imported as "Needs review". Corolla Wagon is the 1991–2002 E100
+  wagon; Corolla Touring the 2019– E210 wagon.
+- Batch 9 (Sienta, Isis, Roomy, Tank, FJ Cruiser, Crown Majesta): built,
+  imported as "Needs review". Roomy and Tank are the same car sold by two
+  Toyota dealer chains (Tank ended 2020); both are listed.
+- Batch 10 (Estima, Estima Emina, Estima Lucida, Alphard, Vellfire): built,
+  imported as "Needs review" (checked: 12 generations, 451 grades). Estima
+  Emina and Lucida are the narrow-body XR10 Estimas, kept as their own models.
+- Photos are still missing for batches 3–10 (and Starlet, Premio T240 /
+  T260): run `commons-photos.mjs` on those files, then import again.
+- The database is a local Supabase (`npx supabase start`), so Docker Desktop
+  must be running before `npm run import-specs` ("fetch failed" otherwise).

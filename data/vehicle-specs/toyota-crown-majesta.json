@@ -1,0 +1,3639 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Crown Majesta",
+  "tagline": {
+    "en": "The largest, most luxurious Crown",
+    "si": "විශාලතම, වඩාත්ම සුඛෝපභෝගී ක්‍රවුන් රථය",
+    "ta": "மிகப் பெரிய, மிகவும் சொகுசான கிரவுன்"
+  },
+  "generations": [
+    {
+      "code": "S140",
+      "chassisCodes": [
+        "JZS147",
+        "JZS149",
+        "UZS141",
+        "UZS143",
+        "UZS145"
+      ],
+      "localName": "UZS141",
+      "productionStart": 1991,
+      "productionEnd": 1995,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "B Type",
+          "variants": [
+            {
+              "engineCode": "2JZ-GE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 169.2,
+              "torqueNm": 284,
+              "fuelEconomy": {
+                "kmpl": 8,
+                "mode": "10-15"
+              },
+              "weightKg": 1650,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "A Type S",
+          "variants": [
+            {
+              "engineCode": "2JZ-GE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 169.2,
+              "torqueNm": 284,
+              "fuelEconomy": {
+                "kmpl": 8,
+                "mode": "10-15"
+              },
+              "weightKg": 1600,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "A Type",
+          "variants": [
+            {
+              "engineCode": "2JZ-GE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 169.2,
+              "torqueNm": 284,
+              "weightKg": 1640,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": true,
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "B Type with Electro Multivision",
+          "variants": [
+            {
+              "engineCode": "2JZ-GE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 169.2,
+              "torqueNm": 284,
+              "weightKg": 1670,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true
+          }
+        },
+        {
+          "name": "C Type with Electro Multivision",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 191.2,
+              "torqueNm": 353,
+              "fuelEconomy": {
+                "kmpl": 7.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true
+          }
+        },
+        {
+          "name": "C Type",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 191.2,
+              "torqueNm": 353,
+              "fuelEconomy": {
+                "kmpl": 7.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1670,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 353,
+              "fuelEconomy": {
+                "kmpl": 7,
+                "mode": "10-15"
+              },
+              "weightKg": 1780,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "C Type S",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 191.2,
+              "torqueNm": 353,
+              "fuelEconomy": {
+                "kmpl": 7.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1640,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "C Type i-Four Active 4WS 4WD",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 353,
+              "fuelEconomy": {
+                "kmpl": 6.7,
+                "mode": "10-15"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "C Type 3.5 Million Sales Anniversary",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 191.2,
+              "torqueNm": 353,
+              "weightKg": 1670,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "navigation": false
+          }
+        }
+      ]
+    },
+    {
+      "code": "S150",
+      "chassisCodes": [
+        "JZS155",
+        "UZS151",
+        "UZS155",
+        "UZS157"
+      ],
+      "localName": "UZS151",
+      "productionStart": 1995,
+      "productionEnd": 1999,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "E Type",
+          "variants": [
+            {
+              "engineCode": "2JZ-GE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 161.8,
+              "torqueNm": 294,
+              "fuelEconomy": {
+                "kmpl": 9,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "A Type",
+          "variants": [
+            {
+              "engineCode": "2JZ-GE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 161.8,
+              "torqueNm": 294,
+              "fuelEconomy": {
+                "kmpl": 9,
+                "mode": "10-15"
+              },
+              "weightKg": 1630,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "F Type",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1650,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "C Type",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1680,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 7.3,
+                "mode": "10-15"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "C Type GPS Voice Navigation EMV",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1700,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "S170",
+      "chassisCodes": [
+        "JZS177",
+        "UZS171",
+        "UZS173",
+        "UZS175"
+      ],
+      "localName": "UZS171",
+      "productionStart": 1999,
+      "productionEnd": 2004,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "3.0 A Type",
+          "variants": [
+            {
+              "engineCode": "2JZ-FSE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 161.8,
+              "torqueNm": 294,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1660,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "3.0 C Type",
+          "variants": [
+            {
+              "engineCode": "2JZ-FSE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 161.8,
+              "torqueNm": 294,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1680,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "3.0 C Type 10th Anniversary Edition",
+          "variants": [
+            {
+              "engineCode": "2JZ-FSE",
+              "engineCc": 2997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 161.8,
+              "torqueNm": 294,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1710,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "navigation": true
+          }
+        },
+        {
+          "name": "4.0 A Type",
+          "variants": [
+            {
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 8.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1660,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "4.0 C Type",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 8.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1700,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 7.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1780,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "4.0 C Type 10th Anniversary Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 8.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1730,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1UZ-FE",
+              "engineCc": 3968,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 402,
+              "fuelEconomy": {
+                "kmpl": 7.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "navigation": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "S180",
+      "chassisCodes": [
+        "UZS186",
+        "UZS187"
+      ],
+      "localName": "UZS186",
+      "productionStart": 2004,
+      "productionEnd": 2009,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "A Type",
+          "variants": [
+            {
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1670,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "C Type",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 8.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1760,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": true
+          }
+        },
+        {
+          "name": "C Type F Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1710,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1780,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": true
+          }
+        },
+        {
+          "name": "C Type F Package 60th Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1710,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1780,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": true
+          }
+        },
+        {
+          "name": "A Type Supercharger",
+          "variants": [
+            {
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 250.1,
+              "torqueNm": 540,
+              "weightKg": 1690,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "C Type Supercharger",
+          "variants": [
+            {
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 250.1,
+              "torqueNm": 540,
+              "weightKg": 1710,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": true
+          }
+        },
+        {
+          "name": "C Type F Package Supercharger",
+          "variants": [
+            {
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 250.1,
+              "torqueNm": 540,
+              "weightKg": 1730,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "S200",
+      "chassisCodes": [
+        "URS206",
+        "UZS207"
+      ],
+      "localName": "URS206",
+      "productionStart": 2009,
+      "productionEnd": 2013,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "rear_entertainment",
+          "section": "comfort",
+          "label": {
+            "en": "Rear-seat screen",
+            "si": "පසු ආසන තිරය",
+            "ta": "பின் இருக்கை திரை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "i-Four 4WD",
+          "variants": [
+            {
+              "engineCode": "3UZ-FE",
+              "engineCc": 4292,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 205.9,
+              "torqueNm": 430,
+              "fuelEconomy": {
+                "kmpl": 8.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": false
+          }
+        },
+        {
+          "name": "A Type",
+          "variants": [
+            {
+              "engineCode": "1UR-FSE",
+              "engineCc": 4608,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 255.2,
+              "torqueNm": 460,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1750,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "front_seat_heaters": false,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "A Type L Package",
+          "variants": [
+            {
+              "engineCode": "1UR-FSE",
+              "engineCc": 4608,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 255.2,
+              "torqueNm": 460,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1770,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "C Type",
+          "variants": [
+            {
+              "engineCode": "1UR-FSE",
+              "engineCc": 4608,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 255.2,
+              "torqueNm": 460,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1770,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Type",
+          "variants": [
+            {
+              "engineCode": "1UR-FSE",
+              "engineCc": 4608,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 255.2,
+              "torqueNm": 460,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1780,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Type F Package",
+          "variants": [
+            {
+              "engineCode": "1UR-FSE",
+              "engineCc": 4608,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 255.2,
+              "torqueNm": 460,
+              "fuelEconomy": {
+                "kmpl": 9.1,
+                "mode": "10-15"
+              },
+              "weightKg": 1820,
+              "seats": 4
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "rear_entertainment": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "S210",
+      "chassisCodes": [
+        "AWS215",
+        "GWS214"
+      ],
+      "localName": "GWS214",
+      "productionStart": 2013,
+      "productionEnd": 2018,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Four 4WD",
+          "variants": [
+            {
+              "engineCode": "2AR-FSE",
+              "engineCc": 2493,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 130.9,
+              "torqueNm": 221,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "JC08"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Four J Frontier 4WD",
+          "variants": [
+            {
+              "engineCode": "2AR-FSE",
+              "engineCc": 2493,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 130.9,
+              "torqueNm": 221,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "JC08"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Standard",
+          "variants": [
+            {
+              "engineCode": "2GR-FXE",
+              "engineCc": 3456,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 214.8,
+              "torqueNm": 354,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1810,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "F Version",
+          "variants": [
+            {
+              "engineCode": "2GR-FXE",
+              "engineCc": 3456,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 214.8,
+              "torqueNm": 354,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1830,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "F Version J Frontier",
+          "variants": [
+            {
+              "engineCode": "2GR-FXE",
+              "engineCc": 3456,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 214.8,
+              "torqueNm": 354,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1830,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        }
+      ]
+    }
+  ]
+}

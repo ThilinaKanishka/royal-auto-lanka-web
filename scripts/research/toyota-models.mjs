@@ -348,3 +348,196 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 7
+MODELS.push(
+  {
+    file: "toyota-ist",
+    model: "ist",
+    slug: "toyota-ist",
+    tagline: t("Small hatchback with a raised, SUV-like look", "උස් SUV පෙනුමක් ඇති කුඩා හැච්බැක් රථය", "SUV போன்ற உயர்ந்த தோற்ற சிறிய ஹேட்ச்பேக்"),
+    aliases: ["Scion xA", "Urban Cruiser"],
+    gens: [
+      { code: "XP60", src: ["ist/F001"], bodyType: "hatchback", localName: "NCP61", commons: ["Toyota ist (XP60)", "Toyota ist"] },
+      { code: "XP110", src: ["ist/F002"], bodyType: "hatchback", localName: "NCP110", commons: ["Toyota ist (XP110)", "Toyota Urban Cruiser"] },
+    ],
+  },
+  {
+    file: "toyota-bb",
+    model: "bB",
+    slug: "toyota-bb",
+    tagline: t("Boxy, roomy small car", "කොටු හැඩැති, ඉඩකඩ සහිත කුඩා රථය", "பெட்டி வடிவ, விசாலமான சிறிய கார்"),
+    aliases: ["Scion xB"],
+    gens: [
+      { code: "XP30", src: ["bb/F001"], bodyType: "hatchback", localName: "NCP31", commons: ["Toyota bB (XP30)", "Toyota bB"] },
+      { code: "QNC20", src: ["bb/F002"], bodyType: "hatchback", localName: "QNC21", commons: ["Toyota bB (QNC20)", "Toyota bB"] },
+    ],
+  },
+  {
+    file: "toyota-corolla-rumion",
+    model: "Corolla Rumion",
+    tagline: t("Boxy, roomy Corolla hatchback", "කොටු හැඩැති, ඉඩකඩ සහිත කොරොලා හැච්බැක් රථය", "பெட்டி வடிவ, விசாலமான கொரோலா ஹேட்ச்பேக்"),
+    aliases: ["Scion xB", "Rumion"],
+    gens: [{ code: "E150", src: ["corolla_rumion/F001"], bodyType: "hatchback", localName: "NZE151N", commons: ["Toyota Corolla Rumion"] }],
+  },
+  {
+    file: "toyota-corolla-runx",
+    model: "Corolla Runx",
+    tagline: t("Corolla hatchback", "කොරොලා හැච්බැක් රථය", "கொரோலா ஹேட்ச்பேக்"),
+    aliases: ["Corolla", "Runx"],
+    gens: [{ code: "E120", src: ["corolla_runx/F001"], bodyType: "hatchback", localName: "NZE121", commons: ["Toyota Corolla Runx", "Toyota Corolla (E120) hatchback"] }],
+  },
+  {
+    file: "toyota-allex",
+    model: "Allex",
+    tagline: t("Sporty Corolla hatchback", "ක්‍රීඩාමය කොරොලා හැච්බැක් රථය", "ஸ்போர்ட்டி கொரோலா ஹேட்ச்பேக்"),
+    gens: [{ code: "E120", src: ["alex/F001"], bodyType: "hatchback", localName: "NZE121", commons: ["Toyota Allex"] }],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 8
+MODELS.push(
+  {
+    file: "toyota-corolla-spacio",
+    model: "Corolla Spacio",
+    tagline: t("Compact Corolla people carrier", "සංයුක්ත කොරොලා මිනිස් ප්‍රවාහන රථය", "சிறிய கொரோலா மக்கள் வாகனம்"),
+    aliases: ["Corolla Verso"],
+    gens: [
+      { code: "E110", src: ["corolla_spacio/F001"], bodyType: "minivan", localName: "AE111N", commons: ["Toyota Corolla Spacio (E110)", "Toyota Corolla Spacio"] },
+      { code: "E120", src: ["corolla_spacio/F002"], bodyType: "minivan", localName: "NZE121N", commons: ["Toyota Corolla Spacio (E120)", "Toyota Corolla Verso (E120)"] },
+    ],
+  },
+  {
+    file: "toyota-spade",
+    model: "Spade",
+    tagline: t("Tall small car with a big sliding door", "විශාල ලිස්සන දොරක් සහිත උස කුඩා රථය", "பெரிய சறுக்கு கதவுடன் உயரமான சிறிய கார்"),
+    aliases: ["Porte"],
+    gens: [{ code: "XP140", src: ["spade/F001"], bodyType: "minivan", localName: "NCP141", commons: ["Toyota Spade"] }],
+  },
+  {
+    file: "toyota-funcargo",
+    model: "Funcargo",
+    tagline: t("Boxy small car with a huge load space", "විශාල බඩු ඉඩක් සහිත කොටු හැඩැති කුඩා රථය", "பெரிய சரக்கு இடம் கொண்ட பெட்டி வடிவ சிறிய கார்"),
+    aliases: ["Yaris Verso"],
+    gens: [{ code: "XP20", src: ["funcargo/F001"], bodyType: "minivan", localName: "NCP20", commons: ["Toyota Funcargo", "Toyota Yaris Verso"] }],
+  },
+  {
+    file: "toyota-corolla-wagon",
+    model: "Corolla Wagon",
+    tagline: t("Practical Corolla estate", "ප්‍රායෝගික කොරොලා වැගන් රථය", "நடைமுறை கொரோலா வேகன்"),
+    aliases: ["Corolla", "100 wagon"],
+    gens: [{ code: "E100", src: ["corolla_wgn/F001"], bodyType: "wagon", localName: "AE100G", commons: ["Toyota Corolla (E100) wagon", "Toyota Corolla Wagon (E100)"] }],
+  },
+  {
+    file: "toyota-corolla-touring",
+    model: "Corolla Touring",
+    tagline: t("Corolla station wagon, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් කොරොලා ස්ටේෂන් වැගන් රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் கொரோலா ஸ்டேஷன் வேகன்"),
+    aliases: ["Corolla Touring Sports", "Corolla wagon"],
+    gens: [{ code: "E210", src: ["corolla_touring/F001"], bodyType: "wagon", localName: "ZWE211W", commons: ["Toyota Corolla Touring", "Toyota Corolla (E210) wagon"] }],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 9
+MODELS.push(
+  {
+    file: "toyota-sienta",
+    model: "Sienta",
+    tagline: t("Compact seven-seater with sliding doors", "ලිස්සන දොරවල් සහිත සංයුක්ත ආසන හතක රථය", "சறுக்கு கதவுகளுடன் சிறிய ஏழு இருக்கை வாகனம்"),
+    gens: [
+      { code: "XP80", src: ["sienta/F001"], bodyType: "minivan", localName: "NCP81G", commons: ["Toyota Sienta (XP80)"] },
+      { code: "XP170", src: ["sienta/F002"], bodyType: "minivan", localName: "NHP170G", commons: ["Toyota Sienta (XP170)"] },
+      { code: "XP210", src: ["sienta/F003"], bodyType: "minivan", localName: "MXPL10G", commons: ["Toyota Sienta (XP210)"] },
+    ],
+  },
+  {
+    file: "toyota-isis",
+    model: "Isis",
+    tagline: t("Seven-seater with a pillarless sliding door", "කණුවක් නැති ලිස්සන දොරක් සහිත ආසන හතක රථය", "தூண் இல்லாத சறுக்கு கதவுடன் ஏழு இருக்கை வாகனம்"),
+    gens: [{ code: "XM10", src: ["isis/F001"], bodyType: "minivan", localName: "ANM10W", commons: ["Toyota Isis"] }],
+  },
+  {
+    file: "toyota-roomy",
+    model: "Roomy",
+    tagline: t("Small, tall car with sliding doors", "ලිස්සන දොරවල් සහිත කුඩා, උස රථය", "சறுக்கு கதவுகளுடன் சிறிய, உயரமான கார்"),
+    aliases: ["Daihatsu Thor"],
+    gens: [{ code: "M900", src: ["roomy/F001"], bodyType: "minivan", localName: "M900A", commons: ["Toyota Roomy", "Daihatsu Thor"] }],
+  },
+  {
+    file: "toyota-tank",
+    model: "Tank",
+    tagline: t("Small, tall car with sliding doors", "ලිස්සන දොරවල් සහිත කුඩා, උස රථය", "சறுக்கு கதவுகளுடன் சிறிய, உயரமான கார்"),
+    aliases: ["Roomy", "Daihatsu Thor"],
+    gens: [{ code: "M900", src: ["tank/F001"], bodyType: "minivan", localName: "M900A", commons: ["Toyota Tank", "Daihatsu Thor"] }],
+  },
+  {
+    file: "toyota-fj-cruiser",
+    model: "FJ Cruiser",
+    slug: "toyota-fj-cruiser",
+    tagline: t("Retro-style off-road SUV", "පැරණි මෝස්තරයේ මාර්ගයෙන් පිටත SUV රථය", "பழைய பாணி ஆஃப்-ரோடு SUV"),
+    gens: [{ code: "XJ10", src: ["fj_cruiser/F001"], bodyType: "suv", localName: "GSJ15W", commons: ["Toyota FJ Cruiser"] }],
+  },
+  {
+    file: "toyota-crown-majesta",
+    model: "Crown Majesta",
+    tagline: t("The largest, most luxurious Crown", "විශාලතම, වඩාත්ම සුඛෝපභෝගී ක්‍රවුන් රථය", "மிகப் பெரிய, மிகவும் சொகுசான கிரவுன்"),
+    gens: [
+      { code: "S140", src: ["crown_majesta/F001"], bodyType: "sedan", localName: "UZS141", commons: ["Toyota Crown Majesta (S140)"] },
+      { code: "S150", src: ["crown_majesta/F002"], bodyType: "sedan", localName: "UZS151", commons: ["Toyota Crown Majesta (S150)"] },
+      { code: "S170", src: ["crown_majesta/F003"], bodyType: "sedan", localName: "UZS171", commons: ["Toyota Crown Majesta (S170)"] },
+      { code: "S180", src: ["crown_majesta/F004"], bodyType: "sedan", localName: "UZS186", commons: ["Toyota Crown Majesta (S180)"] },
+      { code: "S200", src: ["crown_majesta/F005"], bodyType: "sedan", localName: "URS206", commons: ["Toyota Crown Majesta (S200)"] },
+      { code: "S210", src: ["crown_majesta/F006"], bodyType: "sedan", localName: "GWS214", commons: ["Toyota Crown Majesta (S210)"] },
+    ],
+  },
+);
+
+// ----------------------------------------------------------------- Batch 10
+MODELS.push(
+  {
+    file: "toyota-estima",
+    model: "Estima",
+    tagline: t("Egg-shaped eight-seat people carrier", "බිත්තර හැඩැති ආසන අටක මිනිස් ප්‍රවාහන රථය", "முட்டை வடிவ எட்டு இருக்கை மக்கள் வாகனம்"),
+    aliases: ["Previa"],
+    gens: [
+      { code: "XR10", src: ["estima/F001"], bodyType: "minivan", localName: "TCR10W", commons: ["Toyota Estima (XR10)", "Toyota Previa (XR10)"] },
+      { code: "XR30", src: ["estima/F002", { s: "estima_hybrid/F001", prefix: "Hybrid" }], bodyType: "minivan", localName: "ACR30W", commons: ["Toyota Estima (XR30)", "Toyota Previa (XR30)"] },
+      { code: "XR50", src: ["estima/F003", { s: "estima_hybrid/F002", prefix: "Hybrid" }], bodyType: "minivan", localName: "ACR50W", commons: ["Toyota Estima (XR50)", "Toyota Previa (XR50)"] },
+    ],
+  },
+  {
+    file: "toyota-estima-emina",
+    model: "Estima Emina",
+    tagline: t("Narrow-body Estima people carrier", "පටු සිරුරු සහිත එස්ටිමා මිනිස් ප්‍රවාහන රථය", "குறுகிய உடல் எஸ்டிமா மக்கள் வாகனம்"),
+    aliases: ["Estima", "Emina"],
+    gens: [{ code: "XR10", src: ["estima_emina/F001"], bodyType: "minivan", localName: "TCR10G", commons: ["Toyota Estima Emina"] }],
+  },
+  {
+    file: "toyota-estima-lucida",
+    model: "Estima Lucida",
+    tagline: t("Narrow-body Estima people carrier", "පටු සිරුරු සහිත එස්ටිමා මිනිස් ප්‍රවාහන රථය", "குறுகிய உடல் எஸ்டிமா மக்கள் வாகனம்"),
+    aliases: ["Estima", "Lucida"],
+    gens: [{ code: "XR10", src: ["estima_lucida/F001"], bodyType: "minivan", localName: "TCR10G", commons: ["Toyota Estima Lucida"] }],
+  },
+  {
+    file: "toyota-alphard",
+    model: "Alphard",
+    tagline: t("Large luxury people carrier", "විශාල සුඛෝපභෝගී මිනිස් ප්‍රවාහන රථය", "பெரிய சொகுசு மக்கள் வாகனம்"),
+    gens: [
+      { code: "AH10", src: ["alphard/F001", { s: "alphard_hybrid/F001", prefix: "Hybrid" }], bodyType: "minivan", localName: "ANH10W", commons: ["Toyota Alphard (AH10)"] },
+      { code: "AH20", src: ["alphard/F002", { s: "alphard_hybrid/F002", prefix: "Hybrid" }], bodyType: "minivan", localName: "ANH20W", commons: ["Toyota Alphard (AH20)"] },
+      { code: "AH30", src: ["alphard/F003"], bodyType: "minivan", localName: "AGH30W", commons: ["Toyota Alphard (AH30)"] },
+      { code: "AH40", src: ["alphard/F004"], bodyType: "minivan", localName: "AAHH40W", commons: ["Toyota Alphard (AH40)"] },
+    ],
+  },
+  {
+    file: "toyota-vellfire",
+    model: "Vellfire",
+    tagline: t("Large luxury people carrier, bolder styling", "නිර්භීත මෝස්තරයක් සහිත විශාල සුඛෝපභෝගී මිනිස් ප්‍රවාහන රථය", "துணிச்சலான வடிவில் பெரிய சொகுசு மக்கள் வாகனம்"),
+    aliases: ["Alphard"],
+    gens: [
+      { code: "AH20", src: ["vellfire/F001", { s: "vellfire_hybrid/F001", prefix: "Hybrid" }], bodyType: "minivan", localName: "ANH20W", commons: ["Toyota Vellfire (AH20)"] },
+      { code: "AH30", src: ["vellfire/F002"], bodyType: "minivan", localName: "AGH30W", commons: ["Toyota Vellfire (AH30)"] },
+      { code: "AH40", src: ["vellfire/F003"], bodyType: "minivan", localName: "TAHA40W", commons: ["Toyota Vellfire (AH40)", "Toyota Alphard (AH40)"] },
+    ],
+  },
+);

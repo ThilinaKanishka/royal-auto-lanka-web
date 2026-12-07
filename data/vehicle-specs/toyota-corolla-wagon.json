@@ -1,0 +1,2241 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Corolla Wagon",
+  "tagline": {
+    "en": "Practical Corolla estate",
+    "si": "ප්‍රායෝගික කොරොලා වැගන් රථය",
+    "ta": "நடைமுறை கொரோலா வேகன்"
+  },
+  "generations": [
+    {
+      "code": "E100",
+      "chassisCodes": [
+        "AE100G",
+        "AE101G",
+        "AE104G",
+        "CE100G",
+        "CE102G",
+        "CE108G",
+        "EE104G",
+        "EE108G"
+      ],
+      "localName": "AE100G",
+      "productionStart": 1991,
+      "productionEnd": 2002,
+      "bodyType": "wagon",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "L (3AT)",
+          "variants": [
+            {
+              "engineCode": "3E",
+              "engineCc": 1456,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 118,
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L (5MT)",
+          "variants": [
+            {
+              "engineCode": "3E",
+              "engineCc": 1456,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 118,
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L Extra (3AT)",
+          "variants": [
+            {
+              "engineCode": "3E",
+              "engineCc": 1456,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 118,
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L Extra (5MT)",
+          "variants": [
+            {
+              "engineCode": "3E",
+              "engineCc": 1456,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 118,
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 65.5,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista (3AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 65.5,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Extra (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 65.5,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Extra (3AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 65.5,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Extra Touring Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 65.5,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Assista Extra Touring Package (3AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 65.5,
+              "torqueNm": 127,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited S (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Touring Dignis",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "L Touring Limited S (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Touring (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring High Roof (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "weightKg": 1075,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Touring High Roof (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "weightKg": 1115,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Touring (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring à Van Package",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "L Touring Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Touring Dignis 4WD",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "L Touring Limited S 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited S 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "G Touring 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "BZ Touring (6MT)",
+          "variants": [
+            {
+              "engineCode": "4A-GE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 121.4,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 149,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "BZ Touring (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-GE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 121.4,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "L Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L Extra Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L Extra Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "L Touring Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C-III",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C-III",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 129,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "L Touring Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C-III",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "L Touring Limited Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C-III",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 129,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C-III",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "G Touring Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C-III",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "Assista Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Extra Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Extra Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "Assista Extra Touring Package Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Assista Extra Touring Package Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

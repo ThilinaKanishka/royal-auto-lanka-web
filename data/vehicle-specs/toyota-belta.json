@@ -19,6 +19,26 @@
       "productionStart": 2005,
       "productionEnd": 2012,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Belta_1.3_X_(SCP92)_01.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: RIYA POLA / Wikimedia Commons",
+          "license": "CC BY 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Belta_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: عالم السيارات / Wikimedia Commons",
+          "license": "CC BY 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2010_Toyota_Belta_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",

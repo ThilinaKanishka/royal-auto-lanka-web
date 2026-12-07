@@ -943,6 +943,20 @@
       "productionStart": 2001,
       "productionEnd": 2007,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2001%E2%80%932004_Toyota_Premio_X_EX_Premium_in_Silver_Metallic,_front_left.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2004-2007_Toyota_Premio_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -2015,20 +2029,6 @@
             }
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:2001%E2%80%932004_Toyota_Premio_X_EX_Premium_in_Silver_Metallic,_front_left.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Mr.choppers / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:2004-2007_Toyota_Premio_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: TTTNIS / Wikimedia Commons",
-          "license": "Public domain"
-        }
       ]
     },
     {
@@ -2043,6 +2043,26 @@
       "productionStart": 2007,
       "productionEnd": 2021,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_2.0G_2WD_(ZRT261)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_1.5F_L_Package_(DBA-NZT260-AEXEK)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_1.5F_L_Package_(DBA-NZT260-AEXEK)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -3718,26 +3738,6 @@
             },
             "idle_stop": false
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_2.0G_2WD_(ZRT261)_front.JPG",
-          "category": "exterior_front",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_1.5F_L_Package_(DBA-NZT260-AEXEK)_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_1.5F_L_Package_(DBA-NZT260-AEXEK)_interior.jpg",
-          "category": "interior",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
         }
       ]
     }

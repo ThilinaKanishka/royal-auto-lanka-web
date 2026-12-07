@@ -21,6 +21,20 @@
       "productionStart": 1987,
       "productionEnd": 1992,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T170)_(front),_Serdang.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: User:Two hundred percent. / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T170)_(rear),_Serdang.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: User:Two hundred percent. / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -1513,20 +1527,6 @@
             "center_diff_lock": false
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T170)_(front),_Serdang.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: User:Two hundred percent. / Wikimedia Commons",
-          "license": "CC BY-SA 3.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T170)_(rear),_Serdang.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: User:Two hundred percent. / Wikimedia Commons",
-          "license": "CC BY-SA 3.0"
-        }
       ]
     },
     {
@@ -1543,6 +1543,20 @@
       "productionStart": 1992,
       "productionEnd": 1995,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_2.0_GLi_(ST191)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_2.0_GLi_(ST191)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -3026,20 +3040,6 @@
             },
             "rear_spoiler": false
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_2.0_GLi_(ST191)_front.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Mr.choppers / Wikimedia Commons",
-          "license": "CC BY-SA 3.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_2.0_GLi_(ST191)_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: Mr.choppers / Wikimedia Commons",
-          "license": "CC BY-SA 3.0"
         }
       ]
     }
