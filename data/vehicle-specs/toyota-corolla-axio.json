@@ -20,6 +20,26 @@
       "productionStart": 2006,
       "productionEnd": 2012,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_Axio_1.8LUXEL_(E140)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_Axio_1.8LUXEL_(E140)_rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:E140_Interior_255.jpg",
+          "category": "interior",
+          "credit": "Photo: Illusive255 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -1833,26 +1853,6 @@
             "parking_assist": true
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_Axio_1.8LUXEL_(E140)_front.JPG",
-          "category": "exterior_front",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_Axio_1.8LUXEL_(E140)_rear.JPG",
-          "category": "exterior_rear",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:E140_Interior_255.jpg",
-          "category": "interior",
-          "credit": "Photo: Illusive255 / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        }
       ]
     },
     {
@@ -1868,6 +1868,26 @@
       "productionStart": 2012,
       "productionEnd": 2025,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Axio_(E160)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Axio_Hybrid_(NKE165)_rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_Axio_HYBRID_G%22W%C3%97B%22_(DAA-NKE165-AEXEB)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -3279,26 +3299,6 @@
             "parking_sensors": true,
             "idle_stop": true
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Axio_(E160)_front.JPG",
-          "category": "exterior_front",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Axio_Hybrid_(NKE165)_rear.JPG",
-          "category": "exterior_rear",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_Axio_HYBRID_G%22W%C3%97B%22_(DAA-NKE165-AEXEB)_interior.jpg",
-          "category": "interior",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
         }
       ]
     }

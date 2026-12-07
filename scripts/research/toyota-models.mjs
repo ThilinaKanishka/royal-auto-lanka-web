@@ -154,3 +154,35 @@ MODELS.push(
   },
 );
 MODELS.find((m) => m.file === "toyota-mark-ii").gens.push({ code: "X110", src: ["mark2/F004"], bodyType: "sedan" });
+MODELS.push(
+  {
+    file: "toyota-mark-x",
+    model: "Mark X",
+    tagline: t("Rear-wheel-drive V6 sports sedan", "පසු රෝද ධාවන V6 ක්‍රීඩා සෙඩාන් රථය", "பின் சக்கர இயக்க V6 ஸ்போர்ட்ஸ் செடான்"),
+    gens: [
+      { code: "X120", src: ["mark_x/F001"], bodyType: "sedan", commons: ["Toyota Mark X (X120)"] },
+      { code: "X130", src: ["mark_x/F002"], bodyType: "sedan", commons: ["Toyota Mark X (X130)"] },
+    ],
+  },
+  {
+    file: "toyota-crown",
+    model: "Crown",
+    tagline: t("Toyota's flagship luxury sedan", "ටොයොටාවේ ප්‍රධාන සුඛෝපභෝගී සෙඩාන් රථය", "டொயோட்டாவின் முதன்மை சொகுசு செடான்"),
+    gens: [
+      { code: "S130", src: ["crown/F001", { s: "crown_sedan/F001", prefix: "Sedan" }], bodyType: "sedan", commons: ["Toyota Crown (S130)"] },
+      { code: "S140", src: ["crown/F002"], bodyType: "sedan", commons: ["Toyota Crown (S140)"] },
+      { code: "S150", src: ["crown/F003", { s: "crown_sedan/F002", prefix: "Sedan" }], bodyType: "sedan", commons: ["Toyota Crown (S150)"] },
+      { code: "S170", src: ["crown_roy/F001", { s: "crown_athlete/F001", prefix: "Athlete" }], bodyType: "sedan", localName: "JZS171", commons: ["Toyota Crown (S170)"] },
+      { code: "S170 Estate", slug: "toyota-crown-s170-estate", src: ["crown_estate/F001"], bodyType: "wagon", localName: "Crown Estate", commons: ["Toyota Crown Estate (S170)"] },
+      { code: "S180", src: ["crown_roy/F002", { s: "crown_athlete/F002", prefix: "Athlete" }], bodyType: "sedan", localName: "GRS182", commons: ["Toyota Crown (S180)"] },
+      { code: "S200", src: ["crown_roy/F003", { s: "crown_athlete/F003", prefix: "Athlete" }, { s: "crown_hybrid/F001", prefix: "Hybrid" }], bodyType: "sedan", localName: "GRS200", commons: ["Toyota Crown (S200)"] },
+      { code: "S210", src: ["crown_roy/F004", { s: "crown_athlete/F004", prefix: "Athlete" }], bodyType: "sedan", localName: "AWS210", commons: ["Toyota Crown (S210)"] },
+      { code: "S220", src: ["crown/F004"], bodyType: "sedan", localName: "AZSH20", commons: ["Toyota Crown (S220)"] },
+      { code: "XS10", slug: "toyota-crown-sedan-xs10", src: ["crown_sedan/F003"], bodyType: "sedan", localName: "Crown Sedan (Comfort)", commons: ["Toyota Crown Sedan (XS10)", "Toyota Comfort"] },
+      { code: "SH35 Crossover", slug: "toyota-crown-crossover", src: ["crown_crossover/F001"], bodyType: "sedan", localName: "Crown Crossover", commons: ["Toyota Crown Crossover"] },
+      { code: "SH32 Sedan", slug: "toyota-crown-sedan-2023", src: ["crown/F005"], bodyType: "sedan", localName: "Crown Sedan", commons: ["Toyota Crown Sedan (2023)", "Toyota Crown (S230)"] },
+      { code: "SH36 Sport", slug: "toyota-crown-sport", src: ["crown_sport/F001"], bodyType: "suv", localName: "Crown Sport", commons: ["Toyota Crown Sport"] },
+      { code: "SH38 Estate", slug: "toyota-crown-estate", src: ["crown_estate/F002"], bodyType: "suv", localName: "Crown Estate", commons: ["Toyota Crown Estate (2025)", "Toyota Crown Estate"] },
+    ],
+  },
+);

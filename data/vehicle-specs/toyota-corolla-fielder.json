@@ -22,6 +22,20 @@
       "productionStart": 2000,
       "productionEnd": 2006,
       "bodyType": "wagon",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_S_(TA-ZZE122G)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_S_(TA-ZZE122G)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -2033,20 +2047,6 @@
             "rear_camera": false
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_S_(TA-ZZE122G)_front.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_S_(TA-ZZE122G)_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        }
       ]
     },
     {
@@ -2061,6 +2061,20 @@
       "productionStart": 2006,
       "productionEnd": 2012,
       "bodyType": "wagon",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:COROLLA_FIELDER_X202_FRONT.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: CEFICEFI / Wikimedia Commons",
+          "license": "CC BY 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Corolla_Fielder_X_G_Edition_blue_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Throwawayacc222 / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -4124,20 +4138,6 @@
             "parking_assist": false
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:COROLLA_FIELDER_X202_FRONT.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: CEFICEFI / Wikimedia Commons",
-          "license": "CC BY 3.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Corolla_Fielder_X_G_Edition_blue_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: Throwawayacc222 / Wikimedia Commons",
-          "license": "CC0"
-        }
       ]
     },
     {
@@ -4153,6 +4153,26 @@
       "productionStart": 2012,
       "productionEnd": 2025,
       "bodyType": "wagon",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Black_Toyota_E160_Corolla_Fielder_Hybrid_WxB_in_Choi_Hung_Estate_(Front).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Corsadent56709 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Fielder_(NZE161G)_1.5G_AeroTourer_Rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: DY5W-sport / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_1.5G%22W%C3%97B%22_(DBA-NRE161G-AWXEB-X)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -6274,26 +6294,6 @@
             },
             "idle_stop": true
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Black_Toyota_E160_Corolla_Fielder_Hybrid_WxB_in_Choi_Hung_Estate_(Front).jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Corsadent56709 / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Fielder_(NZE161G)_1.5G_AeroTourer_Rear.JPG",
-          "category": "exterior_rear",
-          "credit": "Photo: DY5W-sport / Wikimedia Commons",
-          "license": "CC BY-SA 3.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_1.5G%22W%C3%97B%22_(DBA-NRE161G-AWXEB-X)_interior.jpg",
-          "category": "interior",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
         }
       ]
     }

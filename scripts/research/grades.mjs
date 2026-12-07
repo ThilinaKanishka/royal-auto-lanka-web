@@ -51,6 +51,8 @@ export function translator(dictObj) {
   const dict = new Map(Object.entries(dictObj));
   return (name) => {
     let s = name.normalize("NFKC");
+    // "販売累計350万台記念車": 3.5 million sold
+    s = s.replace(/販売累計(\d+)万台記念車/g, (_m, n) => ` ${Number(n) / 100} Million Sales Anniversary `);
     // "Lパッケージ (L Package)": the English given next to the Japanese
     // ("(5-door, 4AT)" and "(CVT)" are suffixes, not translations)
     s = s.replace(/(?:^|\s)([^\s()]*[　-ヿ一-鿿][^()]*?)\s*\(([^()　-ヿ一-鿿]+)\)/g, (m, _jp, en) =>
@@ -97,7 +99,8 @@ function splitSuffix(name) {
   return { base: base.replace(/\s+/g, " ").trim(), doors, trans };
 }
 
-const FOUR_WD = /\s*(?:\bE-Four\s*)?\b(?:Full-time\s+|Part-time\s+)?4WD\b|\s*\bE-Four\b|\s*\bFour\b(?=\s|$)/gi;
+// "4WD", "E-Four", "E-Four advanced", "i-Four", "Four": the words that say a trim is the 4WD one
+const FOUR_WD = /\s*\b(?:Full-time\s+|Part-time\s+)?4WD\b|\s*\b(?:[iE]-)?Four(?:\s+advanced)?(?=\s|$)/gi;
 const driveless = (s) => s.replace(FOUR_WD, " ").replace(/\s+/g, " ").trim();
 
 /** First number of "1.5 X" style names: the engine size in the name, if any. */

@@ -276,3 +276,11 @@ listed at the end of the Toyota work below.
 - Check a batch is in the database with
   `npx tsx --env-file=.env.local scripts/research/check-db.mts <file> …`
   (model, every generation, grade counts and status).
+- Batch 3 (Prius, Camry, Mark II, Mark X, Crown): built, imported as "Needs
+  review". Crown: the Royal, Athlete and Hybrid ranges of one generation are
+  one generation (grade names say "Athlete" / "Hybrid"); the S130 / S150
+  pillared sedan is in the same generation as "Sedan …"; the 1999–2007 Crown
+  Estate, the 2001–2019 Crown Sedan (XS10, taxi body) and the four 2022–
+  bodies (Crossover, Sedan, Sport, Estate) are their own generations. Crown
+  Majesta comes later as its own model. Not in the catalogue: Camry V10,
+  Mark II X60 / X70, Crown S110 / S120.

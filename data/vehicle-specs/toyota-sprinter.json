@@ -22,6 +22,26 @@
       "productionStart": 1991,
       "productionEnd": 1995,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_MARINO_G_Type_(E-AE101)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_SE_Limited_(X-CE100)_rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Marino_in_Bangkok_Thailand_04.jpg",
+          "category": "interior",
+          "credit": "Photo: M.rJirapat / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -1948,6 +1968,20 @@
       "productionStart": 1995,
       "productionEnd": 2000,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_XE_Vintage_Limited_(GF-AE110)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_XE_Vintage_Limited_(GF-AE110)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",

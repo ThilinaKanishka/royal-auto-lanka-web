@@ -40,8 +40,8 @@ function withPrefix(name, prefix) {
   if (!prefix) return name;
   const en = translate(name);
   if (en.toLowerCase().includes(prefix.toLowerCase())) return name;
-  const m = name.match(/^(\d\.\d)\s+(.*)$/);
-  return m ? `${m[1]} ${prefix} ${m[2]}` : `${prefix} ${name}`;
+  const m = name.match(/^(\d\.\d)(?:\s+(.*))?$/);
+  return m ? `${m[1]} ${prefix} ${m[2] ?? ""}`.trim() : `${prefix} ${name}`;
 }
 
 const mostCommon = (list) => [...list.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map())].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
