@@ -116,7 +116,7 @@ async function filesIn(category, depth = 1) {
     const r = await api({ action: "query", list: "categorymembers", cmtitle: category, cmtype: "file|subcat", cmlimit: "200", ...cont });
     for (const m of r.query?.categorymembers ?? []) {
       if (m.ns === 6) out.push(m.title);
-      else if (m.ns === 14 && depth > 0 && !/\b(cross|gr|grmn|engines?|competition|rally|racing|police|taxi|models?|toys?|advertisements?|modified|tuned)\b/i.test(m.title))
+      else if (m.ns === 14 && depth > 0 && out.length < 400 && !/\b(cross|gr|grmn|engines?|competition|rally|racing|police|taxi|models?|toys?|advertisements?|modified|tuned)\b/i.test(m.title))
         out.push(...(await filesIn(m.title, depth - 1)));
     }
     cont = r.continue ?? null;

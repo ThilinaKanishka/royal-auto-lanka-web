@@ -1,0 +1,1129 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Corolla Cross",
+  "tagline": {
+    "en": "Compact family SUV, petrol or hybrid",
+    "si": "පෙට්‍රල් හෝ හයිබ්‍රිඩ් සංයුක්ත පවුලේ SUV රථය",
+    "ta": "பெட்ரோல் அல்லது ஹைப்ரிட் சிறிய குடும்ப SUV"
+  },
+  "generations": [
+    {
+      "code": "XG10",
+      "chassisCodes": [
+        "MXGA10",
+        "MXGH15",
+        "ZSG10",
+        "ZVG11",
+        "ZVG13",
+        "ZVG15",
+        "ZVG16"
+      ],
+      "localName": "ZVG13",
+      "productionStart": 2021,
+      "productionEnd": null,
+      "bodyType": "suv",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        },
+        {
+          "key": "power_back_door",
+          "section": "exterior",
+          "label": {
+            "en": "Power tailgate",
+            "si": "විදුලි පසු දොර",
+            "ta": "மின் பின் கதவு"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 G X",
+          "variants": [
+            {
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 G",
+          "variants": [
+            {
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 S",
+          "variants": [
+            {
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 Z",
+          "variants": [
+            {
+              "engineCode": "2ZR-FAE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "2.0 G X",
+          "variants": [
+            {
+              "engineCode": "M20A-FKS",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 125,
+              "torqueNm": 202,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": true,
+            "parking_sensors": false,
+            "parking_assist": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "2.0 G",
+          "variants": [
+            {
+              "engineCode": "M20A-FKS",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 125,
+              "torqueNm": 202,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "2.0 Z",
+          "variants": [
+            {
+              "engineCode": "M20A-FKS",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 125,
+              "torqueNm": 202,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1380,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "2.0 GR Sport E-Four 4WD",
+          "variants": [
+            {
+              "engineCode": "M20A-FXS",
+              "engineCc": 1986,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 114,
+              "torqueNm": 188,
+              "fuelEconomy": {
+                "kmpl": 23.3,
+                "mode": "WLTC"
+              },
+              "weightKg": 1500,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 Hybrid G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 26.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 24.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1470,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 Hybrid S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 26.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 24.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1470,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 Hybrid Z",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 26.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1400,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 24.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1490,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.8 Hybrid Z Adventure",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 26.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1390,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "2ZR-FXE",
+              "engineCc": 1797,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 24.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": true,
+            "idle_stop": true
+          }
+        }
+      ]
+    }
+  ]
+}
