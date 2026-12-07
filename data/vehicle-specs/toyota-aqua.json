@@ -15,10 +15,10 @@
         "NHP10",
         "NHP10H"
       ],
+      "localName": "NHP10",
       "productionStart": 2011,
       "productionEnd": 2021,
       "bodyType": "hatchback",
-      "localName": "NHP10",
       "features": [
         {
           "key": "airbag_driver",
@@ -93,21 +93,21 @@
           }
         },
         {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
           "key": "collision_mitigation",
           "section": "safety",
           "label": {
             "en": "Pre-collision braking",
             "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
             "ta": "மோதல் தவிர்ப்பு பிரேக்"
-          }
-        },
-        {
-          "key": "pedal_misapplication",
-          "section": "safety",
-          "label": {
-            "en": "Pedal misapplication prevention",
-            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
-            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
           }
         },
         {
@@ -120,21 +120,21 @@
           }
         },
         {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
           "key": "auto_high_beam",
           "section": "safety",
           "label": {
             "en": "Automatic high beam",
             "si": "ස්වයංක්‍රීය හයි බීම්",
             "ta": "தானியங்கி ஹை பீம்"
-          }
-        },
-        {
-          "key": "isofix",
-          "section": "safety",
-          "label": {
-            "en": "ISOFIX child seat mounts",
-            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
-            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
           }
         },
         {
@@ -162,6 +162,15 @@
             "en": "Power windows",
             "si": "විදුලි කවුළු",
             "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
           }
         },
         {
@@ -244,35 +253,20 @@
             "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
             "ta": "ஐடில் ஸ்டாப்"
           }
-        },
-        {
-          "key": "auto_air_conditioning",
-          "section": "comfort",
-          "label": {
-            "en": "Automatic climate control",
-            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
-            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
-          }
         }
       ],
       "grades": [
         {
           "name": "L",
-          "description": {
-            "en": "Entry grade, 1.5 litre hybrid, 2WD.",
-            "si": "මූලික ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD.",
-            "ta": "அடிப்படை கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD."
-          },
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "1NZ-FXE",
               "engineCc": 1496,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 54,
-              "torqueNm": 111.0,
+              "torqueNm": 111,
               "fuelEconomy": {
                 "kmpl": 29.8,
                 "mode": "WLTC"
@@ -298,22 +292,23 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
+            "isofix": true,
             "collision_mitigation": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "pedal_misapplication": true,
             "lane_assist": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
+            "pedal_misapplication": true,
             "auto_high_beam": false,
-            "isofix": true,
             "keyless_entry": true,
             "push_start": false,
             "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": false,
             "front_seat_heaters": false,
             "alloy_wheels": false,
@@ -330,27 +325,20 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
           }
         },
         {
           "name": "S",
-          "description": {
-            "en": "Mid grade, 1.5 litre hybrid, 2WD. Adds privacy glass.",
-            "si": "මධ්‍යම ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. අඳුරු වීදුරු (Privacy glass) එකතු වේ.",
-            "ta": "நடுத்தர கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. இருண்ட கண்ணாடி (Privacy glass) சேர்க்கப்பட்டுள்ளது."
-          },
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "1NZ-FXE",
               "engineCc": 1496,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 54,
-              "torqueNm": 111.0,
+              "torqueNm": 111,
               "fuelEconomy": {
                 "kmpl": 27.2,
                 "mode": "WLTC"
@@ -376,23 +364,23 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
+            "isofix": true,
             "collision_mitigation": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "pedal_misapplication": true,
             "lane_assist": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
+            "pedal_misapplication": true,
             "auto_high_beam": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "isofix": true,
             "keyless_entry": true,
             "push_start": {
               "en": "Option",
@@ -400,6 +388,7 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": false,
             "front_seat_heaters": {
               "en": "Option",
@@ -428,27 +417,20 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
           }
         },
         {
-          "name": "G",
-          "description": {
-            "en": "Top grade, 1.5 litre hybrid, 2WD. Adds push-button start, cruise control and pre-collision braking.",
-            "si": "ඉහළම ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. බොත්තමෙන් එන්ජිම පණගැන්වීම, ක්‍රූස් කන්ට්‍රෝල් සහ ගැටුම් වැළැක්වීමේ තිරිංග එකතු වේ.",
-            "ta": "உயர் கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. பொத்தான் மூலம் இயக்கம், குரூஸ் கட்டுப்பாடு மற்றும் மோதல் தவிர்ப்பு பிரேக் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "S Business Package",
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "1NZ-FXE",
               "engineCc": 1496,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 54,
-              "torqueNm": 111.0,
+              "torqueNm": 111,
               "fuelEconomy": {
                 "kmpl": 27.2,
                 "mode": "WLTC"
@@ -474,14 +456,243 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "S Style Black",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 27.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "S Glamper",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 27.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 27.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": true,
             "front_seat_heaters": {
               "en": "Option",
@@ -510,97 +721,20 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": false,
-            "auto_air_conditioning": true
+            "idle_stop": false
           }
         },
         {
-          "name": "G's",
-          "description": {
-            "en": "Sporty grade, 1.5 litre hybrid, 2WD. Adds alloy wheels, front fog lamps and idle stop.",
-            "si": "ස්පෝට් ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. ඇලෝයි රෝද, ඉදිරි මීදුම් ලාම්පු සහ අයිඩ්ලින් නැවැත්වීම (Idle stop) එකතු වේ.",
-            "ta": "ஸ்போர்ட்டி கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. அலாய் சக்கரங்கள், முன் பனி விளக்குகள் மற்றும் ஐடில் ஸ்டாப் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "Crossover Glam",
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "1NZ-FXE",
               "engineCc": 1496,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 54,
-              "torqueNm": 111.0,
-              "weightKg": 1110,
-              "seats": 5
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": true,
-            "airbag_side": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "airbag_curtain": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "abs": true,
-            "brake_assist": true,
-            "stability_control": true,
-            "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": false,
-            "lane_assist": true,
-            "auto_high_beam": false,
-            "isofix": true,
-            "keyless_entry": true,
-            "push_start": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "power_windows": true,
-            "cruise_control": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": true,
-            "privacy_glass": true,
-            "rear_spoiler": true,
-            "rear_camera": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "parking_sensors": false,
-            "idle_stop": true,
-            "auto_air_conditioning": true
-          }
-        },
-        {
-          "name": "GR Sport",
-          "description": {
-            "en": "Sporty grade, 1.5 litre hybrid, 2WD. Adds front fog lamps and idle stop.",
-            "si": "ස්පෝට් ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. ඉදිරි මීදුම් ලාම්පු සහ අයිඩ්ලින් නැවැත්වීම (Idle stop) එකතු වේ.",
-            "ta": "ஸ்போர்ட்டி கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. முன் பனி விளக்குகள் மற்றும் ஐடில் ஸ்டாப் சேர்க்கப்பட்டுள்ளது."
-          },
-          "variants": [
-            {
-              "name": "1.5 CVT 2WD",
-              "engineCode": "1NZ-FXE",
-              "engineCc": 1496,
-              "fuelType": "hybrid",
-              "transmission": "cvt",
-              "driveType": "2wd",
-              "powerKw": 54,
-              "torqueNm": 111.0,
+              "torqueNm": 111,
               "fuelEconomy": {
                 "kmpl": 27.2,
                 "mode": "WLTC"
@@ -626,60 +760,50 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": false,
-            "lane_assist": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
-            "cruise_control": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
             "front_seat_heaters": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "alloy_wheels": {
+            "alloy_wheels": true,
+            "front_fog_lamps": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": true,
-            "rear_camera": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "parking_sensors": false,
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
           }
         },
         {
-          "name": "X-Urban",
-          "description": {
-            "en": "Crossover-style grade, 1.5 litre hybrid, 2WD. Adds alloy wheels, pre-collision braking and lane assist.",
-            "si": "ක්‍රොස්ඕවර් පෙනුමැති ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. ඇලෝයි රෝද, ගැටුම් වැළැක්වීමේ තිරිංග සහ මංතීරු සහාය (Lane assist) එකතු වේ.",
-            "ta": "கிராஸ்ஓவர் தோற்ற கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. அலாய் சக்கரங்கள், மோதல் தவிர்ப்பு பிரேக் மற்றும் பாதை உதவி (Lane assist) சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "G GR Sport",
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "1NZ-FXE",
               "engineCc": 1496,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 54,
-              "torqueNm": 111.0,
+              "torqueNm": 111,
               "fuelEconomy": {
-                "kmpl": 33.8,
-                "mode": "JC08"
+                "kmpl": 27.2,
+                "mode": "WLTC"
               },
-              "weightKg": 1090,
+              "weightKg": 1100,
               "seats": 5
             }
           ],
@@ -700,30 +824,27 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": false,
-            "lane_assist": true,
-            "auto_high_beam": false,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
             "keyless_entry": true,
-            "push_start": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
+            "push_start": true,
             "power_windows": true,
-            "cruise_control": false,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
             "front_seat_heaters": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "alloy_wheels": true,
-            "front_fog_lamps": {
+            "alloy_wheels": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
+            "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": true,
             "rear_camera": {
@@ -732,27 +853,136 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false,
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
           }
         },
         {
-          "name": "Crossover",
-          "description": {
-            "en": "Crossover-style grade, 1.5 litre hybrid, 2WD. Adds alloy wheels, pre-collision braking and lane assist.",
-            "si": "ක්‍රොස්ඕවර් පෙනුමැති ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. ඇලෝයි රෝද, ගැටුම් වැළැක්වීමේ තිරිංග සහ මංතීරු සහාය (Lane assist) එකතු වේ.",
-            "ta": "கிராஸ்ஓவர் தோற்ற கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. அலாய் சக்கரங்கள், மோதல் தவிர்ப்பு பிரேக் மற்றும் பாதை உதவி (Lane assist) சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "G GR Sport 17-inch Package",
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "1NZ-FXE",
               "engineCc": 1496,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 54,
-              "torqueNm": 111.0,
+              "torqueNm": 111,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "S KINTO Touring Selection",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 27.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Crossover",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
               "fuelEconomy": {
                 "kmpl": 34.4,
                 "mode": "JC08"
@@ -778,11 +1008,11 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": false,
-            "lane_assist": true,
-            "auto_high_beam": false,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
             "keyless_entry": true,
             "push_start": {
               "en": "Option",
@@ -790,6 +1020,7 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": false,
             "front_seat_heaters": {
               "en": "Option",
@@ -814,8 +1045,475 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G Soft Leather Selection",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 34.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Lilvie G",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": false,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Lilvie S",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": false,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G Black Soft Leather Selection",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 37,
+                "mode": "JC08"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X-URBAN",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 33.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X-URBAN Solid",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "fuelEconomy": {
+                "kmpl": 33.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G G's",
+          "variants": [
+            {
+              "engineCode": "1NZ-FXE",
+              "engineCc": 1496,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 54,
+              "torqueNm": 111,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
           }
         }
       ]
@@ -830,10 +1528,10 @@
         "MXPK16",
         "MXPK18"
       ],
+      "localName": "MXPK11",
       "productionStart": 2021,
       "productionEnd": null,
       "bodyType": "hatchback",
-      "localName": "MXPK11",
       "features": [
         {
           "key": "airbag_driver",
@@ -908,21 +1606,21 @@
           }
         },
         {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
           "key": "collision_mitigation",
           "section": "safety",
           "label": {
             "en": "Pre-collision braking",
             "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
             "ta": "மோதல் தவிர்ப்பு பிரேக்"
-          }
-        },
-        {
-          "key": "pedal_misapplication",
-          "section": "safety",
-          "label": {
-            "en": "Pedal misapplication prevention",
-            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
-            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
           }
         },
         {
@@ -935,12 +1633,12 @@
           }
         },
         {
-          "key": "blind_spot_monitor",
+          "key": "pedal_misapplication",
           "section": "safety",
           "label": {
-            "en": "Blind spot monitor",
-            "si": "අන්ධ කලාප මොනිටරය",
-            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
           }
         },
         {
@@ -953,12 +1651,12 @@
           }
         },
         {
-          "key": "isofix",
+          "key": "blind_spot_monitor",
           "section": "safety",
           "label": {
-            "en": "ISOFIX child seat mounts",
-            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
-            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
           }
         },
         {
@@ -986,6 +1684,15 @@
             "en": "Power windows",
             "si": "විදුලි කවුළු",
             "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
           }
         },
         {
@@ -1095,191 +1802,21 @@
             "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
             "ta": "ஐடில் ஸ்டாப்"
           }
-        },
-        {
-          "key": "auto_air_conditioning",
-          "section": "comfort",
-          "label": {
-            "en": "Automatic climate control",
-            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
-            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
-          }
         }
       ],
       "grades": [
         {
-          "name": "B",
-          "description": {
-            "en": "Entry grade, 1.5 litre hybrid, 2WD or E-Four 4WD.",
-            "si": "මූලික ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD හෝ E-Four 4WD.",
-            "ta": "அடிப்படை கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD அல்லது E-Four 4WD."
-          },
+          "name": "U",
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
+              "name": "2WD",
               "engineCode": "M15A-FXE",
               "engineCc": 1490,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 67,
-              "torqueNm": 120.0,
-              "fuelEconomy": {
-                "kmpl": 35.8,
-                "mode": "WLTC"
-              },
-              "weightKg": 1080,
-              "seats": 5
-            },
-            {
-              "name": "1.5 CVT 4WD",
-              "engineCode": "M15A-FXE",
-              "engineCc": 1490,
-              "fuelType": "hybrid",
-              "transmission": "cvt",
-              "driveType": "4wd",
-              "powerKw": 67,
-              "torqueNm": 120.0,
-              "fuelEconomy": {
-                "kmpl": 30.1,
-                "mode": "WLTC"
-              },
-              "weightKg": 1190,
-              "seats": 5
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": true,
-            "airbag_side": true,
-            "airbag_curtain": true,
-            "abs": true,
-            "brake_assist": true,
-            "stability_control": true,
-            "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "lane_assist": true,
-            "blind_spot_monitor": false,
-            "auto_high_beam": true,
-            "isofix": true,
-            "keyless_entry": true,
-            "push_start": true,
-            "power_windows": true,
-            "cruise_control": true,
-            "adaptive_cruise": true,
-            "power_driver_seat": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "privacy_glass": false,
-            "rear_spoiler": true,
-            "rear_camera": true,
-            "parking_sensors": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "parking_assist": false,
-            "idle_stop": true,
-            "auto_air_conditioning": true
-          }
-        },
-        {
-          "name": "X",
-          "description": {
-            "en": "Mid grade, 1.5 litre hybrid, 2WD or E-Four 4WD. Adds privacy glass, parking sensors and pedal misapplication prevention.",
-            "si": "මධ්‍යම ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD හෝ E-Four 4WD. අඳුරු වීදුරු (Privacy glass), පාකින් සංවේදක සහ ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම එකතු වේ.",
-            "ta": "நடுத்தர கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD அல்லது E-Four 4WD. இருண்ட கண்ணாடி (Privacy glass) மற்றும் பார்க்கிங் சென்சார்கள் சேர்க்கப்பட்டுள்ளது."
-          },
-          "variants": [
-            {
-              "name": "1.5 CVT 2WD",
-              "engineCode": "M15A-FXE",
-              "engineCc": 1490,
-              "fuelType": "hybrid",
-              "transmission": "cvt",
-              "driveType": "2wd",
-              "powerKw": 67,
-              "torqueNm": 120.0,
-              "fuelEconomy": {
-                "kmpl": 34.3,
-                "mode": "WLTC"
-              },
-              "weightKg": 1120,
-              "seats": 5
-            },
-            {
-              "name": "1.5 CVT 4WD",
-              "engineCode": "M15A-FXE",
-              "engineCc": 1490,
-              "fuelType": "hybrid",
-              "transmission": "cvt",
-              "driveType": "4wd",
-              "powerKw": 67,
-              "torqueNm": 120.0,
-              "fuelEconomy": {
-                "kmpl": 30.0,
-                "mode": "WLTC"
-              },
-              "weightKg": 1220,
-              "seats": 5
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": true,
-            "airbag_side": true,
-            "airbag_curtain": true,
-            "abs": true,
-            "brake_assist": true,
-            "stability_control": true,
-            "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "blind_spot_monitor": true,
-            "auto_high_beam": true,
-            "isofix": true,
-            "keyless_entry": true,
-            "push_start": true,
-            "power_windows": true,
-            "cruise_control": true,
-            "adaptive_cruise": true,
-            "power_driver_seat": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "privacy_glass": true,
-            "rear_spoiler": true,
-            "rear_camera": true,
-            "parking_sensors": true,
-            "parking_assist": false,
-            "idle_stop": true,
-            "auto_air_conditioning": true
-          }
-        },
-        {
-          "name": "G",
-          "description": {
-            "en": "Mid grade, 1.5 litre hybrid, 2WD or E-Four 4WD.",
-            "si": "මධ්‍යම ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD හෝ E-Four 4WD.",
-            "ta": "நடுத்தர கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD அல்லது E-Four 4WD."
-          },
-          "variants": [
-            {
-              "name": "1.5 CVT 2WD",
-              "engineCode": "M15A-FXE",
-              "engineCc": 1490,
-              "fuelType": "hybrid",
-              "transmission": "cvt",
-              "driveType": "2wd",
-              "powerKw": 67,
-              "torqueNm": 120.0,
+              "torqueNm": 120,
               "fuelEconomy": {
                 "kmpl": 33.6,
                 "mode": "WLTC"
@@ -1288,16 +1825,16 @@
               "seats": 5
             },
             {
-              "name": "1.5 CVT 4WD",
+              "name": "4WD (E-Four)",
               "engineCode": "M15A-FXE",
               "engineCc": 1490,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "4wd",
               "powerKw": 67,
-              "torqueNm": 120.0,
+              "torqueNm": 120,
               "fuelEconomy": {
-                "kmpl": 30.0,
+                "kmpl": 30,
                 "mode": "WLTC"
               },
               "weightKg": 1220,
@@ -1313,15 +1850,93 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "blind_spot_monitor": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 34.3,
+                "mode": "WLTC"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 30,
+                "mode": "WLTC"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": true,
             "adaptive_cruise": true,
             "power_driver_seat": false,
@@ -1333,27 +1948,90 @@
             "rear_camera": true,
             "parking_sensors": true,
             "parking_assist": false,
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
           }
         },
         {
-          "name": "Z",
-          "description": {
-            "en": "Top grade, 1.5 litre hybrid, 2WD or E-Four 4WD. Adds alloy wheels.",
-            "si": "ඉහළම ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD හෝ E-Four 4WD. ඇලෝයි රෝද එකතු වේ.",
-            "ta": "உயர் கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD அல்லது E-Four 4WD. அலாய் சக்கரங்கள் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "G",
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
+              "name": "2WD",
               "engineCode": "M15A-FXE",
               "engineCc": 1490,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 67,
-              "torqueNm": 120.0,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 33.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 30,
+                "mode": "WLTC"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Z",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 67,
+              "torqueNm": 120,
               "fuelEconomy": {
                 "kmpl": 33.6,
                 "mode": "WLTC"
@@ -1362,16 +2040,16 @@
               "seats": 5
             },
             {
-              "name": "1.5 CVT 4WD",
+              "name": "4WD (E-Four)",
               "engineCode": "M15A-FXE",
               "engineCc": 1490,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "4wd",
               "powerKw": 67,
-              "torqueNm": 120.0,
+              "torqueNm": 120,
               "fuelEconomy": {
-                "kmpl": 30.0,
+                "kmpl": 30,
                 "mode": "WLTC"
               },
               "weightKg": 1240,
@@ -1387,15 +2065,16 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "blind_spot_monitor": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": true,
             "adaptive_cruise": true,
             "power_driver_seat": {
@@ -1419,27 +2098,20 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
           }
         },
         {
           "name": "GR Sport",
-          "description": {
-            "en": "Sporty grade, 1.5 litre hybrid, 2WD. Adds front fog lamps and front seat heaters.",
-            "si": "ස්පෝට් ග්‍රේඩය, ලීටර් 1.5 හයිබ්‍රිඩ්, 2WD. ඉදිරි මීදුම් ලාම්පු සහ ඉදිරි ආසන උණුසුම් කිරීම එකතු වේ.",
-            "ta": "ஸ்போர்ட்டி கிரேடு, 1.5 லிட்டர் ஹைப்ரிட், 2WD. முன் பனி விளக்குகள் மற்றும் முன் இருக்கை ஹீட்டர் சேர்க்கப்பட்டுள்ளது."
-          },
           "variants": [
             {
-              "name": "1.5 CVT 2WD",
               "engineCode": "M15A-FXE",
               "engineCc": 1490,
               "fuelType": "hybrid",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 67,
-              "torqueNm": 120.0,
+              "torqueNm": 120,
               "fuelEconomy": {
                 "kmpl": 30.7,
                 "mode": "WLTC"
@@ -1457,15 +2129,16 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "blind_spot_monitor": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": true,
             "cruise_control": true,
             "adaptive_cruise": true,
             "power_driver_seat": false,
@@ -1481,8 +2154,165 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Z Raffine",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 32,
+                "mode": "WLTC"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 30,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "B",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 35.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            },
+            {
+              "name": "4WD (E-Four)",
+              "engineCode": "M15A-FXE",
+              "engineCc": 1490,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 67,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 30.1,
+                "mode": "WLTC"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_assist": false,
+            "idle_stop": true
           }
         }
       ]

@@ -67,7 +67,7 @@ export default async function EditGenerationPage({ params, searchParams }: PageP
       </nav>
 
       <div id="grades" className="scroll-mt-20">
-        <Section title="Grades" description="The main grades as the maker sells them. Open a grade to fill its variants, specs, features and photos.">
+        <Section title="Grades" description="Every grade the maker sold, packages included. Open a grade to fill its specs (2WD and 4WD if it had both), features and photos.">
           <GradeCards generationId={g.id} grades={d.grades} />
         </Section>
       </div>

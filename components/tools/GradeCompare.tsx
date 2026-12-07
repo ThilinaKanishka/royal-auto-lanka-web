@@ -5,25 +5,42 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { logToolSearch } from "@/app/actions/tools";
 import { Check, Cross } from "@/components/ui/icons";
+import { DRIVE_LABEL, type DriveType } from "@/lib/specs";
 
-/** One grade's value in a row; `parts` when its variants differ ("1.5 2WD: 80 kW"). */
-export type CompareCell = { kind: "yes" | "no" | "text"; text: string; parts?: { label: string; value: string }[] } | null;
+/**
+ * One grade's value in a row. `byDrive` when the grade comes as 2WD and 4WD
+ * and their values differ: the column's 2WD / 4WD switch picks one. `parts`
+ * when a grade has other variants that differ ("1.5 2WD: 80 kW").
+ */
+export type CompareCell = {
+  kind: "yes" | "no" | "text";
+  text: string;
+  parts?: { label: string; value: string }[];
+  byDrive?: Partial<Record<DriveType, CompareCell>>;
+} | null;
 export type CompareSection = { key: string; label: string; rows: { id: string; label: string; cells: CompareCell[] }[] };
-export type CompareGrade = { id: string; name: string; description: string; image: string | null; variants: number };
+/** `drives`: the drive types the grade comes in, 2WD first. */
+export type CompareGrade = { id: string; name: string; description: string; image: string | null; drives: DriveType[] };
 
 const MIN = 2;
 const MAX = 4;
+/** Above this many grades, a search box helps to find one. */
+const FILTER_FROM = 12;
 const cellKey = (c: CompareCell) => (c ? `${c.kind}:${c.text}:${(c.parts ?? []).map((p) => `${p.label}=${p.value}`).join("|")}` : "");
 
 /**
- * "Select grades to compare": a card per main grade with a checkbox. Once two
- * to four are chosen, the side-by-side table appears below.
+ * "Select grades to compare": a card per grade with a checkbox. Once two to
+ * four are chosen, the side-by-side table appears below. A grade sold as 2WD
+ * and 4WD gets a small switch in its column.
  */
 export default function GradeCompare({ grades, sections, modelName }: { grades: CompareGrade[]; sections: CompareSection[]; modelName: string }) {
   const t = useTranslations("tools.grade");
   // Two grades or fewer: nothing to choose, compare them straight away
   const [chosen, setChosen] = useState<string[]>(() => (grades.length <= MIN ? grades.map((g) => g.id) : []));
   const [onlyDiff, setOnlyDiff] = useState(false);
+  const [query, setQuery] = useState("");
+  // The drive shown for each grade that has both (2WD unless switched)
+  const [drive, setDrive] = useState<Record<string, DriveType>>({});
 
   useEffect(() => {
     logToolSearch("grade_comparison", modelName);
@@ -36,9 +53,16 @@ export default function GradeCompare({ grades, sections, modelName }: { grades: 
 
   const toggle = (id: string) => setChosen((c) => (c.includes(id) ? c.filter((x) => x !== id) : c.length >= MAX ? c : [...c, id]));
 
+  // Every word typed must be in the name; chosen grades always stay visible
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+  const listed = words.length ? grades.filter((g) => chosen.includes(g.id) || words.every((w) => g.name.toLowerCase().includes(w))) : grades;
+
+  const driveOf = (g: CompareGrade): DriveType => drive[g.id] ?? g.drives[0] ?? "2wd";
+  const pick = (c: CompareCell, g: CompareGrade): CompareCell => (c?.byDrive ? (c.byDrive[driveOf(g)] ?? null) : c);
+
   const shown = sections
     .map((s) => {
-      const rows = s.rows.map((r) => ({ ...r, cells: cols.map(({ i }) => r.cells[i] ?? null) }));
+      const rows = s.rows.map((r) => ({ ...r, cells: cols.map(({ g, i }) => pick(r.cells[i] ?? null, g)) }));
       return {
         ...s,
         rows: rows.filter((r) => r.cells.some(Boolean) && (!onlyDiff || new Set(r.cells.map(cellKey)).size > 1)),
@@ -69,8 +93,27 @@ export default function GradeCompare({ grades, sections, modelName }: { grades: 
             )}
           </div>
         </div>
+
+        {grades.length > FILTER_FROM && (
+          <div className="mb-4 flex flex-wrap items-center gap-3">
+            <label className="w-full max-w-md">
+              <span className="sr-only">{t("filterGrades")}</span>
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder={t("filterPlaceholder")}
+                className="w-full rounded-full border border-line bg-panel px-4 py-2.5 text-sm text-cream placeholder:text-mist focus:border-gold focus:outline-none"
+              />
+            </label>
+            <span className="text-sm text-mist" aria-live="polite">
+              {t("gradesShown", { shown: listed.length, total: grades.length })}
+            </span>
+          </div>
+        )}
+
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {grades.map((g) => {
+          {listed.map((g) => {
             const on = chosen.includes(g.id);
             const locked = !on && full;
             return (
@@ -91,13 +134,14 @@ export default function GradeCompare({ grades, sections, modelName }: { grades: 
                       <input type="checkbox" checked={on} disabled={locked} onChange={() => toggle(g.id)} className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-gold)]" />
                     </div>
                     {g.description && <p className="mt-1 text-sm text-cream/75">{g.description}</p>}
-                    {g.variants > 1 && <p className="mt-1 text-xs text-mist">{t("variantCount", { count: g.variants })}</p>}
+                    {g.drives.length > 0 && <p className="mt-1 text-xs text-mist">{g.drives.map((d) => DRIVE_LABEL[d]).join(" / ")}</p>}
                   </div>
                 </label>
               </li>
             );
           })}
         </ul>
+        {listed.length === 0 && <p className="mt-3 text-sm text-mist">{t("noGradeMatch")}</p>}
         {full && grades.length > MAX && <p className="mt-3 text-sm text-mist">{t("maxReached", { max: MAX })}</p>}
       </section>
 
@@ -130,6 +174,11 @@ export default function GradeCompare({ grades, sections, modelName }: { grades: 
                         </div>
                       )}
                       <span className="font-display text-base text-cream sm:text-lg">{g.name}</span>
+                      {g.drives.length > 1 ? (
+                        <DriveSwitch label={t("driveSwitch", { grade: g.name })} drives={g.drives} value={driveOf(g)} onChange={(d) => setDrive((x) => ({ ...x, [g.id]: d }))} />
+                      ) : (
+                        g.drives.length === 1 && <span className="mt-1.5 block text-xs font-normal text-mist">{DRIVE_LABEL[g.drives[0]]}</span>
+                      )}
                     </th>
                   ))}
                 </tr>
@@ -161,6 +210,28 @@ export default function GradeCompare({ grades, sections, modelName }: { grades: 
         </section>
       )}
     </div>
+  );
+}
+
+/** Small 2WD / 4WD switch in a grade's column header. */
+function DriveSwitch({ label, drives, value, onChange }: { label: string; drives: DriveType[]; value: DriveType; onChange: (d: DriveType) => void }) {
+  return (
+    <span role="group" aria-label={label} className="mt-2 flex w-fit rounded-full border border-line bg-panel p-0.5 text-xs font-normal">
+      {drives.map((d) => {
+        const on = d === value;
+        return (
+          <button
+            key={d}
+            type="button"
+            aria-pressed={on}
+            onClick={() => onChange(d)}
+            className={`rounded-full px-2.5 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-gold-light ${on ? "bg-gold text-ink" : "text-cream/75 hover:text-cream"}`}
+          >
+            {DRIVE_LABEL[d]}
+          </button>
+        );
+      })}
+    </span>
   );
 }
 

@@ -62,9 +62,9 @@ export const SECTION_LABEL: Record<SpecFeatureSection, string> = {
 export const STATUS_LABEL: Record<DataStatus, string> = { needs_review: "Needs review", published: "Published" };
 
 // ---------------------------------------------------------------------------
-// Variant fields: a grade (X, G, Z…) has one or more variants (engine, fuel,
-// gearbox, 2WD / 4WD) that carry the specs. One list drives the admin form,
-// validation and the import.
+// Variant fields: a grade (every trim the maker sold, packages included) has
+// one variant, or two when it was sold as 2WD and 4WD. Variants carry the
+// specs. One list drives the admin form, validation and the import.
 // ---------------------------------------------------------------------------
 
 export type GradeFieldKey =
@@ -253,6 +253,21 @@ export function variantValues(grade: SpecGrade, value: (s: GradeSpecs) => string
   if (distinct.size === 1) return [{ label: null, value: all[0].value }];
   return all.filter((x, i) => all.findIndex((y) => y.label === x.label) === i);
 }
+
+/**
+ * A grade's 2WD and 4WD versions, when it has both. Grades are every trim the
+ * maker sold; only the 2WD / 4WD versions of one grade are variants, and the
+ * grade comparison shows a 2WD / 4WD switch for them.
+ */
+export function driveVariants(grade: Pick<SpecGrade, "variants">): Record<DriveType, SpecVariant> | null {
+  const two = grade.variants.find((v) => v.specs.driveType === "2wd");
+  const four = grade.variants.find((v) => v.specs.driveType === "4wd");
+  return two && four ? { "2wd": two, "4wd": four } : null;
+}
+
+/** The drive types a grade comes in, 2WD first: ["2wd"], ["4wd"] or ["2wd", "4wd"]. */
+export const gradeDrives = (grade: Pick<SpecGrade, "variants">): DriveType[] =>
+  DRIVE_TYPES.filter((d) => grade.variants.some((v) => v.specs.driveType === d));
 
 /** The single number of a row for "best" marking, or null when the variants differ. */
 export function singleNumber(grade: SpecGrade, number: (s: GradeSpecs) => number | null): number | null {

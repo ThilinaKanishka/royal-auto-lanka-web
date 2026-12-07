@@ -40,7 +40,7 @@ export default async function EditModelPage({ params, searchParams }: PageProps<
 
       <Section
         title="Generations and grades"
-        description="Newest first. Each generation has its main grades (e.g. X, G, Z). Open a grade to fill its variants, specs, features and photos."
+        description="Newest first. Each generation has every grade the maker sold (e.g. A15, A15 G Package, A18). Open a grade to fill its specs, features and photos."
         action={
           <Link href={`/admin/tools/generations/new?model=${m.id}`} className="btn btn-ghost min-h-9 px-3.5 py-1.5 text-xs">
             <IconPlus width={16} height={16} /> Generation

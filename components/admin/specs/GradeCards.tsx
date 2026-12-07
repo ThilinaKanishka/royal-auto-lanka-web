@@ -10,7 +10,7 @@ import { StatusBadge } from "./SpecControls";
 import { Notice } from "../ui";
 import { IconPlus } from "../icons";
 
-/** The main grades of a generation as cards, with quick Publish and "Add grade". */
+/** The grades of a generation as cards, with quick Publish and "Add grade". */
 export default function GradeCards({ generationId, grades }: { generationId: string; grades: AdminGradeCard[] }) {
   const router = useRouter();
   const [pending, start] = useTransition();
@@ -39,7 +39,7 @@ export default function GradeCards({ generationId, grades }: { generationId: str
     <div>
       {msg && <Notice tone={msg.ok ? "ok" : "error"}>{msg.text}</Notice>}
       {grades.length === 0 ? (
-        <p className="mb-3 text-sm text-mist">No grades yet. Add the main grades as the maker sells them, e.g. X, G, Z.</p>
+        <p className="mb-3 text-sm text-mist">No grades yet. Add every grade the maker sold, packages included, e.g. A15, A15 G Package, A18.</p>
       ) : (
         <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {grades.map((g) => (

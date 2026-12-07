@@ -1,0 +1,198 @@
+/**
+ * Research helper (not part of the website): turns a generation's trim list
+ * (one row per trim, as in data/vehicle-specs/_all-trims/) into the grades of
+ * a spec file, following the grades rule in data/vehicle-specs/README.md:
+ *
+ * - every trim the maker sold is a grade, with its exact name in English
+ *   (package grades and special editions included);
+ * - different engines, fuels, gearboxes and door counts are separate grades;
+ *   when two would have the same name, the name says which one
+ *   ("1.0 B (5-door, 5MT)");
+ * - only the 2WD and 4WD versions of one grade are its variants.
+ */
+import { FEATURES, OPTION } from "./features.mjs";
+
+const JP = /[　-ヿ一-鿿＀-￯]/;
+
+/** Japanese words in grade names → English, longest first. */
+export function translator(dict) {
+  const entries = Object.entries(dict).sort((a, b) => b[0].length - a[0].length);
+  return (name) => {
+    let s = name.normalize("NFKC");
+    // "Lパッケージ (L Package)": the English given next to the Japanese
+    // ("(5-door, 4AT)" and "(CVT)" are suffixes, not translations)
+    s = s.replace(/(?:^|\s)([^\s()]*[　-ヿ一-鿿][^()]*?)\s*\(([^()　-ヿ一-鿿]+)\)/g, (m, _jp, en) =>
+      /^\s*(\d-door|\d?(AT|MT|CVT|DCT|AMT))\b/.test(en) ? m : ` ${en}`,
+    );
+    for (const [jp, en] of entries) s = s.split(jp).join(` ${en} `);
+    return s
+      .replace(/[“”"]/g, "")
+      .replace(/\s*・\s*/g, " ")
+      .replace(/\s+/g, " ")
+      .replace(/\s+\)/g, ")")
+      .replace(/\(\s+/g, "(")
+      .replace(/^(\d\.\d)(?=[A-Za-z])/, "$1 ")
+      .trim();
+  };
+}
+
+export const untranslated = (name) => JP.test(name);
+
+const TRANS_SHORT = { automatic: "AT", manual: "MT", cvt: "CVT", dct: "DCT", amt: "AMT" };
+const DOORS = /\((?:(\d)-door)(?:,\s*([^)]+))?\)/;
+const TRANS_SUFFIX = /\((\d?(?:AT|MT|CVT|DCT|AMT|SMT))\)/;
+
+/** Pulls "(5-door, 4AT)", "(CVT)" and "(3-door)" suffixes out of a name. */
+function splitSuffix(name) {
+  let doors = null;
+  let trans = null;
+  let base = name;
+  const d = base.match(DOORS);
+  if (d) {
+    doors = Number(d[1]);
+    trans = d[2]?.trim() ?? null;
+    base = base.replace(d[0], "");
+  }
+  const t = base.match(TRANS_SUFFIX);
+  if (t) {
+    trans = t[1];
+    base = base.replace(t[0], "");
+  }
+  return { base: base.replace(/\s+/g, " ").trim(), doors, trans };
+}
+
+const FOUR_WD = /\s*(?:\bE-Four\s*)?\b(?:Full-time\s+|Part-time\s+)?4WD\b|\s*\bE-Four\b|\s*\bFour\b(?=\s|$)/gi;
+const driveless = (s) => s.replace(FOUR_WD, " ").replace(/\s+/g, " ").trim();
+
+/** First number of "1.5 X" style names: the engine size in the name, if any. */
+const ccPrefix = /^(\d\.\d)\s+/;
+
+const sortFuel = { petrol: 0, diesel: 1, hybrid: 2, plugin_hybrid: 3, electric: 4 };
+
+/**
+ * trims: [{ name (English or Japanese), engineCode, engineCc, fuelType,
+ *   transmission, driveType, powerKw, torqueNm, fuelEconomy, weightKg, seats,
+ *   features: { key: value }, doors?, transRaw?, price?, order? }]
+ * Returns { grades, featureKeys, problems }.
+ */
+export function buildGrades(trims, { translate, prefix = "" }) {
+  const problems = [];
+  // 1. English names, suffixes split off, duplicates (same trim in several
+  //    facelift periods) dropped: the first one listed is kept.
+  const seen = new Map();
+  const rows = [];
+  trims.forEach((t, order) => {
+    const en = translate(t.name);
+    if (untranslated(en)) problems.push(`untranslated: ${t.name} → ${en}`);
+    const s = splitSuffix(en);
+    const row = {
+      ...t,
+      order: t.order ?? order,
+      en: (prefix ? `${prefix} ${s.base}` : s.base).trim(),
+      doors: t.doors ?? s.doors,
+      transRaw: t.transRaw ?? s.trans ?? (t.transmission ? TRANS_SHORT[t.transmission] : null),
+    };
+    const key = [row.en.toLowerCase(), row.doors, row.transmission, row.fuelType, row.engineCc, row.driveType].join("|");
+    if (seen.has(key)) return;
+    seen.set(key, row);
+    rows.push(row);
+  });
+
+  // 2. Pair each 4WD trim with the 2WD version of the same grade
+  const twos = rows.filter((r) => r.driveType !== "4wd");
+  const fours = rows.filter((r) => r.driveType === "4wd");
+  const units = twos.map((r) => ({ two: r, four: null }));
+  const leftover = [];
+  for (const f of fours) {
+    const base = driveless(f.en).toLowerCase();
+    const cands = units.filter((u) => !u.four && driveless(u.two.en).toLowerCase() === base && u.two.fuelType === f.fuelType && (u.two.doors ?? 0) === (f.doors ?? 0));
+    const best =
+      cands.find((u) => u.two.transmission === f.transmission && u.two.engineCc === f.engineCc) ??
+      cands.find((u) => u.two.transmission === f.transmission) ??
+      cands.find((u) => u.two.engineCc === f.engineCc) ??
+      (cands.length === 1 ? cands[0] : cands.find((u) => u.two.transmission !== "manual"));
+    if (best) best.four = f;
+    else leftover.push({ two: null, four: f });
+  }
+  const all = [...units, ...leftover].map((u) => ({ ...u, main: u.two ?? u.four }));
+
+  // 3. Names: the 2WD name (or the 4WD one when there's no 2WD version);
+  //    the engine size in front is dropped when every grade stays unique
+  //    without it; doors and gearbox are added only where names would clash.
+  for (const u of all) u.name = u.main.en;
+  const noCc = all.map((u) => u.name.replace(ccPrefix, ""));
+  const clashes = (names) => {
+    const groups = new Map();
+    all.forEach((u, i) => groups.set(names[i].toLowerCase(), [...(groups.get(names[i].toLowerCase()) ?? []), u]));
+    return [...groups.values()].filter((g) => g.length > 1);
+  };
+  const distinct = (names) => new Set(names.map((n) => n.toLowerCase())).size;
+  if (all.every((_u, i) => noCc[i]) && distinct(noCc) === distinct(all.map((u) => u.name))) all.forEach((u, i) => (u.name = noCc[i]));
+  for (const group of clashes(all.map((u) => u.name))) {
+    const differs = (pick) => new Set(group.map((u) => pick(u.main))).size > 1;
+    const parts = [
+      differs((m) => m.doors) && ((m) => (m.doors ? `${m.doors}-door` : null)),
+      differs((m) => m.transRaw) && ((m) => m.transRaw),
+      differs((m) => m.fuelType) && ((m) => (m.fuelType === "diesel" ? "Diesel" : m.fuelType === "petrol" ? "Petrol" : m.fuelType)),
+      differs((m) => m.engineCode) && !differs((m) => m.transRaw) && !differs((m) => m.doors) && ((m) => m.engineCode),
+    ].filter(Boolean);
+    for (const u of group) {
+      const extra = parts.map((p) => p(u.main)).filter(Boolean);
+      if (extra.length) u.name = `${u.name} (${extra.join(", ")})`;
+    }
+  }
+  // Anything still clashing gets a number, so the import never refuses it
+  for (const group of clashes(all.map((u) => u.name))) {
+    problems.push(`same name after suffixes: ${group[0].name} ×${group.length}`);
+    group.forEach((u, i) => i > 0 && (u.name = `${u.name} ${i + 1}`));
+  }
+
+  // 4. Order: petrol before diesel and hybrid, smaller engines first, then
+  //    the cheaper trim (or the order given)
+  all.sort(
+    (a, b) =>
+      (sortFuel[a.main.fuelType] ?? 9) - (sortFuel[b.main.fuelType] ?? 9) ||
+      (a.main.engineCc ?? 0) - (b.main.engineCc ?? 0) ||
+      (a.main.price ?? 0) - (b.main.price ?? 0) ||
+      a.main.order - b.main.order,
+  );
+
+  const variant = (t, named) => {
+    const v = {
+      ...(named ? { name: t.driveType === "4wd" ? (/E-Four/i.test(t.en) ? "4WD (E-Four)" : "4WD") : "2WD" } : {}),
+      engineCode: t.engineCode ?? null,
+      engineCc: t.engineCc ?? null,
+      fuelType: t.fuelType ?? null,
+      transmission: t.transmission ?? null,
+      driveType: t.driveType ?? null,
+      powerKw: t.powerKw ?? null,
+      torqueNm: t.torqueNm ?? null,
+      fuelEconomy: t.fuelEconomy ?? null,
+      weightKg: t.weightKg ?? null,
+      seats: t.seats ?? null,
+    };
+    if (t.dimensions) v.dimensions = t.dimensions;
+    return Object.fromEntries(Object.entries(v).filter(([, x]) => x !== null && x !== undefined));
+  };
+
+  const grades = all.map((u) => {
+    const features = { ...(u.four?.features ?? {}), ...(u.two?.features ?? {}) };
+    return {
+      name: u.name.slice(0, 80),
+      variants: [u.two, u.four].filter(Boolean).map((t) => variant(t, Boolean(u.two && u.four))),
+      features,
+    };
+  });
+
+  // Features: only those some grade has (a ✓ or "Option") are listed
+  const used = new Set();
+  for (const g of grades) for (const [k, v] of Object.entries(g.features)) if (v === true || (v && typeof v === "object") || typeof v === "string") used.add(k);
+  const featureKeys = Object.keys(FEATURES).filter((k) => used.has(k));
+  for (const g of grades) g.features = Object.fromEntries(featureKeys.map((k) => [k, g.features[k] ?? null]));
+  return { grades, featureKeys, problems };
+}
+
+/** The generation's feature list for the spec file. */
+export const featureList = (keys) => keys.map((key) => ({ key, section: FEATURES[key].section, label: FEATURES[key].label }));
+
+export { OPTION };
