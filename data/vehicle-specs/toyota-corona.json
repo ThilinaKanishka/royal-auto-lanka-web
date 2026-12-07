@@ -1,0 +1,3047 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Corona",
+  "tagline": {
+    "en": "Classic mid-size family sedan",
+    "si": "සම්භාව්‍ය මධ්‍යම ප්‍රමාණයේ පවුලේ සෙඩාන් රථය",
+    "ta": "பாரம்பரிய நடுத்தர குடும்ப செடான்"
+  },
+  "generations": [
+    {
+      "code": "T170",
+      "chassisCodes": [
+        "AT170",
+        "AT175",
+        "CT170",
+        "ST170",
+        "ST171"
+      ],
+      "localName": "AT170",
+      "productionStart": 1987,
+      "productionEnd": 1992,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "center_diff_lock",
+          "section": "technology",
+          "label": {
+            "en": "Centre differential lock",
+            "si": "මැද ඩිෆරන්ෂල් අගුල (Diff lock)",
+            "ta": "மைய டிஃபரென்ஷியல் பூட்டு (Diff lock)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.5 DX",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 EX Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 EX Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 GX (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 GX (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 Select Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 Select Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-FE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 128,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 STD",
+          "variants": [
+            {
+              "engineCode": "5A-F",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 123,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 MX (5MT)",
+          "variants": [
+            {
+              "engineCode": "5A-F",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 123,
+              "weightKg": 1010,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.5 MX (4AT)",
+          "variants": [
+            {
+              "engineCode": "5A-F",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 123,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.6 EX Saloon 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "1.6 EX Saloon 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.6 GX 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "1.6 GX 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.6 Select Saloon 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "1.6 Select Saloon 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.6 MX Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "1.6 MX Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 137,
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 EX Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 157,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 EX Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 157,
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 GX (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 157,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 GX (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 157,
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 Select Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 157,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 Select Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 157,
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 MX (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-Fi",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 149,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "1.8 MX (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-Fi",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 149,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon G (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 169,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon G (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 169,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 GT-R (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 GT-R (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 SX-R (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 169,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 SX-R (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 169,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 GX Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 GX Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 Select Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 Select Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 MX Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        },
+        {
+          "name": "2.0 MX Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "center_diff_lock": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T170)_(front),_Serdang.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: User:Two hundred percent. / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T170)_(rear),_Serdang.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: User:Two hundred percent. / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "code": "T190",
+      "chassisCodes": [
+        "AT190",
+        "CT190",
+        "CT195",
+        "ST190",
+        "ST191",
+        "ST195"
+      ],
+      "localName": "ST190",
+      "productionStart": 1992,
+      "productionEnd": 1995,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.6 GX (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.6 Select Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.6 GX (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.6 Select Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.6 EX Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.6 EX Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "4A-FE",
+              "engineCc": 1587,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 GX (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 Select Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 GX (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 Select Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 EX Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 EX Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "1.8 EX Saloon G (5MT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 EX Saloon G (4AT)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GX 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 GX 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1260,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 Select Saloon 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 Select Saloon 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1260,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon G",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "traction_control": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GX Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 GX Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 Select Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1140,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1290,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 Select Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1160,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "2.0 EX Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 132,
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_driver_seat": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_2.0_GLi_(ST191)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_2.0_GLi_(ST191)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    }
+  ]
+}

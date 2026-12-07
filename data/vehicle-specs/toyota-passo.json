@@ -16,10 +16,24 @@
         "KGC15",
         "QNC10"
       ],
+      "localName": "KGC10",
       "productionStart": 2004,
       "productionEnd": 2010,
       "bodyType": "hatchback",
-      "localName": "KGC10",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Daihatsu_BOON_1.3CX_(DBA-M301S)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Daihatsu_BOON_1.3CX_(DBA-M301S)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -91,6 +105,15 @@
             "en": "Keyless entry",
             "si": "යතුරු රහිත ඇතුළුවීම",
             "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
           }
         },
         {
@@ -159,22 +182,55 @@
       ],
       "grades": [
         {
-          "name": "X",
-          "description": {
-            "en": "Entry grade, 1.0 litre petrol, 2WD or 4WD.",
-            "si": "මූලික ග්‍රේඩය, ලීටර් 1.0 පෙට්‍රල්, 2WD හෝ 4WD.",
-            "ta": "அடிப்படை கிரேடு, 1.0 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD."
-          },
+          "name": "1.0 X V Package",
           "variants": [
             {
-              "name": "1.0 AT 2WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "automatic",
               "driveType": "2wd",
               "powerKw": 52,
-              "torqueNm": 94.0,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 X Irodori",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 52,
+              "torqueNm": 94,
               "fuelEconomy": {
                 "kmpl": 21.5,
                 "mode": "10-15"
@@ -183,14 +239,14 @@
               "seats": 5
             },
             {
-              "name": "1.0 AT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "automatic",
               "driveType": "4wd",
               "powerKw": 52,
-              "torqueNm": 94.0,
+              "torqueNm": 94,
               "fuelEconomy": {
                 "kmpl": 18.4,
                 "mode": "10-15"
@@ -216,6 +272,74 @@
             "brake_assist": true,
             "isofix": true,
             "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 18.4,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
             "power_windows": true,
             "alloy_wheels": false,
             "hid_headlamps": false,
@@ -230,38 +354,167 @@
           }
         },
         {
-          "name": "G",
-          "description": {
-            "en": "Top grade, 1.0 or 1.3 litre petrol, 2WD or 4WD.",
-            "si": "ඉහළම ග්‍රේඩය, ලීටර් 1.0 හෝ 1.3 පෙට්‍රල්, 2WD හෝ 4WD.",
-            "ta": "உயர் கிரேடு, 1.0 அல்லது 1.3 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD."
-          },
+          "name": "1.0 X Advanced Edition",
           "variants": [
             {
-              "name": "1.3 AT 2WD",
-              "engineCode": "K3-VE",
-              "engineCc": 1297,
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "automatic",
               "driveType": "2wd",
-              "powerKw": 68,
-              "torqueNm": 123.0,
+              "powerKw": 52,
+              "torqueNm": 94,
               "fuelEconomy": {
-                "kmpl": 18.0,
+                "kmpl": 21.5,
                 "mode": "10-15"
               },
-              "weightKg": 930,
+              "weightKg": 900,
               "seats": 5
             },
             {
-              "name": "1.0 AT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "automatic",
               "driveType": "4wd",
               "powerKw": 52,
-              "torqueNm": 94.0,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 18.4,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 X F Package",
+          "variants": [
+            {
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 X Petit Toma Collection",
+          "variants": [
+            {
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 G 4WD",
+          "variants": [
+            {
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 52,
+              "torqueNm": 94,
               "fuelEconomy": {
                 "kmpl": 18.4,
                 "mode": "10-15"
@@ -287,6 +540,7 @@
             "brake_assist": true,
             "isofix": true,
             "keyless_entry": true,
+            "push_start": false,
             "power_windows": true,
             "alloy_wheels": false,
             "hid_headlamps": {
@@ -305,22 +559,17 @@
           }
         },
         {
-          "name": "Racy",
-          "description": {
-            "en": "Sporty grade, 1.0 or 1.3 litre petrol, 2WD or 4WD. Adds alloy wheels, front fog lamps and rear spoiler.",
-            "si": "ස්පෝට් ග්‍රේඩය, ලීටර් 1.0 හෝ 1.3 පෙට්‍රල්, 2WD හෝ 4WD. ඇලෝයි රෝද, ඉදිරි මීදුම් ලාම්පු සහ පසු ස්පොයිලරය එකතු වේ.",
-            "ta": "ஸ்போர்ட்டி கிரேடு, 1.0 அல்லது 1.3 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD. அலாய் சக்கரங்கள், முன் பனி விளக்குகள் மற்றும் பின் ஸ்பாய்லர் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "1.0 Racy",
           "variants": [
             {
-              "name": "1.0 AT 2WD",
+              "name": "2WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "automatic",
               "driveType": "2wd",
               "powerKw": 52,
-              "torqueNm": 94.0,
+              "torqueNm": 94,
               "fuelEconomy": {
                 "kmpl": 21.5,
                 "mode": "10-15"
@@ -329,30 +578,14 @@
               "seats": 5
             },
             {
-              "name": "1.3 AT 2WD",
-              "engineCode": "K3-VE",
-              "engineCc": 1297,
-              "fuelType": "petrol",
-              "transmission": "automatic",
-              "driveType": "2wd",
-              "powerKw": 68,
-              "torqueNm": 123.0,
-              "fuelEconomy": {
-                "kmpl": 18.0,
-                "mode": "10-15"
-              },
-              "weightKg": 940,
-              "seats": 5
-            },
-            {
-              "name": "1.0 AT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "automatic",
               "driveType": "4wd",
               "powerKw": 52,
-              "torqueNm": 94.0,
+              "torqueNm": 94,
               "fuelEconomy": {
                 "kmpl": 18.4,
                 "mode": "10-15"
@@ -378,6 +611,432 @@
             "brake_assist": true,
             "isofix": true,
             "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 G F Package 4WD",
+          "variants": [
+            {
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 18.4,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 G Petit Toma Collection 4WD",
+          "variants": [
+            {
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 18.4,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 X HID Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 52,
+              "torqueNm": 94,
+              "fuelEconomy": {
+                "kmpl": 18.4,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.3 G",
+          "variants": [
+            {
+              "engineCode": "K3-VE",
+              "engineCc": 1297,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 68,
+              "torqueNm": 123,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 G F Package",
+          "variants": [
+            {
+              "engineCode": "K3-VE",
+              "engineCc": 1297,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 68,
+              "torqueNm": 123,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 Racy",
+          "variants": [
+            {
+              "engineCode": "K3-VE",
+              "engineCc": 1297,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 68,
+              "torqueNm": 123,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 Racy TRD Sport M (5MT)",
+          "variants": [
+            {
+              "engineCode": "K3-VE",
+              "engineCc": 1297,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 70,
+              "torqueNm": 127,
+              "weightKg": 925,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 Racy TRD Sport M (4AT)",
+          "variants": [
+            {
+              "engineCode": "K3-VE",
+              "engineCc": 1297,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72,
+              "torqueNm": 127,
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
             "power_windows": true,
             "alloy_wheels": true,
             "hid_headlamps": {
@@ -404,10 +1063,24 @@
         "KGC35",
         "NGC30"
       ],
+      "localName": "KGC30",
       "productionStart": 2010,
       "productionEnd": 2016,
       "bodyType": "hatchback",
-      "localName": "KGC30",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Passo_1.0_+Hana_(KGC30)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Toyota_PASSO_(KGC30)_Welcab_passenger_seat_lift-up_seat_vehicle.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -515,6 +1188,15 @@
             "en": "Power windows",
             "si": "විදුලි කවුළු",
             "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
           }
         },
         {
@@ -554,6 +1236,24 @@
           }
         },
         {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
           "key": "rear_camera",
           "section": "technology",
           "label": {
@@ -570,35 +1270,152 @@
             "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
             "ta": "ஐடில் ஸ்டாப்"
           }
-        },
-        {
-          "key": "auto_air_conditioning",
-          "section": "comfort",
-          "label": {
-            "en": "Automatic climate control",
-            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
-            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
-          }
         }
       ],
       "grades": [
         {
-          "name": "X",
-          "description": {
-            "en": "Entry grade, 1.0 litre petrol, 2WD or 4WD.",
-            "si": "මූලික ග්‍රේඩය, ලීටර් 1.0 පෙට්‍රල්, 2WD හෝ 4WD.",
-            "ta": "அடிப்படை கிரேடு, 1.0 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD."
-          },
+          "name": "1.0 X V Package",
           "variants": [
             {
-              "name": "1.0 CVT 2WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 23.4,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": false,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.0 X Kutsurogi",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21.2,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "JC08"
+              },
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": false,
+            "idle_stop": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
               "fuelEconomy": {
                 "kmpl": 27.6,
                 "mode": "JC08"
@@ -607,16 +1424,16 @@
               "seats": 5
             },
             {
-              "name": "1.0 CVT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "4wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 21.0,
+                "kmpl": 21,
                 "mode": "JC08"
               },
               "weightKg": 970,
@@ -644,6 +1461,7 @@
             "keyless_entry": true,
             "push_start": false,
             "power_windows": true,
+            "auto_air_conditioning": false,
             "alloy_wheels": false,
             "hid_headlamps": false,
             "front_fog_lamps": {
@@ -652,37 +1470,49 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
             "rear_camera": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": false
+            "idle_stop": true
           }
         },
         {
-          "name": "G",
-          "description": {
-            "en": "Top grade, 1.3 litre petrol, 2WD. Adds push-button start and automatic climate control.",
-            "si": "ඉහළම ග්‍රේඩය, ලීටර් 1.3 පෙට්‍රල්, 2WD. බොත්තමෙන් එන්ජිම පණගැන්වීම සහ ස්වයංක්‍රීය වායුසමීකරණය එකතු වේ.",
-            "ta": "உயர் கிரேடு, 1.3 லிட்டர் பெட்ரோல், 2WD. பொத்தான் மூலம் இயக்கம் மற்றும் தானியங்கி ஏர் கண்டிஷனிங் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "1.0 X L Package",
           "variants": [
             {
-              "name": "1.3 CVT 2WD",
-              "engineCode": "1NR-FE",
-              "engineCc": 1329,
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "2wd",
-              "powerKw": 70,
-              "torqueNm": 121.0,
+              "powerKw": 51,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 19.0,
+                "kmpl": 27.6,
                 "mode": "JC08"
               },
-              "weightKg": 940,
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "JC08"
+              },
+              "weightKg": 970,
               "seats": 5
             }
           ],
@@ -707,6 +1537,7 @@
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": false,
             "alloy_wheels": {
               "en": "Option",
               "si": "විකල්ප",
@@ -723,32 +1554,189 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
             "rear_camera": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": false,
-            "auto_air_conditioning": true
+            "idle_stop": true
           }
         },
         {
-          "name": "Plus Hana",
-          "description": {
-            "en": "Style-focused grade, 1.0 or 1.3 litre petrol, 2WD or 4WD. Adds front fog lamps and automatic climate control.",
-            "si": "විලාසිතාමය ග්‍රේඩය, ලීටර් 1.0 හෝ 1.3 පෙට්‍රල්, 2WD හෝ 4WD. ඉදිරි මීදුම් ලාම්පු සහ ස්වයංක්‍රීය වායුසමීකරණය එකතු වේ.",
-            "ta": "ஸ்டைல் கிரேடு, 1.0 அல்லது 1.3 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD. முன் பனி விளக்குகள் மற்றும் தானியங்கி ஏர் கண்டிஷனிங் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "1.0 X L Package Kiriri",
           "variants": [
             {
-              "name": "1.0 CVT 2WD",
+              "name": "2WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 27.6,
+                "mode": "JC08"
+              },
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "JC08"
+              },
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 Plus Hana C Package",
+          "variants": [
+            {
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 27.6,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 X G Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
               "fuelEconomy": {
                 "kmpl": 27.6,
                 "mode": "JC08"
@@ -757,32 +1745,100 @@
               "seats": 5
             },
             {
-              "name": "1.3 CVT 2WD",
-              "engineCode": "1NR-FE",
-              "engineCc": 1329,
-              "fuelType": "petrol",
-              "transmission": "cvt",
-              "driveType": "2wd",
-              "powerKw": 70,
-              "torqueNm": 121.0,
-              "fuelEconomy": {
-                "kmpl": 19.0,
-                "mode": "JC08"
-              },
-              "weightKg": 940,
-              "seats": 5
-            },
-            {
-              "name": "1.0 CVT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "4wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 21.0,
+                "kmpl": 21,
+                "mode": "JC08"
+              },
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 Plus Hana",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 27.6,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
                 "mode": "JC08"
               },
               "weightKg": 970,
@@ -814,6 +1870,7 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "power_windows": true,
+            "auto_air_conditioning": true,
             "alloy_wheels": {
               "en": "Option",
               "si": "විකල්ප",
@@ -826,13 +1883,631 @@
             },
             "front_fog_lamps": true,
             "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
             "rear_camera": {
               "en": "Option",
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             },
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 European Package X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 European Package XL",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 Plus Hana G Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 27.6,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "JC08"
+              },
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 European Package XG",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.0 X Yururi",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 20.8,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "10-15"
+              },
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.0 Plus Hana Apricot Collection",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 20.8,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "10-15"
+              },
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 G",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 70,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "JC08"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 Plus Hana",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 70,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "JC08"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 European Package G",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 70,
+              "torqueNm": 121,
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": false
           }
         }
       ]
@@ -843,10 +2518,30 @@
         "M700A",
         "M710A"
       ],
+      "localName": "M700A",
       "productionStart": 2016,
       "productionEnd": 2023,
       "bodyType": "hatchback",
-      "localName": "M700A",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X%22L_Package%E3%83%BBS%22_(DBA-M700A-GBNE(M))_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Passo_M700_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Passo_X%22L_package%E3%83%BBS%222WD_(5BA-M700A-GBNE(M))_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -921,21 +2616,21 @@
           }
         },
         {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
           "key": "collision_mitigation",
           "section": "safety",
           "label": {
             "en": "Pre-collision braking",
             "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
             "ta": "மோதல் தவிர்ப்பு பிரேக்"
-          }
-        },
-        {
-          "key": "pedal_misapplication",
-          "section": "safety",
-          "label": {
-            "en": "Pedal misapplication prevention",
-            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
-            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
           }
         },
         {
@@ -948,21 +2643,21 @@
           }
         },
         {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
           "key": "auto_high_beam",
           "section": "safety",
           "label": {
             "en": "Automatic high beam",
             "si": "ස්වයංක්‍රීය හයි බීම්",
             "ta": "தானியங்கி ஹை பீம்"
-          }
-        },
-        {
-          "key": "isofix",
-          "section": "safety",
-          "label": {
-            "en": "ISOFIX child seat mounts",
-            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
-            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
           }
         },
         {
@@ -990,6 +2685,15 @@
             "en": "Power windows",
             "si": "විදුලි කවුළු",
             "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
           }
         },
         {
@@ -1063,53 +2767,39 @@
             "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
             "ta": "ஐடில் ஸ்டாப்"
           }
-        },
-        {
-          "key": "auto_air_conditioning",
-          "section": "comfort",
-          "label": {
-            "en": "Automatic climate control",
-            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
-            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
-          }
         }
       ],
       "grades": [
         {
           "name": "X",
-          "description": {
-            "en": "Entry grade, 1.0 litre petrol, 2WD or 4WD.",
-            "si": "මූලික ග්‍රේඩය, ලීටර් 1.0 පෙට්‍රල්, 2WD හෝ 4WD.",
-            "ta": "அடிப்படை கிரேடு, 1.0 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD."
-          },
           "variants": [
             {
-              "name": "1.0 CVT 2WD",
+              "name": "2WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 21.0,
+                "kmpl": 21,
                 "mode": "WLTC"
               },
               "weightKg": 910,
               "seats": 5
             },
             {
-              "name": "1.0 CVT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "4wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 19.0,
+                "kmpl": 19,
                 "mode": "WLTC"
               },
               "weightKg": 960,
@@ -1133,14 +2823,15 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": false,
             "front_seat_heaters": {
               "en": "Option",
               "si": "විකල්ප",
@@ -1160,45 +2851,39 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true,
-            "idle_stop": true,
-            "auto_air_conditioning": false
+            "idle_stop": true
           }
         },
         {
-          "name": "Moda",
-          "description": {
-            "en": "Style-focused grade, 1.0 litre petrol, 2WD or 4WD. Adds automatic climate control.",
-            "si": "විලාසිතාමය ග්‍රේඩය, ලීටර් 1.0 පෙට්‍රල්, 2WD හෝ 4WD. ස්වයංක්‍රීය වායුසමීකරණය එකතු වේ.",
-            "ta": "ஸ்டைல் கிரேடு, 1.0 லிட்டர் பெட்ரோல், 2WD அல்லது 4WD. தானியங்கி ஏர் கண்டிஷனிங் சேர்க்கப்பட்டுள்ளது."
-          },
+          "name": "X L Package",
           "variants": [
             {
-              "name": "1.0 CVT 2WD",
+              "name": "2WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "2wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 21.0,
+                "kmpl": 21,
                 "mode": "WLTC"
               },
               "weightKg": 910,
               "seats": 5
             },
             {
-              "name": "1.0 CVT 4WD",
+              "name": "4WD",
               "engineCode": "1KR-FE",
               "engineCc": 996,
               "fuelType": "petrol",
               "transmission": "cvt",
               "driveType": "4wd",
               "powerKw": 51,
-              "torqueNm": 92.0,
+              "torqueNm": 92,
               "fuelEconomy": {
-                "kmpl": 19.0,
+                "kmpl": 19,
                 "mode": "WLTC"
               },
               "weightKg": 960,
@@ -1222,14 +2907,99 @@
             "brake_assist": true,
             "stability_control": true,
             "traction_control": true,
-            "collision_mitigation": true,
-            "pedal_misapplication": true,
-            "lane_assist": true,
-            "auto_high_beam": true,
             "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
             "keyless_entry": true,
             "push_start": true,
             "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Moda",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
             "front_seat_heaters": {
               "en": "Option",
               "si": "විකල්ප",
@@ -1253,8 +3023,507 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true,
-            "idle_stop": true,
-            "auto_air_conditioning": true
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Moda G Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Moda Charm",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X L Package S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X G Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Moda S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 28,
+                "mode": "JC08"
+              },
+              "weightKg": 910,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1KR-FE",
+              "engineCc": 996,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 51,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 24.4,
+                "mode": "JC08"
+              },
+              "weightKg": 960,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
           }
         }
       ]

@@ -311,7 +311,7 @@ function parseVariantFields(input: Record<string, unknown>): { values?: Record<G
   return Object.keys(errors).length ? { errors } : { values };
 }
 
-/** Adds a main grade (e.g. "Z") to a generation and opens it. */
+/** Adds a grade (e.g. "A15 G Package") to a generation and opens it. */
 export async function addGrade(generationId: string, name: string): Promise<Result> {
   await requireAdmin();
   if (!isUuid(generationId)) return fail("Invalid generation");
@@ -365,6 +365,10 @@ export async function saveGrade(id: string, payload: unknown): Promise<GradeSave
     names.add(name.toLowerCase());
     if (values) variants.push({ ...(row.id ? { id: row.id } : {}), grade_id: id, name, sort_order: i + 1, ...values });
   }
+  // Only the 2WD and 4WD versions of a grade are variants; anything else is its own grade
+  if (variants.length > 2) errors["variants.2.name"] = "A grade has at most two variants: 2WD and 4WD. Add other versions as separate grades.";
+  else if (variants.length === 2 && !(variants.some((x) => x.drive_type === "2wd") && variants.some((x) => x.drive_type === "4wd")))
+    errors["variants.1.drive_type"] = "Two variants must be the 2WD and the 4WD version. Add other versions as separate grades.";
   if (Object.keys(errors).length) return { ok: false, message: "Please fix the highlighted fields.", errors };
 
   const db = await createSessionClient();

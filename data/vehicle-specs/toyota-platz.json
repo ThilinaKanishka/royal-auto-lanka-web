@@ -1,0 +1,1209 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Platz",
+  "tagline": {
+    "en": "Small, economical sedan",
+    "si": "කුඩා, ඉන්ධන පිරිමසින සෙඩාන් රථය",
+    "ta": "சிறிய, சிக்கனமான செடான்"
+  },
+  "generations": [
+    {
+      "code": "XP10",
+      "chassisCodes": [
+        "NCP12",
+        "NCP16",
+        "SCP11"
+      ],
+      "localName": "NCP12",
+      "productionStart": 1999,
+      "productionEnd": 2005,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.0 F E Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 850,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 F E Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.0 F (5MT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 93,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 F (4AT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 93,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 F L Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 93,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 F Premium Version (5MT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 93,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 F L Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 93,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.0 F Premium Version (4AT)",
+          "variants": [
+            {
+              "engineCode": "1SZ-FE",
+              "engineCc": 997,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 93,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 890,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 F 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 F 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 F L Package 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 F Premium Version 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 F L Package 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 F Premium Version 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 X 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 X Premium Version 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 X 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64,
+              "torqueNm": 120,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1010,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.3 X Premium Version 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 F (5MT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 20,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 F (4AT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X (5MT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 20,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X Premium Version (5MT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 143,
+              "fuelEconomy": {
+                "kmpl": 20,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X S Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 20,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X (4AT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X Premium Version (4AT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 143,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X S Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "10-15"
+              },
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

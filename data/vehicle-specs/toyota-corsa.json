@@ -1,0 +1,1580 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Corsa",
+  "tagline": {
+    "en": "Small, simple and economical car",
+    "si": "කුඩා, සරල සහ ඉන්ධන පිරිමසින රථය",
+    "ta": "சிறிய, எளிய, சிக்கனமான கார்"
+  },
+  "generations": [
+    {
+      "code": "L40",
+      "chassisCodes": [
+        "EL40",
+        "EL41",
+        "EL43",
+        "EL45",
+        "NL40"
+      ],
+      "localName": "EL41",
+      "productionStart": 1990,
+      "productionEnd": 1994,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "More (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 850,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "TX (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 820,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "TX (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 840,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "More (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 830,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Sophia Canvas Top (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 850,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sophia Canvas Top (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sophia (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 840,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Sophia (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "More Canvas Top (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 860,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "More Canvas Top (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 113,
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SZ (4AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FHE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 135,
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SX (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 920,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "More 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Sophia Canvas Top 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sophia Canvas Top 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "More 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "SZ Canvas Top (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FHE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 135,
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SZ Canvas Top (4AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FHE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 135,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SX (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 880,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "SZ (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FHE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 135,
+              "weightKg": 910,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "SX Canvas Top (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 900,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX Canvas Top (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 940,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 126,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "More Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCode": "IN-T",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 137,
+              "weightKg": 920,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "More Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCode": "IN-T",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 137,
+              "weightKg": 880,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "rear_spoiler": false
+          }
+        }
+      ]
+    },
+    {
+      "code": "L50",
+      "chassisCodes": [
+        "EL50",
+        "EL51",
+        "EL53",
+        "EL55",
+        "NL50"
+      ],
+      "localName": "EL51",
+      "productionStart": 1994,
+      "productionEnd": 1998,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "More E Package (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "More (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 870,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "More E Package (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "More (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Sophia (4MT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 900,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sophia (3AT)",
+          "variants": [
+            {
+              "engineCode": "4E-FE",
+              "engineCc": 1331,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 116,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "More 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "More 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Cynthia (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "10-15"
+              },
+              "weightKg": 920,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Cynthia (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 16.2,
+                "mode": "10-15"
+              },
+              "weightKg": 960,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5E-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "More Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCode": "IN-T",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 137,
+              "weightKg": 930,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "More Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCode": "IN-T",
+              "engineCc": 1453,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 137,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -147,14 +147,14 @@ export default function GradeEditor({ id, initial, features, featuresHref }: Pro
 
       <Section
         title="Variants"
-        description="Engine, fuel, gearbox and 2WD / 4WD options of this grade, each with its specs. Leave empty what you don’t know: it shows as “–”."
+        description="The specs of this grade. A grade sold as 2WD and 4WD has two variants, one for each drive (other engines, gearboxes and packages are separate grades). Leave empty what you don’t know: it shows as “–”."
         action={
           <button type="button" onClick={() => addVariant()} className="btn btn-ghost min-h-9 px-3.5 py-1.5 text-xs">
             <IconPlus width={16} height={16} /> Variant
           </button>
         }
       >
-        {variants.length === 0 && <p className="text-sm text-mist">No variants yet. Add one for each engine and drive option.</p>}
+        {variants.length === 0 && <p className="text-sm text-mist">No specs yet. Add one variant, or two when the grade was sold as 2WD and 4WD.</p>}
         <ol className="space-y-4">
           {variants.map((v, i) => (
             <li key={v.key} className="rounded-xl border border-line bg-panel p-3 sm:p-4">

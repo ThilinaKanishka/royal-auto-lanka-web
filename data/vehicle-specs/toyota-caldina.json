@@ -1,0 +1,5691 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Caldina",
+  "tagline": {
+    "en": "Sporty station wagon",
+    "si": "ක්‍රීඩාමය ස්ටේෂන් වැගන් රථය",
+    "ta": "ஸ்போர்ட்டி ஸ்டேஷன் வேகன்"
+  },
+  "generations": [
+    {
+      "code": "T190",
+      "chassisCodes": [
+        "AT191G",
+        "CT190G",
+        "ST190G",
+        "ST191G",
+        "ST195G"
+      ],
+      "localName": "ST191G",
+      "productionStart": 1992,
+      "productionEnd": 1997,
+      "bodyType": "wagon",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 FZ Excellent Package (4AT)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 FZ (5MT, 7A-FE)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 17.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 FZ Excellent Package (5MT)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 17.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 FZ (4AT, 7A-FE)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 CZ (5MT, 7A-FE)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 17.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 CZ (4AT, 7A-FE)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 FZ (5MT, 4S-FE)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 FZ (4AT, 4S-FE)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 CZ (5MT, 4S-FE)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 CZ (4AT, 4S-FE)",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "1.8 TZ",
+          "variants": [
+            {
+              "engineCode": "4S-FE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Field Hunter 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Field Hunter 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "weightKg": 1420,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Field Hunter 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "weightKg": 1390,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Field Hunter Aerial Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Field Hunter Aerial Spec 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "weightKg": 1440,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Field Hunter Aerial Spec 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "weightKg": 1410,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Special Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1260,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Field Hunter Aerial Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "weightKg": 1290,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "weightKg": 1400,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Runner",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Sky Canopy Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1260,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Runner Aerial Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Runner 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Field Hunter",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "weightKg": 1270,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "weightKg": 1380,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Spring Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Summer Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec Spring Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 CZ Sky Canopy Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Runner Aerial Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1320,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Aerial Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Limited Aerial Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Special Package",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec Summer Special Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Limited 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Special Package 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Spring Special Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1320,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Summer Special Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1320,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Special Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1320,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec Special Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Aerial Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Limited Aerial Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec Spring Special Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ Sky Canopy Spec Summer Special Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ-G 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Sky Canopy Spec 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ-G 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Aerial Spec 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Limited Aerial Spec 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Sky Canopy Spec 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": false
+          }
+        },
+        {
+          "name": "2.0 TZ-G Aerial Spec 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 TZ-G Limited Aerial Spec 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 121.4,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1400,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 FZ Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 129,
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 FZ Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 129,
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 129,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 FZ Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C-T",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 177,
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 129,
+              "weightKg": 1260,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 FZ Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C-T",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 177,
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCode": "2C-T",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 177,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        },
+        {
+          "name": "2.0 CZ Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCode": "2C-T",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 177,
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "T210",
+      "chassisCodes": [
+        "AT211G",
+        "CT216G",
+        "ST210G",
+        "ST215G",
+        "ST215W"
+      ],
+      "localName": "ST210G",
+      "productionStart": 1997,
+      "productionEnd": 2002,
+      "bodyType": "wagon",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 E (5MT)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 E (4AT)",
+          "variants": [
+            {
+              "engineCode": "7A-FE",
+              "engineCc": 1762,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 84.6,
+              "torqueNm": 155,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G Active Sport",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "weightKg": 1290,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G Active Sport 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT Active Sport 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 139.7,
+              "torqueNm": 206,
+              "weightKg": 1420,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T Active Sport 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "weightKg": 1480,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T Active Sport 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "weightKg": 1450,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 E",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G Twister",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 E 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G Aerial",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 G Twister 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 G Aerial 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-FE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": false,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 206,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 139.7,
+              "torqueNm": 206,
+              "fuelEconomy": {
+                "kmpl": 10.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1410,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T S Version 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT Aerial 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-GE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 139.7,
+              "torqueNm": 206,
+              "fuelEconomy": {
+                "kmpl": 10.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1430,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T S Version 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1470,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T Aerial 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1460,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1470,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-T Aerial 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1490,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 E Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "3C-TE",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 206,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1410,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": false,
+            "stability_control": false,
+            "traction_control": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "roof_rails": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "T240",
+      "chassisCodes": [
+        "AZT241W",
+        "AZT246W",
+        "ST246W",
+        "ZZT241W"
+      ],
+      "localName": "AZT241W",
+      "productionStart": 2002,
+      "productionEnd": 2007,
+      "bodyType": "wagon",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 X",
+          "variants": [
+            {
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": false,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "1.8 Z",
+          "variants": [
+            {
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "1.8 Z L Edition",
+          "variants": [
+            {
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "1.8 Z S Edition",
+          "variants": [
+            {
+              "engineCode": "1ZZ-FE",
+              "engineCc": 1794,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 97.1,
+              "torqueNm": 170,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "2.0 Z L Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 111.8,
+              "torqueNm": 200,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 198,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "2.0 Z",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 111.8,
+              "torqueNm": 200,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 198,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 ZT",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 111.8,
+              "torqueNm": 200,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1AZ-FSE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 198,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1390,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-FOUR C Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1480,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-FOUR N Edition 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1490,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GT-FOUR 4WD",
+          "variants": [
+            {
+              "engineCode": "3S-GTE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 191.2,
+              "torqueNm": 324,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1490,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "lane_assist": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "roof_rails": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

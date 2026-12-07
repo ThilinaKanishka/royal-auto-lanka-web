@@ -8,6 +8,8 @@ import { tr } from "@/lib/i18n-content";
 import { defaultOgImage, localeAlternates, ogLocale } from "@/lib/seo";
 import { formatDate } from "@/lib/format";
 import {
+  driveVariants,
+  gradeDrives,
   generationLabel,
   generationPath,
   mainImage,
@@ -38,7 +40,9 @@ export async function modelPageMetadata(locale: AppLocale, page: ModelPage): Pro
   const t = await getTranslations({ locale, namespace: "tools.grade" });
   const name = fullName(page);
   const title = t("metaTitle", { model: name });
-  const description = t("metaDescription", { model: name, grades: page.current.grades.map((g) => g.name).join(", ") });
+  // Generations can have 100+ grades: name the first few
+  const names = page.current.grades.map((g) => g.name);
+  const description = t("metaDescription", { model: name, grades: names.length > 6 ? `${names.slice(0, 6).join(", ")}…` : names.join(", ") });
   const path = modelGenerationHref(page, page.current.generation.slug);
   const cover = mainImage("exterior", page.current.images, page.current.grades.flatMap((g) => g.images));
   return {
@@ -49,8 +53,23 @@ export async function modelPageMetadata(locale: AppLocale, page: ModelPage): Pro
   };
 }
 
-/** One spec row for one grade: a single value, or one per variant when they differ. */
+/**
+ * One spec row for one grade: a single value; for a grade sold as 2WD and 4WD
+ * one value per drive (the column's switch picks one); otherwise one per
+ * variant when they differ.
+ */
 function specCell(g: SpecGrade, value: (s: GradeSpecs) => string | null): CompareCell {
+  const drives = driveVariants(g);
+  if (drives) {
+    const one = (s: GradeSpecs): CompareCell => {
+      const v = value(s);
+      return v ? { kind: "text", text: v } : null;
+    };
+    const two = one(drives["2wd"].specs);
+    const four = one(drives["4wd"].specs);
+    if (!two && !four) return null;
+    return { kind: "text", text: two?.text ?? four?.text ?? "", byDrive: { "2wd": two, "4wd": four } };
+  }
   const vals = variantValues(g, value);
   if (vals.length === 1) return vals[0].value ? { kind: "text", text: vals[0].value } : null;
   if (vals.every((v) => !v.value)) return null;
@@ -166,7 +185,7 @@ export default async function ModelGradePage({ locale, page }: { locale: AppLoca
             name: g.name,
             description: tr(g.description, locale),
             image: mainImage("exterior", g.images, data.images)?.url ?? null,
-            variants: g.variants.length,
+            drives: gradeDrives(g),
           }))}
           sections={[...specSections, ...featureSections]}
         />

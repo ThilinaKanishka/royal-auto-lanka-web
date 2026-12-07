@@ -1,0 +1,350 @@
+/**
+ * Research helper: the Toyota models in data/vehicle-specs/ built from
+ * Carsensor catalogue pages, with the Carsensor pages ("slug/F00x") that make
+ * up each generation. Several pages can make one generation (e.g. Hiace van,
+ * wagon and commuter); `prefix` then goes in front of their grade names.
+ * `commons`: Wikimedia Commons category names for the photos (optional).
+ */
+const t = (en, si, ta) => ({ en, si, ta });
+
+export const MODELS = [
+  // ---------------------------------------------------------------- Batch 1
+  {
+    file: "toyota-starlet",
+    model: "Starlet",
+    tagline: t("Small, light hatchback", "කුඩා, සැහැල්ලු හැච්බැක් රථය", "சிறிய, இலகுவான ஹேட்ச்பேக்"),
+    gens: [
+      { code: "P80", src: ["starlet/F001"], bodyType: "hatchback", commons: ["Toyota Starlet P80"] },
+      { code: "P90", src: ["starlet/F002"], bodyType: "hatchback", commons: ["Toyota Starlet P90"] },
+    ],
+  },
+  {
+    file: "toyota-corolla",
+    model: "Corolla",
+    tagline: t("Reliable family sedan", "විශ්වාසදායක පවුලේ සෙඩාන් රථය", "நம்பகமான குடும்ப செடான்"),
+    gens: [
+      { code: "E90", src: ["corolla/F001"], bodyType: "sedan", localName: "AE91" },
+      { code: "E100", src: ["corolla/F002"], bodyType: "sedan", localName: "AE100" },
+      { code: "E110", src: ["corolla/F003"], bodyType: "sedan", localName: "AE110" },
+      { code: "E120", src: ["corolla/F004"], bodyType: "sedan", localName: "NZE121" },
+      { code: "E210", src: ["corolla/F005"], bodyType: "sedan" },
+    ],
+  },
+  {
+    file: "toyota-corolla-axio",
+    model: "Corolla Axio",
+    tagline: t("Compact sedan, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් සංයුක්ත සෙඩාන් රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் சிறிய செடான்"),
+    aliases: ["Corolla"],
+    gens: [
+      { code: "E140", src: ["corolla_axio/F001"], bodyType: "sedan", commons: ["Toyota Corolla Axio (E140)"] },
+      { code: "E160", src: ["corolla_axio/F002"], bodyType: "sedan", commons: ["Toyota Corolla Axio (E160)"] },
+    ],
+  },
+  {
+    file: "toyota-corolla-fielder",
+    model: "Corolla Fielder",
+    tagline: t("Practical station wagon, petrol or hybrid", "පෙට්‍රල් හෝ හයිබ්‍රිඩ් ප්‍රායෝගික ස්ටේෂන් වැගන් රථය", "பெட்ரோல் அல்லது ஹைப்ரிட் நடைமுறை ஸ்டேஷன் வேகன்"),
+    gens: [
+      { code: "E120", src: ["corolla_sielder/F001"], bodyType: "wagon" },
+      { code: "E140", src: ["corolla_sielder/F002"], bodyType: "wagon" },
+      { code: "E160", src: ["corolla_sielder/F003"], bodyType: "wagon" },
+    ],
+  },
+  {
+    file: "toyota-sprinter",
+    model: "Sprinter",
+    tagline: t("Corolla's twin family sedan", "කොරොලා හා සමාන පවුලේ සෙඩාන් රථය", "கொரோலாவின் இரட்டை குடும்ப செடான்"),
+    gens: [
+      { code: "E100", src: ["sprinter/F001"], bodyType: "sedan", localName: "AE100" },
+      { code: "E110", src: ["sprinter/F002"], bodyType: "sedan", localName: "AE110" },
+    ],
+  },
+];
+
+// ------------------------------------------------------------------ Batch 2
+MODELS.push(
+  {
+    file: "toyota-carina",
+    model: "Carina",
+    tagline: t("Comfortable mid-size sedan", "සුවපහසු මධ්‍යම ප්‍රමාණයේ සෙඩාන් රථය", "வசதியான நடுத்தர செடான்"),
+    gens: [
+      { code: "T170", src: ["carina/F001"], bodyType: "sedan" },
+      { code: "T190", src: ["carina/F002"], bodyType: "sedan" },
+      { code: "T210", src: ["carina/F003"], bodyType: "sedan" },
+    ],
+  },
+  {
+    file: "toyota-corona",
+    model: "Corona",
+    tagline: t("Classic mid-size family sedan", "සම්භාව්‍ය මධ්‍යම ප්‍රමාණයේ පවුලේ සෙඩාන් රථය", "பாரம்பரிய நடுத்தர குடும்ப செடான்"),
+    gens: [
+      { code: "T170", src: ["corona/F001"], bodyType: "sedan" },
+      { code: "T190", src: ["corona/F002"], bodyType: "sedan" },
+    ],
+  },
+  {
+    file: "toyota-premio",
+    model: "Premio",
+    tagline: t("Spacious, comfortable sedan", "ඉඩකඩ සහිත, සුවපහසු සෙඩාන් රථය", "விசாலமான, வசதியான செடான்"),
+    gens: [
+      { code: "T210", src: ["corona_premio/F001"], bodyType: "sedan", localName: "Corona Premio", commons: ["Toyota Corona Premio"] },
+      { code: "T240", src: ["premio/F001"], bodyType: "sedan" },
+      { code: "T260", src: ["premio/F002"], bodyType: "sedan" },
+    ],
+  },
+  {
+    file: "toyota-allion",
+    model: "Allion",
+    tagline: t("Compact, sporty-looking sedan", "සංයුක්ත, ක්‍රීඩාමය පෙනුමක් ඇති සෙඩාන් රථය", "சிறிய, ஸ்போர்ட்டி தோற்ற செடான்"),
+    gens: [
+      { code: "T240", src: ["allion/F001"], bodyType: "sedan" },
+      { code: "T260", src: ["allion/F002"], bodyType: "sedan" },
+    ],
+  },
+  {
+    file: "toyota-belta",
+    model: "Belta",
+    tagline: t("Small, economical sedan", "කුඩා, ඉන්ධන පිරිමසින සෙඩාන් රථය", "சிறிய, சிக்கனமான செடான்"),
+    aliases: ["Yaris", "Vios"],
+    gens: [{ code: "XP90", src: ["belta/F001"], bodyType: "sedan", commons: ["Toyota Belta"] }],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 3
+MODELS.push(
+  {
+    file: "toyota-prius",
+    model: "Prius",
+    tagline: t("The original hybrid car", "මුල්ම හයිබ්‍රිඩ් රථය", "முதல் ஹைப்ரிட் கார்"),
+    gens: [
+      { code: "XW10", src: ["prius/F001"], bodyType: "sedan", commons: ["Toyota Prius (XW10)"] },
+      { code: "XW20", src: ["prius/F002"], bodyType: "hatchback", commons: ["Toyota Prius (XW20)"] },
+      { code: "XW30", src: ["prius/F003"], bodyType: "hatchback", commons: ["Toyota Prius (XW30)"] },
+      { code: "XW50", src: ["prius/F004"], bodyType: "hatchback", commons: ["Toyota Prius (XW50)"] },
+      { code: "XW60", src: ["prius/F005"], bodyType: "hatchback", commons: ["Toyota Prius (XW60)"] },
+    ],
+  },
+  {
+    file: "toyota-camry",
+    model: "Camry",
+    tagline: t("Large, comfortable family sedan", "විශාල, සුවපහසු පවුලේ සෙඩාන් රථය", "பெரிய, வசதியான குடும்ப செடான்"),
+    gens: [
+      { code: "V20", src: ["camry/F001"], bodyType: "sedan" },
+      { code: "V30", src: ["camry/F002"], bodyType: "sedan" },
+      { code: "V40", src: [{ s: "camry/F003", chassis: /^(CV4|SV4)/ }], bodyType: "sedan" },
+      { code: "XV20", src: [{ s: "camry/F003", chassis: /^(SXV2|MCV2)/ }, { s: "camry_gracia/F001", prefix: "Gracia" }], bodyType: "sedan", localName: "SXV20", commons: ["Toyota Camry (XV20)"] },
+      { code: "XV30", src: ["camry/F004"], bodyType: "sedan", commons: ["Toyota Camry (XV30)"] },
+      { code: "XV40", src: ["camry/F005"], bodyType: "sedan", commons: ["Toyota Camry (XV40)"] },
+      { code: "XV50", src: [{ s: "camry_hybrid/F001", prefix: "Hybrid" }], bodyType: "sedan", commons: ["Toyota Camry (XV50)"] },
+      { code: "XV70", src: ["camry/F006"], bodyType: "sedan", commons: ["Toyota Camry (XV70)"] },
+      { code: "XV80", src: ["camry/F007"], bodyType: "sedan" },
+    ],
+  },
+  {
+    file: "toyota-mark-ii",
+    model: "Mark II",
+    slug: "toyota-mark-ii",
+    tagline: t("Rear-wheel-drive luxury sedan", "පසු රෝද ධාවන සුඛෝපභෝගී සෙඩාන් රථය", "பின் சக்கர இயக்க சொகுசு செடான்"),
+    aliases: ["Mark 2", "Cressida"],
+    gens: [
+      { code: "X80", src: ["mark2/F001"], bodyType: "sedan" },
+      { code: "X90", src: ["mark2/F002"], bodyType: "sedan" },
+      { code: "X100", src: ["mark2/F003"], bodyType: "sedan" },
+    ],
+  },
+);
+MODELS.find((m) => m.file === "toyota-mark-ii").gens.push({ code: "X110", src: ["mark2/F004"], bodyType: "sedan" });
+MODELS.push(
+  {
+    file: "toyota-mark-x",
+    model: "Mark X",
+    tagline: t("Rear-wheel-drive V6 sports sedan", "පසු රෝද ධාවන V6 ක්‍රීඩා සෙඩාන් රථය", "பின் சக்கர இயக்க V6 ஸ்போர்ட்ஸ் செடான்"),
+    gens: [
+      { code: "X120", src: ["mark_x/F001"], bodyType: "sedan", commons: ["Toyota Mark X (X120)"] },
+      { code: "X130", src: ["mark_x/F002"], bodyType: "sedan", commons: ["Toyota Mark X (X130)"] },
+    ],
+  },
+  {
+    file: "toyota-crown",
+    model: "Crown",
+    tagline: t("Toyota's flagship luxury sedan", "ටොයොටාවේ ප්‍රධාන සුඛෝපභෝගී සෙඩාන් රථය", "டொயோட்டாவின் முதன்மை சொகுசு செடான்"),
+    gens: [
+      { code: "S130", src: ["crown/F001", { s: "crown_sedan/F001", prefix: "Sedan" }], bodyType: "sedan", commons: ["Toyota Crown (S130)"] },
+      { code: "S140", src: ["crown/F002"], bodyType: "sedan", commons: ["Toyota Crown (S140)"] },
+      { code: "S150", src: ["crown/F003", { s: "crown_sedan/F002", prefix: "Sedan" }], bodyType: "sedan", commons: ["Toyota Crown (S150)"] },
+      { code: "S170", src: ["crown_roy/F001", { s: "crown_athlete/F001", prefix: "Athlete" }], bodyType: "sedan", localName: "JZS171", commons: ["Toyota Crown (S170)"] },
+      { code: "S170 Estate", slug: "toyota-crown-s170-estate", src: ["crown_estate/F001"], bodyType: "wagon", localName: "Crown Estate", commons: ["Toyota Crown Estate (S170)"] },
+      { code: "S180", src: ["crown_roy/F002", { s: "crown_athlete/F002", prefix: "Athlete" }], bodyType: "sedan", localName: "GRS182", commons: ["Toyota Crown (S180)"] },
+      { code: "S200", src: ["crown_roy/F003", { s: "crown_athlete/F003", prefix: "Athlete" }, { s: "crown_hybrid/F001", prefix: "Hybrid" }], bodyType: "sedan", localName: "GRS200", commons: ["Toyota Crown (S200)"] },
+      { code: "S210", src: ["crown_roy/F004", { s: "crown_athlete/F004", prefix: "Athlete" }], bodyType: "sedan", localName: "AWS210", commons: ["Toyota Crown (S210)"] },
+      { code: "S220", src: ["crown/F004"], bodyType: "sedan", localName: "AZSH20", commons: ["Toyota Crown (S220)"] },
+      { code: "XS10", slug: "toyota-crown-sedan-xs10", src: ["crown_sedan/F003"], bodyType: "sedan", localName: "Crown Sedan (Comfort)", commons: ["Toyota Crown Sedan (XS10)", "Toyota Comfort"] },
+      { code: "SH35 Crossover", slug: "toyota-crown-crossover", src: ["crown_crossover/F001"], bodyType: "sedan", localName: "Crown Crossover", commons: ["Toyota Crown Crossover"] },
+      { code: "SH32 Sedan", slug: "toyota-crown-sedan-2023", src: ["crown/F005"], bodyType: "sedan", localName: "Crown Sedan", commons: ["Toyota Crown Sedan (2023)", "Toyota Crown (S230)"] },
+      { code: "SH36 Sport", slug: "toyota-crown-sport", src: ["crown_sport/F001"], bodyType: "suv", localName: "Crown Sport", commons: ["Toyota Crown Sport"] },
+      { code: "SH38 Estate", slug: "toyota-crown-estate", src: ["crown_estate/F002"], bodyType: "suv", localName: "Crown Estate", commons: ["Toyota Crown Estate (2025)", "Toyota Crown Estate"] },
+    ],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 4
+const P50 = /^N[A-Z]P5/;
+const P160 = /^N[A-Z]P16/;
+MODELS.push(
+  {
+    file: "toyota-chaser",
+    model: "Chaser",
+    tagline: t("Sporty rear-wheel-drive sedan", "ක්‍රීඩාමය පසු රෝද ධාවන සෙඩාන් රථය", "ஸ்போர்ட்டி பின் சக்கர இயக்க செடான்"),
+    gens: [
+      { code: "X80", src: ["chaser/F001"], bodyType: "sedan", commons: ["Toyota Chaser (X80)"] },
+      { code: "X90", src: ["chaser/F002"], bodyType: "sedan", commons: ["Toyota Chaser (X90)"] },
+      { code: "X100", src: ["chaser/F003"], bodyType: "sedan", commons: ["Toyota Chaser (X100)"] },
+    ],
+  },
+  {
+    file: "toyota-cresta",
+    model: "Cresta",
+    tagline: t("Comfortable rear-wheel-drive sedan", "සුවපහසු පසු රෝද ධාවන සෙඩාන් රථය", "வசதியான பின் சக்கர இயக்க செடான்"),
+    gens: [
+      { code: "X80", src: ["cresta/F001"], bodyType: "sedan", commons: ["Toyota Cresta (X80)"] },
+      { code: "X90", src: ["cresta/F002"], bodyType: "sedan", commons: ["Toyota Cresta (X90)"] },
+      { code: "X100", src: ["cresta/F003"], bodyType: "sedan", commons: ["Toyota Cresta (X100)"] },
+    ],
+  },
+  {
+    file: "toyota-platz",
+    model: "Platz",
+    tagline: t("Small, economical sedan", "කුඩා, ඉන්ධන පිරිමසින සෙඩාන් රථය", "சிறிய, சிக்கனமான செடான்"),
+    aliases: ["Echo", "Yaris sedan"],
+    gens: [{ code: "XP10", src: ["platz/F001"], bodyType: "sedan", commons: ["Toyota Platz", "Toyota Echo sedan"] }],
+  },
+  {
+    file: "toyota-probox",
+    model: "Probox",
+    tagline: t("Tough, economical business van", "ශක්තිමත්, ඉන්ධන පිරිමසින ව්‍යාපාරික වෑන් රථය", "உறுதியான, சிக்கனமான வணிக வேன்"),
+    gens: [
+      { code: "XP50", src: [{ s: "probox_van/F001", chassis: P50 }, { s: "probox/F001", prefix: "Wagon" }], bodyType: "van", localName: "NCP51V", commons: ["Toyota Probox"] },
+      { code: "XP160", src: [{ s: "probox_van/F001", chassis: P160 }], bodyType: "van", localName: "NCP160V", commons: ["Toyota Probox (XP160)", "Toyota Probox"] },
+    ],
+  },
+  {
+    file: "toyota-succeed",
+    model: "Succeed",
+    tagline: t("Roomy, economical business van", "ඉඩකඩ සහිත, ඉන්ධන පිරිමසින ව්‍යාපාරික වෑන් රථය", "விசாலமான, சிக்கனமான வணிக வேன்"),
+    gens: [
+      { code: "XP50", src: [{ s: "succeed_van/F001", chassis: P50 }, { s: "succeed/F001", prefix: "Wagon" }], bodyType: "van", localName: "NCP51V", commons: ["Toyota Succeed"] },
+      { code: "XP160", src: [{ s: "succeed_van/F001", chassis: P160 }], bodyType: "van", localName: "NCP160V", commons: ["Toyota Succeed (XP160)", "Toyota Succeed"] },
+    ],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 5
+MODELS.push(
+  {
+    file: "toyota-will-vi",
+    model: "WiLL Vi",
+    slug: "toyota-will-vi",
+    tagline: t("Quirky retro-style small sedan", "විශේෂ පැරණි මෝස්තරයේ කුඩා සෙඩාන් රථය", "தனித்துவமான பழைய பாணி சிறிய செடான்"),
+    gens: [{ code: "XP10", src: ["will_vi/F001"], bodyType: "sedan", localName: "NCP19", commons: ["Toyota WiLL Vi"] }],
+  },
+  {
+    file: "toyota-will-vs",
+    model: "WiLL VS",
+    slug: "toyota-will-vs",
+    tagline: t("Sharp-styled sporty hatchback", "තියුණු මෝස්තරයේ ක්‍රීඩාමය හැච්බැක් රථය", "கூர்மையான வடிவ ஸ்போர்ட்டி ஹேட்ச்பேக்"),
+    gens: [{ code: "E120", src: ["will_vs/F001"], bodyType: "hatchback", localName: "ZZE127", commons: ["Toyota WiLL VS"] }],
+  },
+  {
+    file: "toyota-will-cypha",
+    model: "WiLL Cypha",
+    slug: "toyota-will-cypha",
+    tagline: t("Small, unusual-looking hatchback", "කුඩා, අසාමාන්‍ය පෙනුමක් ඇති හැච්බැක් රථය", "சிறிய, வித்தியாசமான தோற்ற ஹேட்ச்பேக்"),
+    gens: [{ code: "XP70", src: ["will_cypha/F001"], bodyType: "hatchback", localName: "NCP70", commons: ["Toyota WiLL Cypha"] }],
+  },
+  {
+    file: "toyota-raum",
+    model: "Raum",
+    tagline: t("Compact car with sliding doors", "ලිස්සන දොරවල් සහිත සංයුක්ත රථය", "சறுக்கு கதவுகளுடன் கூடிய சிறிய கார்"),
+    gens: [
+      { code: "XZ10", src: ["raum/F001"], bodyType: "minivan", localName: "EXZ10", commons: ["Toyota Raum (Z10)", "Toyota Raum"] },
+      { code: "XZ20", src: ["raum/F002"], bodyType: "minivan", localName: "NCZ20", commons: ["Toyota Raum (Z20)", "Toyota Raum"] },
+    ],
+  },
+  {
+    file: "toyota-porte",
+    model: "Porte",
+    tagline: t("Tall small car with a big sliding door", "විශාල ලිස්සන දොරක් සහිත උස කුඩා රථය", "பெரிய சறுக்கு கதவுடன் உயரமான சிறிய கார்"),
+    gens: [
+      { code: "XP10", src: ["porte/F001"], bodyType: "minivan", localName: "NNP10", commons: ["Toyota Porte (XP10)", "Toyota Porte"] },
+      { code: "XP140", src: ["porte/F002"], bodyType: "minivan", localName: "NCP141", commons: ["Toyota Porte (XP140)", "Toyota Porte"] },
+    ],
+  },
+  {
+    file: "toyota-ractis",
+    model: "Ractis",
+    tagline: t("Roomy, practical small hatchback", "ඉඩකඩ සහිත, ප්‍රායෝගික කුඩා හැච්බැක් රථය", "விசாலமான, நடைமுறை சிறிய ஹேட்ச்பேக்"),
+    aliases: ["Verso-S"],
+    gens: [
+      { code: "XP100", src: ["ractis/F001"], bodyType: "hatchback", localName: "NCP100", commons: ["Toyota Ractis (XP100)"] },
+      { code: "XP120", src: ["ractis/F002"], bodyType: "hatchback", localName: "NCP120", commons: ["Toyota Ractis (XP120)"] },
+    ],
+  },
+  {
+    file: "toyota-auris",
+    model: "Auris",
+    tagline: t("Practical Corolla-based hatchback", "කොරොලා මත පදනම් වූ ප්‍රායෝගික හැච්බැක් රථය", "கொரோலா அடிப்படையிலான நடைமுறை ஹேட்ச்பேக்"),
+    gens: [
+      { code: "E150", src: ["auris/F001"], bodyType: "hatchback", localName: "NZE151", commons: ["Toyota Auris (E150)"] },
+      { code: "E180", src: ["auris/F002"], bodyType: "hatchback", localName: "NZE181", commons: ["Toyota Auris (E180)"] },
+    ],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 6
+MODELS.push(
+  {
+    file: "toyota-wish",
+    model: "Wish",
+    tagline: t("Seven-seat family car", "ආසන හතක පවුලේ රථය", "ஏழு இருக்கை குடும்ப கார்"),
+    gens: [
+      { code: "AE10", src: ["wish/F001"], bodyType: "minivan", localName: "ZNE10G", commons: ["Toyota Wish (AE10)", "Toyota Wish"] },
+      { code: "AE20", src: ["wish/F002"], bodyType: "minivan", localName: "ZGE20G", commons: ["Toyota Wish (AE20)", "Toyota Wish"] },
+    ],
+  },
+  {
+    file: "toyota-prius-alpha",
+    model: "Prius Alpha",
+    slug: "toyota-prius-alpha",
+    tagline: t("Roomy hybrid wagon, five or seven seats", "ආසන පහක් හෝ හතක් සහිත ඉඩකඩ හයිබ්‍රිඩ් වැගන් රථය", "ஐந்து அல்லது ஏழு இருக்கை விசாலமான ஹைப்ரிட் வேகன்"),
+    aliases: ["Prius α", "Prius v", "Prius+"],
+    gens: [{ code: "XW40", src: ["prius_alpha/F001"], bodyType: "wagon", localName: "ZVW41W", commons: ["Toyota Prius α", "Toyota Prius v"] }],
+  },
+  {
+    file: "toyota-caldina",
+    model: "Caldina",
+    tagline: t("Sporty station wagon", "ක්‍රීඩාමය ස්ටේෂන් වැගන් රථය", "ஸ்போர்ட்டி ஸ்டேஷன் வேகன்"),
+    gens: [
+      { code: "T190", src: ["caldina/F001"], bodyType: "wagon", localName: "ST191G", commons: ["Toyota Caldina (T190)"] },
+      { code: "T210", src: ["caldina/F002"], bodyType: "wagon", localName: "ST210G", commons: ["Toyota Caldina (T210)"] },
+      { code: "T240", src: ["caldina/F003"], bodyType: "wagon", localName: "AZT241W", commons: ["Toyota Caldina (T240)"] },
+    ],
+  },
+  {
+    file: "toyota-corsa",
+    model: "Corsa",
+    tagline: t("Small, simple and economical car", "කුඩා, සරල සහ ඉන්ධන පිරිමසින රථය", "சிறிய, எளிய, சிக்கனமான கார்"),
+    gens: [
+      { code: "L40", src: ["corsa/F001"], bodyType: "sedan", localName: "EL41", commons: ["Toyota Corsa (L40)"] },
+      { code: "L50", src: ["corsa/F002"], bodyType: "sedan", localName: "EL51", commons: ["Toyota Corsa (L50)"] },
+    ],
+  },
+  {
+    file: "toyota-tercel",
+    model: "Tercel",
+    tagline: t("Small, economical sedan", "කුඩා, ඉන්ධන පිරිමසින සෙඩාන් රථය", "சிறிய, சிக்கனமான செடான்"),
+    gens: [
+      { code: "L40", src: ["tercel/F001"], bodyType: "sedan", localName: "EL41", commons: ["Toyota Tercel (L40)"] },
+      { code: "L50", src: ["tercel/F002"], bodyType: "sedan", localName: "EL51", commons: ["Toyota Tercel (L50)"] },
+    ],
+  },
+);

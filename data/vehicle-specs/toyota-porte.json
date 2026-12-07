@@ -1,0 +1,2283 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Porte",
+  "tagline": {
+    "en": "Tall small car with a big sliding door",
+    "si": "විශාල ලිස්සන දොරක් සහිත උස කුඩා රථය",
+    "ta": "பெரிய சறுக்கு கதவுடன் உயரமான சிறிய கார்"
+  },
+  "generations": [
+    {
+      "code": "XP10",
+      "chassisCodes": [
+        "NNP10",
+        "NNP11",
+        "NNP15"
+      ],
+      "localName": "NNP10",
+      "productionStart": 2004,
+      "productionEnd": 2012,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "power_sliding_doors",
+          "section": "comfort",
+          "label": {
+            "en": "Power sliding doors",
+            "si": "විදුලි ස්ලයිඩින් දොරවල්",
+            "ta": "மின் சறுக்கு கதவுகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "130i",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "130i HID Selection",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "130i C Package",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "130i C Package HID Selection",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "130i C Package Mocha Selection",
+          "variants": [
+            {
+              "engineCode": "2NZ-FE",
+              "engineCc": 1298,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "150r",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "150r Mocha Selection",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "150i 4WD",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "150i HID Selection 4WD",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "150r G Package",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 141,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "150i C Package 4WD",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "150i G Package 4WD",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "150i C Package Mocha Selection 4WD",
+          "variants": [
+            {
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": false,
+            "traction_control": false,
+            "isofix": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "XP140",
+      "chassisCodes": [
+        "NCP141",
+        "NCP145",
+        "NSP140",
+        "NSP141"
+      ],
+      "localName": "NCP141",
+      "productionStart": 2012,
+      "productionEnd": 2020,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "power_sliding_doors",
+          "section": "comfort",
+          "label": {
+            "en": "Power sliding doors",
+            "si": "විදුලි ස්ලයිඩින් දොරවල්",
+            "ta": "மின் சறுக்கு கதவுகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.3 V",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 18.4,
+                "mode": "JC08"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "1.3 X",
+          "variants": [
+            {
+              "engineCode": "1NR-FE",
+              "engineCc": 1329,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 V",
+          "variants": [
+            {
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 22.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F à la Mode",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "JC08"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "idle_stop": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F à la Mode Deux",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": false,
+            "lane_assist": false,
+            "auto_high_beam": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 Y",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F Glamper",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F à la Mode Trois",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F Safety Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F à la Mode Blanc",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 22.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "JC08"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": false,
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 F Raffine",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "1.5 G Safety Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "2NR-FKE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 136,
+              "fuelEconomy": {
+                "kmpl": 21.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1NZ-FE",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 75.8,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ]
+    }
+  ]
+}

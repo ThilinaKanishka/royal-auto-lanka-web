@@ -185,6 +185,9 @@ function extraChecks(file: SpecFile): string[] {
         if (vnames.has(n)) errs.push(`${at}/grades/${ri}/variants/${vi}: two variants are both called "${variantName(v)}"; give them a "name"`);
         vnames.add(n);
       });
+      // Only the 2WD and 4WD versions of a grade are variants
+      if (gr.variants.length === 2 && !(gr.variants.some((v) => v.driveType === "2wd") && gr.variants.some((v) => v.driveType === "4wd")))
+        errs.push(`${at}/grades/${ri}/variants: two variants must be the 2WD and the 4WD version; other versions are separate grades`);
       for (const k of Object.keys(gr.features ?? {})) if (!keys.has(k)) errs.push(`${at}/grades/${ri}/features/${k}: not in this generation's "features" list`);
       const urls = (gr.images ?? []).map((i) => i.url);
       if (new Set(urls).size !== urls.length) errs.push(`${at}/grades/${ri}/images: the same URL is listed twice`);

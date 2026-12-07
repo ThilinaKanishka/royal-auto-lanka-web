@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://royalautolanka.lk/schemas/vehicle-specs.json",
   "title": "Vehicle specs for one model",
-  "description": "One file per model, e.g. nissan-sunny.json. Brand → Model → Generation → Grade → Variant. A grade is a main trim as the maker sells it (X, G, Z, Hybrid Z); its engine, gearbox and 2WD / 4WD options are variants. Leave out (or set null) anything you don't know: it shows as \"–\" on the website.",
+  "description": "One file per model, e.g. nissan-sunny.json. Brand → Model → Generation → Grade → Variant. A generation has every grade the maker sold, with the exact grade names, package grades included (A15, A15 G Package, A18…). Different engines, gearboxes and body styles are separate grades; only the 2WD and 4WD versions of one grade are its variants. Leave out (or set null) anything you don't know: it shows as \"–\" on the website.",
   "type": "object",
   "additionalProperties": false,
   "required": ["brand", "model", "generations"],
@@ -201,13 +201,13 @@
     "variant": {
       "type": "object",
       "additionalProperties": false,
-      "description": "One engine / gearbox / drive option of a grade, with its specs.",
+      "description": "The 2WD or the 4WD version of a grade, with its specs. A grade has one variant, or two (2WD and 4WD).",
       "properties": {
         "name": {
           "type": "string",
           "minLength": 1,
           "maxLength": 80,
-          "description": "Default: made from the specs, e.g. \"1.5 Hybrid CVT 2WD\"",
+          "description": "Default: made from the specs, e.g. \"1.5 Hybrid CVT 4WD\"",
           "examples": ["1.5 Hybrid 2WD"]
         },
         "engineCode": {
@@ -314,8 +314,8 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 80,
-          "examples": ["Hybrid Z"],
-          "description": "The main grade name as the maker sells it"
+          "examples": ["A15 G Package", "Hybrid Z"],
+          "description": "The exact grade name as the maker sold it, package grades included"
         },
         "description": {
           "oneOf": [
@@ -333,7 +333,8 @@
         "variants": {
           "type": "array",
           "minItems": 1,
-          "maxItems": 30,
+          "maxItems": 2,
+          "description": "One variant, or two when the grade was sold as 2WD and 4WD (each with its driveType)",
           "items": {
             "$ref": "#/$defs/variant"
           }
@@ -447,11 +448,11 @@
         },
         "grades": {
           "type": "array",
-          "maxItems": 30,
+          "maxItems": 400,
           "items": {
             "$ref": "#/$defs/grade"
           },
-          "description": "The main grades, usually 3 to 7"
+          "description": "Every grade the maker sold in this generation"
         }
       }
     },

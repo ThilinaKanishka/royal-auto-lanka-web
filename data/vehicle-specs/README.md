@@ -5,17 +5,19 @@ One JSON file per model, named `<brand>-<model>.json`, for example `nissan-sunny
 
 The structure is Brand → Model → Generation → **Grade** → **Variant**:
 
-- A **grade** is a main trim as the maker sells it, usually 3 to 7 per generation
-  (Yaris XP210: X, G, Z, Hybrid X, Hybrid G, Hybrid Z). Visitors pick 2 to 4 grades to compare.
-  Each grade has a one-line description, features and photos.
-- A **variant** is an engine, gearbox or 2WD / 4WD option inside a grade
-  (“1.5 CVT 2WD”, “1.5 CVT 4WD”). Variants carry the specs. When a grade's variants differ,
-  the comparison shows each variant's value.
-- Packages and special editions (“L Package”, “Safety Edition”, “Smile Edition”) are not
-  grades. Leave them out.
+- A generation has **every grade the maker sold**, with the exact grade names, package grades
+  and special editions included (Allion 260: A15, A15 G Package, A18, A18 S Package, A20…).
+  Each one is a separate grade that visitors can pick (2 to 4) and compare. Each grade has
+  features, photos and an optional one-line description.
+- **Different engines are separate grades** (1.0 F and 1.3 F; petrol and hybrid grades). So
+  are gearboxes and body styles when the maker sold them under the same name: the name then
+  says which one, e.g. “1.0 B (5-door, 5MT)”.
+- A **variant** is only the **2WD or 4WD version** of a grade. A grade has one variant, or two
+  when it was sold as 2WD and 4WD; each carries its own specs (weight, fuel economy, drive type…).
+  The grade comparison shows a small 2WD / 4WD switch on that grade's column.
 
-`_all-trims/` keeps the full trim lists the first Toyota files were built from (every
-package and edition, one row per trim). It is reference data and is never imported.
+`_all-trims/` keeps the trim lists the Vitz, Passo, Aqua and Yaris files were built from
+(one row per trim). It is reference data and is never imported.
 
 Every file is checked against [`schema.json`](./schema.json) before anything is imported.
 Editors such as VS Code use the schema for hints and error checks when the file starts with
@@ -94,9 +96,9 @@ in `.env.local` for the run, or set them in the shell.
       ],
       "grades": [
         {
-          "name": "EX Saloon",
+          "name": "EX Saloon",            // the exact grade name
           "description": { "en": "Mid grade with power windows and a CD player", "si": "…", "ta": "…" },  // or plain English text, max 160
-          "variants": [               // at least one
+          "variants": [               // one, or two: the 2WD and the 4WD version
             {
               "name": "1.5 AT 2WD",     // optional (default: made from the specs, e.g. "1.5 AT 2WD")
               "engineCode": "QG15DE",
@@ -133,6 +135,8 @@ in `.env.local` for the run, or set them in the shell.
 - Every key used in a grade's `features` must be in its generation's `features` list.
 - Grade names must be unique within a generation, variant names within a grade, and
   generation codes within a model.
+- A grade with two variants must have one `"driveType": "2wd"` and one `"driveType": "4wd"`.
+  Any other difference (engine, gearbox, doors, package) makes a separate grade.
 - Fuel economy always needs its test (`10-15`, `JC08` or `WLTC`), because the figures from
   different tests aren't comparable.
 - **Price range, pros and cons** are usually kept up to date in the admin panel. If a file

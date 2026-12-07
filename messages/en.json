@@ -318,13 +318,17 @@
       "selectHint": "Choose 2 to 4 grades. The comparison appears below.",
       "selected": "{count} of {max} selected",
       "clear": "Clear",
-      "variantCount": "{count, plural, one {# engine or drive option} other {# engine or drive options}}",
       "maxReached": "You can compare up to {max} grades. Untick one to choose another.",
       "pickMore": "Select at least {min} grades to see them side by side.",
       "tableLabel": "{model} grade comparison",
       "helpHeading": "Need help choosing the right grade?",
       "helpText": "Tell us your budget and how you will use the car. We will explain the differences and help you find the right one.",
-      "whatsapp": "Chat on WhatsApp"
+      "whatsapp": "Chat on WhatsApp",
+      "filterGrades": "Search grades",
+      "filterPlaceholder": "Search grades, e.g. 1.3, Hybrid or Package",
+      "gradesShown": "{shown} of {total} grades",
+      "noGradeMatch": "No grade matches your search.",
+      "driveSwitch": "Show {grade} as 2WD or 4WD"
     },
     "compare": {
       "modeLabel": "What to compare",
