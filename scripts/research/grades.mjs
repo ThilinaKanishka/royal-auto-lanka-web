@@ -52,6 +52,8 @@ export function translator(dictObj) {
   return (name) => {
     let s = name.normalize("NFKC");
     // "販売累計350万台記念車": 3.5 million sold
+    // "SシングルJロー": Carsensor's short form of "Super Single Just Low"
+    s = s.replace(/SシングルJロー/g, "スーパーシングルジャストロー");
     s = s.replace(/販売累計(\d+)万台記念車/g, (_m, n) => ` ${Number(n) / 100} Million Sales Anniversary `);
     // "Lパッケージ (L Package)": the English given next to the Japanese
     // ("(5-door, 4AT)" and "(CVT)" are suffixes, not translations)

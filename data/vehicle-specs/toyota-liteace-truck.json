@@ -1,0 +1,2222 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Liteace Truck",
+  "tagline": {
+    "en": "Small cab-over truck",
+    "si": "කුඩා කැබ්-ඕවර් ට්‍රක් රථය",
+    "ta": "சிறிய கேப்-ஓவர் டிரக்"
+  },
+  "generations": [
+    {
+      "code": "M50",
+      "chassisCodes": [
+        "CM51",
+        "CM52",
+        "CM55",
+        "CM60",
+        "CM61",
+        "CM65",
+        "KM51",
+        "YM55",
+        "YM60",
+        "YM65"
+      ],
+      "localName": "KM51",
+      "productionStart": 1986,
+      "productionEnd": 1999,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "DX Super Single Just Low All FRP 1-way Drop Side",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Steel Deck Gull Top",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Steel Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super X Super Single Just Low Steel Deck 1-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super X Super Single Just Low Steel Deck 1-way Drop Side (3AT)",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Steel Deck 1-way Drop Side",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Steel Deck 3-way Drop Side (3AT)",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Wooden Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Low Deck Steel Deck 1-way Drop Side",
+          "variants": [
+            {
+              "engineCc": 1486,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Steel Deck 3-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Long Steel Deck 3-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Steel Deck 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Wooden Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Steel Deck 3-way Drop Side with Mini Crane",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Low Deck Steel Deck 1-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super X Low Deck Steel Deck 1-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Steel Deck 3-way Drop Side Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Steel Deck 3-way Drop Side Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Steel Deck 3-way Drop Side 4WS Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Long Steel Deck 3-way Drop Side Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Long Wooden Deck 3-way Drop Side Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Single Just Low Wooden Deck 3-way Drop Side Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Steel Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Steel Deck 3-way Drop Side Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Steel Deck 3-way Drop Side Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Wooden Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Super Single Just Low Long Steel Deck 3-way Drop Side with Mini Crane Diesel",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "DX Low Deck Gull Top Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 1974,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    },
+    {
+      "code": "M70",
+      "chassisCodes": [
+        "CM70",
+        "CM75",
+        "CM80",
+        "CM85",
+        "KM70",
+        "KM75",
+        "KM80",
+        "KM85"
+      ],
+      "localName": "KM70",
+      "productionStart": 1999,
+      "productionEnd": 2007,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 Super X Low Deck 1-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low All FRP 1-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Gull Top",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Long 3-way Drop Side with Mini Crane",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Low Deck 1-way Drop Side",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 3
+            },
+            {
+              "name": "4WD",
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 Super X Super Single Just Low Steel Deck 1-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 Super X Super Single Just Low Steel Deck 1-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Steel Deck 1-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Wooden Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1240,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Long Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low Steel Deck 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Steel Deck 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Long Wooden Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Steel Deck 1-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low X Edition Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low Long Steel Deck 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1230,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low X Edition Long Steel Deck 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low X Edition Steel Deck 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Super Single Just Low X Edition Long Steel Deck 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low Wooden Deck 3-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low Long Steel Deck 3-way Drop Side 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low Long Wooden Deck 3-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low X Edition Steel Deck 3-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low Long Steel Deck 3-way Drop Side 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low X Edition Long Steel Deck 3-way Drop Side 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Single Just Low X Edition Long Steel Deck 3-way Drop Side 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "7K-E",
+              "engineCc": 1781,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Long Wooden Deck 3-way Drop Side 4WD",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Super Single Just Low Long 3-way Drop Side with Mini Crane Diesel",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Low Deck Gull Top Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Steel Deck 3-way Drop Side Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Super Single Just Low Steel Deck 3-way Drop Side Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Super Single Just Low Long Steel Deck 3-way Drop Side Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Steel Deck 3-way Drop Side Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Super Single Just Low Steel Deck 3-way Drop Side Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Super Single Just Low Long Wooden Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Super Single Just Low Long Steel Deck 3-way Drop Side Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Long Steel Deck 3-way Drop Side Diesel 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Wooden Deck 3-way Drop Side Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 2295,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Long Wooden Deck 3-way Drop Side Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1450,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Single Just Low Long Steel Deck 3-way Drop Side Diesel 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "3C-E",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 144,
+              "fuelEconomy": {
+                "kmpl": 10.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1450,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "S400",
+      "chassisCodes": [
+        "S402U",
+        "S412U"
+      ],
+      "localName": "S402U",
+      "productionStart": 2008,
+      "productionEnd": 2020,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "DX Single Just Low 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1130,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1190,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": false
+          }
+        },
+        {
+          "name": "DX Single Just Low 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1140,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1200,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": false
+          }
+        },
+        {
+          "name": "DX X Edition Single Just Low 3-way Drop Side (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "JC08"
+              },
+              "weightKg": 1130,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1190,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX X Edition Single Just Low 3-way Drop Side (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1140,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "3SZ-VE",
+              "engineCc": 1495,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1200,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true
+          }
+        }
+      ]
+    }
+  ]
+}

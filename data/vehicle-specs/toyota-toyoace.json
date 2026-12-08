@@ -1,0 +1,6837 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Toyoace",
+  "tagline": {
+    "en": "Light and medium truck, 1 to 4 tonnes",
+    "si": "ටොන් 1 සිට 4 දක්වා සැහැල්ලු සහ මධ්‍යම ට්‍රක් රථය",
+    "ta": "1 முதல் 4 டன் வரையிலான இலகு மற்றும் நடுத்தர டிரக்"
+  },
+  "generations": [
+    {
+      "code": "U60",
+      "chassisCodes": [
+        "BU60",
+        "BU66",
+        "BU66D",
+        "BU66H",
+        "BU67D",
+        "BU72",
+        "BU72D",
+        "BU72DH",
+        "BU72H",
+        "BU73",
+        "BU74",
+        "BU78",
+        "BU87",
+        "BU88",
+        "BU91",
+        "BU94",
+        "LY50",
+        "LY51",
+        "LY61",
+        "WU75D",
+        "WU85",
+        "WU93",
+        "YU60",
+        "YY61"
+      ],
+      "localName": "BU66",
+      "productionStart": 1985,
+      "productionEnd": 1995,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "2.0 High Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long Just Low DX",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long High Deck DX",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Just Low DX",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long High Deck DX",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Full Just Low DX",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Super Single Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 High Deck DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Double Cab Low Deck DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Low Deck DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 High Deck DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Low Deck DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Super Single Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long High Deck DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Full Just Low DX Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Go 6 Dump Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Go 6 Dump Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 3-way Tipper Go 6 Dump Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 3-way Tipper Dump Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Semi Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 High Deck Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Double Cab Semi Long Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Double Cab Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Dump Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Dump Full Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Full Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Semi Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Double Cab Wide High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Extra Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Wide Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Dump Wide Semi Long Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Extra Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    },
+    {
+      "code": "U100",
+      "chassisCodes": [
+        "BU100",
+        "BU102",
+        "BU102D",
+        "BU102H",
+        "BU107",
+        "BU112",
+        "BU112A",
+        "BU132",
+        "BU137",
+        "BU140",
+        "BU142",
+        "BU145",
+        "BU147",
+        "BU162",
+        "BU162A",
+        "BU162D",
+        "BU172",
+        "BU182",
+        "BU202",
+        "BU212",
+        "BU222",
+        "FB4JCAD",
+        "FB4JEAT",
+        "FB4JGAT",
+        "FB5BEAT",
+        "FB5BGAT",
+        "LY101",
+        "LY102",
+        "LY111",
+        "LY112"
+      ],
+      "localName": "BU212",
+      "productionStart": 1995,
+      "productionEnd": 2001,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "2.0 Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Low Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long Low Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Low Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 High Roof High Deck",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 High Roof Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Low Deck Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Single Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Single Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Low Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Single Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Low Deck Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Single Just Low Diesel 4WD (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Single Just Low Diesel 4WD (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Super Single Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Low Deck Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 Double Cab Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 Double Cab Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 High Roof Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 High Roof Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.4 Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 3-way Tipper Dump Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Semi Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab High Roof Semi Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab High Roof Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab Wide Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Double Cab Wide Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Dump Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Dump Full Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Extra Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof Semi Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 High Roof Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Long High Roof High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Long High Roof Full Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Semi Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Gran Cab Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Gran Cab Extra Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Dump Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    },
+    {
+      "code": "U300",
+      "chassisCodes": [
+        "BU301",
+        "BU306",
+        "BU346",
+        "BU400",
+        "BU410",
+        "BU420",
+        "BU430",
+        "KDY220",
+        "KDY230",
+        "KDY231",
+        "KDY270",
+        "KDY271",
+        "KDY280",
+        "KDY281",
+        "LY201",
+        "LY202",
+        "LY211",
+        "LY212",
+        "LY220",
+        "LY230",
+        "LY280",
+        "RZU300",
+        "RZU340",
+        "RZY220",
+        "RZY230",
+        "TRU300",
+        "TRU300A",
+        "TRU500",
+        "TRY230",
+        "XZU300H"
+      ],
+      "localName": "XZU411",
+      "productionStart": 1999,
+      "productionEnd": 2020,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "2.0 Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab High Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long High Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Double Cab Long Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.0 Long Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Just Low",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 High Deck",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Double Cab Low Deck",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Double Cab Long Low Deck",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Low Deck",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Long Just Low",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Long Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Long High Deck",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.4 Long Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 10 ft Dump Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 High Deck",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Double Cab High Deck",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Double Cab High Roof Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Double Cab Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Double Cab Long Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 High Roof Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 High Roof Long Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Long High Deck",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.7 Long Full Just Low",
+          "variants": [
+            {
+              "engineCc": 2700,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Super Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Super Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Single Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Low Deck Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Single Just Low Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Single Just Low Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Low Deck Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Full Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Double Cab Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Super Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Super Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Full Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.5 Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2500,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Double Cab Long Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Super Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Super Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Low Deck Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Single Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Single Just Low Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Single Just Low Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Low Deck Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Full Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Full Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Double Cab Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Super Single Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Super Single Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Full Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.0 Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 3000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Double Cab High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Double Cab Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 High Roof Long Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 High Roof Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 High Roof Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.7 Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 3700,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 10 ft Dump Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 10 ft Dump Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 10 ft Dump High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 11 ft Dump Wide High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Heavy-duty Dump Wide Semi Long Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 3-way Tipper 10 ft Dump High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Semi Long Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Semi Long Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Semi Long High Deck Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Semi Long High Deck Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Semi Long Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Semi Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 High Deck Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 High Deck Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Semi Long High Deck Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Long High Deck Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Wide Semi Long High Deck Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Wide Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Wide Long Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Double Cab Wide Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Dump Full Just Low Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Long Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Long Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Long Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Semi Long Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Semi Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Semi Long Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Semi Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Extra Long Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Extra Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Super Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Super Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Long Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Long Full Just Low Diesel Turbo (6AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 Wide Long Full Just Low Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.0 High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Semi Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long Full Just Low Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long Full Just Low Diesel Turbo (6MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Super Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Super Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Super Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Extra Long Full Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.1 Wide Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4100,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Heavy-duty Dump Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Heavy-duty Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Heavy-duty Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Heavy-duty Dump Full Low Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Heavy-duty Dump Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Heavy-duty Dump Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 3-way Tipper Heavy-duty Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 3-way Tipper Heavy-duty Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Semi Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Semi Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Semi Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Semi Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab High Roof Semi Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab High Roof Semi Long Full Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab High Roof Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab High Roof Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab High Roof Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab High Roof Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab Wide Semi Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab Wide Semi Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab Wide Semi Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Double Cab Wide Semi Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Special Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Special Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Semi Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Semi Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Semi Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Semi Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 High Roof Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Semi Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Semi Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Semi Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Semi Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long High Deck Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 Wide Long Full Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.6 3-way Tipper Dump High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4600,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Double Cab Wide Semi Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Double Cab Wide High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Double Cab Wide Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Semi Long Full Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Super Extra Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Super Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Long High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.8 Wide Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Semi Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Semi Long High Deck Diesel (6AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Semi Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Deck Diesel (6AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Full Just Low Diesel (6AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump High Roof High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump High Roof High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump High Roof Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Heavy-duty Dump Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 3-way Tipper Heavy-duty Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 3-way Tipper Heavy-duty Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 3-way Tipper Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 3-way Tipper Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab Heavy-duty Dump Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab Dump High Roof Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab High Roof Semi Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab High Roof Semi Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab High Roof High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab High Roof Long High Deck Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab Wide Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab Wide Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Double Cab Wide Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Dump Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Dump Just Low Diesel (6AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Dump High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Dump Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Dump Full Just Low Diesel (6AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Special Dump High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Special Dump High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Semi Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Semi Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Semi Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Semi Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 High Roof Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Long High Deck Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Long Full Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Semi Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Semi Long Just Low Diesel (6AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Semi Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Semi Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Extra Long Full Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Extra Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Long High Deck Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "4.9 Wide Long Full Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 4900,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Heavy-duty Dump Wide Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Dump Wide Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 High Roof Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 High Roof High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 High Roof Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 High Roof Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 High Roof Long Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Semi Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Extra Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Extra Long High Deck Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Extra Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Extra Long Full Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Super Extra Long High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Long Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Long High Deck Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Long High Deck Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Long Full Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "5.3 Wide Long Full Just Low Diesel (6MT)",
+          "variants": [
+            {
+              "engineCc": 5300,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    },
+    {
+      "code": "U600",
+      "chassisCodes": [
+        "XZC600",
+        "XZC605",
+        "XZC645",
+        "XZU700",
+        "XZU720"
+      ],
+      "localName": "XZU605",
+      "productionStart": 2011,
+      "productionEnd": 2020,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Full Just Low Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "High Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Wide Extra Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Wide Semi Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Semi Long Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "High Deck Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Full Just Low Diesel Turbo",
+          "variants": [
+            {
+              "engineCc": 4000,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    }
+  ]
+}

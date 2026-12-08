@@ -337,21 +337,83 @@ listed at the end of the Toyota work below.
   `C:\Users\KMN IT\AppData\Local\Temp\claude\s\805402220421\scratchpad\cache`
   (pass it as `<cacheDir>`; it is temporary, so it may be cleared).
 
+- Batch 15 (Regius, Touring Hiace, Regius Ace, Granvia, Grand Hiace, Hiace
+  Truck, Townace Truck, Liteace Truck): built and imported as "Needs review"
+  (checked: 8 files, 14 generations, 675 grades). Carsensor spells two
+  addresses oddly: `grand_hoace` (Grand Hiace), `townace_track` /
+  `liteace_track` (the trucks).
+  - **Regius**: sold as Hiace Regius 1997–1999 and Regius 1999–2002 (RCH4x /
+    KCH4x); both pages make one generation, H40. Touring Hiace is its twin
+    (H40, 1999–2002). Granvia (1995–2002) and its twin Grand Hiace (1999–2002)
+    are XH10.
+  - **Regius Ace** is the Hiace van under another name: H100 (1999–2004) and
+    H200 (2004–2020; the name ended in May 2020 when every Toyota dealer could
+    sell the Hiace).
+  - **Hiace Truck**: Carsensor's one page mixes two generations. Split by
+    chassis code: H80 = LH8x / LH9x / YH81 (1985–May 1995, confirmed by the
+    Gulliver catalogue); Y100 = LY1xx / YY1xx (1995–2001, the Toyoace / Dyna
+    1-tonner sold as Hiace Truck, Wikipedia ja).
+  - **Townace / Liteace Truck**: split by chassis code, with the Carsensor
+    periods agreeing: M50 = YM5x / 6x, CM5x / 6x, KM51 (1986–1999); M70 =
+    KM7x / 8x, CM7x / 8x (1999–2007); S400 = S402U / S412U (+ S403U / S413U
+    1.5 from Sept 2020). The codes M50 and M70 are named after the chassis
+    codes; Wikipedia gives no series name for these trucks. The Townace
+    Truck is still sold (toyota.jp); the Liteace Truck page is gone (end 2020,
+    as for the Liteace van).
+  - Names to check: Granvia "Extage" (エクステージ), Hiace Regius "Wind
+    Tourer" (ウインドツアラー).
+  - No photos yet for batch 15 (step 4).
+- Batch 16 (Dyna, Toyoace): built and imported as "Needs review" (checked:
+  2 files, 8 generations, 989 grades: Dyna 481, Toyoace 508). How the
+  generations were split is under "Dyna / Toyoace generations" below.
+  Carsensor has few trims for the 2011– U600 (Dyna 18 grades, Toyoace 9).
+
+#### Dyna / Toyoace generations
+
+Carsensor has one page per model (`dyna/F001`, `toyoace/F001`) mixing every
+generation since 1988, with the same period on every trim, so each trim is
+put in a generation by its chassis code. The list follows Wikipedia (ja: トヨタ・ダイナ,
+トヨタ・トヨエース; en: Toyota Dyna, Toyota ToyoAce), which names each
+generation by the "U" (2–4 t) and "Y" (1–1.5 t) series in the chassis code:
+
+| Generation | Years | Chassis codes |
+| --- | --- | --- |
+| U60 (5th) | Dyna 1984 / Toyoace 1985 – 1995 | BU6x–9x, WU7x–9x, YU60 (U60–U90); LY5x / 6x, YY61 (Y50 / Y60) |
+| U100 (6th) | 1995 – 2001 | BU1xx / 2xx, RZU100 (U100–U200); LY1xx, YY1xx (Y100); FB4J / FB5B (3 t) |
+| U300 (7th) | 2 t 1999 – 2011, 1 t 2001 – now | BU3xx / 4xx, XZU3xx–5xx, TRU, RZU3xx (U300–U500); LY2xx, YY2xx, RZY, TRY, KDY, GDY (Y200) |
+| U600 (8th) | 2011 – now | XZU6xx / 7xx (7xx = hybrid), XZC6xx |
+
+- GDY231 / GDY281 (1GD diesel, from August 2021) were a partial change of the
+  Y200 1-tonner, not a new generation (Toyota parts catalogue; the July 2021
+  change was reported as a partial improvement), so they are in U300.
+- Toyoace was sold until March 2020, so its U300 and U600 end in 2020.
+- Every Dyna and Toyoace trim on Carsensor matched exactly one rule: none
+  were left out.
+
 #### Toyota: what is left
 
-1. **Dyna**: Carsensor has one page (dyna/F001) mixing the 1988–now
-   generations, with the same period on every trim. It needs a chassis code
-   → generation list (YY/LY 5x–6x and BU6x–9x; LY/YY/BU 1xx–4xx; TRY / KDY /
-   RZY / XZU 3xx–4xx; XZU / XZC 6xx–7xx and GDY) checked before building,
-   using `chassis` filters as done for Liteace.
-2. **Not on Carsensor** (need another source): Fortuner, Hilux Vigo
-   (2004–2015), Hilux Revo outside Japan, Hilux before 1988 (RN / LN 30–60
-   series), Stout, Coaster (no catalogue data), Hiace H50 and earlier,
-   Townace / Liteace before 1988, and the earlier car generations listed
-   above (Starlet P60 / P70, Corolla E70 / E80, Sprinter E70 / E80 / E90,
-   Carina A60 / T150, Corona T140 / T150, Camry V10, Mark II X60 / X70,
-   Crown S110 / S120, Chaser / Cresta X60 / X70).
-3. Not asked for yet but on Carsensor: Hiace Regius / Regius Ace, Granvia,
-   Grand Hiace, Touring Hiace, Hiace Truck, Toyoace, Townace / Liteace Truck.
-4. Photos are still missing for batches 3–10 (and Starlet, Premio T240 /
-   T260): run `commons-photos.mjs` on those files, then import again.
+Steps 1 (related models, batch 15) and 2 (Dyna, batch 16; Toyoace with it)
+are done. Left, in this order:
+
+1. **Not on Carsensor** (step 3; Toyota regional sites and brochures first:
+   Toyota Thailand, Toyota Asia, Toyota Lanka, Toyota Australia, Toyota
+   global newsroom; then reliable spec databases and Wikipedia; grade names
+   as sold in that market; never guess): Fortuner, Hilux Vigo (2004–2015),
+   Hilux Revo outside Japan, Hilux before 1988 (RN / LN 30–60 series),
+   Stout, Coaster (no catalogue data), Hiace H50 and earlier, Townace /
+   Liteace before 1988, and the earlier car generations (Starlet P60 / P70,
+   Corolla E70 / E80, Sprinter E70 / E80 / E90, Carina A60 / T150, Corona
+   T140 / T150, Camry V10, Mark II X60 / X70, Crown S110 / S120, Chaser /
+   Cresta X60 / X70). Suggested split: (a) Fortuner, Hilux Vigo, Hilux Revo
+   outside Japan; (b) Hilux RN / LN, Stout, Coaster, Hiace H50 and earlier,
+   Townace / Liteace before 1988; (c) the earlier car generations.
+2. **Photos** (step 4): run `commons-photos.mjs` on batches 3–10, Starlet,
+   Premio T240 / T260, and the batch 13–16 files that have none (Hilux N80 /
+   N140, batch 15: Regius, Touring Hiace, Regius Ace, Granvia, Grand Hiace,
+   Hiace Truck, Townace / Liteace Truck; batch 16: Dyna, Toyoace, which have
+   no `commons` names yet), then import again. Commons may not have photos of
+   the trucks.
+3. Before the next import, check Docker Desktop is really running
+   (`docker ps`); right after it starts, the first import can fail with
+   "Could not query the database for the schema cache": wait a minute and
+   run it again.

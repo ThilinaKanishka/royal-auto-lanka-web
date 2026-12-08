@@ -1,0 +1,514 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Hiace Truck",
+  "tagline": {
+    "en": "Light cab-over truck",
+    "si": "සැහැල්ලු කැබ්-ඕවර් ට්‍රක් රථය",
+    "ta": "இலகு கேப்-ஓவர் டிரக்"
+  },
+  "generations": [
+    {
+      "code": "H80",
+      "chassisCodes": [
+        "LH80",
+        "LH85",
+        "LH90",
+        "LH95",
+        "YH81"
+      ],
+      "localName": "LH85",
+      "productionStart": 1985,
+      "productionEnd": 1995,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "Just Low",
+          "variants": [
+            {
+              "engineCc": 1800,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Single Just Low",
+          "variants": [
+            {
+              "engineCc": 1800,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 1800,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Low Deck",
+          "variants": [
+            {
+              "engineCc": 1800,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Low Deck",
+          "variants": [
+            {
+              "engineCc": 1800,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Single Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Single Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Long Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Single Just Low Diesel 4WD",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2400,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    },
+    {
+      "code": "Y100",
+      "chassisCodes": [
+        "LY101",
+        "LY111",
+        "LY151",
+        "LY161",
+        "YY101"
+      ],
+      "localName": "LY101",
+      "productionStart": 1995,
+      "productionEnd": 2001,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super Single Just Low",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Low Deck",
+          "variants": [
+            {
+              "engineCc": 2000,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Low Deck Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Double Cab Long Single Just Low Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Low Deck Diesel",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Super Single Just Low Diesel (4AT)",
+          "variants": [
+            {
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd"
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Super Single Just Low Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2800,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd"
+            }
+          ],
+          "features": {}
+        }
+      ]
+    }
+  ]
+}
