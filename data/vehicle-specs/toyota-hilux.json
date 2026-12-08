@@ -1,0 +1,3253 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Toyota",
+  "model": "Hilux",
+  "tagline": {
+    "en": "Tough pickup truck, single or double cab",
+    "si": "ශක්තිමත් පිකප් රථය, සිංගල් හෝ ඩබල් කැබ්",
+    "ta": "உறுதியான பிக்கப் டிரக், சிங்கிள் அல்லது டபுள் கேப்"
+  },
+  "generations": [
+    {
+      "code": "N80",
+      "chassisCodes": [
+        "LN100",
+        "LN106",
+        "LN107",
+        "LN108",
+        "LN109",
+        "LN112",
+        "LN80",
+        "LN81",
+        "LN85",
+        "LN86",
+        "YN100",
+        "YN107",
+        "YN80",
+        "YN81",
+        "YN85",
+        "YN86"
+      ],
+      "localName": "LN85",
+      "productionStart": 1988,
+      "productionEnd": 1997,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 Super DX Long Body",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 DX Long Body",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 DX Long Body Super Single Just Low 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 DX Long Body High Deck Full Open Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Super DX",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 DX",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Standard",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 DX Double Cab",
+          "variants": [
+            {
+              "engineCode": "2Y",
+              "engineCc": 1812,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 140,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 Super DX Long Body (5MT)",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 Super DX Long Body (4AT)",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Long Body (5MT)",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Long Body (4AT)",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Long Body Super Single Just Low 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Long Body High Deck Full Open Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Double Cab",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SR Single Cab Short Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3Y",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 155,
+              "weightKg": 1420,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSR Single Cab Short Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3Y",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 155,
+              "weightKg": 1420,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSR-S Double Cab Long Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3Y",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 155,
+              "weightKg": 1500,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSR Double Cab Long Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "weightKg": 1560,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSR-X Double Cab Long Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3Y-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 160,
+              "weightKg": 1580,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.4 Super DX Long Body Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 Super DX Long Body Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 DX Long Body Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 DX Long Body Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 DX Long Body Super Single Just Low 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 DX Long Body High Deck Full Open Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 DX Diesel",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 DX Double Cab Diesel",
+          "variants": [
+            {
+              "engineCode": "2L-Ⅱ",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 165,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.4 SSR Double Cab Long Body Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1730,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.4 SSR-X Double Cab Long Body Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1750,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.4 SSR-X Double Cab Long Wide Body Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1770,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 Super DX Long Body Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 Super DX Long Body Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 DX Long Body Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 DX Long Body Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 DX Long Body Super Single Just Low 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 DX Long Body High Deck Full Open Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 DX Diesel",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 3
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 DX Double Cab Diesel",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "seats": 6
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SSR-X Active Shooter Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1725,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR Active Shooter Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1705,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR-X Active Base Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1775,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": true
+          }
+        },
+        {
+          "name": "2.8 SSR Active Base Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1745,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SR Active Base Single Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1650,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SSR-X Special Edition Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1680,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 DLX Single Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1560,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SSR Single Cab Short Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1540,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SR Single Cab Short Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1540,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 DLX Single Cab Long Body EGR Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1560,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SR Single Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1570,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SR Single Cab Long Body EGR Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1570,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SR Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1650,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SR Double Cab Long Body EGR Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1650,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.8 SSR Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1680,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR Double Cab Long Body EGR Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1680,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR-X Double Cab Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1700,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR-X Double Cab Long Body EGR Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1700,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR-X Double Cab Long Wide Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1730,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.8 SSR-X Double Cab Long Wide Body EGR Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "3L",
+              "engineCc": 2779,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 188,
+              "weightKg": 1730,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "N140",
+      "chassisCodes": [
+        "LN147",
+        "LN165",
+        "LN165H",
+        "LN167",
+        "LN170H",
+        "LN172H",
+        "RZN147",
+        "RZN152H",
+        "RZN167",
+        "RZN169H",
+        "RZN174H"
+      ],
+      "localName": "LN165H",
+      "productionStart": 1997,
+      "productionEnd": 2004,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Deluxe Single Cab Wooden Deck High Deck 3-way Drop Side",
+          "variants": [
+            {
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "weightKg": 1330,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Sport Pickup Active Shooter Double Cab Standard Body",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "weightKg": 1645,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Deluxe Single Cab Low Deck 1-way Drop Side (5MT)",
+          "variants": [
+            {
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Deluxe Single Cab Low Deck 1-way Drop Side (4AT)",
+          "variants": [
+            {
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Sport Pickup Double Cab Standard Body",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 9.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1600,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Extra Cab Standard Body",
+          "variants": [
+            {
+              "engineCode": "1RZ-E",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1390,
+              "seats": 4
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Extra Cab Wide Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3RZ-FE",
+              "engineCc": 2693,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 235,
+              "fuelEconomy": {
+                "kmpl": 8.3,
+                "mode": "10-15"
+              },
+              "weightKg": 1660,
+              "seats": 4
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Double Cab Wide Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3RZ-FE",
+              "engineCc": 2693,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 235,
+              "fuelEconomy": {
+                "kmpl": 8.3,
+                "mode": "10-15"
+              },
+              "weightKg": 1670,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Active Shooter Double Cab Wide Body 4WD",
+          "variants": [
+            {
+              "engineCode": "3RZ-FE",
+              "engineCc": 2693,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 235,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Active Shooter W Cab Standard Body D Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1765,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Active Shooter W Cab Wide Body D Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1755,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Extra Cab Wide Body Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1720,
+              "seats": 4
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Double Cab Standard Body Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1720,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Double Cab Wide Body Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2L-TE",
+              "engineCc": 2446,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 71.3,
+              "torqueNm": 240,
+              "weightKg": 1730,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Deluxe Single Cab Wooden Deck High Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "weightKg": 1400,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Sport Pickup Active Shooter W Cab Standard Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "weightKg": 1705,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Deluxe Single Cab Low Deck 1-way Drop Side Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 2
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1580,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Deluxe Single Cab High Deck 3-way Drop Side Diesel",
+          "variants": [
+            {
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 2
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Deluxe Double Cab Low Deck 1-way Drop Side Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1410,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1650,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Active Shooter Double Cab Low Deck 1-way Drop Side Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "Sport Pickup Double Cab Standard Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1670,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Sport Pickup Extra Cab Wide Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "5L",
+              "engineCc": 2985,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 191,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 4
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "code": "AN120",
+      "chassisCodes": [
+        "GUN125"
+      ],
+      "localName": "GUN125",
+      "productionStart": 2017,
+      "productionEnd": 2026,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "X Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2GD-FTV",
+              "engineCc": 2393,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 400,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "JC08"
+              },
+              "weightKg": 2080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "downhill_assist": false,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "rear_camera": true,
+            "parking_sensors": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Z Black Rally Edition Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2GD-FTV",
+              "engineCc": 2393,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 400,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "JC08"
+              },
+              "weightKg": 2090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "downhill_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "rear_camera": true,
+            "parking_sensors": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "Z Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2GD-FTV",
+              "engineCc": 2393,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 400,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "JC08"
+              },
+              "weightKg": 2100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "downhill_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Z GR Sport Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2GD-FTV",
+              "engineCc": 2393,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 400,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "JC08"
+              },
+              "weightKg": 2110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "downhill_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Z Revo Rocco Edition Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "2GD-FTV",
+              "engineCc": 2393,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 400,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "JC08"
+              },
+              "weightKg": 2160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "downhill_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_HILUX_Z_(QDF-GUN125-DTTHH)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "AN220",
+      "chassisCodes": [
+        "GUN226"
+      ],
+      "localName": "GUN226",
+      "productionStart": 2026,
+      "productionEnd": null,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Z Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "1GD-FTV",
+              "engineCc": 2754,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 150,
+              "torqueNm": 500,
+              "fuelEconomy": {
+                "kmpl": 11.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 2140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "downhill_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Z Adventure Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "1GD-FTV",
+              "engineCc": 2754,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 150,
+              "torqueNm": 500,
+              "fuelEconomy": {
+                "kmpl": 11.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 2190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "downhill_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_GUN226_2.8_Conquest_4x4_GR_Parts_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Ethan Llamas / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

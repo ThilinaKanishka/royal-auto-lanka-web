@@ -392,6 +392,18 @@ export const NAMES_JA = {
   "ブルーパッケージ": "Blue Package",
   "グランドビレット": "Grand Billet",
   "スーパーエクストラリモ": "Super Extra Limo",
+  "幼児バス": "Kindergarten Bus",
+  "ダークプライム": "Dark Prime",
+  "リフト付バン": "Lift Van",
+  "中温強化冷凍バン": "Heavy-Duty Medium-Temperature Freezer Van",
+  "中温冷凍バン": "Medium-Temperature Freezer Van",
+  "低温冷凍バン": "Low-Temperature Freezer Van",
+  "室": "Compartment",
+  "温冷凍バン": "Temperature Freezer Van",
+  "クーリングバン": "Cooling Van",
+  "保冷バン": "Insulated Van",
+  "リラクベース": "Relax Base",
+  "エクサーブ": "Excerv",
 };
 
 /** Welfare (Welcab) and driving-school conversions are not grades: they are left out. */

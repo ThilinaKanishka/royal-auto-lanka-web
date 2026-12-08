@@ -310,7 +310,48 @@ listed at the end of the Toyota work below.
 - Batch 10 (Estima, Estima Emina, Estima Lucida, Alphard, Vellfire): built,
   imported as "Needs review" (checked: 12 generations, 451 grades). Estima
   Emina and Lucida are the narrow-body XR10 Estimas, kept as their own models.
-- Photos are still missing for batches 3–10 (and Starlet, Premio T240 /
-  T260): run `commons-photos.mjs` on those files, then import again.
 - The database is a local Supabase (`npx supabase start`), so Docker Desktop
   must be running before `npm run import-specs` ("fetch failed" otherwise).
+  The import does not stop on "fetch failed", so always run `check-db.mts`
+  afterwards.
+- Batch 11 (Land Cruiser, Land Cruiser Prado, Harrier, C-HR, Corolla Cross,
+  Rush, Vanguard, Kluger, Hilux Surf, RAV4, Raize, Yaris Cross): imported as
+  "Needs review" (checked: all 12 files, 35 generations).
+- Batch 13 (Noah, Voxy, Esquire, Townace, Liteace, Hiace): built and
+  imported as "Needs review" (checked: 7 files with Hilux, 22 generations,
+  1,377 grades). Hiace H100 (1989–2004) and H200 (2004–, including KDH) each
+  join the wagon ("Wagon …"), van ("Van …") and commuter ("Commuter …")
+  pages; factory special vans (freezer, lift, insulated) are grades. One H100
+  trim pair kept the same name, so the second is "2.0 Commuter DX (5MT,
+  1RZ-E) 2"; check it in the admin. Townace Noah and Liteace Noah (1996–2001) are the R40
+  generation of Townace / Liteace ("Noah …" grades); vans are "Van …" grades,
+  wagons "Wagon …". Liteace 1988–1996 is split by chassis code into M30
+  (CM3x / KM3x / YM3x / M4x) and R20 (the Townace twin, CR / KR / YR).
+  Name to check: Liteace Noah "Excerv" (エクサーブ).
+- Batch 14 (Hilux): built and imported as "Needs review". Photos: Commons
+  has none for Hilux N80 / N140 and only interiors for AN120 / AN220. N80 = 1988–1997
+  (LN / YN 80–110), N140 = 1997–2004 Sports Pickup and work trucks, AN120 =
+  2017– GUN125 (Hilux Revo; the "Revo Rocco Edition" is a grade), AN220 =
+  2026– GUN226 (generation code to check).
+- The Carsensor page cache is in
+  `C:\Users\KMN IT\AppData\Local\Temp\claude\s\805402220421\scratchpad\cache`
+  (pass it as `<cacheDir>`; it is temporary, so it may be cleared).
+
+#### Toyota: what is left
+
+1. **Dyna**: Carsensor has one page (dyna/F001) mixing the 1988–now
+   generations, with the same period on every trim. It needs a chassis code
+   → generation list (YY/LY 5x–6x and BU6x–9x; LY/YY/BU 1xx–4xx; TRY / KDY /
+   RZY / XZU 3xx–4xx; XZU / XZC 6xx–7xx and GDY) checked before building,
+   using `chassis` filters as done for Liteace.
+2. **Not on Carsensor** (need another source): Fortuner, Hilux Vigo
+   (2004–2015), Hilux Revo outside Japan, Hilux before 1988 (RN / LN 30–60
+   series), Stout, Coaster (no catalogue data), Hiace H50 and earlier,
+   Townace / Liteace before 1988, and the earlier car generations listed
+   above (Starlet P60 / P70, Corolla E70 / E80, Sprinter E70 / E80 / E90,
+   Carina A60 / T150, Corona T140 / T150, Camry V10, Mark II X60 / X70,
+   Crown S110 / S120, Chaser / Cresta X60 / X70).
+3. Not asked for yet but on Carsensor: Hiace Regius / Regius Ace, Granvia,
+   Grand Hiace, Touring Hiace, Hiace Truck, Toyoace, Townace / Liteace Truck.
+4. Photos are still missing for batches 3–10 (and Starlet, Premio T240 /
+   T260): run `commons-photos.mjs` on those files, then import again.

@@ -658,3 +658,89 @@ MODELS.push(
     ],
   },
 );
+
+// ----------------------------------------------------------------- Batch 13
+MODELS.push(
+  {
+    file: "toyota-noah",
+    model: "Noah",
+    tagline: t("Boxy family minivan with sliding doors, petrol or hybrid", "ලිස්සන දොරවල් සහිත පවුලේ මිනිවෑන් රථය, පෙට්‍රල් හෝ හයිබ්‍රිඩ්", "நெகிழ் கதவுகள் கொண்ட குடும்ப மினிவேன், பெட்ரோல் அல்லது ஹைப்ரிட்"),
+    aliases: ["Voxy"],
+    gens: [
+      { code: "R60", src: ["noah/F001"], bodyType: "minivan", localName: "AZR60G", commons: ["Toyota Noah (R60)"] },
+      { code: "R70", src: ["noah/F002"], bodyType: "minivan", localName: "ZRR70G", commons: ["Toyota Noah (R70)"] },
+      { code: "R80", src: ["noah/F003"], bodyType: "minivan", localName: "ZRR80G", commons: ["Toyota Noah (R80)"] },
+      { code: "R90", src: ["noah/F004"], bodyType: "minivan", localName: "ZWR90W", commons: ["Toyota Noah (R90)"] },
+    ],
+  },
+  {
+    file: "toyota-voxy",
+    model: "Voxy",
+    tagline: t("Sporty-looking family minivan, petrol or hybrid", "ක්‍රීඩාශීලී පෙනුමක් ඇති පවුලේ මිනිවෑන් රථය, පෙට්‍රල් හෝ හයිබ්‍රිඩ්", "விளையாட்டுத் தோற்றமுள்ள குடும்ப மினிவேன், பெட்ரோல் அல்லது ஹைப்ரிட்"),
+    aliases: ["Noah"],
+    gens: [
+      { code: "R60", src: ["voxy/F001"], bodyType: "minivan", localName: "AZR60G", commons: ["Toyota Voxy (R60)"] },
+      { code: "R70", src: ["voxy/F002"], bodyType: "minivan", localName: "ZRR70W", commons: ["Toyota Voxy (R70)"] },
+      { code: "R80", src: ["voxy/F003"], bodyType: "minivan", localName: "ZRR80W", commons: ["Toyota Voxy (R80)"] },
+      { code: "R90", src: ["voxy/F004"], bodyType: "minivan", localName: "ZWR90W", commons: ["Toyota Voxy (R90)"] },
+    ],
+  },
+  {
+    file: "toyota-esquire",
+    model: "Esquire",
+    tagline: t("Upmarket family minivan, petrol or hybrid", "උසස් පවුලේ මිනිවෑන් රථය, පෙට්‍රල් හෝ හයිබ්‍රිඩ්", "உயர்தர குடும்ப மினிவேன், பெட்ரோல் அல்லது ஹைப்ரிட்"),
+    aliases: ["Noah", "Voxy"],
+    gens: [{ code: "R80", src: ["esquire/F001"], bodyType: "minivan", localName: "ZWR80G", commons: ["Toyota Esquire"] }],
+  },
+);
+MODELS.push(
+  {
+    file: "toyota-hiace",
+    model: "Hiace",
+    tagline: t("Tough van, wagon and minibus for work and family", "වැඩට සහ පවුලට ශක්තිමත් වෑන්, වැගන් සහ මිනිබස් රථය", "வேலைக்கும் குடும்பத்திற்கும் உறுதியான வேன், வேகன் மற்றும் மினிபஸ்"),
+    aliases: ["Regius Ace"],
+    gens: [
+      { code: "H100", src: [{ s: "hiace/F001", prefix: "Wagon" }, { s: "hiace_van/F001", prefix: "Van" }, { s: "hiace_commuter/F004", prefix: "Commuter" }], bodyType: "van", localName: "LH113V", commons: ["Toyota HiAce (H100)"] },
+      { code: "H200", src: [{ s: "hiace/F002", prefix: "Wagon" }, { s: "hiace_van/F002", prefix: "Van" }, { s: "hiace_commuter/F005", prefix: "Commuter" }], bodyType: "van", localName: "KDH201V", commons: ["Toyota HiAce (H200)"] },
+    ],
+  },
+  {
+    file: "toyota-townace",
+    model: "Townace",
+    tagline: t("Compact van and family wagon", "සංයුක්ත වෑන් සහ පවුලේ වැගන් රථය", "சிறிய வேன் மற்றும் குடும்ப வேகன்"),
+    aliases: ["Liteace", "Townace Noah"],
+    gens: [
+      { code: "R20", src: [{ s: "townace/F001", prefix: "Wagon" }, { s: "townace_van/F001", prefix: "Van" }], end: 1996, bodyType: "van", localName: "CR21G", commons: ["Toyota TownAce (R20)"] },
+      { code: "R40", src: [{ s: "townace_noah/F001", prefix: "Noah" }, { s: "townace_van/F002", prefix: "Van" }], bodyType: "van", localName: "CR40G", commons: ["Toyota TownAce Noah", "Toyota TownAce (R40)"] },
+      { code: "S400", src: ["townace_van/F003"], bodyType: "van", localName: "S402M", commons: ["Toyota TownAce (S400)"] },
+    ],
+  },
+  {
+    file: "toyota-liteace",
+    model: "Liteace",
+    tagline: t("Compact van and family wagon", "සංයුක්ත වෑන් සහ පවුලේ වැගන් රථය", "சிறிய வேன் மற்றும் குடும்ப வேகன்"),
+    aliases: ["Townace", "Liteace Noah"],
+    gens: [
+      { code: "M30", src: [{ s: "liteace/F001", prefix: "Wagon", chassis: /^[A-Z]M[34]/ }, { s: "liteace_van/F001", prefix: "Van", chassis: /^[A-Z]M[34]/ }], end: 1992, bodyType: "van", localName: "KM36V", commons: ["Toyota LiteAce (M30)"] },
+      { code: "R20", src: [{ s: "liteace/F001", prefix: "Wagon", chassis: /^[A-Z]R[23]/ }, { s: "liteace_van/F001", prefix: "Van", chassis: /^[A-Z]R[23]/ }], end: 1996, bodyType: "van", localName: "CR21G", commons: ["Toyota LiteAce (R20)", "Toyota TownAce (R20)"] },
+      { code: "R40", src: [{ s: "liteace_noah/F001", prefix: "Noah" }, { s: "liteace_van/F002", prefix: "Van" }], bodyType: "van", localName: "CR40G", commons: ["Toyota LiteAce Noah", "Toyota TownAce Noah"] },
+      { code: "S400", src: ["liteace_van/F003"], end: 2020, bodyType: "van", localName: "S402M", commons: ["Toyota LiteAce (S400)", "Toyota TownAce (S400)"] },
+    ],
+  },
+);
+
+// ----------------------------------------------------------------- Batch 14
+MODELS.push(
+  {
+    file: "toyota-hilux",
+    model: "Hilux",
+    tagline: t("Tough pickup truck, single or double cab", "ශක්තිමත් පිකප් රථය, සිංගල් හෝ ඩබල් කැබ්", "உறுதியான பிக்கப் டிரக், சிங்கிள் அல்லது டபுள் கேப்"),
+    aliases: ["Hilux Revo", "Hilux Vigo"],
+    gens: [
+      { code: "N80", src: ["hilux/F001"], start: 1988, end: 1997, bodyType: "pickup", localName: "LN85", commons: ["Toyota Hilux (fifth generation)"] },
+      { code: "N140", src: ["hilux/F002"], bodyType: "pickup", localName: "LN165H", commons: ["Toyota Hilux (sixth generation)"] },
+      { code: "AN120", src: ["hilux/F003"], bodyType: "pickup", localName: "GUN125", commons: ["Toyota Hilux (eighth generation)"] },
+      { code: "AN220", src: ["hilux/F004"], bodyType: "pickup", localName: "GUN226", commons: ["Toyota Hilux (ninth generation)"] },
+    ],
+  },
+);
