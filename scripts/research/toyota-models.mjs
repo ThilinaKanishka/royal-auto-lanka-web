@@ -824,3 +824,42 @@ MODELS.push(
     ],
   },
 );
+
+// ----------------------------------------------------------------- Batch 16
+// Carsensor has one page per model (F001) mixing every generation since 1988, with
+// the same period on every trim, so trims are sorted by chassis code. Generations
+// as Wikipedia (ja / en) gives them, by the "U" / "Y" series number in the code:
+//   U60  5th gen (1984/85–1995): BU6x–9x, WU7x–9x, YU60 (U60–U90) + LY5x / 6x, YY61 (Y50 / Y60, 1-1.5 t)
+//   U100 6th gen (1995–2001): BU1xx / 2xx, RZU100 (U100–U200) + LY1xx, YY1xx (Y100) + FB4J / FB5B (3 t)
+//   U300 7th gen (2t 1999–2011, 1t 2001–): BU3xx / 4xx, XZU3xx–5xx, TRU, RZU3xx (U300–U500)
+//        + LY2xx, YY2xx, RZY, TRY, KDY, GDY (Y200, 1 t; GDY from Aug 2021 is a partial change, not a new generation)
+//   U600 8th gen (2011–): XZU6xx / 7xx, XZC6xx (U600 / U700, hybrid XZU7xx)
+const DYNA_GENS = {
+  U60: /^[A-Z]{1,3}U[6-9]\d[A-Z]*$|^[A-Z]{1,3}Y[56]\d[A-Z]*$/,
+  U100: /^[A-Z]{1,3}U[12]\d\d[A-Z]*$|^[A-Z]{1,3}Y1\d\d[A-Z]*$|^FB[45]/,
+  U300: /^[A-Z]{1,3}U[345]\d\d[A-Z]*$|^[A-Z]{1,3}Y2\d\d[A-Z]*$/,
+  U600: /^[A-Z]{2}[UC][67]\d\d[A-Z]*$/,
+};
+const dynaGens = (slug, ends) => [
+  { code: "U60", src: [{ s: `${slug}/F001`, chassis: DYNA_GENS.U60 }], start: ends.start5, end: 1995, bodyType: "pickup", localName: "BU66" },
+  { code: "U100", src: [{ s: `${slug}/F001`, chassis: DYNA_GENS.U100 }], start: 1995, end: 2001, bodyType: "pickup", localName: "BU212" },
+  { code: "U300", src: [{ s: `${slug}/F001`, chassis: DYNA_GENS.U300 }], start: 1999, end: ends.end7, bodyType: "pickup", localName: "XZU411" },
+  { code: "U600", src: [{ s: `${slug}/F001`, chassis: DYNA_GENS.U600 }], start: 2011, end: ends.end8, bodyType: "pickup", localName: "XZU605" },
+];
+MODELS.push(
+  {
+    file: "toyota-dyna",
+    model: "Dyna",
+    tagline: t("Light and medium truck, 1 to 4 tonnes", "ටොන් 1 සිට 4 දක්වා සැහැල්ලු සහ මධ්‍යම ට්‍රක් රථය", "1 முதல் 4 டன் வரையிலான இலகு மற்றும் நடுத்தர டிரக்"),
+    aliases: ["Toyoace"],
+    gens: dynaGens("dyna", { start5: 1984, end7: null, end8: null }),
+  },
+  {
+    file: "toyota-toyoace",
+    model: "Toyoace",
+    tagline: t("Light and medium truck, 1 to 4 tonnes", "ටොන් 1 සිට 4 දක්වා සැහැල්ලු සහ මධ්‍යම ට්‍රක් රථය", "1 முதல் 4 டன் வரையிலான இலகு மற்றும் நடுத்தர டிரக்"),
+    aliases: ["Dyna"],
+    // Toyoace became the Dyna's twin in 1985 and was sold until March 2020
+    gens: dynaGens("toyoace", { start5: 1985, end7: 2020, end8: 2020 }),
+  },
+);
