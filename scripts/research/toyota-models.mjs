@@ -744,3 +744,83 @@ MODELS.push(
     ],
   },
 );
+
+// ----------------------------------------------------------------- Batch 15
+// Related Hiace / Townace / Liteace models sold under other names.
+MODELS.push(
+  {
+    file: "toyota-regius",
+    model: "Regius",
+    tagline: t("Short-nose Hiace family wagon", "කෙටි ඉදිරිපසක් සහිත හයිඒස් පවුලේ වැගන් රථය", "குட்டை முகப்புள்ள ஹையேஸ் குடும்ப வேகன்"),
+    aliases: ["Hiace Regius", "Touring Hiace"],
+    // Sold as Hiace Regius 1997–1999, renamed Regius in 1999 (RCH4x / KCH4x)
+    gens: [{ code: "H40", src: ["hiace_regius/F001", "regius/F001"], bodyType: "minivan", localName: "RCH41W", commons: ["Toyota HiAce Regius", "Toyota Regius"] }],
+  },
+  {
+    file: "toyota-touring-hiace",
+    model: "Touring Hiace",
+    tagline: t("Short-nose Hiace family wagon", "කෙටි ඉදිරිපසක් සහිත හයිඒස් පවුලේ වැගන් රථය", "குட்டை முகப்புள்ள ஹையேஸ் குடும்ப வேகன்"),
+    aliases: ["Regius"],
+    gens: [{ code: "H40", src: ["touring_hiace/F001"], bodyType: "minivan", localName: "RCH41W", commons: ["Toyota Touring HiAce"] }],
+  },
+  {
+    file: "toyota-regius-ace",
+    model: "Regius Ace",
+    tagline: t("Hiace van sold under another name", "වෙනත් නමකින් අලෙවි කළ හයිඒස් වෑන් රථය", "வேறு பெயரில் விற்கப்பட்ட ஹையேஸ் வேன்"),
+    aliases: ["Hiace"],
+    gens: [
+      { code: "H100", src: ["regius_ace/F001"], bodyType: "van", localName: "LH172V", commons: ["Toyota HiAce (H100)"] },
+      { code: "H200", src: ["regius_ace/F002"], bodyType: "van", localName: "KDH201V", commons: ["Toyota RegiusAce", "Toyota HiAce (H200)"] },
+    ],
+  },
+  {
+    file: "toyota-granvia",
+    model: "Granvia",
+    tagline: t("Long-nose luxury people carrier", "දිගු ඉදිරිපසක් සහිත සුඛෝපභෝගී මගී වෑන් රථය", "நீண்ட முகப்புள்ள சொகுசு பயணிகள் வேன்"),
+    aliases: ["Grand Hiace"],
+    gens: [{ code: "XH10", src: ["granvia/F001"], bodyType: "minivan", localName: "VCH16W", commons: ["Toyota Granvia (XH10)", "Toyota Granvia"] }],
+  },
+  {
+    file: "toyota-grand-hiace",
+    model: "Grand Hiace",
+    tagline: t("Long-nose luxury people carrier", "දිගු ඉදිරිපසක් සහිත සුඛෝපභෝගී මගී වෑන් රථය", "நீண்ட முகப்புள்ள சொகுசு பயணிகள் வேன்"),
+    aliases: ["Granvia"],
+    gens: [{ code: "XH10", src: ["grand_hoace/F001"], bodyType: "minivan", localName: "VCH10W", commons: ["Toyota Grand HiAce"] }],
+  },
+  {
+    file: "toyota-hiace-truck",
+    model: "Hiace Truck",
+    tagline: t("Light cab-over truck", "සැහැල්ලු කැබ්-ඕවර් ට්‍රක් රථය", "இலகு கேப்-ஓவர் டிரக்"),
+    aliases: ["Toyoace", "Dyna"],
+    // Carsensor mixes both on one page. H80 truck (LH8x / LH9x / YH81) ended May 1995;
+    // from 1995 the Hiace Truck is the Y100 Toyoace / Dyna 1-tonner (LY1xx / YY1xx).
+    gens: [
+      { code: "H80", src: [{ s: "hiace_truck/F001", chassis: /^[A-Z]H[89]\d/ }], start: 1985, end: 1995, bodyType: "pickup", localName: "LH85", commons: ["Toyota HiAce truck"] },
+      { code: "Y100", src: [{ s: "hiace_truck/F001", chassis: /^[A-Z]Y1\d\d/ }], start: 1995, end: 2001, bodyType: "pickup", localName: "LY101", commons: [] },
+    ],
+  },
+  {
+    file: "toyota-townace-truck",
+    model: "Townace Truck",
+    tagline: t("Small cab-over truck", "කුඩා කැබ්-ඕවර් ට්‍රක් රථය", "சிறிய கேப்-ஓவர் டிரக்"),
+    aliases: ["Liteace Truck"],
+    // Codes named after the chassis codes: M50 = YM5x/6x, CM5x/6x, KM51 (1986–1999);
+    // M70 = KM7x/8x, CM7x/8x (1999–2007); S400 = S402U / S412U / S403U / S413U (2008–)
+    gens: [
+      { code: "M50", src: [{ s: "townace_track/F001", chassis: /^[A-Z]M[56]\d/ }], start: 1986, end: 1999, bodyType: "pickup", localName: "KM51", commons: [] },
+      { code: "M70", src: [{ s: "townace_track/F001", chassis: /^[A-Z]M[78]\d/ }], start: 1999, bodyType: "pickup", localName: "KM70", commons: [] },
+      { code: "S400", src: ["townace_track/F002"], end: null, bodyType: "pickup", localName: "S402U", commons: ["Toyota TownAce truck", "Toyota TownAce (S400)"] },
+    ],
+  },
+  {
+    file: "toyota-liteace-truck",
+    model: "Liteace Truck",
+    tagline: t("Small cab-over truck", "කුඩා කැබ්-ඕවර් ට්‍රක් රථය", "சிறிய கேப்-ஓவர் டிரக்"),
+    aliases: ["Townace Truck"],
+    gens: [
+      { code: "M50", src: [{ s: "liteace_track/F001", chassis: /^[A-Z]M[56]\d/ }], start: 1986, end: 1999, bodyType: "pickup", localName: "KM51", commons: [] },
+      { code: "M70", src: [{ s: "liteace_track/F001", chassis: /^[A-Z]M[78]\d/ }], start: 1999, bodyType: "pickup", localName: "KM70", commons: [] },
+      { code: "S400", src: ["liteace_track/F002"], end: 2020, bodyType: "pickup", localName: "S402U", commons: ["Toyota LiteAce truck", "Toyota TownAce (S400)"] },
+    ],
+  },
+);
