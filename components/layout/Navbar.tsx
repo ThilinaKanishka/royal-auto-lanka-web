@@ -106,14 +106,18 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-700 ease-lux ${
+        data-season-anchor="navbar"
+        className={`fixed inset-x-0 top-[var(--theme-banner-h,0px)] z-50 transition-[background-color,border-color,backdrop-filter] duration-700 ease-lux ${
           scrolled || open || toolsOpen
             ? "border-b border-line bg-ink/85 backdrop-blur-xl"
             : "border-b border-transparent bg-linear-to-b from-ink/70 to-transparent bg-no-repeat"
         }`}
       >
         <nav className="mx-auto flex h-[4.5rem] max-w-[1400px] items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
-          <Logo withWordmark />
+          {/* anchor for seasonal decorations (e.g. the Christmas hat) */}
+          <div data-season-anchor="logo" className="relative shrink-0">
+            <Logo withWordmark />
+          </div>
 
           <ul className="hidden items-center gap-6 lg:flex xl:gap-8">
             {NAV.map((item) =>

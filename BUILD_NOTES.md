@@ -453,7 +453,7 @@ generations to a script like `manual-batch-17-18.mjs`):
 ### Progress (update after every step; a new chat continues from here)
 
 - [x] Step 1: database + admin "Seasonal themes" page + dashboard reminder
-- [ ] Step 2: public banner, animation layer, off button, preview, asset loader
+- [x] Step 2: public banner, animation layer, off button, preview, asset loader
 - [ ] Step 3: Christmas animation
 - [ ] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
 - [ ] Step 5: Vesak animation
@@ -485,3 +485,17 @@ generations to a script like `manual-batch-17-18.mjs`):
   time even on cached pages.
 - **Preview:** `/en?theme-preview=<id>` → the browser asks
   `/api/theme-preview?id=` which only answers for a logged-in admin.
+- **Public runtime** (`components/themes/`): `SeasonalTheme.tsx` is the only
+  always-loaded part (tiny). It lazy-loads `ThemeRuntime.tsx` (banner, layer,
+  corner buttons, `themes.css`), which lazy-loads one file from `kinds/`.
+  Banner height is published as `--theme-banner-h`; the navbar and `<body>`
+  move down by it. The navbar has `data-season-anchor="navbar"` and
+  `data-season-anchor="logo"` for decorations (Christmas lights and hat).
+  Layer z-index 39 (under the WhatsApp button and navbar), `pointer-events: none`.
+  Reduced motion → banner only. Animation off / sound on / banner closed are
+  remembered per theme id (local/session storage).
+- **Assets:** `scripts/theme-assets.mjs` (runs before `dev` and `build`, or
+  `npm run theme-assets`) writes `components/themes/asset-manifest.json`.
+  `ThemeArt` / `useAssetImage` in `components/themes/assets.tsx` use the file
+  if listed, otherwise the built-in SVG. Lottie (`lottie-web` light) is only
+  downloaded when a `.json` asset exists.
