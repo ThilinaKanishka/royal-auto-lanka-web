@@ -7335,6 +7335,638 @@
       ]
     },
     {
+      "code": "XA40",
+      "productionStart": 2013,
+      "productionEnd": 2018,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "2.0 GX (6MT)",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "3ZR-FE",
+              "engineCc": 1987,
+              "fuelType": "petrol",
+              "driveType": "2wd",
+              "powerKw": 107,
+              "torqueNm": 187,
+              "seats": 5,
+              "transmission": "manual",
+              "weightKg": 1465,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1685,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "leather_seats": false
+          }
+        },
+        {
+          "name": "2.0 GX (CVT)",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "3ZR-FE",
+              "engineCc": 1987,
+              "fuelType": "petrol",
+              "driveType": "2wd",
+              "powerKw": 107,
+              "torqueNm": 187,
+              "seats": 5,
+              "transmission": "cvt",
+              "weightKg": 1500,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1685,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "leather_seats": false
+          }
+        },
+        {
+          "name": "2.5 GX 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AR-FE",
+              "engineCc": 2494,
+              "fuelType": "petrol",
+              "driveType": "4wd",
+              "powerKw": 132,
+              "torqueNm": 233,
+              "transmission": "automatic",
+              "seats": 5,
+              "weightKg": 1590,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1685,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "leather_seats": false,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "2.2 GX Diesel Turbo 4WD (6MT)",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AD-FTV",
+              "engineCc": 2231,
+              "fuelType": "diesel",
+              "driveType": "4wd",
+              "powerKw": 110,
+              "torqueNm": 340,
+              "seats": 5,
+              "transmission": "manual",
+              "weightKg": 1620,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1685,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "leather_seats": false,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "2.2 GX Diesel Turbo 4WD (6AT)",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AD-FTV",
+              "engineCc": 2231,
+              "fuelType": "diesel",
+              "driveType": "4wd",
+              "powerKw": 110,
+              "torqueNm": 340,
+              "seats": 5,
+              "transmission": "automatic",
+              "weightKg": 1630,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1685,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "leather_seats": false,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "2.0 GXL",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "3ZR-FE",
+              "engineCc": 1987,
+              "fuelType": "petrol",
+              "driveType": "2wd",
+              "powerKw": 107,
+              "torqueNm": 187,
+              "seats": 5,
+              "transmission": "cvt",
+              "weightKg": 1510,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1715,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "leather_seats": false
+          }
+        },
+        {
+          "name": "2.5 GXL 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AR-FE",
+              "engineCc": 2494,
+              "fuelType": "petrol",
+              "driveType": "4wd",
+              "powerKw": 132,
+              "torqueNm": 233,
+              "transmission": "automatic",
+              "seats": 5,
+              "weightKg": 1600,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1715,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "2.2 GXL Diesel Turbo 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AD-FTV",
+              "engineCc": 2231,
+              "fuelType": "diesel",
+              "driveType": "4wd",
+              "powerKw": 110,
+              "torqueNm": 340,
+              "seats": 5,
+              "transmission": "automatic",
+              "weightKg": 1635,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1715,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "2.5 Cruiser 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AR-FE",
+              "engineCc": 2494,
+              "fuelType": "petrol",
+              "driveType": "4wd",
+              "powerKw": 132,
+              "torqueNm": 233,
+              "transmission": "automatic",
+              "seats": 5,
+              "weightKg": 1600,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1715,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "sunroof": true,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        },
+        {
+          "name": "2.2 Cruiser Diesel Turbo 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "2AD-FTV",
+              "engineCc": 2231,
+              "fuelType": "diesel",
+              "driveType": "4wd",
+              "powerKw": 110,
+              "torqueNm": 340,
+              "seats": 5,
+              "transmission": "automatic",
+              "weightKg": 1635,
+              "dimensions": {
+                "lengthMm": 4605,
+                "widthMm": 1845,
+                "heightMm": 1715,
+                "wheelbaseMm": 2660
+              }
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "navigation": true,
+            "rear_camera": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "sunroof": true,
+            "downhill_assist": true,
+            "center_diff_lock": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "center_diff_lock",
+          "section": "technology",
+          "label": {
+            "en": "Centre differential lock",
+            "si": "මැද ඩිෆරන්ෂල් අගුල (Diff lock)",
+            "ta": "மைய டிஃபரென்ஷியல் பூட்டு (Diff lock)"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
+        }
+      ]
+    },
+    {
       "code": "XA50",
       "chassisCodes": [
         "AXAH52",
