@@ -454,7 +454,7 @@ generations to a script like `manual-batch-17-18.mjs`):
 
 - [x] Step 1: database + admin "Seasonal themes" page + dashboard reminder
 - [x] Step 2: public banner, animation layer, off button, preview, asset loader
-- [ ] Step 3: Christmas animation
+- [x] Step 3: Christmas animation
 - [ ] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
 - [ ] Step 5: Vesak animation
 - [ ] Step 6: Poson animation (+ dansala)
@@ -499,3 +499,6 @@ generations to a script like `manual-batch-17-18.mjs`):
   `ThemeArt` / `useAssetImage` in `components/themes/assets.tsx` use the file
   if listed, otherwise the built-in SVG. Lottie (`lottie-web` light) is only
   downloaded when a `.json` asset exists.
+- **Testing tip:** an uncommitted page `app/[locale]/theme-test/` (renders
+  `ThemeRuntime` with `?kind=`) was used for headless-Chrome screenshots. It
+  must NOT be committed; delete it when done.
