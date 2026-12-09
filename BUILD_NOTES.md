@@ -457,7 +457,7 @@ generations to a script like `manual-batch-17-18.mjs`):
 - [x] Step 3: Christmas animation
 - [x] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
 - [x] Step 5: Vesak animation
-- [ ] Step 6: Poson animation (+ dansala)
+- [x] Step 6: Poson animation (+ dansala)
 - [ ] Step 7: /public/themes/README.md asset list, final checks
 
 ### How it is built
