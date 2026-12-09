@@ -447,3 +447,176 @@ generations to a script like `manual-batch-17-18.mjs`):
 7. Before an import, check Docker Desktop is running (`docker ps`); right
    after it starts, the first import can fail with "Could not query the
    database for the schema cache": wait a minute and run it again.
+
+## Seasonal themes (branch feature/seasonal-themes)
+
+### Progress (update after every step; a new chat continues from here)
+
+- [x] Step 1: database + admin "Seasonal themes" page + dashboard reminder
+- [x] Step 2: public banner, animation layer, off button, preview, asset loader
+- [x] Step 3: Christmas animation
+- [x] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
+- [x] Step 5: Vesak animation
+- [x] Step 6: Poson animation (+ dansala)
+- [x] Step 7: /public/themes/README.md asset list, final checks (all steps done)
+
+### How it is built
+
+- **Table** `seasonal_themes` (migration `20261209000001_seasonal_themes.sql`).
+  `kind` picks the animation (christmas, avurudu, vesak, poson, banner) and is
+  also the asset folder name `/public/themes/<kind>/`. Avurudu nakath and the
+  Poson dansala live in the `extras` JSON column.
+- **Rules** are in `lib/themes.ts` (shared by server, admin and browser):
+  Sri Lanka dates, "repeat every year", and "latest start date wins".
+- **Admin:** `/admin/themes` (`components/admin/ThemesAdmin.tsx`, actions in
+  `app/admin/actions/themes.ts`). Vesak/Poson banners refuse offer/discount
+  words. The dashboard shows `ThemeDateReminder` for themes that do not
+  repeat yearly when their dates passed or are within 4 months.
+- **Starting data:** all four themes are switched on. Christmas (15 Dec–2 Jan)
+  and New Year (8–20 Apr) repeat yearly. 2026's Vesak and Poson had passed
+  when this was built (Dec 2026), so they start at the **2027** full moon
+  weeks: Vesak 17–23 May 2027 (poya 20 May), Poson 15–21 June 2027 (full moon
+  about 18 June; please confirm against the gazetted 2027 poya calendar).
+  The Sinhala and Tamil greetings were written by the AI: please have them
+  checked. No nakath times were added (enter the official ones each year).
+- **Public data:** `lib/data/themes.ts` sends only switched-on themes that are
+  in season or start within 40 days (usually an empty list). The browser
+  picks the active one by today's Sri Lanka date, so themes start and stop on
+  time even on cached pages.
+- **Preview:** `/en?theme-preview=<id>` → the browser asks
+  `/api/theme-preview?id=` which only answers for a logged-in admin.
+- **Public runtime** (`components/themes/`): `SeasonalTheme.tsx` is the only
+  always-loaded part (tiny). It lazy-loads `ThemeRuntime.tsx` (banner, layer,
+  corner buttons, `themes.css`), which lazy-loads one file from `kinds/`.
+  Banner height is published as `--theme-banner-h`; the navbar and `<body>`
+  move down by it. The navbar has `data-season-anchor="navbar"` and
+  `data-season-anchor="logo"` for decorations (Christmas hat).
+  Layer z-index 39 (under the WhatsApp button and navbar), `pointer-events: none`.
+  Reduced motion → banner only. Animation off / sound on / banner closed are
+  remembered per theme id (local/session storage).
+- **Assets:** `scripts/theme-assets.mjs` (runs before `dev` and `build`, or
+  `npm run theme-assets`) writes `components/themes/asset-manifest.json`.
+  `ThemeArt` / `useAssetImage` in `components/themes/assets.tsx` use the file
+  if listed, otherwise the built-in SVG. Lottie (`lottie-web` light) is only
+  downloaded when a `.json` asset exists.
+- **Testing tip:** an uncommitted page `app/[locale]/theme-test/` (renders
+  `ThemeRuntime` with `?kind=`) was used for headless-Chrome screenshots. It
+  must NOT be committed; delete it when done.
+- **New Year:** koha flies every 20–30 s (first after 2.5 s), alternating
+  direction. Sound is off by default; the speaker button turns it on. It
+  plays `/public/themes/avurudu/koha-call.mp3` if present, otherwise a soft
+  synthesised two-note "koo-ooh". Nakath countdown and raban/kevum icons are
+  in `Banner.tsx`.
+- **Vesak / Poson:** CSS-only animations (slow sway 6–9 s, flame flicker
+  2–3.5 s, glow breathing 7–12 s): no canvas, no sound, no flashing. The lamp
+  row (`kinds/LampRow.tsx`, `art/lamps.tsx`) is shared and leaves the
+  WhatsApp corner free.
+- **Asset list** for the owner: `public/themes/README.md`.
+- **Checks done:** `tsc --noEmit` and eslint clean; date rules tested
+  (Sri Lanka midnight, Christmas year wrap, later start wins); headless
+  Chrome screenshots of all four themes (desktop, narrow, si/ta). Production
+  build: compiles and prerenders every page as static (●). On this PC the
+  build's own type-check step ran out of memory (only ~1 GB free with
+  Docker running), so it was verified with
+  `next build --experimental-build-mode compile` then `generate`.
+- **Not verified in a real browser session:** the admin page and Preview
+  while logged in (no login was available to the AI). Please click through
+  once.
+
+### Every year (for the owner)
+
+1. Christmas (15 Dec – 2 Jan) and New Year (8 – 20 Apr) repeat by
+   themselves. Change them only if you want different days.
+2. Vesak and Poson: in January, open **Seasonal themes**, click the pencil
+   on Vesak and on Poson, and set the start and end dates for this year's
+   full moon week (check the government poya calendar). The dashboard shows
+   a reminder until the festival is over.
+3. New Year: add this year's nakath times (Edit → Avurudu nakath) when the
+   official list is published. Delete last year's.
+4. Poson: update the dansala place, date and time if you hold one.
+
+## Christmas: premium additions (owner images in /public/themes/christmas/)
+
+- One canvas (`Sky` in `kinds/Christmas.tsx`) draws snow, the sleigh
+  (`santa-sleigh`, ~every 55–65 s, first after 6 s, wave path, sparkle trail)
+  and the SUV (`christmas-suv`, every 40–60 s, first after 18 s, bounce,
+  kicked-up snow). Their timers use scene time, so they pause with the tab.
+  Canvas images come from `useAssetImageOr` (owner file, else SVG text in
+  `art/christmas.tsx`).
+- Ornaments (DOM + CSS pendulums, shine sweep): 5/6/7 by intensity; on phones
+  only the 3 edge ones. Tree (desktop only) sits left of the WhatsApp button.
+- Snow caps are CSS (`christmas.css`): the navbar strip is portalled into
+  the navbar (`NavbarSnow`); the home page cards get it via `data-season-anchor="home-cards"`
+  (in `LatestArrivals.tsx`) and `html[data-xmas-deco]`, which is set only
+  while the Christmas animation runs (so "animation off" removes it too).
+  The card cap fades in with `@starting-style` + transition, because a CSS
+  animation there was held back by the cards' GSAP scroll reveal.
+- Everything fades in with `.xmas-in` (staggered `--in` delays).
+- The fairy lights along the top of the navbar were removed at the owner's
+  request (code and styles deleted); the navbar snow cap stays.
+
+## New Year: premium additions (owner images in /public/themes/avurudu/)
+
+- Koha (`kinds/Avurudu.tsx`): upper part of the screen, wave path, tilt from
+  the path slope, 2.6 Hz bob + soft scale for a still image, mirrored by
+  `scale(-1, 1)` when flying left. The call plays once at mid-screen if sound
+  is on. First flight 0.7 s after opening, then every 20–30 s.
+- Erabadu: one canvas, 3 depth layers (`LAYERS`). Far-layer blur is baked
+  into per-layer sprites once (canvas `filter`; browsers without it just get
+  sharp flowers). Shared gentle wind (`wind(t)`). On opening the flowers start
+  just above the screen and enter over the first seconds, after the koha.
+- Kiri ithiruma (bottom left) and onchilla (bottom right, left of WhatsApp):
+  desktop only, CSS only. The onchilla image is drawn twice: the top 17%
+  (branch) stays still, the rest swings from 50% / 14%.
+- Gokkola strip: SVG portalled under the navbar; each flap sways (position is
+  on an outer `<g>` because the CSS rotate replaces the SVG transform).
+- Banner: raban beat and kevili tray (`Banner.tsx`); the beat only runs while
+  `html[data-avu-deco]` is set (animation on, no reduced motion).
+- Testing note: headless Chrome renders only a few frames a second, so canvas
+  scene time runs slowly in screenshots. Use long `--timeout` values.
+
+## Vesak: premium additions (owner images in /public/themes/vesak/)
+
+- Lanterns (`kinds/Vesak.tsx`): 5/6/7 by intensity, 3 on phones (near the
+  edges, `MOBILE_SPOTS`), cycling octagon / star / bucket. Strings start behind
+  the navbar and have different lengths. Each lantern lowers in over 2.2 s
+  (`.vk-drop`), then swings as a pendulum (`.vk-lantern`, 6.5–9.5 s). The warm
+  glow behind each breathes over 4–6 s.
+- Paper tails: the art is drawn twice and cut at a "seam" (`KINDS[].seam`,
+  one value for the owner's image, one for the built-in SVG). The lower copy
+  is skewed with its origin on the seam, so the join never moves.
+- Lamps (`kinds/LampRow.tsx`, shared with Poson): the flame and its glow are
+  now drawn by code on top of the lamp art at the wick (`IMAGE_FLAME_AT` for
+  pahana.webp, `PAHANA_FLAME_AT` for the SVG). Uneven per-lamp flicker in
+  height and brightness, no flashing. With `ignite` (Vesak only, 2.3 s) the
+  lamps warm up and light one by one from the centre outwards. `startGap`
+  keeps the lotus corner free on desktop.
+- Lotus: bottom left, 140 × 120 px, desktop only, soft glow and slow sway.
+- Lotus petals: one canvas with 3 depth layers, drawn from SVG
+  (`PETAL_SVGS`, pink and white). Sparse: `particleCount(10)`, slow fall
+  (7–20 px/s). They fade in at 3.2 s.
+- Golden glow: `.vk-glow`, fades in, then breathes over 12 s.
+- Testing note: in headless Chrome the CSS clock also crawls, so entrance
+  animations with a delay look unstarted. To check the settled look, set
+  `animation-delay: -20s !important` on the entrance classes temporarily.
+
+## Poson: premium additions (owner images in /public/themes/poson/)
+
+- Shared with Vesak now: `kinds/Lanterns.tsx` + `lanterns.css` (hanging
+  lanterns: lower-in, pendulum, breathing glow, tails cut at a seam and
+  skewed), `kinds/Petals.tsx` (3-layer canvas petals; uses
+  `<theme>/lotus-petal.*`, else the SVG petals) and `kinds/CornerLotus.tsx`.
+  Vesak's petals now use `vesak/lotus-petal.webp`.
+- Moon: fades in and rises 14 px over 4 s; wide glow breathing over 9 s.
+- Mihintale: 35 % opacity, bottom left, sinks up to 40 px as the page
+  scrolls (rAF-throttled scroll listener, `Hill`); hidden under 640 px.
+- Lanterns: `poson-lantern`, 3/4/5 by intensity, 2 on phones, kept left of
+  the moon (`spread` 4–76 %). Lower in at 1.2 s.
+- Lamps: `LampRow` with `brassCentre` (odd count, at least 3; brass lamp
+  with two code-drawn flames at `BRASS_FLAMES_AT`, the same spots on the
+  image and the SVG) and `endGap` to keep the lotus corner free. They light
+  from the centre (the brass lamp first) at 3.6 s.
+- Lotus: bottom right, left of WhatsApp, desktop only. Petals fade in at 4.4 s.
+- Banner: `dansala` image (or `DansalaIcon`) inside `DansalaInfo`, which is
+  only rendered when the admin filled in the dansala details.
+- Opening order: moon (0 s) → lanterns (1.2 s) → lamps (3.6 s) → petals.

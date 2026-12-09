@@ -1,0 +1,58 @@
+/* Poson: calm and simple. Slow glow only; nothing flashes. (Lanterns, lotus: lanterns.css; lamps: lamps.css) */
+.ps-sky {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 50% at 85% 10%, rgb(216 223 233 / 0.07), transparent 70%);
+  animation: ps-fade 3s ease-out both;
+}
+@keyframes ps-fade {
+  from { opacity: 0; }
+}
+.ps-in {
+  position: absolute;
+  inset: 0;
+  animation: ps-fade var(--in-dur, 2s) ease-out both;
+  animation-delay: var(--in, 0s);
+}
+
+/* ---- Moon: fades in first and rises a few pixels; wide glow breathing slowly ---- */
+.ps-moon {
+  position: absolute;
+  top: calc(var(--theme-banner-h, 0px) + 6.5rem);
+  right: 7%;
+  width: 90px;
+  animation: ps-rise 4s cubic-bezier(0.25, 0.7, 0.3, 1) both;
+}
+@media (max-width: 767px) { .ps-moon { width: 56px; right: 5%; top: calc(var(--theme-banner-h, 0px) + 5.5rem); } }
+@keyframes ps-rise {
+  from { opacity: 0; transform: translateY(14px); }
+}
+.ps-moon > :not(.ps-halo) { position: relative; display: block; width: 100%; height: auto; }
+.ps-halo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 420%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  translate: -50% -50%;
+  background: radial-gradient(circle, rgb(250 244 224 / 0.34) 0%, rgb(250 244 224 / 0.14) 18%, rgb(220 228 240 / 0.05) 38%, transparent 62%);
+  animation: ps-breathe 9s ease-in-out infinite alternate;
+}
+@keyframes ps-breathe {
+  from { opacity: 0.65; scale: 0.95; }
+  to { opacity: 1; scale: 1.04; }
+}
+
+/* ---- Mihintale: faded silhouette, bottom left; hidden on small phones ---- */
+.ps-hill {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(58vw, 680px);
+  opacity: 0.35;
+  animation: ps-fade 3s ease-out 0.4s both;
+}
+@media (max-width: 639px) { .ps-hill { display: none; } }
+.ps-hill-move { will-change: transform; }
+.ps-hill-move > * { display: block; width: 100%; height: auto; max-height: 24vh; object-fit: contain; object-position: left bottom; }
