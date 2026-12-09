@@ -447,3 +447,41 @@ generations to a script like `manual-batch-17-18.mjs`):
 7. Before an import, check Docker Desktop is running (`docker ps`); right
    after it starts, the first import can fail with "Could not query the
    database for the schema cache": wait a minute and run it again.
+
+## Seasonal themes (branch feature/seasonal-themes)
+
+### Progress (update after every step; a new chat continues from here)
+
+- [x] Step 1: database + admin "Seasonal themes" page + dashboard reminder
+- [ ] Step 2: public banner, animation layer, off button, preview, asset loader
+- [ ] Step 3: Christmas animation
+- [ ] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
+- [ ] Step 5: Vesak animation
+- [ ] Step 6: Poson animation (+ dansala)
+- [ ] Step 7: /public/themes/README.md asset list, final checks
+
+### How it is built
+
+- **Table** `seasonal_themes` (migration `20261209000001_seasonal_themes.sql`).
+  `kind` picks the animation (christmas, avurudu, vesak, poson, banner) and is
+  also the asset folder name `/public/themes/<kind>/`. Avurudu nakath and the
+  Poson dansala live in the `extras` JSON column.
+- **Rules** are in `lib/themes.ts` (shared by server, admin and browser):
+  Sri Lanka dates, "repeat every year", and "latest start date wins".
+- **Admin:** `/admin/themes` (`components/admin/ThemesAdmin.tsx`, actions in
+  `app/admin/actions/themes.ts`). Vesak/Poson banners refuse offer/discount
+  words. The dashboard shows `ThemeDateReminder` for themes that do not
+  repeat yearly when their dates passed or are within 4 months.
+- **Starting data:** all four themes are switched on. Christmas (15 Dec–2 Jan)
+  and New Year (8–20 Apr) repeat yearly. 2026's Vesak and Poson had passed
+  when this was built (Dec 2026), so they start at the **2027** full moon
+  weeks: Vesak 17–23 May 2027 (poya 20 May), Poson 15–21 June 2027 (full moon
+  about 18 June; please confirm against the gazetted 2027 poya calendar).
+  The Sinhala and Tamil greetings were written by the AI: please have them
+  checked. No nakath times were added (enter the official ones each year).
+- **Public data:** `lib/data/themes.ts` sends only switched-on themes that are
+  in season or start within 40 days (usually an empty list). The browser
+  picks the active one by today's Sri Lanka date, so themes start and stop on
+  time even on cached pages.
+- **Preview:** `/en?theme-preview=<id>` → the browser asks
+  `/api/theme-preview?id=` which only answers for a logged-in admin.
