@@ -65,9 +65,15 @@ decoration under the navbar.
 
 | File name         | What it is                                  | Shown at         | Notes |
 |-------------------|---------------------------------------------|------------------|-------|
-| `lantern-octagon` | Traditional octagonal Vesak lantern (atapattama) | 62 px wide, about 1:2 | The string is drawn by code above it; put the hanging point at the top centre. |
-| `lantern-star`    | Star-shaped Vesak lantern                   | 62 px wide, about 1:2 | Same as above. |
-| `pahana`          | Clay oil lamp (row at the bottom)           | 46 × 37 px       | A Lottie with its own flame flicker is ideal; an image is shown without the built-in flicker. |
+| `lantern-octagon` | Octagonal Vesak lantern (atapattama) with paper tails | about 74 px wide (45 px on phones) | Transparent background, hanging loop at the top centre. The code cuts the picture at **64 %** of its height: everything below moves in the breeze. Keep the solid body above that line. |
+| `lantern-star`    | Star lantern (tharu kuduwa) with tails       | about 72 px wide (43 px on phones) | Same as above; the cut is at **61 %**. |
+| `lantern-bucket`  | Bucket (drum) lantern with frills and long ribbons | about 62 px wide (37 px on phones) | Same as above; the cut is at **70 %**. |
+| `lotus`           | Lotus flower in bloom with leaves            | 140 × 120 px, bottom-left corner (desktop only) | Transparent background, stem at the bottom centre: it sways from that point. |
+| `pahana`          | Clay oil lamp (row along the bottom)         | 52 px wide (38 px on phones) | Transparent background. The flickering flame and glow are drawn by code on the wick, which must be at **21.7 % across, 51 % down** (as in the current file). A different picture needs that position changed in `components/themes/kinds/LampRow.tsx` (`IMAGE_FLAME_AT`). |
+
+The falling lotus petals are drawn by code (soft pink and white); there is no file for them.
+
+All current Vesak files: `lantern-octagon.webp`, `lantern-star.webp`, `lantern-bucket.webp`, `lotus.webp`, `pahana.webp`.
 
 ## poson/
 
@@ -75,7 +81,7 @@ decoration under the navbar.
 |--------------|---------------------------------------------|-----------------|-------|
 | `moon`       | Full moon                                   | 92 × 92 px      | The soft glow around it is drawn by code. |
 | `mihintale`  | Silhouette of Mihintale (rock and dagoba)   | up to 720 px wide, about 3.5:1 | Dark, soft silhouette; sits at the bottom left of the screen. |
-| `pahana`     | Clay oil lamp                               | 46 × 37 px      | Can be the same file as `vesak/pahana`. |
+| `pahana`     | Clay oil lamp                               | 52 px wide      | Currently the same file as `vesak/pahana` (`pahana.webp`); the flame is drawn by code on the wick, see the Vesak notes. |
 
 ## Rules for Vesak and Poson art
 

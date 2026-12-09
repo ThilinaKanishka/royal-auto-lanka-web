@@ -572,3 +572,28 @@ generations to a script like `manual-batch-17-18.mjs`):
   `html[data-avu-deco]` is set (animation on, no reduced motion).
 - Testing note: headless Chrome renders only a few frames a second, so canvas
   scene time runs slowly in screenshots. Use long `--timeout` values.
+
+## Vesak: premium additions (owner images in /public/themes/vesak/)
+
+- Lanterns (`kinds/Vesak.tsx`): 5/6/7 by intensity, 3 on phones (near the
+  edges, `MOBILE_SPOTS`), cycling octagon / star / bucket. Strings start behind
+  the navbar and have different lengths. Each lantern lowers in over 2.2 s
+  (`.vk-drop`), then swings as a pendulum (`.vk-lantern`, 6.5–9.5 s). The warm
+  glow behind each breathes over 4–6 s.
+- Paper tails: the art is drawn twice and cut at a "seam" (`KINDS[].seam`,
+  one value for the owner's image, one for the built-in SVG). The lower copy
+  is skewed with its origin on the seam, so the join never moves.
+- Lamps (`kinds/LampRow.tsx`, shared with Poson): the flame and its glow are
+  now drawn by code on top of the lamp art at the wick (`IMAGE_FLAME_AT` for
+  pahana.webp, `PAHANA_FLAME_AT` for the SVG). Uneven per-lamp flicker in
+  height and brightness, no flashing. With `ignite` (Vesak only, 2.3 s) the
+  lamps warm up and light one by one from the centre outwards. `startGap`
+  keeps the lotus corner free on desktop.
+- Lotus: bottom left, 140 × 120 px, desktop only, soft glow and slow sway.
+- Lotus petals: one canvas with 3 depth layers, drawn from SVG
+  (`PETAL_SVGS`, pink and white). Sparse: `particleCount(10)`, slow fall
+  (7–20 px/s). They fade in at 3.2 s.
+- Golden glow: `.vk-glow`, fades in, then breathes over 12 s.
+- Testing note: in headless Chrome the CSS clock also crawls, so entrance
+  animations with a delay look unstarted. To check the settled look, set
+  `animation-delay: -20s !important` on the entrance classes temporarily.
