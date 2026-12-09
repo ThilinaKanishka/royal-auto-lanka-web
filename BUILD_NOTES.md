@@ -368,6 +368,30 @@ listed at the end of the Toyota work below.
   generations were split is under "Dyna / Toyoace generations" below.
   Carsensor has few trims for the 2011– U600 (Dyna 18 grades, Toyoace 9).
 
+- Batch 17 (Fortuner, RAV4 XA40) and batch 18 (Rush F800): hand-entered
+  with `scripts/research/manual-batch-17-18.mjs` (each value's source is in
+  the script) and imported as "Needs review" (checked: Fortuner AN150 4
+  grades, RAV4 XA40 10, Rush F800 2). These generations are not on Carsensor,
+  so each grade's description names its market.
+  - **Fortuner AN150** (2015–): Toyota Australia grades GX (6AT and 6MT), GXL,
+    Crusade, all 4WD. Automatics have the 2020 facelift specs (150 kW / 500
+    Nm, CarExpert 2021 pages; the 2024 pages list no variants); the GX manual
+    has 2015 specs (130 kW / 420 Nm), the only manual found. Thai grades were
+    not used: no Toyota Thailand spec sheet could be read and the press reports
+    disagree.
+  - **RAV4 XA40** (Australia 2013–2018): GX, GXL, Cruiser with 2.0 petrol
+    (2WD), 2.5 petrol and 2.2 diesel (4WD), 2018 specs. CarExpert gives the
+    2.0 engine as 3ZR-FE. Combinations sold only before 2018 were not checked.
+  - **Rush F800** (2018–): UMW Toyota Malaysia grades G and S (1.5, 4AT, rear
+    drive, 7 seats), paultan.org spec pages. Power is the launch article's 105
+    PS (77.2 kW); the spec pages say 104 hp.
+  - **Rebuilding:** `build-carsensor.mjs` rewrites `toyota-rav4.json` and
+    `toyota-rush.json` from the cache and drops XA40 / F800. After a rebuild,
+    run `node scripts/research/manual-batch-17-18.mjs` again.
+  - Photos: Fortuner AN150 and Rush J200 / F800 have Commons photos. The RAV4
+    photo search stalled for over 10 minutes and was stopped, so no RAV4
+    generation has photos yet.
+
 #### Dyna / Toyoace generations
 
 Carsensor has one page per model (`dyna/F001`, `toyoace/F001`) mixing every
@@ -392,28 +416,34 @@ generation by the "U" (2–4 t) and "Y" (1–1.5 t) series in the chassis code:
 
 #### Toyota: what is left
 
-Steps 1 (related models, batch 15) and 2 (Dyna, batch 16; Toyoace with it)
-are done. Left, in this order:
+Done so far: batches 1–18. Left, in this order (step 3 sources: Toyota
+regional sites and brochures first, then reliable spec databases and
+Wikipedia; grade names as sold in that market; never guess; add new
+generations to a script like `manual-batch-17-18.mjs`):
 
-1. **Not on Carsensor** (step 3; Toyota regional sites and brochures first:
-   Toyota Thailand, Toyota Asia, Toyota Lanka, Toyota Australia, Toyota
-   global newsroom; then reliable spec databases and Wikipedia; grade names
-   as sold in that market; never guess): Fortuner, Hilux Vigo (2004–2015),
-   Hilux Revo outside Japan, Hilux before 1988 (RN / LN 30–60 series),
-   Stout, Coaster (no catalogue data), Hiace H50 and earlier, Townace /
-   Liteace before 1988, and the earlier car generations (Starlet P60 / P70,
-   Corolla E70 / E80, Sprinter E70 / E80 / E90, Carina A60 / T150, Corona
-   T140 / T150, Camry V10, Mark II X60 / X70, Crown S110 / S120, Chaser /
-   Cresta X60 / X70). Suggested split: (a) Fortuner, Hilux Vigo, Hilux Revo
-   outside Japan; (b) Hilux RN / LN, Stout, Coaster, Hiace H50 and earlier,
-   Townace / Liteace before 1988; (c) the earlier car generations.
-2. **Photos** (step 4): run `commons-photos.mjs` on batches 3–10, Starlet,
-   Premio T240 / T260, and the batch 13–16 files that have none (Hilux N80 /
-   N140, batch 15: Regius, Touring Hiace, Regius Ace, Granvia, Grand Hiace,
-   Hiace Truck, Townace / Liteace Truck; batch 16: Dyna, Toyoace, which have
-   no `commons` names yet), then import again. Commons may not have photos of
-   the trucks.
-3. Before the next import, check Docker Desktop is really running
-   (`docker ps`); right after it starts, the first import can fail with
-   "Could not query the database for the schema cache": wait a minute and
-   run it again.
+1. **Fortuner AN50 / AN60** (2004/05–2015) and **Hilux Vigo** (2004–2015).
+   Toyota's newsroom pages give no specs, and the press reports read
+   disagree (power, gearboxes, 2WD / 4WD by grade), so a Toyota brochure or
+   a full per-variant spec database is needed (e.g. CarExpert / Redbook for
+   Australian Hilux 2005–2015, or paultan.org research pages for Malaysian
+   Hilux Vigo and Fortuner).
+2. **Hilux Revo outside Japan** (Thai grades, including Rocco; the Japanese
+   "Revo Rocco Edition" grade is already in AN120).
+3. **Land Cruiser 40** (BJ40, FJ40 and related, 1960–1984). Wikipedia gives
+   engines and wheelbases but does not tie power figures (the F engine has
+   three) or sizes to chassis codes, and Toyota's history pages had no specs
+   (landcruiser.toyota.com reset the connection; try again).
+4. **Hilux before 1988** (RN / LN 30–60), **Stout**, **Coaster**, **Hiace H50
+   and earlier**, **Townace / Liteace before 1988**.
+5. **Earlier car generations**: Starlet P60 / P70, Corolla E70 / E80,
+   Sprinter E70 / E80 / E90, Carina A60 / T150, Corona T140 / T150, Camry
+   V10, Mark II X60 / X70, Crown S110 / S120, Chaser / Cresta X60 / X70.
+6. **Photos** (step 4): run `commons-photos.mjs` one file at a time (a long
+   run can stall) on: RAV4 (all generations), batches 3–10, Starlet, Premio
+   T240 / T260, Hilux N80 / N140, batch 15 (Regius, Touring Hiace, Regius
+   Ace, Granvia, Grand Hiace, Hiace Truck, Townace / Liteace Truck) and batch
+   16 (Dyna, Toyoace; no `commons` names yet), then import again. Commons
+   may not have photos of the trucks.
+7. Before an import, check Docker Desktop is running (`docker ps`); right
+   after it starts, the first import can fail with "Could not query the
+   database for the schema cache": wait a minute and run it again.
