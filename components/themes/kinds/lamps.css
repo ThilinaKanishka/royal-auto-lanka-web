@@ -1,0 +1,35 @@
+/* Row of clay oil lamps (pahan) along the bottom of the screen */
+.lamp-row {
+  position: absolute;
+  inset: auto 0 0;
+  height: 64px;
+  background: linear-gradient(to top, rgb(255 190 90 / 0.10), transparent);
+}
+.lamp {
+  position: absolute;
+  bottom: 4px;
+  width: 46px;
+}
+@media (max-width: 767px) { .lamp { width: 34px; } }
+.lamp > * { display: block; width: 100%; height: auto; }
+.pahana-flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: pahana-flicker var(--flicker, 2.6s) ease-in-out infinite alternate;
+  animation-delay: var(--flicker-delay, 0s);
+}
+.pahana-glow {
+  animation: pahana-glow var(--glow, 3.4s) ease-in-out infinite alternate;
+  animation-delay: var(--flicker-delay, 0s);
+}
+/* gentle sway of the flame: no flashing */
+@keyframes pahana-flicker {
+  0% { transform: scale(1, 1) skewX(0deg); }
+  30% { transform: scale(0.95, 1.05) skewX(2.5deg); }
+  65% { transform: scale(1.03, 0.96) skewX(-2deg); }
+  100% { transform: scale(0.98, 1.03) skewX(1deg); }
+}
+@keyframes pahana-glow {
+  from { opacity: 0.75; }
+  to { opacity: 1; }
+}

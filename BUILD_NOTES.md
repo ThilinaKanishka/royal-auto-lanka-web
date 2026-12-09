@@ -456,7 +456,7 @@ generations to a script like `manual-batch-17-18.mjs`):
 - [x] Step 2: public banner, animation layer, off button, preview, asset loader
 - [x] Step 3: Christmas animation
 - [x] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
-- [ ] Step 5: Vesak animation
+- [x] Step 5: Vesak animation
 - [ ] Step 6: Poson animation (+ dansala)
 - [ ] Step 7: /public/themes/README.md asset list, final checks
 
@@ -507,3 +507,7 @@ generations to a script like `manual-batch-17-18.mjs`):
   plays `/public/themes/avurudu/koha-call.mp3` if present, otherwise a soft
   synthesised two-note "koo-ooh". Nakath countdown and raban/kevum icons are
   in `Banner.tsx`.
+- **Vesak / Poson:** CSS-only animations (slow sway 6–9 s, flame flicker
+  2–3.5 s, glow breathing 7–12 s): no canvas, no sound, no flashing. The lamp
+  row (`kinds/LampRow.tsx`, `art/lamps.tsx`) is shared and leaves the
+  WhatsApp corner free.

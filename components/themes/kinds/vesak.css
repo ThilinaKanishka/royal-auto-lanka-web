@@ -1,0 +1,54 @@
+/* Vesak: hanging lanterns, warm golden glow. Slow and calm only. */
+.vk-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 45% at 50% 0%, rgb(233 196 106 / 0.13), transparent 70%),
+    radial-gradient(ellipse 90% 30% at 50% 100%, rgb(255 190 90 / 0.10), transparent 75%);
+  animation: vk-breathe 12s ease-in-out infinite alternate;
+}
+@keyframes vk-breathe {
+  from { opacity: 0.75; }
+  to { opacity: 1; }
+}
+.vk-lantern {
+  position: absolute;
+  top: 0;
+  width: var(--w);
+  margin-left: calc(var(--w) / -2);
+  transform-origin: 50% 0;
+  animation: vk-sway var(--dur) ease-in-out infinite alternate;
+  animation-delay: var(--delay);
+}
+.vk-string {
+  width: 1px;
+  height: var(--len);
+  margin: 0 auto;
+  background: linear-gradient(to bottom, rgb(217 199 160 / 0.15), rgb(217 199 160 / 0.6));
+}
+.vk-body {
+  position: relative;
+  margin-top: -1px;
+}
+.vk-body > :not(.vk-halo) { position: relative; display: block; width: 100%; height: auto; }
+.vk-halo {
+  position: absolute;
+  left: 50%;
+  top: 28%;
+  width: 190%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--halo) 0%, transparent 62%);
+  opacity: 0.55;
+  animation: vk-halo 7s ease-in-out infinite alternate;
+  animation-delay: var(--delay);
+}
+@keyframes vk-sway {
+  from { transform: rotate(calc(var(--amp) * -1)); }
+  to { transform: rotate(var(--amp)); }
+}
+@keyframes vk-halo {
+  from { opacity: 0.4; }
+  to { opacity: 0.65; }
+}
