@@ -25,6 +25,7 @@ html:not([lang="en"]) .season-banner { font-size: 0.8rem; line-height: 1.7; }
 .season-banner-icon { width: 1.35rem; height: 1.35rem; flex: none; }
 /* the kevili tray next to the nakath countdown */
 .season-banner-kevili { width: 2.2rem; height: 1.6rem; flex: none; align-self: center; }
+.season-banner-dansala { width: 2.6rem; height: 1.8rem; flex: none; align-self: center; margin-right: 0.15rem; }
 .season-chip {
   display: inline-flex;
   flex-wrap: wrap;

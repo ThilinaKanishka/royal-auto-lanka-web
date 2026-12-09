@@ -599,3 +599,24 @@ generations to a script like `manual-batch-17-18.mjs`):
 - Testing note: in headless Chrome the CSS clock also crawls, so entrance
   animations with a delay look unstarted. To check the settled look, set
   `animation-delay: -20s !important` on the entrance classes temporarily.
+
+## Poson: premium additions (owner images in /public/themes/poson/)
+
+- Shared with Vesak now: `kinds/Lanterns.tsx` + `lanterns.css` (hanging
+  lanterns: lower-in, pendulum, breathing glow, tails cut at a seam and
+  skewed), `kinds/Petals.tsx` (3-layer canvas petals; uses
+  `<theme>/lotus-petal.*`, else the SVG petals) and `kinds/CornerLotus.tsx`.
+  Vesak's petals now use `vesak/lotus-petal.webp`.
+- Moon: fades in and rises 14 px over 4 s; wide glow breathing over 9 s.
+- Mihintale: 35 % opacity, bottom left, sinks up to 40 px as the page
+  scrolls (rAF-throttled scroll listener, `Hill`); hidden under 640 px.
+- Lanterns: `poson-lantern`, 3/4/5 by intensity, 2 on phones, kept left of
+  the moon (`spread` 4–76 %). Lower in at 1.2 s.
+- Lamps: `LampRow` with `brassCentre` (odd count, at least 3; brass lamp
+  with two code-drawn flames at `BRASS_FLAMES_AT`, the same spots on the
+  image and the SVG) and `endGap` to keep the lotus corner free. They light
+  from the centre (the brass lamp first) at 3.6 s.
+- Lotus: bottom right, left of WhatsApp, desktop only. Petals fade in at 4.4 s.
+- Banner: `dansala` image (or `DansalaIcon`) inside `DansalaInfo`, which is
+  only rendered when the admin filled in the dansala details.
+- Opening order: moon (0 s) → lanterns (1.2 s) → lamps (3.6 s) → petals.

@@ -70,17 +70,24 @@ decoration under the navbar.
 | `lotus`           | Lotus flower in bloom with leaves            | 140 × 120 px, bottom-left corner (desktop only) | Transparent background, stem at the bottom centre: it sways from that point. |
 | `pahana`          | Clay oil lamp (row along the bottom)         | 52 px wide (38 px on phones) | Transparent background. The flickering flame and glow are drawn by code on the wick, which must be at **21.7 % across, 51 % down** (as in the current file). A different picture needs that position changed in `components/themes/kinds/LampRow.tsx` (`IMAGE_FLAME_AT`). |
 
-The falling lotus petals are drawn by code (soft pink and white); there is no file for them.
+| `lotus-petal`     | One lotus petal (falling petals)             | 13–38 px on its longest side | Transparent background. Drawn many times in three depth layers (far ones smaller, fainter and softly blurred). Without this file, soft pink and white petals are drawn by code. |
 
-All current Vesak files: `lantern-octagon.webp`, `lantern-star.webp`, `lantern-bucket.webp`, `lotus.webp`, `pahana.webp`.
+All current Vesak files: `lantern-octagon.webp`, `lantern-star.webp`, `lantern-bucket.webp`, `lotus.webp`, `lotus-petal.webp`, `pahana.webp`.
 
 ## poson/
 
-| File name    | What it is                                  | Shown at        | Notes |
-|--------------|---------------------------------------------|-----------------|-------|
-| `moon`       | Full moon                                   | 92 × 92 px      | The soft glow around it is drawn by code. |
-| `mihintale`  | Silhouette of Mihintale (rock and dagoba)   | up to 720 px wide, about 3.5:1 | Dark, soft silhouette; sits at the bottom left of the screen. |
-| `pahana`     | Clay oil lamp                               | 52 px wide      | Currently the same file as `vesak/pahana` (`pahana.webp`); the flame is drawn by code on the wick, see the Vesak notes. |
+| File name       | What it is                                  | Shown at        | Notes |
+|-----------------|---------------------------------------------|-----------------|-------|
+| `moon`          | Full moon                                   | 90 px (56 px on phones), upper right | Transparent background, round and centred. The wide breathing glow is drawn by code. |
+| `mihintale`     | Silhouette of Mihintale (rock and dagoba)   | up to 680 px wide, about 4:1, bottom left | Shown at 35 % opacity with a slow scroll parallax; hidden on screens under 640 px. |
+| `poson-lantern` | White round Poson lantern with paper tails  | about 60 px wide (36 px on phones) | Transparent background, hanging loop at the top centre. The code cuts the picture at **58 %** of its height: everything below (the tails) moves in the breeze. |
+| `pahana`        | Clay oil lamp (row along the bottom)        | 52 px wide (38 px on phones) | Currently the same file as `vesak/pahana`; the flame is drawn by code on the wick, see the Vesak notes. |
+| `brass-pahana`  | Standing brass lamp, centre of the lamp row | 40 px wide (30 px on phones) | Transparent background. Two flames are drawn by code on the wicks at **12.6 % and 90.5 % across, 26 % down** (as in the current file); a different picture needs `BRASS_FLAMES_AT` in `components/themes/art/lamps.tsx` changed. |
+| `lotus`         | Lotus flower with leaves                    | about 98 × 84 px, bottom-right corner (desktop only) | Currently the same file as `vesak/lotus`. |
+| `lotus-petal`   | One lotus petal (falling petals)            | 13–38 px        | Currently the same file as `vesak/lotus-petal`. |
+| `dansala`       | Dansala (alms hall)                         | about 42 × 29 px, in the greeting banner | Shown next to the dansala place, date and time, only when those are filled in the admin. |
+
+All current Poson files: `moon.webp`, `mihintale.webp`, `poson-lantern.webp`, `dansala.webp`, `brass-pahana.webp`, `pahana.webp`, `lotus.webp`, `lotus-petal.webp`.
 
 ## Rules for Vesak and Poson art
 

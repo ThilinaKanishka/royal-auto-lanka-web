@@ -7,6 +7,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { tr } from "@/lib/i18n-content";
 import { sriLankaTime, type Dansala, type Nakath, type PublicTheme } from "@/lib/themes";
 import { ThemeArt } from "./assets";
+import { DansalaIcon } from "./art/poson";
 import { KeviliIcon, KevumIcon, RabanIcon } from "./art/avurudu";
 
 const LANG_TAG: Record<AppLocale, string> = { en: "en-GB", si: "si-LK", ta: "ta-LK" };
@@ -117,6 +118,8 @@ function DansalaInfo({ d, locale }: { d: Dansala; locale: AppLocale }) {
   const time = d.from ? (d.to ? `${fmtTime(d.from)} – ${fmtTime(d.to)}` : t("from", { time: fmtTime(d.from) })) : "";
   return (
     <span className="season-chip">
+      {/* only rendered when the admin has filled in the dansala details */}
+      <ThemeArt theme="poson" name="dansala" className="season-banner-dansala" fallback={<DansalaIcon className="season-banner-dansala" />} />
       <span className="text-cream/70">{t("dansala")}:</span> {tr(d.place, locale)} · {date}
       {time ? ` · ${time}` : ""}
     </span>

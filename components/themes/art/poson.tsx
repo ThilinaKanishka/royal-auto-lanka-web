@@ -52,3 +52,50 @@ export function Mihintale({ className }: { className?: string }) {
     </svg>
   );
 }
+
+/** White round Poson lantern with paper tails (same 180 × 397 shape as poson-lantern.webp). */
+export function PosonLantern({ id, className }: { id: string; className?: string }) {
+  return (
+    <svg viewBox="0 0 180 397" className={className} aria-hidden>
+      <defs>
+        <radialGradient id={`${id}-in`} cx="50%" cy="50%" r="55%">
+          <stop offset="0" stopColor="#fffbea" />
+          <stop offset=".55" stopColor="#f6efdf" />
+          <stop offset="1" stopColor="#e3d8c2" />
+        </radialGradient>
+      </defs>
+      <path d="M90 4c-8 0-8 14 0 14s8-14 0-14ZM90 18v42" stroke="#c9b48a" strokeWidth="2.4" fill="none" />
+      <circle cx="90" cy="146" r="88" fill={`url(#${id}-in)`} stroke="#d8c9a6" strokeWidth="2" />
+      <path d="M2 146h176M14 102h152M14 190h152M90 58v176M48 70c-20 46-20 106 0 152M132 70c20 46 20 106 0 152" stroke="#d8c9a6" strokeWidth="1.6" fill="none" />
+      <path d="M56 226h68l-4 10H60Z" fill="#efe6d2" stroke="#d8c9a6" strokeWidth="1.4" />
+      <g stroke="#f7f2e6" strokeWidth="4" strokeLinecap="round" fill="none" opacity=".95">
+        {[64, 74, 84, 96, 106, 116].map((x, i) => (
+          <path key={x} d={`M${x} 236c-4 ${30 + (i % 3) * 8} 4 ${70 + (i % 2) * 20} 0 ${120 + (i % 3) * 14}`} />
+        ))}
+      </g>
+    </svg>
+  );
+}
+
+/** Small dansala (alms hall) for the greeting banner: thatched roof, lanterns and a serving table. */
+export function DansalaIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 42 29" className={className} aria-hidden>
+      <path d="M2 11 21 2l19 9Z" fill="#b8925a" stroke="#7d5a2c" strokeWidth=".8" strokeLinejoin="round" />
+      <path d="M6 11v15M36 11v15" stroke="#7d5a2c" strokeWidth="1.4" />
+      <path d="M5 11h32" stroke="#e9d9a8" strokeWidth="1" />
+      <g fill="#fff6dd">
+        <circle cx="13" cy="14" r="1.8" />
+        <circle cx="21" cy="14.5" r="1.8" />
+        <circle cx="29" cy="14" r="1.8" />
+      </g>
+      <path d="M9 20h24v1.6H9ZM11 21.6v4.4M31 21.6v4.4" stroke="#8a6a3a" strokeWidth="1.2" fill="#8a6a3a" />
+      <g fill="#c8ccd0">
+        <rect x="12" y="16.5" width="5" height="3.5" rx="1" />
+        <rect x="19" y="16.5" width="5" height="3.5" rx="1" />
+        <rect x="26" y="17" width="4" height="3" rx="1" />
+      </g>
+      <path d="M1 27.5h40" stroke="#a88a5c" strokeWidth="1.2" strokeLinecap="round" />
+    </svg>
+  );
+}
