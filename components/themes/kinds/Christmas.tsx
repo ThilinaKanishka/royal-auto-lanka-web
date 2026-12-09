@@ -10,8 +10,8 @@ import "./christmas.css";
 
 /**
  * Christmas: soft snow, Santa's sleigh about once a minute, an SUV driving
- * along the bottom every 40–60 s, swinging ornaments, a small tree, fairy
- * lights and snow on the navbar, snow on the home page vehicle cards and a
+ * along the bottom every 40–60 s, swinging ornaments, a small tree, snow on
+ * the navbar, snow on the home page vehicle cards and a
  * Santa hat on the logo. Everything fades in when the page opens.
  */
 export default function Christmas({ intensity, mobile, paused }: AnimProps) {
@@ -31,7 +31,7 @@ export default function Christmas({ intensity, mobile, paused }: AnimProps) {
         <Sky intensity={intensity} mobile={mobile} paused={paused} />
       </div>
       <Ornaments intensity={intensity} mobile={mobile} />
-      <FairyLights mobile={mobile} />
+      <NavbarSnow />
       <Hat paused={paused} />
     </>
   );
@@ -323,50 +323,14 @@ function Tree() {
 }
 
 // ---------------------------------------------------------------------------
-// Fairy lights (with a snow cap) along the top of the navbar
+// Snow lying along the top of the navbar
 // ---------------------------------------------------------------------------
 
-const BULB_COLOURS = ["#e0414b", "#f2d39b", "#fff1d0", "#e0414b", "#d4a94f"];
-const STEP_S = 0.22; // one bulb lights up after another
-
-function useAnchorWidth(anchor: HTMLElement | null) {
-  const [width, setWidth] = useState(() => anchor?.clientWidth ?? 0);
-  useEffect(() => {
-    if (!anchor) return;
-    const ro = new ResizeObserver(() => setWidth(anchor.clientWidth));
-    ro.observe(anchor);
-    return () => ro.disconnect();
-  }, [anchor]);
-  return width;
-}
-
-function FairyLights({ mobile }: { mobile: boolean }) {
+function NavbarSnow() {
   const [anchor] = useState(() => document.querySelector<HTMLElement>('[data-season-anchor="navbar"]'));
-  const width = useAnchorWidth(anchor);
-  if (!anchor || width < 100) return null;
-
-  const gap = mobile ? 34 : 46;
-  const n = Math.max(6, Math.floor(width / gap));
-  const step = width / n;
-  const xs = Array.from({ length: n }, (_, i) => step / 2 + i * step);
-  // the wire droops between bulbs
-  const wire = xs.reduce((d, x, i) => d + (i === 0 ? `M0 2 Q${x / 2} 6 ${x} 7` : ` Q${x - step / 2} 11 ${x} 7`), "") + ` Q${width - step / 4} 6 ${width} 2`;
-  const cycle = `${(n * STEP_S).toFixed(2)}s`;
-
+  if (!anchor) return null;
   return createPortal(
     <div className="season-deco xmas-in xmas-navbar-deco" style={{ ["--in" as string]: "0.3s" }} aria-hidden>
-      <div className="xmas-lights">
-        <svg viewBox={`0 0 ${width} 18`} preserveAspectRatio="none">
-          <path d={wire} fill="none" stroke="#3b4246" strokeWidth="1.2" />
-        </svg>
-        {xs.map((x, i) => (
-          <span
-            key={i}
-            className="xmas-bulb"
-            style={{ left: x, top: 8, ["--bulb" as string]: BULB_COLOURS[i % BULB_COLOURS.length], ["--cycle" as string]: cycle, ["--delay" as string]: `${(i * STEP_S).toFixed(2)}s` }}
-          />
-        ))}
-      </div>
       <div className="xmas-snowcap xmas-snowcap-nav" />
     </div>,
     anchor,

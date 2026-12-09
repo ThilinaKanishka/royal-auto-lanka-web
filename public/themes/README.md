@@ -42,8 +42,7 @@ phone screens.
 | `ornament-gold` | Gold bauble | same as above | |
 | `ornament-silver` | Silver bauble | same as above | |
 
-Drawn by code (no file needed): fairy lights and the snow along the top of
-the navbar, the snow on the home page vehicle cards, the sleigh's star trail.
+Drawn by code (no file needed): the snow along the top of the navbar, the snow on the home page vehicle cards, the sleigh's star trail.
 
 ## avurudu/ (Sinhala and Tamil New Year)
 

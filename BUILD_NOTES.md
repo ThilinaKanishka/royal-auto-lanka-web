@@ -490,7 +490,7 @@ generations to a script like `manual-batch-17-18.mjs`):
   corner buttons, `themes.css`), which lazy-loads one file from `kinds/`.
   Banner height is published as `--theme-banner-h`; the navbar and `<body>`
   move down by it. The navbar has `data-season-anchor="navbar"` and
-  `data-season-anchor="logo"` for decorations (Christmas lights and hat).
+  `data-season-anchor="logo"` for decorations (Christmas hat).
   Layer z-index 39 (under the WhatsApp button and navbar), `pointer-events: none`.
   Reduced motion → banner only. Animation off / sound on / banner closed are
   remembered per theme id (local/session storage).
@@ -545,13 +545,15 @@ generations to a script like `manual-batch-17-18.mjs`):
   `art/christmas.tsx`).
 - Ornaments (DOM + CSS pendulums, shine sweep): 5/6/7 by intensity; on phones
   only the 3 edge ones. Tree (desktop only) sits left of the WhatsApp button.
-- Snow caps are CSS (`christmas.css`): the navbar strip is in the lights
-  portal; the home page cards get it via `data-season-anchor="home-cards"`
+- Snow caps are CSS (`christmas.css`): the navbar strip is portalled into
+  the navbar (`NavbarSnow`); the home page cards get it via `data-season-anchor="home-cards"`
   (in `LatestArrivals.tsx`) and `html[data-xmas-deco]`, which is set only
   while the Christmas animation runs (so "animation off" removes it too).
   The card cap fades in with `@starting-style` + transition, because a CSS
   animation there was held back by the cards' GSAP scroll reveal.
 - Everything fades in with `.xmas-in` (staggered `--in` delays).
+- The fairy lights along the top of the navbar were removed at the owner's
+  request (code and styles deleted); the navbar snow cap stays.
 
 ## New Year: premium additions (owner images in /public/themes/avurudu/)
 
