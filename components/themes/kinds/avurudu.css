@@ -1,0 +1,19 @@
+.koha {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 130px;
+  will-change: transform;
+  /* the bird is dark: a soft light rim keeps it visible on the dark site */
+  filter: drop-shadow(0 0 1px rgb(236 232 220 / 0.55)) drop-shadow(0 0 8px rgb(236 232 220 / 0.18));
+}
+@media (max-width: 767px) { .koha { width: 88px; } }
+.koha > * { display: block; width: 100%; height: auto; }
+.koha-flip > * { transform: scaleX(-1); }
+.koha-wing { transform-box: fill-box; animation: koha-flap 0.42s ease-in-out infinite alternate; }
+.koha-wing-front { transform-origin: 80% 95%; }
+.koha-wing-back { transform-origin: 90% 95%; animation-delay: -0.06s; }
+@keyframes koha-flap {
+  from { transform: rotate(-4deg) scaleY(1); }
+  to { transform: rotate(14deg) scaleY(-0.55); }
+}

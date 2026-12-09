@@ -455,7 +455,7 @@ generations to a script like `manual-batch-17-18.mjs`):
 - [x] Step 1: database + admin "Seasonal themes" page + dashboard reminder
 - [x] Step 2: public banner, animation layer, off button, preview, asset loader
 - [x] Step 3: Christmas animation
-- [ ] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
+- [x] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
 - [ ] Step 5: Vesak animation
 - [ ] Step 6: Poson animation (+ dansala)
 - [ ] Step 7: /public/themes/README.md asset list, final checks
@@ -502,3 +502,8 @@ generations to a script like `manual-batch-17-18.mjs`):
 - **Testing tip:** an uncommitted page `app/[locale]/theme-test/` (renders
   `ThemeRuntime` with `?kind=`) was used for headless-Chrome screenshots. It
   must NOT be committed; delete it when done.
+- **New Year:** koha flies every 20–30 s (first after 2.5 s), alternating
+  direction. Sound is off by default; the speaker button turns it on. It
+  plays `/public/themes/avurudu/koha-call.mp3` if present, otherwise a soft
+  synthesised two-note "koo-ooh". Nakath countdown and raban/kevum icons are
+  in `Banner.tsx`.
