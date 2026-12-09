@@ -458,7 +458,7 @@ generations to a script like `manual-batch-17-18.mjs`):
 - [x] Step 4: Sinhala and Tamil New Year animation (koha, erabadu, nakath, sound)
 - [x] Step 5: Vesak animation
 - [x] Step 6: Poson animation (+ dansala)
-- [ ] Step 7: /public/themes/README.md asset list, final checks
+- [x] Step 7: /public/themes/README.md asset list, final checks (all steps done)
 
 ### How it is built
 
@@ -511,3 +511,26 @@ generations to a script like `manual-batch-17-18.mjs`):
   2–3.5 s, glow breathing 7–12 s): no canvas, no sound, no flashing. The lamp
   row (`kinds/LampRow.tsx`, `art/lamps.tsx`) is shared and leaves the
   WhatsApp corner free.
+- **Asset list** for the owner: `public/themes/README.md`.
+- **Checks done:** `tsc --noEmit` and eslint clean; date rules tested
+  (Sri Lanka midnight, Christmas year wrap, later start wins); headless
+  Chrome screenshots of all four themes (desktop, narrow, si/ta). Production
+  build: compiles and prerenders every page as static (●). On this PC the
+  build's own type-check step ran out of memory (only ~1 GB free with
+  Docker running), so it was verified with
+  `next build --experimental-build-mode compile` then `generate`.
+- **Not verified in a real browser session:** the admin page and Preview
+  while logged in (no login was available to the AI). Please click through
+  once.
+
+### Every year (for the owner)
+
+1. Christmas (15 Dec – 2 Jan) and New Year (8 – 20 Apr) repeat by
+   themselves. Change them only if you want different days.
+2. Vesak and Poson: in January, open **Seasonal themes**, click the pencil
+   on Vesak and on Poson, and set the start and end dates for this year's
+   full moon week (check the government poya calendar). The dashboard shows
+   a reminder until the festival is over.
+3. New Year: add this year's nakath times (Edit → Avurudu nakath) when the
+   official list is published. Delete last year's.
+4. Poson: update the dansala place, date and time if you hold one.
