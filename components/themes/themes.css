@@ -23,10 +23,12 @@ body { padding-top: var(--theme-banner-h, 0px); }
 }
 html:not([lang="en"]) .season-banner { font-size: 0.8rem; line-height: 1.7; }
 .season-banner-icon { width: 1.35rem; height: 1.35rem; flex: none; }
+/* the kevili tray next to the nakath countdown */
+.season-banner-kevili { width: 2.2rem; height: 1.6rem; flex: none; align-self: center; }
 .season-chip {
   display: inline-flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 0 0.3rem;
   font-size: 0.92em;
 }

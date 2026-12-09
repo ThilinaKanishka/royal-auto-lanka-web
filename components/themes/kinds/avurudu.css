@@ -1,15 +1,29 @@
+/* Sinhala and Tamil New Year */
+
+/* ---- Fade in when the page opens ---- */
+@keyframes avu-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.avu-in {
+  animation: avu-fade var(--in-dur, 1.4s) ease-out both;
+  animation-delay: var(--in, 0s);
+}
+
+/* ---- Koha: moved and tilted by script ---- */
 .koha {
   position: absolute;
   top: 0;
   left: 0;
   width: 130px;
+  transform-origin: 50% 50%;
   will-change: transform;
   /* the bird is dark: a soft light rim keeps it visible on the dark site */
   filter: drop-shadow(0 0 1px rgb(236 232 220 / 0.55)) drop-shadow(0 0 8px rgb(236 232 220 / 0.18));
 }
 @media (max-width: 767px) { .koha { width: 88px; } }
 .koha > * { display: block; width: 100%; height: auto; }
-.koha-flip > * { transform: scaleX(-1); }
+/* built-in drawing only: flapping wings */
 .koha-wing { transform-box: fill-box; animation: koha-flap 0.42s ease-in-out infinite alternate; }
 .koha-wing-front { transform-origin: 80% 95%; }
 .koha-wing-back { transform-origin: 90% 95%; animation-delay: -0.06s; }
@@ -17,3 +31,126 @@
   from { transform: rotate(-4deg) scaleY(1); }
   to { transform: rotate(14deg) scaleY(-0.55); }
 }
+
+/* ---- Kiri ithiruma (bottom left, desktop) ---- */
+.avu-kiri {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 4px;
+  height: 120px;
+  aspect-ratio: 191 / 260;
+}
+.avu-kiri > img,
+.avu-kiri > svg { position: relative; display: block; width: 100%; height: 100%; }
+/* firelight: a large soft glow around the hearth and a brighter one on the fire */
+.avu-fire-ambient,
+.avu-fire {
+  position: absolute;
+  left: 52%;
+  top: 82%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.avu-fire-ambient {
+  width: 260%;
+  background: radial-gradient(circle, rgb(255 140 40 / 0.22) 0%, rgb(255 120 30 / 0.08) 35%, transparent 65%);
+  animation: avu-flicker 2.3s ease-in-out infinite;
+}
+.avu-fire {
+  width: 75%;
+  background: radial-gradient(circle, rgb(255 200 90 / 0.55) 0%, rgb(255 130 30 / 0.25) 40%, transparent 70%);
+  mix-blend-mode: screen;
+  animation: avu-flicker 1.3s ease-in-out infinite;
+}
+@keyframes avu-flicker {
+  0% { opacity: 0.6; transform: translate(-50%, -50%) scale(0.95); }
+  18% { opacity: 0.9; transform: translate(-50%, -50%) scale(1.05); }
+  33% { opacity: 0.68; transform: translate(-50%, -50%) scale(0.98); }
+  52% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); }
+  70% { opacity: 0.72; transform: translate(-50%, -50%) scale(1); }
+  86% { opacity: 0.9; transform: translate(-50%, -50%) scale(1.04); }
+  100% { opacity: 0.6; transform: translate(-50%, -50%) scale(0.95); }
+}
+/* steam wisps rising from the pot and fading out */
+.avu-steam {
+  position: absolute;
+  left: 50%;
+  top: 6%;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 255 255 / 0.7), rgb(255 255 255 / 0) 70%);
+  filter: blur(2px);
+  opacity: 0;
+  animation: avu-steam 4.5s ease-out infinite;
+  will-change: transform, opacity;
+}
+@keyframes avu-steam {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.5); }
+  15% { opacity: 0.55; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), -70px) scale(1.9); }
+}
+
+/* ---- Onchilla (bottom right, left of the WhatsApp button, desktop) ---- */
+.avu-swing {
+  position: absolute;
+  bottom: 2px;
+  right: calc(1.5rem + 4rem + 18px);
+  height: 160px;
+  aspect-ratio: 245 / 340;
+}
+.avu-swing-branch,
+.avu-swing-seat { position: absolute; inset: 0; }
+.avu-swing-branch > *,
+.avu-swing-seat > * { display: block; width: 100%; height: 100%; }
+.avu-swing-branch { clip-path: inset(0 0 83% 0); }
+.avu-swing-seat {
+  clip-path: inset(16% 0 0 0);
+  /* pivot where the ropes are tied to the branch */
+  transform-origin: 50% 14%;
+  animation: avu-pendulum 3.8s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes avu-pendulum {
+  from { transform: rotate(-5deg); }
+  to { transform: rotate(5deg); }
+}
+
+/* ---- Gokkola under the navbar ---- */
+.avu-gokkola {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 22px;
+  overflow: visible;
+  pointer-events: none;
+}
+.avu-gokkola svg { display: block; overflow: visible; filter: drop-shadow(0 2px 2px rgb(0 0 0 / 0.35)); }
+.avu-flap {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: avu-sway 3.2s ease-in-out infinite alternate;
+  animation-delay: var(--d, 0s);
+}
+@keyframes avu-sway {
+  from { transform: rotate(-5deg); }
+  to { transform: rotate(5deg); }
+}
+
+/* ---- Banner extras (only while the animation runs) ---- */
+/* the raban beats twice every few seconds, as if being played */
+html[data-avu-deco] .avu-raban {
+  transform-origin: 50% 70%;
+  animation: avu-beat 4.5s ease-in-out infinite;
+}
+@keyframes avu-beat {
+  0%, 84%, 100% { transform: scale(1) rotate(0deg); }
+  87% { transform: scale(1.2) rotate(-5deg); }
+  90% { transform: scale(0.96) rotate(0deg); }
+  93% { transform: scale(1.14) rotate(4deg); }
+  96% { transform: scale(1) rotate(0deg); }
+}
+html[data-season-paused] .avu-raban,
+html[data-season-paused] .season-deco * { animation-play-state: paused; }

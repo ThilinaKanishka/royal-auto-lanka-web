@@ -49,11 +49,17 @@ the navbar, the snow on the home page vehicle cards, the sleigh's star trail.
 
 | File name    | What it is                                  | Shown at        | Notes |
 |--------------|---------------------------------------------|-----------------|-------|
-| `koha`       | Asian koel (koha bird) flying               | 130 × 65 px     | **Facing right**; it is mirrored when it flies left. A Lottie of a wing-flap loop is ideal. |
-| `koha-call`  | The bird's "koo-ooh" call (sound)           | about 1–2 s     | `.mp3`. Only plays after the visitor turns the speaker button on. Without it, a soft built-in whistle is used. |
-| `erabadu`    | Erabadu (Indian coral tree) flower          | 12–40 px        | Image only (not Lottie). Used for every falling flower. |
-| `raban`      | Raban drum icon in the banner               | 22 × 22 px      | |
+| `koha`       | Asian koel (koha bird) flying               | 130 px wide (88 on phones) | **Facing right**; mirrored by code when it flies left. A still image is given a tilt, a wing-beat bob and a soft scale change by code. A Lottie wing-flap loop also works. |
+| `koha-call`  | The bird's "koo-ooh" call (sound)           | about 1–2 s     | `.mp3`. Plays when the bird is in the middle of the screen, only after the visitor turns the speaker button on. Without it, a soft built-in whistle is used. |
+| `erabadu`    | Erabadu (Indian coral tree) flower          | 14–54 px tall   | Image only (not Lottie). Used for every falling flower, in three depth layers (far ones are blurred and faded by code). |
+| `kiri-ithiruma` | Milk pot boiling over on the hearth      | 120 px tall (desktop only) | Bottom-left corner. Fire about 52% across and 82% down, pot mouth at the top: the firelight glow and steam are placed there by code. |
+| `onchilla`   | Rope swing hanging from a branch            | 160 px tall (desktop only) | Bottom-right corner. Keep the branch (and where the ropes are tied) in the **top 17%** of the image: that part stays still and the rest swings. |
+| `raban`      | Raban drum icon in the banner               | 22 × 22 px      | Beats gently every few seconds (by code). |
 | `kevum`      | Kevum icon in the banner                    | 22 × 22 px      | |
+| `avurudu-kevili` | Tray of Avurudu sweets, next to the nakath countdown in the banner | 35 × 26 px | Only shown when nakath times are entered. |
+
+Drawn by code (no file needed): the gokkola (young coconut leaf)
+decoration under the navbar.
 
 ## vesak/
 

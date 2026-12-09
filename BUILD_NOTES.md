@@ -552,3 +552,23 @@ generations to a script like `manual-batch-17-18.mjs`):
   The card cap fades in with `@starting-style` + transition, because a CSS
   animation there was held back by the cards' GSAP scroll reveal.
 - Everything fades in with `.xmas-in` (staggered `--in` delays).
+
+## New Year: premium additions (owner images in /public/themes/avurudu/)
+
+- Koha (`kinds/Avurudu.tsx`): upper part of the screen, wave path, tilt from
+  the path slope, 2.6 Hz bob + soft scale for a still image, mirrored by
+  `scale(-1, 1)` when flying left. The call plays once at mid-screen if sound
+  is on. First flight 0.7 s after opening, then every 20–30 s.
+- Erabadu: one canvas, 3 depth layers (`LAYERS`). Far-layer blur is baked
+  into per-layer sprites once (canvas `filter`; browsers without it just get
+  sharp flowers). Shared gentle wind (`wind(t)`). On opening the flowers start
+  just above the screen and enter over the first seconds, after the koha.
+- Kiri ithiruma (bottom left) and onchilla (bottom right, left of WhatsApp):
+  desktop only, CSS only. The onchilla image is drawn twice: the top 17%
+  (branch) stays still, the rest swings from 50% / 14%.
+- Gokkola strip: SVG portalled under the navbar; each flap sways (position is
+  on an outer `<g>` because the CSS rotate replaces the SVG transform).
+- Banner: raban beat and kevili tray (`Banner.tsx`); the beat only runs while
+  `html[data-avu-deco]` is set (animation on, no reduced motion).
+- Testing note: headless Chrome renders only a few frames a second, so canvas
+  scene time runs slowly in screenshots. Use long `--timeout` values.

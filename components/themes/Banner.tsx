@@ -7,7 +7,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { tr } from "@/lib/i18n-content";
 import { sriLankaTime, type Dansala, type Nakath, type PublicTheme } from "@/lib/themes";
 import { ThemeArt } from "./assets";
-import { KevumIcon, RabanIcon } from "./art/avurudu";
+import { KeviliIcon, KevumIcon, RabanIcon } from "./art/avurudu";
 
 const LANG_TAG: Record<AppLocale, string> = { en: "en-GB", si: "si-LK", ta: "ta-LK" };
 
@@ -41,7 +41,7 @@ export default function Banner({ theme, locale, onClose }: { theme: PublicTheme;
     <div ref={ref} className="season-banner" role="region" aria-label={t("label")}>
       <div className="mx-auto flex max-w-[1400px] items-center gap-2 px-4 py-1.5 sm:px-8">
         <div className="flex min-w-0 flex-1 flex-wrap items-center justify-center gap-x-3 gap-y-0.5 text-center">
-          {theme.kind === "avurudu" && <ThemeArt theme="avurudu" name="raban" className="season-banner-icon" fallback={<RabanIcon className="season-banner-icon" />} />}
+          {theme.kind === "avurudu" && <ThemeArt theme="avurudu" name="raban" className="season-banner-icon avu-raban" fallback={<RabanIcon className="season-banner-icon avu-raban" />} />}
           <span className="font-medium">{greeting}</span>
           {theme.kind === "avurudu" && theme.nakath.length > 0 && <NextNakath list={theme.nakath} locale={locale} />}
           {theme.kind === "poson" && theme.dansala && <DansalaInfo d={theme.dansala} locale={locale} />}
@@ -101,6 +101,7 @@ function NextNakath({ list, locale }: { list: Nakath[]; locale: AppLocale }) {
   return (
     <span className="season-chip">
       <span className="text-cream/70">{t("nextNakath")}:</span> {tr(next.name, locale)} <span className="text-cream/70">({when})</span>{" "}
+      <ThemeArt theme="avurudu" name="avurudu-kevili" className="season-banner-kevili" fallback={<KeviliIcon className="season-banner-kevili" />} />
       <span className="font-semibold tabular-nums text-[var(--season-accent)]" aria-live="off">
         {d > 0 ? `${t("days", { n: d })} ` : ""}
         {clock}

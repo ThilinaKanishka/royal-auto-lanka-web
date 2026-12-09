@@ -57,3 +57,52 @@ export function KohaBird({ className }: P) {
     </svg>
   );
 }
+
+/** Avurudu kevili: a woven tray of sweets on a banana leaf. 280 × 206. */
+export function KeviliIcon({ className }: P) {
+  return (
+    <svg viewBox="0 0 280 206" className={className} aria-hidden>
+      <ellipse cx="140" cy="108" rx="134" ry="92" fill="#c99a5b" />
+      <ellipse cx="140" cy="104" rx="118" ry="78" fill="#3f8f3a" />
+      <circle cx="80" cy="80" r="22" fill="#8d4f17" />
+      <circle cx="122" cy="66" r="20" fill="#9a5a1c" />
+      <circle cx="96" cy="130" r="24" fill="#d4a94f" stroke="#a8792c" strokeWidth="5" />
+      <rect x="150" y="56" width="58" height="24" rx="10" fill="#f1e3d0" transform="rotate(-20 179 68)" />
+      <path d="M190 90c20-20 44-22 52-12-12 6-32 18-52 12Z" fill="#f2c94c" />
+      <rect x="160" y="112" width="26" height="22" rx="3" fill="#f7f3ea" />
+      <rect x="190" y="118" width="26" height="22" rx="3" fill="#f7f3ea" />
+      <ellipse cx="150" cy="150" rx="18" ry="12" fill="#b8742a" />
+    </svg>
+  );
+}
+
+/** Kiri ithiruma: a clay pot of milk boiling over on a hearth with fire. 191 × 260. */
+export function KiriPot({ className }: P) {
+  return (
+    <svg viewBox="0 0 191 260" className={className} aria-hidden>
+      <path d="M20 150h151l-6 96H26Z" fill="#8a4a26" />
+      <path d="M58 190h75l-6 56H64Z" fill="#2a1208" />
+      <path d="M70 240c4-26 14-36 18-50 6 16 10 22 14 10 8 14 14 26 18 40Z" fill="#ff9a2e" />
+      <path d="M84 240c2-14 8-20 10-28 4 10 8 16 10 28Z" fill="#ffe08a" />
+      <path d="M50 244l90-12M54 232l84 14" stroke="#6e3a1c" strokeWidth="8" strokeLinecap="round" />
+      <path d="M40 36c-14 20-22 50-14 82 8 30 34 44 70 44s62-14 70-44c8-32 0-62-14-82Z" fill="#b8643a" />
+      <ellipse cx="96" cy="34" rx="62" ry="16" fill="#a0532b" />
+      <ellipse cx="96" cy="32" rx="52" ry="11" fill="#fbf7ee" />
+      <path d="M44 36c-2 16 4 30 2 46 6-10 4-22 10-30 0 20 6 30 4 40 8-14 6-30 10-42M140 38c4 12 2 26 6 36 2-12 4-20 0-34" stroke="#fbf7ee" strokeWidth="7" strokeLinecap="round" fill="none" />
+    </svg>
+  );
+}
+
+/** Onchilla: a rope swing hanging from a branch. 245 × 340 (branch in the top 17%). */
+export function OnchillaArt({ className }: P) {
+  return (
+    <svg viewBox="0 0 245 340" className={className} aria-hidden>
+      <path d="M0 40c40-12 90-18 130-14 40 4 80 10 115 4l-2 14c-34 6-76 0-114-4-38-4-86 0-129 12Z" fill="#6e4526" />
+      <path d="M70 26c-6-12 2-24 14-24-2 10-6 18-14 24ZM180 34c10-10 24-8 30 2-12 4-22 2-30-2Z" fill="#4f8a3a" />
+      <path d="M70 40v250M180 44v246" stroke="#c9a86a" strokeWidth="6" />
+      <path d="M70 80l-12 22M70 140l12 20M180 100l12 20M180 160l-12 22" stroke="#b9c46a" strokeWidth="5" strokeLinecap="round" />
+      <rect x="40" y="284" width="170" height="18" rx="4" fill="#9a6a3a" />
+      <path d="M44 302l6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18 6 18 6-18" stroke="#d9cf7a" strokeWidth="3" fill="none" />
+    </svg>
+  );
+}
