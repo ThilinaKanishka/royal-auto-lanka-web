@@ -35,8 +35,15 @@ phone screens.
 |--------------|---------------------------------------------|-----------------|-------|
 | `santa-hat`  | Santa hat that sits on the navbar logo      | 46 px wide      | Drawn tilted to the left by code; draw it upright, brim at the bottom. |
 | `snowflake`  | One snowflake (used for every falling flake) | 4–14 px          | White on transparent. Lottie is not used for snow (image only). |
+| `santa-sleigh` | Santa's sleigh with reindeer, flying about once a minute | 230 px wide (140 on phones) | **Facing right.** Image only (drawn on the canvas; not Lottie). The star trail is drawn by code. |
+| `christmas-suv` | SUV driving along the bottom every 40–60 s | 150 px wide (96 on phones) | **Facing right**, wheels at the bottom edge of the image. Image only. Snow kicked up by code. |
+| `christmas-tree` | Small tree, bottom-right corner (desktop only) | 110 px tall | Put the star at the top centre: a glow and twinkling lights are added by code. |
+| `ornament-red` | Red bauble hanging from the top edge | 44 px wide (30 on phones) | Hanging loop at the top centre; ball in the lower part (as in the 120 × 151 files). A shine sweeps across by code. |
+| `ornament-gold` | Gold bauble | same as above | |
+| `ornament-silver` | Silver bauble | same as above | |
 
-The fairy lights along the navbar are drawn by code (no file needed).
+Drawn by code (no file needed): fairy lights and the snow along the top of
+the navbar, the snow on the home page vehicle cards, the sleigh's star trail.
 
 ## avurudu/ (Sinhala and Tamil New Year)
 

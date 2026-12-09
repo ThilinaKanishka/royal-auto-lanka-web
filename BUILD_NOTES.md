@@ -534,3 +534,21 @@ generations to a script like `manual-batch-17-18.mjs`):
 3. New Year: add this year's nakath times (Edit → Avurudu nakath) when the
    official list is published. Delete last year's.
 4. Poson: update the dansala place, date and time if you hold one.
+
+## Christmas: premium additions (owner images in /public/themes/christmas/)
+
+- One canvas (`Sky` in `kinds/Christmas.tsx`) draws snow, the sleigh
+  (`santa-sleigh`, ~every 55–65 s, first after 6 s, wave path, sparkle trail)
+  and the SUV (`christmas-suv`, every 40–60 s, first after 18 s, bounce,
+  kicked-up snow). Their timers use scene time, so they pause with the tab.
+  Canvas images come from `useAssetImageOr` (owner file, else SVG text in
+  `art/christmas.tsx`).
+- Ornaments (DOM + CSS pendulums, shine sweep): 5/6/7 by intensity; on phones
+  only the 3 edge ones. Tree (desktop only) sits left of the WhatsApp button.
+- Snow caps are CSS (`christmas.css`): the navbar strip is in the lights
+  portal; the home page cards get it via `data-season-anchor="home-cards"`
+  (in `LatestArrivals.tsx`) and `html[data-xmas-deco]`, which is set only
+  while the Christmas animation runs (so "animation off" removes it too).
+  The card cap fades in with `@starting-style` + transition, because a CSS
+  animation there was held back by the cards' GSAP scroll reveal.
+- Everything fades in with `.xmas-in` (staggered `--in` delays).

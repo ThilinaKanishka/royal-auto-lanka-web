@@ -32,6 +32,36 @@ export function useAssetImage(theme: string, name: string): HTMLImageElement | n
   return img;
 }
 
+/**
+ * For canvas drawing: the owner's file if there is one (and it loads),
+ * otherwise the built-in SVG drawing. Returned as a ref so a running
+ * animation picks up the better image as soon as it arrives.
+ */
+export function useAssetImageOr(theme: string, name: string, fallbackSvg: string) {
+  const ref = useRef<HTMLImageElement | null>(null);
+  const url = assetUrl(theme, name);
+  useEffect(() => {
+    let cancelled = false;
+    const fallback = new Image();
+    fallback.onload = () => {
+      if (!cancelled && !ref.current) ref.current = fallback;
+    };
+    fallback.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(fallbackSvg)}`;
+    if (url && !isLottie(url)) {
+      const img = new Image();
+      img.decoding = "async";
+      img.onload = () => {
+        if (!cancelled) ref.current = img;
+      };
+      img.src = url;
+    }
+    return () => {
+      cancelled = true;
+    };
+  }, [url, fallbackSvg]);
+  return ref;
+}
+
 type ArtProps = {
   theme: string;
   name: string;
