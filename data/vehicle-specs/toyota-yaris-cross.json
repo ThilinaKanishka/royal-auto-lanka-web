@@ -319,7 +319,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -335,7 +340,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB15"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -382,7 +392,43 @@
             },
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "ブラスゴールドメタリック",
+              "en": "Brass Gold Metallic"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -401,7 +447,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -417,7 +468,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB15"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -452,7 +508,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -471,7 +559,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -487,7 +580,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB15"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -526,7 +624,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z",
@@ -545,7 +675,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -561,7 +696,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB15"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -600,7 +740,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Urbano",
@@ -619,7 +791,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -635,7 +812,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB15"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -674,7 +856,22 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ/マッシブグレー",
+              "en": "Black Mica / Massive Gray"
+            },
+            {
+              "ja": "ブラックマイカ/アーバンロック",
+              "en": "Black Mica / Urban Rock"
+            },
+            {
+              "ja": "ブラックマイカ/プラチナホワイトPマイカ",
+              "en": "Black Mica / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Adventure",
@@ -693,7 +890,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -709,7 +911,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB15"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -748,7 +955,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "GR Sport",
@@ -766,7 +1005,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPB10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -805,7 +1049,31 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid X",
@@ -824,7 +1092,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -840,7 +1113,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1250,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ15"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -875,7 +1153,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid U",
@@ -894,7 +1204,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -910,7 +1225,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1250,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ15"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -957,7 +1277,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -976,7 +1328,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -992,7 +1349,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1250,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ15"
+              ],
+              "tyreFront": "205/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1031,7 +1393,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z",
@@ -1050,7 +1444,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD (E-Four)",
@@ -1066,7 +1465,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ15"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1105,7 +1509,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Urbano",
@@ -1124,7 +1560,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD (E-Four)",
@@ -1140,7 +1581,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ15"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1179,7 +1625,22 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ/マッシブグレー",
+              "en": "Black Mica / Massive Gray"
+            },
+            {
+              "ja": "ブラックマイカ/アーバンロック",
+              "en": "Black Mica / Urban Rock"
+            },
+            {
+              "ja": "ブラックマイカ/プラチナホワイトPマイカ",
+              "en": "Black Mica / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Adventure",
@@ -1198,7 +1659,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD (E-Four)",
@@ -1214,7 +1680,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ15"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1253,7 +1724,39 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid GR Sport",
@@ -1271,7 +1774,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPJ10"
+              ],
+              "tyreFront": "215/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1310,7 +1818,31 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

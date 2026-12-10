@@ -184,7 +184,13 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1680,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -196,7 +202,13 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1780,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -232,7 +244,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Charme Joyful Canopy",
@@ -247,7 +287,13 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1680,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -259,7 +305,13 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1780,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -295,7 +347,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Twin Moonroof",
@@ -314,7 +394,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -330,7 +416,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -358,7 +450,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "X Limited Middle Roof",
@@ -377,7 +479,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -393,7 +501,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -421,7 +535,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "Charme A Spec Twin Moonroof 4WD",
@@ -435,7 +559,12 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1755,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -471,7 +600,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "Charme B Spec Joyful Canopy",
@@ -486,7 +633,12 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -498,7 +650,12 @@
               "powerKw": 99.3,
               "torqueNm": 206,
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -530,7 +687,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "F (5MT)",
@@ -548,7 +723,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1550,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -580,7 +760,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F (4AT)",
@@ -598,7 +792,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -630,7 +829,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "X (5MT)",
@@ -649,7 +862,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -665,7 +883,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -709,7 +932,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Middle Roof (5MT)",
@@ -728,7 +978,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1610,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -744,7 +999,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -780,7 +1040,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "X (4AT)",
@@ -799,7 +1085,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1610,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -815,7 +1106,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -859,7 +1155,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Twin Moonroof (5MT)",
@@ -878,7 +1201,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -894,7 +1222,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -938,7 +1271,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "S",
@@ -957,7 +1316,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -973,7 +1337,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1720,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1013,7 +1382,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Middle Roof (4AT)",
@@ -1032,7 +1424,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1048,7 +1446,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1084,7 +1488,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Joyful Canopy (5MT)",
@@ -1103,7 +1535,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1640,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1119,7 +1556,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1740,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1163,7 +1605,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "X Limited",
@@ -1182,7 +1650,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1610,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1198,7 +1671,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1222,7 +1700,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーパールマイカ",
+              "en": "Warm Gray Pearl Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica"
+            }
+          ]
         },
         {
           "name": "X Limited Joyful Canopy",
@@ -1241,7 +1729,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1257,7 +1750,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1281,7 +1779,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーイッシュグレーマイカ",
+              "en": "Dark Bluish Gray Mica"
+            }
+          ]
         },
         {
           "name": "X Twin Moonroof (4AT)",
@@ -1300,7 +1808,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1316,7 +1830,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1352,7 +1872,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Joyful Canopy (4AT)",
@@ -1371,7 +1919,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1387,7 +1940,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1423,7 +1981,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "Aeras Twin Moonroof",
@@ -1442,7 +2026,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1458,7 +2048,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1494,7 +2090,23 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーイッシュグレーマイカ",
+              "en": "Dark Bluish Gray Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -1513,7 +2125,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR11G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1529,7 +2146,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1577,7 +2199,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S 4WD",
@@ -1595,7 +2240,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1635,7 +2285,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Luxury Twin Moonroof",
@@ -1654,7 +2327,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1670,7 +2349,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1706,7 +2391,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Luxury Joyful Canopy",
@@ -1725,7 +2438,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G",
+                "E-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1741,7 +2460,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G",
+                "E-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1777,7 +2502,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G 4WD",
@@ -1795,7 +2548,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1843,7 +2601,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elceo Twin Moonroof",
@@ -1862,7 +2643,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1878,7 +2664,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1918,7 +2709,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Package",
@@ -1937,7 +2756,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1953,7 +2777,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1989,7 +2818,30 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elceo Joyful Canopy",
@@ -2008,7 +2860,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2024,7 +2881,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-TCR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2064,7 +2926,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Twin Moonroof",
@@ -2083,7 +2973,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2099,7 +2994,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1790,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2127,7 +3027,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Middle Roof",
@@ -2146,7 +3073,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "GF-TCR11G",
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2162,7 +3095,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "GF-TCR21G",
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2202,7 +3141,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Joyful Canopy",
@@ -2221,7 +3188,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2237,7 +3209,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1800,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2265,7 +3242,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Twin Moonroof",
@@ -2284,7 +3288,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "GF-TCR11G",
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2300,7 +3310,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1800,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "GF-TCR21G",
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2340,7 +3356,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Joyful Canopy",
@@ -2359,7 +3403,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "GF-TCR11G",
+                "E-TCR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2375,7 +3425,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1810,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "GF-TCR21G",
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2415,7 +3471,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Package 4WD",
@@ -2433,7 +3517,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1790,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "E-TCR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2469,7 +3558,30 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Luxury Charme Joyful Canopy Diesel Turbo",
@@ -2484,7 +3596,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1710,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2496,7 +3613,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1810,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2532,7 +3654,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Charme Joyful Canopy Diesel Turbo",
@@ -2547,7 +3697,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1710,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2559,7 +3714,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1810,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2595,7 +3755,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Twin Moonroof Diesel Turbo",
@@ -2610,7 +3798,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1690,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2622,7 +3816,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1790,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2650,7 +3850,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "X Limited Middle Roof Diesel Turbo",
@@ -2665,7 +3875,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2677,7 +3892,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2705,7 +3925,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "D Diesel Turbo (5MT)",
@@ -2720,7 +3950,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2732,7 +3967,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2764,7 +4004,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "D Diesel Turbo (4AT)",
@@ -2778,7 +4024,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1570,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2810,7 +4061,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F Diesel Turbo (5MT)",
@@ -2825,7 +4082,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1590,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2837,7 +4099,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1690,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2869,7 +4136,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F Middle Roof Diesel Turbo (5MT)",
@@ -2884,7 +4165,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1620,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2896,7 +4182,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1720,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2932,7 +4223,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F Diesel Turbo (4AT)",
@@ -2947,7 +4252,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1600,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2959,7 +4269,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1700,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2991,7 +4306,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F Middle Roof Diesel Turbo (4AT)",
@@ -3006,7 +4335,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3018,7 +4352,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3054,7 +4393,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "X Limited Diesel Turbo (5MT)",
@@ -3069,7 +4422,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3081,7 +4439,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3105,7 +4468,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーパールマイカ",
+              "en": "Warm Gray Pearl Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica"
+            }
+          ]
         },
         {
           "name": "X Middle Roof Diesel Turbo (5MT)",
@@ -3120,7 +4493,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1650,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3132,7 +4511,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1750,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3160,7 +4545,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Diesel Turbo (4AT)",
@@ -3175,7 +4588,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1640,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3187,7 +4605,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1740,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3211,7 +4634,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーパールマイカ",
+              "en": "Warm Gray Pearl Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica"
+            }
+          ]
         },
         {
           "name": "X Diesel Turbo (5MT)",
@@ -3226,7 +4659,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1630,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3238,7 +4676,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1730,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3282,7 +4725,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Joyful Canopy Diesel Turbo",
@@ -3297,7 +4767,13 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1680,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3309,7 +4785,13 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1780,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3333,7 +4815,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーイッシュグレーマイカ",
+              "en": "Dark Bluish Gray Mica"
+            }
+          ]
         },
         {
           "name": "X Joyful Canopy Diesel Turbo (5MT)",
@@ -3348,7 +4840,13 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1670,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3360,7 +4858,13 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1770,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3396,7 +4900,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "X Middle Roof Diesel Turbo (4AT)",
@@ -3411,7 +4941,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1660,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3423,7 +4959,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1760,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3459,7 +5001,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Twin Moonroof Diesel Turbo (5MT)",
@@ -3474,7 +5044,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1680,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3486,7 +5062,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1780,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3514,7 +5096,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Charme A Spec Twin Moonroof Diesel Turbo 4WD",
@@ -3528,7 +5138,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1785,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3564,7 +5179,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "Charme B Spec Joyful Canopy Diesel Turbo",
@@ -3579,7 +5212,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1690,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3591,7 +5229,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1790,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3623,7 +5266,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "X Diesel Turbo (4AT)",
@@ -3638,7 +5299,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1640,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3650,7 +5316,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1740,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "Q-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3694,7 +5365,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Diesel Turbo (5MT)",
@@ -3709,7 +5407,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR11G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3721,7 +5424,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1790,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR21G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3769,7 +5477,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Joyful Canopy Diesel Turbo (4AT)",
@@ -3784,7 +5515,13 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1680,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3796,7 +5533,13 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1780,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "185SR14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3832,7 +5575,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            }
+          ]
         },
         {
           "name": "X Twin Moonroof Diesel Turbo (4AT)",
@@ -3847,7 +5616,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1690,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G",
+                "Y-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3859,7 +5634,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1790,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G",
+                "Y-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3895,7 +5676,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Diesel Turbo (4AT)",
@@ -3910,7 +5719,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1700,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR11G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3922,7 +5736,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1800,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR21G"
+              ],
+              "tyreFront": "205/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3970,7 +5789,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Aeras Twin Moonroof Diesel Turbo",
@@ -3985,7 +5827,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1700,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3997,7 +5844,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1800,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4033,7 +5885,23 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーイッシュグレーマイカ",
+              "en": "Dark Bluish Gray Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Luxury Twin Moonroof Diesel Turbo",
@@ -4048,7 +5916,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1690,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4060,7 +5933,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1790,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4096,7 +5974,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elceo Twin Moonroof Diesel Turbo",
@@ -4111,7 +6017,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1690,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4123,7 +6034,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1790,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4163,7 +6079,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Luxury Joyful Canopy Diesel Turbo",
@@ -4178,7 +6122,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1700,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4190,7 +6139,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1800,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4226,7 +6180,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Package Diesel Turbo (5MT)",
@@ -4241,7 +6223,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1710,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4253,7 +6240,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1810,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4289,7 +6281,30 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Package Diesel Turbo (4AT)",
@@ -4304,7 +6319,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1720,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4316,7 +6336,12 @@
               "powerKw": 73.5,
               "torqueNm": 216,
               "weightKg": 1820,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "Q-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4352,7 +6377,30 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ライトターコイズマイカメタリック",
+              "en": "Light Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ディープレッドマイカ",
+              "en": "Deep Red Mica"
+            },
+            {
+              "ja": "ペールイエローパールマイカ",
+              "en": "Pale Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elceo Joyful Canopy Diesel Turbo",
@@ -4367,7 +6415,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1700,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR10G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4379,7 +6432,12 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1800,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "KD-CXR20G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4419,7 +6477,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Twin Moonroof Diesel Turbo",
@@ -4434,7 +6520,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1720,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR11G",
+                "Y-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4446,7 +6538,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1820,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR21G",
+                "Y-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4474,7 +6572,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Middle Roof Diesel Turbo",
@@ -4489,7 +6614,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1700,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR11G",
+                "Y-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4501,7 +6632,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1800,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR21G",
+                "Y-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4541,7 +6678,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Luxury Joyful Canopy Diesel Turbo",
@@ -4556,7 +6721,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1730,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR11G",
+                "Y-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4568,7 +6739,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1830,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR21G",
+                "Y-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4596,7 +6773,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "ウォームグレーオパール",
+              "en": "Warm Gray Opal"
+            },
+            {
+              "ja": "ペールイエローオパール",
+              "en": "Pale Yellow Opal"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Twin Moonroof Diesel Turbo",
@@ -4611,7 +6815,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1730,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR11G",
+                "Y-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4623,7 +6833,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1830,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR21G",
+                "Y-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4663,7 +6879,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Joyful Canopy Diesel Turbo",
@@ -4678,7 +6922,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1740,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR11G",
+                "Y-CXR11G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4690,7 +6940,13 @@
               "powerKw": 77.2,
               "torqueNm": 226,
               "weightKg": 1840,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "KD-CXR21G",
+                "Y-CXR21G"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4730,7 +6986,35 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "スーパーレッドマイカ",
+              "en": "Super Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

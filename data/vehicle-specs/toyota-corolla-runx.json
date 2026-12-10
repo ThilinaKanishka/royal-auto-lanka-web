@@ -203,7 +203,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -219,7 +225,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -241,7 +253,29 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X Limited Navi Special",
@@ -260,7 +294,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -276,7 +315,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -298,7 +342,29 @@
             "rear_spoiler": true,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X Limited Navi Edition",
@@ -317,7 +383,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -333,7 +404,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -355,7 +431,29 @@
             "rear_spoiler": true,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X",
@@ -374,7 +472,15 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE121",
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -390,7 +496,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -440,7 +553,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "X HID Selection",
@@ -459,7 +602,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -475,7 +623,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -509,7 +662,25 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "X G Edition",
@@ -528,7 +699,15 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE121",
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -544,7 +723,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -586,7 +772,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "X Aero Tourer",
@@ -605,7 +821,15 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE121",
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -621,7 +845,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -663,7 +894,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "S",
@@ -682,7 +943,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ZZE122",
+                "UA-ZZE122"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -698,7 +965,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ZZE124",
+                "UA-ZZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -744,7 +1017,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "Z (6MT)",
@@ -762,7 +1065,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -792,7 +1100,33 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            }
+          ]
         },
         {
           "name": "Z (4AT)",
@@ -810,7 +1144,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -840,7 +1179,33 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            }
+          ]
         },
         {
           "name": "Z Aero Tourer (6MT)",
@@ -858,7 +1223,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -900,7 +1270,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "Z Aero Tourer (4AT)",
@@ -918,7 +1318,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -960,7 +1365,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            }
+          ]
         },
         {
           "name": "TRD Sport M (6MT)",
@@ -974,7 +1409,12 @@
               "powerKw": 150.8,
               "torqueNm": 193,
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1016,7 +1456,25 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            }
+          ]
         },
         {
           "name": "TRD Sport M (4AT)",
@@ -1030,7 +1488,12 @@
               "powerKw": 150.8,
               "torqueNm": 193,
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1072,7 +1535,25 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            }
+          ]
         }
       ]
     }

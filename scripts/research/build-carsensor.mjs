@@ -8,12 +8,16 @@
  */
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { parseTrimPage } from "./carsensor-parse.mjs";
 import { buildGrades, featureList, translator } from "./grades.mjs";
 import { NAMES_JA, SKIP_TRIM } from "./names-ja.mjs";
 import { MODELS } from "./toyota-models.mjs";
 
-const [cacheDir, ...wanted] = process.argv.slice(2);
+const isMain = import.meta.url === pathToFileURL(process.argv[1] ?? "").href;
+let [cacheDir, ...wanted] = isMain ? process.argv.slice(2) : [];
+/** For enrich-carsensor.mjs, which imports this file. */
+export const setCacheDir = (dir) => (cacheDir = dir);
 const OUT = path.join(process.cwd(), "data", "vehicle-specs");
 const translate = translator(NAMES_JA);
 let problems = 0;
@@ -46,7 +50,8 @@ function withPrefix(name, prefix) {
 
 const mostCommon = (list) => [...list.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map())].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 
-export async function buildModel(cfg) {
+/** The spec file for a model, built in memory (`current` = the file as it is now). */
+export async function makeModel(cfg) {
   const file = path.join(OUT, `${cfg.file}.json`);
   const current = JSON.parse(await readFile(file, "utf8").catch(() => "null")) ?? { generations: [] };
   const generations = [];
@@ -75,6 +80,11 @@ export async function buildModel(cfg) {
         seats: r.seats,
         doors: r.doors,
         price: r.price,
+        modelCode: r.modelCode,
+        tyreFront: r.tyreFront,
+        tyreRear: r.tyreRear,
+        colours: r.colours,
+        leather: r.leather,
         features: r.features,
       };
     });
@@ -110,10 +120,15 @@ export async function buildModel(cfg) {
     ...(cfg.tagline ? { tagline: cfg.tagline } : current.tagline ? { tagline: current.tagline } : {}),
     generations: [...generations, ...(cfg.extraGenerations ?? [])].sort((a, b) => (a.productionStart ?? 0) - (b.productionStart ?? 0)),
   };
-  await writeFile(file, JSON.stringify(out, null, 2) + "\n");
+  return out;
 }
 
-for (const name of wanted) {
+export async function buildModel(cfg) {
+  const file = path.join(OUT, `${cfg.file}.json`);
+  await writeFile(file, JSON.stringify(await makeModel(cfg), null, 2) + "\n");
+}
+
+if (isMain) for (const name of wanted) {
   const cfg = MODELS.find((m) => m.file === name);
   if (!cfg) {
     console.error(`No model "${name}" in toyota-models.mjs`);

@@ -166,7 +166,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1820,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-RCH41W"
+              ],
+              "tyreFront": "205/70R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -182,7 +187,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1950,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-RCH47W"
+              ],
+              "tyreFront": "215/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -212,7 +222,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "V Package",
@@ -231,7 +255,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1850,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-RCH41W"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -247,7 +276,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1980,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-RCH47W"
+              ],
+              "tyreFront": "215/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -277,7 +311,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "Diesel Turbo",
@@ -296,7 +344,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1930,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-KCH40W"
+              ],
+              "tyreFront": "205/70R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -312,7 +365,12 @@
                 "mode": "10-15"
               },
               "weightKg": 2050,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-KCH46W"
+              ],
+              "tyreFront": "215/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -342,7 +400,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "V Package Diesel Turbo",
@@ -361,7 +433,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1960,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-KCH40W"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -377,7 +454,12 @@
                 "mode": "10-15"
               },
               "weightKg": 2080,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "GF-KCH46W"
+              ],
+              "tyreFront": "215/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -407,7 +489,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         }
       ]
     }

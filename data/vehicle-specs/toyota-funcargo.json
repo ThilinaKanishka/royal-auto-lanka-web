@@ -182,7 +182,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20",
+                "TA-NCP20",
+                "GH-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -206,7 +213,25 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X Rear Living Version",
@@ -224,7 +249,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -268,7 +298,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -286,7 +400,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20",
+                "TA-NCP20",
+                "GH-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -330,7 +451,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Rear Living Version HID Selection",
@@ -348,7 +553,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -372,7 +582,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X HID Selection",
@@ -390,7 +631,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -414,7 +660,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited",
@@ -432,7 +709,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -472,7 +754,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "X Pair Bench Version",
@@ -490,7 +798,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -534,7 +847,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Pair Bench Version HID Selection",
@@ -552,7 +949,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -576,7 +978,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Pair Bench Package",
@@ -594,7 +1027,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -634,7 +1072,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "X Rear Living Version Navi Special",
@@ -652,7 +1116,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -688,7 +1157,91 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Navi Special",
@@ -706,7 +1259,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -742,7 +1300,91 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Navi Special",
@@ -760,7 +1402,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -796,7 +1443,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "X Pair Bench Version Navi Special",
@@ -814,7 +1487,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -850,7 +1528,91 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Pair Bench Package Navi Special",
@@ -868,7 +1630,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -904,7 +1671,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "X Majora",
@@ -922,7 +1715,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -950,7 +1748,13 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "エメラルドスペクトラシャイン",
+              "en": "Emerald Spectra Shine"
+            }
+          ]
         },
         {
           "name": "J 4WD",
@@ -968,7 +1772,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25",
+                "TA-NCP25",
+                "GH-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -992,7 +1803,25 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X Rear Living Version 4WD",
@@ -1010,7 +1839,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1054,7 +1888,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X 4WD",
@@ -1072,7 +1990,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25",
+                "TA-NCP25",
+                "GH-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1112,7 +2037,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Rear Living Version HID Selection 4WD",
@@ -1130,7 +2139,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1154,7 +2168,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X HID Selection 4WD",
@@ -1172,7 +2217,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1196,7 +2246,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited 4WD",
@@ -1214,7 +2295,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1254,7 +2340,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "G Rear Living Version",
@@ -1273,7 +2385,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1060,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP21"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1289,7 +2406,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1337,7 +2459,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -1356,7 +2562,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1060,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP21",
+                "TA-NCP21",
+                "GH-NCP21"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1372,7 +2585,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25",
+                "TA-NCP25",
+                "GH-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1420,7 +2640,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Pair Bench Version 4WD",
@@ -1438,7 +2742,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1482,7 +2791,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Pair Bench Version HID Selection 4WD",
@@ -1500,7 +2893,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1524,7 +2922,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Pair Bench Package 4WD",
@@ -1542,7 +2971,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1582,7 +3016,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "G Pair Bench Version",
@@ -1601,7 +3061,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1060,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP21"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1617,7 +3082,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1665,7 +3135,91 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Rear Living Version Navi Special 4WD",
@@ -1683,7 +3237,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1719,7 +3278,91 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Navi Special 4WD",
@@ -1737,7 +3380,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1773,7 +3421,91 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Navi Special 4WD",
@@ -1791,7 +3523,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1827,7 +3564,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "X Pair Bench Version Navi Special 4WD",
@@ -1845,7 +3608,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1881,7 +3649,91 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトPクリスタルシャイン/シルバーMk",
+              "en": "White Pearl Crystal Shine / Silver Metallic k",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/シルバーマイカ",
+              "en": "White / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "シルバーマイカ/グレーメタリック",
+              "en": "Silver Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/グレーメタリック",
+              "en": "Black Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "スーパーレッドV/グレーメタリック",
+              "en": "Super Red V / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "シャンパンメタリック/グレーメタリック",
+              "en": "Champagne Metallic / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンマイカ/グレーメタリック",
+              "en": "Dark Green Mica / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアマイカ/シルバーマイカ",
+              "en": "Aqua Mica / Silver Mica",
+              "option": true
+            },
+            {
+              "ja": "ブルーマイカ/グレーメタリック",
+              "en": "Blue Mica / Gray Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Pair Bench Package Navi Special 4WD",
@@ -1899,7 +3751,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1935,7 +3792,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            }
+          ]
         },
         {
           "name": "G Majora",
@@ -1954,7 +3837,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP21"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1970,7 +3858,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1998,7 +3891,13 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "エメラルドスペクトラシャイン",
+              "en": "Emerald Spectra Shine"
+            }
+          ]
         },
         {
           "name": "X Majora 4WD",
@@ -2016,7 +3915,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2044,7 +3948,13 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "エメラルドスペクトラシャイン",
+              "en": "Emerald Spectra Shine"
+            }
+          ]
         }
       ]
     }

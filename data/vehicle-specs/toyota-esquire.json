@@ -300,7 +300,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -316,7 +321,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1650,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -369,7 +379,40 @@
             },
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Xi Multi Utility",
@@ -384,7 +427,12 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -396,7 +444,12 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -449,7 +502,40 @@
             },
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Gi Black Tailored",
@@ -467,7 +553,12 @@
                 "kmpl": 16,
                 "mode": "JC08"
               },
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -482,7 +573,12 @@
                 "kmpl": 14.8,
                 "mode": "JC08"
               },
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -539,7 +635,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Gi",
@@ -558,7 +678,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80G",
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -574,7 +700,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1660,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85G",
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -631,7 +763,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Gi Premium Package",
@@ -650,7 +815,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -666,7 +836,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -723,7 +898,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Gi Premium Package Black Tailored",
@@ -742,7 +950,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80G",
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -758,7 +972,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1660,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85G",
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -815,7 +1035,28 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Xi",
@@ -833,7 +1074,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -882,7 +1128,40 @@
             },
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Gi Black Tailored",
@@ -899,7 +1178,12 @@
                 "kmpl": 23.8,
                 "mode": "JC08"
               },
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -944,7 +1228,31 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Gi",
@@ -962,7 +1270,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80G",
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1007,7 +1321,40 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Gi Premium Package",
@@ -1025,7 +1372,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1070,7 +1422,40 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Gi Premium Package Black Tailored",
@@ -1088,7 +1473,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80G",
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1133,7 +1524,28 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

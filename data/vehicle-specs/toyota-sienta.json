@@ -226,7 +226,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G",
+                "UA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -251,7 +257,21 @@
             "rear_spoiler": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "X Limited",
@@ -270,7 +290,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G",
+                "CBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -286,7 +312,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -327,7 +358,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X S Edition",
@@ -346,7 +396,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -362,7 +417,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -411,7 +471,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -430,7 +509,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G",
+                "UA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -446,7 +531,14 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP85G",
+                "CBA-NCP85G",
+                "UA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -479,7 +571,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X L Package",
@@ -498,7 +621,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -514,7 +642,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -551,7 +684,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Dice Limited",
@@ -570,7 +734,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -586,7 +755,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -631,7 +805,26 @@
             "rear_spoiler": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Dice",
@@ -650,7 +843,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -666,7 +864,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -707,7 +910,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited Navi Package",
@@ -726,7 +960,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G",
+                "CBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -742,7 +982,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -771,7 +1016,26 @@
             "rear_spoiler": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ライトイエロー",
+              "en": "Light Yellow"
+            },
+            {
+              "ja": "アクアマイカメタリック",
+              "en": "Aqua Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Dice G",
@@ -790,7 +1054,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1230,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -806,7 +1075,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1330,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -851,7 +1125,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -870,7 +1175,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1230,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP81G",
+                "UA-NCP81G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -886,7 +1197,14 @@
                 "mode": "JC08"
               },
               "weightKg": 1330,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NCP85G",
+                "CBA-NCP85G",
+                "UA-NCP85G"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -927,7 +1245,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -1196,7 +1545,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1212,7 +1566,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1370,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "DBA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1258,7 +1617,43 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Funbase X",
@@ -1276,7 +1671,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1342,7 +1743,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -1361,7 +1818,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1377,7 +1840,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "3BA-NCP175G",
+                "DBA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1443,7 +1912,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Funbase G",
@@ -1461,7 +1986,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1523,7 +2054,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Funbase G Glamper",
@@ -1541,7 +2128,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1603,7 +2196,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -1622,7 +2235,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1638,7 +2257,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "3BA-NCP175G",
+                "DBA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1700,7 +2325,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Glamper",
@@ -1719,7 +2400,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1735,7 +2422,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "3BA-NCP175G",
+                "DBA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1797,7 +2490,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Funbase G Safety Edition II",
@@ -1815,7 +2528,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1865,7 +2583,31 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Safety Edition II",
@@ -1884,7 +2626,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1900,7 +2647,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "3BA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1950,7 +2702,31 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Funbase G Safety Edition",
@@ -1968,7 +2744,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2022,7 +2804,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Funbase G Cuero",
@@ -2040,7 +2842,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2094,7 +2901,63 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Safety Edition",
@@ -2113,7 +2976,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2129,7 +2998,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "3BA-NCP175G",
+                "DBA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2183,7 +3058,69 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ラディアントグリーンメタリック",
+              "en": "Radiant Green Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンPCS/ホワイトパールCS",
+              "en": "Vintage Brown Pearl Crystal Shine / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/VブラウンパールCS",
+              "en": "Black Mica / V Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ラディアントグリーンM",
+              "en": "Black Mica / Radiant Green Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Cuero",
@@ -2202,7 +3139,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-NSP170G",
+                "DBA-NSP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2218,7 +3161,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "3BA-NCP175G",
+                "DBA-NCP175G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2272,7 +3221,63 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Funbase X",
@@ -2290,7 +3295,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2356,7 +3366,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid X",
@@ -2374,7 +3440,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-NHP170G",
+                "DAA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2440,7 +3512,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Funbase G",
@@ -2458,7 +3586,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2520,7 +3653,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Funbase G Glamper",
@@ -2538,7 +3727,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2600,7 +3794,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -2618,7 +3832,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-NHP170G",
+                "DAA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2680,7 +3900,63 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Glamper",
@@ -2698,7 +3974,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2760,7 +4041,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Funbase G Safety Edition II",
@@ -2778,7 +4079,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2828,7 +4134,31 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Safety Edition II",
@@ -2846,7 +4176,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2896,7 +4231,31 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Funbase G Safety Edition",
@@ -2914,7 +4273,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2968,7 +4332,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Funbase G Cuero",
@@ -2986,7 +4370,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3040,7 +4429,63 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Safety Edition",
@@ -3058,7 +4503,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3112,7 +4562,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Cuero",
@@ -3130,7 +4600,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-NHP170G",
+                "DAA-NHP170G"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3184,7 +4660,63 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "エアーイエロー",
+              "en": "Air Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/センシュアルレッドマイカ",
+              "en": "Black Mica / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/ベージュ",
+              "en": "Black Mica / Beige",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/エアーイエロー",
+              "en": "Black Mica / Air Yellow",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -3479,7 +5011,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-MXPC10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3524,7 +5061,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -3542,7 +5098,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-MXPC10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3579,7 +5140,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレー",
+              "en": "Dark Gray"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z",
@@ -3597,7 +5185,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-MXPC10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3642,7 +5235,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレー",
+              "en": "Dark Gray"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid X",
@@ -3661,7 +5281,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-MXPL10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -3677,7 +5302,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1410,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-MXPL15G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3722,7 +5352,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -3741,7 +5390,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1360,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-MXPL10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -3757,7 +5411,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1420,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-MXPL15G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3798,7 +5457,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレー",
+              "en": "Dark Gray"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z",
@@ -3817,7 +5503,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-MXPL10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -3833,7 +5524,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1430,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-MXPL15G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3882,7 +5578,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレー",
+              "en": "Dark Gray"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Juno",
@@ -3897,7 +5620,12 @@
               "powerKw": 66.9,
               "torqueNm": 120,
               "weightKg": 1360,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "6AA-MXPL10G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -3909,7 +5637,12 @@
               "powerKw": 66.9,
               "torqueNm": 120,
               "weightKg": 1420,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "6AA-MXPL15G"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3958,7 +5691,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレー",
+              "en": "Dark Gray"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

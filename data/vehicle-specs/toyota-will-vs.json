@@ -148,7 +148,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NZE127"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -168,7 +173,33 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "privacy_glass": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークパープルマイカ",
+              "en": "Dark Purple Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "1.5 White Pearl Limited",
@@ -186,7 +217,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NZE127"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -206,7 +242,13 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "privacy_glass": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "1.8 VVT-i",
@@ -225,7 +267,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE127"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -241,7 +288,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE129"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -257,7 +309,40 @@
             "alloy_wheels": true,
             "front_fog_lamps": true,
             "privacy_glass": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークパープルマイカ",
+              "en": "Dark Purple Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "1.8 VVTL-i (6MT)",
@@ -275,7 +360,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE128"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -291,7 +381,40 @@
             "alloy_wheels": true,
             "front_fog_lamps": true,
             "privacy_glass": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークパープルマイカ",
+              "en": "Dark Purple Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "1.8 Red Special",
@@ -309,7 +432,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE128"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -325,7 +453,13 @@
             "alloy_wheels": true,
             "front_fog_lamps": true,
             "privacy_glass": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            }
+          ]
         },
         {
           "name": "1.8 White Special",
@@ -343,7 +477,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE128"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -359,7 +498,13 @@
             "alloy_wheels": true,
             "front_fog_lamps": true,
             "privacy_glass": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "1.8 VVTL-i (4AT)",
@@ -377,7 +522,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE128"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -393,7 +543,40 @@
             "alloy_wheels": true,
             "front_fog_lamps": true,
             "privacy_glass": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークパープルマイカ",
+              "en": "Dark Purple Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         }
       ]
     }
