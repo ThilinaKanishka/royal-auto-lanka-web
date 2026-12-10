@@ -197,7 +197,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -217,7 +222,21 @@
             "privacy_glass": false,
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            }
+          ]
         },
         {
           "name": "1.0 X Irodori",
@@ -236,7 +255,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             },
             {
               "name": "4WD",
@@ -252,7 +276,12 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -284,7 +313,54 @@
             "privacy_glass": true,
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "ラベンダーメタリックオパール",
+              "en": "Lavender Metallic Opal"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X",
@@ -303,7 +379,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             },
             {
               "name": "4WD",
@@ -319,7 +400,12 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -351,7 +437,50 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X Advanced Edition",
@@ -370,7 +499,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             },
             {
               "name": "4WD",
@@ -386,7 +520,12 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -406,7 +545,50 @@
             "privacy_glass": true,
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X F Package",
@@ -424,7 +606,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -456,7 +643,50 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X Petit Toma Collection",
@@ -474,7 +704,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -502,7 +737,21 @@
             "privacy_glass": true,
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            }
+          ]
         },
         {
           "name": "1.0 G 4WD",
@@ -520,7 +769,12 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -556,7 +810,50 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 Racy",
@@ -575,7 +872,12 @@
                 "mode": "10-15"
               },
               "weightKg": 920,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -591,7 +893,12 @@
                 "mode": "10-15"
               },
               "weightKg": 950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -627,7 +934,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 G F Package 4WD",
@@ -645,7 +975,12 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -681,7 +1016,50 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 G Petit Toma Collection 4WD",
@@ -699,7 +1077,12 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -727,7 +1110,21 @@
             "privacy_glass": true,
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            }
+          ]
         },
         {
           "name": "1.0 X HID Limited",
@@ -746,7 +1143,12 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             },
             {
               "name": "4WD",
@@ -762,7 +1164,12 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC15"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -790,7 +1197,34 @@
             "privacy_glass": true,
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 G",
@@ -808,7 +1242,12 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QNC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -844,7 +1283,50 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 G F Package",
@@ -862,7 +1344,12 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QNC10"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -898,7 +1385,50 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ミントブルーメタリックオパール",
+              "en": "Mint Blue Metallic Opal"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "シャンパンメタリックオパール",
+              "en": "Champagne Metallic Opal"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "バナナシェイクメタリック",
+              "en": null
+            },
+            {
+              "ja": "マルーンブラウンマイカ",
+              "en": "Maroon Brown Mica"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 Racy",
@@ -916,7 +1446,12 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QNC10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -952,7 +1487,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 Racy TRD Sport M (5MT)",
@@ -966,7 +1524,12 @@
               "powerKw": 70,
               "torqueNm": 127,
               "weightKg": 925,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QNC10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1002,7 +1565,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 Racy TRD Sport M (4AT)",
@@ -1016,7 +1602,12 @@
               "powerKw": 72,
               "torqueNm": 127,
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QNC10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1052,7 +1643,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "イエローグリーンマイカメタリック",
+              "en": "Yellow Green Mica Metallic"
+            },
+            {
+              "ja": "パールホワイトI",
+              "en": "Pearl White I",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -1289,7 +1903,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1322,7 +1941,13 @@
             "navigation": false,
             "rear_camera": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ユキ",
+              "en": null
+            }
+          ]
         },
         {
           "name": "1.0 X Kutsurogi",
@@ -1341,7 +1966,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             },
             {
               "name": "4WD",
@@ -1357,7 +1987,12 @@
                 "mode": "JC08"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1402,7 +2037,51 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "アカリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "ソーダメタリックオパール",
+              "en": "Soda Metallic Opal"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X",
@@ -1421,7 +2100,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1437,7 +2121,12 @@
                 "mode": "JC08"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1478,7 +2167,51 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X L Package",
@@ -1497,7 +2230,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1513,7 +2251,12 @@
                 "mode": "JC08"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1562,7 +2305,51 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X L Package Kiriri",
@@ -1580,7 +2367,12 @@
                 "kmpl": 27.6,
                 "mode": "JC08"
               },
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1595,7 +2387,12 @@
                 "kmpl": 21,
                 "mode": "JC08"
               },
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1640,7 +2437,56 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "グンジョウパールクリスタルシャイン",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 Plus Hana C Package",
@@ -1742,7 +2588,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1758,7 +2609,12 @@
                 "mode": "JC08"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1807,7 +2663,51 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 Plus Hana",
@@ -1906,7 +2806,12 @@
               "powerKw": 51,
               "torqueNm": 92,
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1918,7 +2823,12 @@
               "powerKw": 51,
               "torqueNm": 92,
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -1951,7 +2861,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 European Package XL",
@@ -1966,7 +2903,12 @@
               "powerKw": 51,
               "torqueNm": 92,
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1978,7 +2920,12 @@
               "powerKw": 51,
               "torqueNm": 92,
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -2015,7 +2962,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 Plus Hana G Package",
@@ -2106,7 +3080,12 @@
               "powerKw": 51,
               "torqueNm": 92,
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2118,7 +3097,12 @@
               "powerKw": 51,
               "torqueNm": 92,
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -2155,7 +3139,51 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X Yururi",
@@ -2174,7 +3202,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC30"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             },
             {
               "name": "4WD",
@@ -2190,7 +3223,12 @@
                 "mode": "10-15"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KGC35"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -2239,7 +3277,46 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ソーダメタリックオパール",
+              "en": "Soda Metallic Opal"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 Plus Hana Apricot Collection",
@@ -2349,7 +3426,12 @@
                 "mode": "JC08"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGC30"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2398,7 +3480,51 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "キナコメタリック",
+              "en": null
+            },
+            {
+              "ja": "スミレメタリックオパール",
+              "en": null
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "クロマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ヒスイパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 Plus Hana",
@@ -2471,7 +3597,12 @@
               "powerKw": 70,
               "torqueNm": 121,
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGC30"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2508,7 +3639,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "ベニ",
+              "en": null
+            },
+            {
+              "ja": "カガミメタリック",
+              "en": null
+            },
+            {
+              "ja": "ユキ",
+              "en": null
+            },
+            {
+              "ja": "ルリマイカメタリック",
+              "en": null
+            },
+            {
+              "ja": "シンジュパールマイカ",
+              "en": null,
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -2787,7 +3945,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2803,7 +3967,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2852,7 +4022,47 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X L Package",
@@ -2871,7 +4081,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2887,7 +4103,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2936,7 +4158,47 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Moda",
@@ -2955,7 +4217,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2971,7 +4239,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3024,7 +4298,63 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ダークエメラルドマイカ",
+              "en": "Black Mica Metallic / Dark Emerald Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ファイアークォーツレッド",
+              "en": "Black Mica Metallic / Fire Quartz Red",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パウダリーベージュM",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パールホワイトIII",
+              "en": "Black Mica Metallic / Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Moda G Package",
@@ -3043,7 +4373,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3059,7 +4395,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3104,7 +4446,63 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ダークエメラルドマイカ",
+              "en": "Black Mica Metallic / Dark Emerald Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ファイアークォーツレッド",
+              "en": "Black Mica Metallic / Fire Quartz Red",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パウダリーベージュM",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パールホワイトIII",
+              "en": "Black Mica Metallic / Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Moda Charm",
@@ -3123,7 +4521,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3139,7 +4542,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3184,7 +4592,55 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ジューシーピンクメタリック",
+              "en": null
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ダークエメラルドマイカ",
+              "en": "Black Mica Metallic / Dark Emerald Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ファイアークォーツレッド",
+              "en": "Black Mica Metallic / Fire Quartz Red",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パウダリーベージュM",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パールホワイトIII",
+              "en": "Black Mica Metallic / Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ジューシーピンクメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "X S",
@@ -3203,7 +4659,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3219,7 +4681,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3268,7 +4736,60 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "レモンスカッシュクリスタルメタリック",
+              "en": null
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ディープブルークリスタルマイカ",
+              "en": "Deep Blue Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X L Package S",
@@ -3287,7 +4808,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3303,7 +4830,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3356,7 +4889,60 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "レモンスカッシュクリスタルメタリック",
+              "en": null
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ディープブルークリスタルマイカ",
+              "en": "Deep Blue Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X G Package",
@@ -3375,7 +4961,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M700A",
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3391,7 +4983,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M710A",
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3440,7 +5038,60 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "レモンスカッシュクリスタルメタリック",
+              "en": null
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ディープブルークリスタルマイカ",
+              "en": "Deep Blue Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Moda S",
@@ -3459,7 +5110,12 @@
                 "mode": "JC08"
               },
               "weightKg": 910,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M700A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -3475,7 +5131,12 @@
                 "mode": "JC08"
               },
               "weightKg": 960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M710A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3524,7 +5185,91 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークエメラルドマイカ",
+              "en": "Dark Emerald Mica"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "パウダリーベージュメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "レモンスカッシュクリスタルメタリック",
+              "en": null
+            },
+            {
+              "ja": "ディープブルークリスタルマイカ",
+              "en": "Deep Blue Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ファインブルーマイカM",
+              "en": "Black Mica Metallic / Fine Blue Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ダークエメラルドマイカ",
+              "en": "Black Mica Metallic / Dark Emerald Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ファイアークォーツレッド",
+              "en": "Black Mica Metallic / Fire Quartz Red",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/マゼンタベリーマイカM",
+              "en": "Black Mica Metallic / Magenta Very Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/パウダリーベージュM",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レモンスカッシュCM",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ディープブルーCM",
+              "en": "Black Mica Metallic / Deep Blue CM",
+              "option": true
+            }
+          ]
         }
       ]
     }

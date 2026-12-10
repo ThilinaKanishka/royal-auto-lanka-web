@@ -290,7 +290,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -306,7 +311,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -362,7 +372,49 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ブリリアントカッパークリスタルマイカ",
+              "en": "Brilliant Copper Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G S",
@@ -381,7 +433,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -397,7 +454,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -457,7 +519,49 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "フレッシュグリーンメタリック",
+              "en": "Fresh Green Metallic"
+            },
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブリリアントカッパークリスタルマイカ",
+              "en": "Brilliant Copper Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Cozy Edition",
@@ -476,7 +580,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -492,7 +601,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -552,7 +666,36 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -571,7 +714,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M900A",
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -587,7 +736,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M910A",
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -631,7 +786,45 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールバイオレットクリスタルシャイン",
+              "en": "Cool Violet Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "イエローイッシュブラッククリスタルマイカ",
+              "en": "Yellowish Black Crystal Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Custom G S",
@@ -650,7 +843,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -666,7 +864,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -718,7 +921,74 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "マゼンタベリーマイカメタリック",
+              "en": "Magenta Very Mica Metallic"
+            },
+            {
+              "ja": "フレッシュグリーンメタリック",
+              "en": "Fresh Green Metallic"
+            },
+            {
+              "ja": "ファインブルーマイカメタリック",
+              "en": "Fine Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブリリアントカッパークリスタルマイカ",
+              "en": "Brilliant Copper Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プラムブラウンクリスタルマイカ",
+              "en": "Plum Brown Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ブリリアントカッパーCM",
+              "en": "Black Mica Metallic / Brilliant Copper CM",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レーザーブルーCS",
+              "en": "Black Mica Metallic / Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/マゼンタベリーマイカM",
+              "en": "Black Mica Metallic / Magenta Very Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブライトシルバーM/フレッシュグリーンM",
+              "en": "Bright Silver Metallic / Fresh Green Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブライトシルバーM/ファインブルーマイカM",
+              "en": "Bright Silver Metallic / Fine Blue Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -737,7 +1007,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M900A",
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -753,7 +1029,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M910A",
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -805,7 +1087,45 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールバイオレットクリスタルシャイン",
+              "en": "Cool Violet Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "イエローイッシュブラッククリスタルマイカ",
+              "en": "Yellowish Black Crystal Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T",
@@ -823,7 +1143,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "4BA-M900A",
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -875,7 +1201,45 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールバイオレットクリスタルシャイン",
+              "en": "Cool Violet Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "イエローイッシュブラッククリスタルマイカ",
+              "en": "Yellowish Black Crystal Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Custom G",
@@ -894,7 +1258,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M900A",
+                "DBA-M900A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -910,7 +1280,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-M910A",
+                "DBA-M910A"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -950,7 +1326,55 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールバイオレットクリスタルシャイン",
+              "en": "Cool Violet Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "イエローイッシュブラッククリスタルマイカ",
+              "en": "Yellowish Black Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Custom G-T",
@@ -968,7 +1392,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "4BA-M900A",
+                "DBA-M900A"
+              ],
+              "tyreFront": "175/55R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1008,7 +1438,55 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールバイオレットクリスタルシャイン",
+              "en": "Cool Violet Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "イエローイッシュブラッククリスタルマイカ",
+              "en": "Yellowish Black Crystal Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            }
+          ]
         }
       ]
     }

@@ -82,7 +82,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN85"
+              ]
             }
           ],
           "features": {
@@ -103,7 +106,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN85"
+              ]
             }
           ],
           "features": {
@@ -124,7 +130,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN85"
+              ]
             }
           ],
           "features": {
@@ -145,7 +154,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN85"
+              ]
             }
           ],
           "features": {
@@ -166,7 +178,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN80"
+              ]
             }
           ],
           "features": {
@@ -187,7 +202,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN80"
+              ]
             }
           ],
           "features": {
@@ -208,7 +226,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "T-YN80"
+              ]
             }
           ],
           "features": {
@@ -229,7 +250,10 @@
               "driveType": "2wd",
               "powerKw": 58.1,
               "torqueNm": 140,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "T-YN85"
+              ]
             }
           ],
           "features": {
@@ -250,7 +274,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -271,7 +298,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -292,7 +322,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -313,7 +346,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -334,7 +370,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -355,7 +394,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -376,7 +418,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "GA-YN81"
+              ]
             }
           ],
           "features": {
@@ -397,7 +442,10 @@
               "driveType": "2wd",
               "powerKw": 71.3,
               "torqueNm": 160,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "GA-YN86"
+              ]
             }
           ],
           "features": {
@@ -419,7 +467,12 @@
               "powerKw": 64.7,
               "torqueNm": 155,
               "weightKg": 1420,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "T-YN100"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -427,7 +480,29 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.0 SSR Single Cab Short Body 4WD",
@@ -441,7 +516,12 @@
               "powerKw": 64.7,
               "torqueNm": 155,
               "weightKg": 1420,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "T-YN100"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -449,7 +529,33 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.0 SSR-S Double Cab Long Body 4WD",
@@ -463,7 +569,12 @@
               "powerKw": 64.7,
               "torqueNm": 155,
               "weightKg": 1500,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "T-YN107"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -471,7 +582,33 @@
             "front_seat_heaters": false,
             "alloy_wheels": true,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.0 SSR Double Cab Long Body 4WD",
@@ -485,7 +622,12 @@
               "powerKw": 71.3,
               "torqueNm": 160,
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GA-YN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -497,7 +639,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.0 SSR-X Double Cab Long Body 4WD",
@@ -511,7 +675,12 @@
               "powerKw": 71.3,
               "torqueNm": 160,
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GA-YN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -523,7 +692,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Super DX Long Body Diesel (5MT)",
@@ -536,7 +724,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -557,7 +748,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -578,7 +772,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -599,7 +796,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -620,7 +820,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -641,7 +844,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -662,7 +868,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "S-LN80"
+              ]
             }
           ],
           "features": {
@@ -683,7 +892,10 @@
               "driveType": "2wd",
               "powerKw": 62.5,
               "torqueNm": 165,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "S-LN85"
+              ]
             }
           ],
           "features": {
@@ -705,7 +917,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN108"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -717,7 +934,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.4 SSR-X Double Cab Long Body Diesel Turbo 4WD",
@@ -731,7 +970,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN108"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -743,7 +987,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 SSR-X Double Cab Long Wide Body Diesel Turbo 4WD",
@@ -757,7 +1020,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN112"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -769,7 +1037,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.8 Super DX Long Body Diesel (5MT)",
@@ -782,7 +1069,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -803,7 +1093,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -824,7 +1117,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -845,7 +1141,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -866,7 +1165,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -887,7 +1189,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -908,7 +1213,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 3
+              "seats": 3,
+              "modelCodes": [
+                "KC-LN81"
+              ]
             }
           ],
           "features": {
@@ -929,7 +1237,10 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 188,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "KC-LN86"
+              ]
             }
           ],
           "features": {
@@ -951,7 +1262,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1725,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -981,7 +1297,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1705,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1007,7 +1328,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1775,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1019,7 +1345,33 @@
             },
             "alloy_wheels": false,
             "sunroof": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 SSR Active Base Double Cab Long Body Diesel 4WD",
@@ -1033,7 +1385,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1745,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1045,7 +1402,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 SR Active Base Single Cab Long Body Diesel 4WD",
@@ -1059,7 +1442,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1650,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "S-LN106"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1067,7 +1455,29 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 SSR-X Special Edition Double Cab Long Body Diesel 4WD",
@@ -1081,7 +1491,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1093,7 +1508,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 DLX Single Cab Long Body Diesel 4WD",
@@ -1107,7 +1528,13 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1560,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KB-LN106",
+                "S-LN106"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1115,7 +1542,17 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 SSR Single Cab Short Body Diesel 4WD",
@@ -1129,7 +1566,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1540,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "S-LN100"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1141,7 +1583,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 SR Single Cab Short Body Diesel 4WD",
@@ -1155,7 +1623,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1540,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "S-LN100"
+              ],
+              "tyreFront": "215R15-6",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1167,7 +1640,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ブルーグレーメタリック",
+              "en": "Blue Gray Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 DLX Single Cab Long Body EGR Diesel 4WD",
@@ -1181,7 +1676,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1560,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KB-LN106"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1189,7 +1689,17 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.8 SR Single Cab Long Body Diesel 4WD",
@@ -1203,7 +1713,13 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1570,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KB-LN106",
+                "S-LN106"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1211,7 +1727,29 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 SR Single Cab Long Body EGR Diesel 4WD",
@@ -1225,7 +1763,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1570,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KB-LN106"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1233,7 +1776,29 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 SR Double Cab Long Body Diesel 4WD",
@@ -1247,7 +1812,13 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN107",
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1255,7 +1826,29 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 SR Double Cab Long Body EGR Diesel 4WD",
@@ -1269,7 +1862,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1277,7 +1875,29 @@
             "front_seat_heaters": false,
             "alloy_wheels": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 SSR Double Cab Long Body Diesel 4WD",
@@ -1291,7 +1911,13 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN107",
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1303,7 +1929,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 SSR Double Cab Long Body EGR Diesel 4WD",
@@ -1317,7 +1965,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1329,7 +1982,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "2.8 SSR-X Double Cab Long Body Diesel 4WD",
@@ -1343,7 +2018,13 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN107",
+                "S-LN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1359,7 +2040,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.8 SSR-X Double Cab Long Body EGR Diesel 4WD",
@@ -1373,7 +2073,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN107"
+              ],
+              "tyreFront": "215R15-6PRLT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1389,7 +2094,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.8 SSR-X Double Cab Long Wide Body Diesel 4WD",
@@ -1403,7 +2127,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN109"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1419,7 +2148,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.8 SSR-X Double Cab Long Wide Body EGR Diesel 4WD",
@@ -1433,7 +2181,12 @@
               "powerKw": 66.9,
               "torqueNm": 188,
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN109"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1449,7 +2202,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークティールグリーンマイカ",
+              "en": "Dark Teal Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "アーバンブラックトーニング",
+              "en": "Urban Black Toning",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -1550,7 +2322,13 @@
               "powerKw": 80.9,
               "torqueNm": 167,
               "weightKg": 1330,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "GC-RZN147",
+                "GA-RZN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1569,7 +2347,13 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Active Shooter Double Cab Standard Body",
@@ -1583,7 +2367,12 @@
               "driveType": "2wd",
               "powerKw": 80.9,
               "torqueNm": 167,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GC-RZN147"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1595,7 +2384,12 @@
               "powerKw": 80.9,
               "torqueNm": 167,
               "weightKg": 1645,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GA-RZN167"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1618,7 +2412,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Deluxe Single Cab Low Deck 1-way Drop Side (5MT)",
@@ -1636,7 +2456,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "GC-RZN147",
+                "GA-RZN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1655,7 +2481,21 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Deluxe Single Cab Low Deck 1-way Drop Side (4AT)",
@@ -1673,7 +2513,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1280,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "GC-RZN147",
+                "GA-RZN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1692,7 +2538,21 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Double Cab Standard Body",
@@ -1711,7 +2571,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GC-RZN147",
+                "GA-RZN147"
+              ],
+              "tyreFront": "195R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1727,7 +2593,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GA-RZN167"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1746,7 +2617,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Extra Cab Standard Body",
@@ -1764,7 +2661,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1390,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GC-RZN152H"
+              ],
+              "tyreFront": "195/80R15LT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1783,7 +2685,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "シャンパンマイカメタリック",
+              "en": "Champagne Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Extra Cab Wide Body 4WD",
@@ -1801,7 +2729,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GC-RZN174H"
+              ],
+              "tyreFront": "255/70R15LT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1824,7 +2757,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シャンパンマイカメタリック",
+              "en": "Champagne Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグリーントーニング",
+              "en": "Dark Green Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Sport Pickup Double Cab Wide Body 4WD",
@@ -1842,7 +2798,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GC-RZN169H"
+              ],
+              "tyreFront": "255/70R15LT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1861,7 +2822,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シャンパンマイカメタリック",
+              "en": "Champagne Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグリーントーニング",
+              "en": "Dark Green Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Sport Pickup Active Shooter Double Cab Wide Body 4WD",
@@ -1874,7 +2858,12 @@
               "driveType": "4wd",
               "powerKw": 106.6,
               "torqueNm": 235,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GC-RZN169H"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1893,7 +2882,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Active Shooter W Cab Standard Body D Turbo 4WD",
@@ -1907,7 +2914,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1765,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN165"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1930,7 +2942,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Active Shooter W Cab Wide Body D Turbo 4WD",
@@ -1944,7 +2982,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1755,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KB-LN165H"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1963,7 +3006,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            },
+            {
+              "ja": "アーバンブラックトーニングII",
+              "en": "Urban Black Toning II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Sport Pickup Extra Cab Wide Body Diesel Turbo 4WD",
@@ -1977,7 +3043,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1720,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "KB-LN170H"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1996,7 +3067,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            },
+            {
+              "ja": "アーバンブラックトーニングII",
+              "en": "Urban Black Toning II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Sport Pickup Double Cab Standard Body Diesel Turbo 4WD",
@@ -2010,7 +3104,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1720,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN165"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2029,7 +3128,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Double Cab Wide Body Diesel Turbo 4WD",
@@ -2043,7 +3168,12 @@
               "powerKw": 71.3,
               "torqueNm": 240,
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN165H"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2062,7 +3192,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            },
+            {
+              "ja": "アーバンブラックトーニングII",
+              "en": "Urban Black Toning II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Deluxe Single Cab Wooden Deck High Deck 3-way Drop Side Diesel",
@@ -2076,7 +3229,12 @@
               "powerKw": 66.9,
               "torqueNm": 191,
               "weightKg": 1400,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KF-LN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2095,7 +3253,13 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Active Shooter W Cab Standard Body Diesel 4WD",
@@ -2109,7 +3273,12 @@
               "powerKw": 66.9,
               "torqueNm": 191,
               "weightKg": 1705,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN167"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2132,7 +3301,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Deluxe Single Cab Low Deck 1-way Drop Side Diesel",
@@ -2151,7 +3346,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1340,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KF-LN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2167,7 +3367,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KF-LN167"
+              ],
+              "tyreFront": "215/80R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2186,7 +3391,21 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Deluxe Single Cab High Deck 3-way Drop Side Diesel",
@@ -2204,7 +3423,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1360,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "KF-LN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2223,7 +3447,13 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "Deluxe Double Cab Low Deck 1-way Drop Side Diesel",
@@ -2242,7 +3472,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1410,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2258,7 +3493,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN167"
+              ],
+              "tyreFront": "215/80R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2277,7 +3517,21 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Active Shooter Double Cab Low Deck 1-way Drop Side Diesel",
@@ -2291,7 +3545,12 @@
               "driveType": "2wd",
               "powerKw": 66.9,
               "torqueNm": 191,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN147"
+              ],
+              "tyreFront": "185R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2302,7 +3561,12 @@
               "driveType": "4wd",
               "powerKw": 66.9,
               "torqueNm": 191,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN167"
+              ],
+              "tyreFront": "215/80R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2321,7 +3585,21 @@
             "alloy_wheels": false,
             "privacy_glass": false,
             "sunroof": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Double Cab Standard Body Diesel 4WD",
@@ -2339,7 +3617,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "KF-LN167"
+              ],
+              "tyreFront": "215R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2362,7 +3645,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトグリーンオパールメタリック",
+              "en": "Light Green Opal Metallic"
+            }
+          ]
         },
         {
           "name": "Sport Pickup Extra Cab Wide Body Diesel 4WD",
@@ -2380,7 +3689,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1690,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "KF-LN172H"
+              ],
+              "tyreFront": "255/70R15LT",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2403,7 +3717,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シャンパンマイカメタリック",
+              "en": "Champagne Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグリーントーニング",
+              "en": "Dark Green Toning",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -2651,7 +3988,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3DF-GUN125",
+                "QDF-GUN125"
+              ],
+              "tyreFront": "265/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2679,7 +4022,17 @@
             "rear_camera": true,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            }
+          ]
         },
         {
           "name": "Z Black Rally Edition Diesel Turbo 4WD",
@@ -2697,7 +4050,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "QDF-GUN125"
+              ],
+              "tyreFront": "265/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2725,7 +4083,29 @@
             "rear_camera": true,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "クリムゾンスパークレッドメタリック",
+              "en": "Crimson Spark Red Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ネビュラブルーメタリック",
+              "en": "Nebula Blue Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            }
+          ]
         },
         {
           "name": "Z Diesel Turbo 4WD",
@@ -2743,7 +4123,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3DF-GUN125",
+                "QDF-GUN125"
+              ],
+              "tyreFront": "265/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2771,7 +4157,30 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "オキサイドブロンズメタリック",
+              "en": "Oxide Bronze Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z GR Sport Diesel Turbo 4WD",
@@ -2789,7 +4198,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3DF-GUN125"
+              ],
+              "tyreFront": "265/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2817,7 +4231,18 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Revo Rocco Edition Diesel Turbo 4WD",
@@ -2835,7 +4260,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3DF-GUN125"
+              ],
+              "tyreFront": "265/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2863,7 +4293,22 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "オキサイドブロンズメタリック",
+              "en": "Oxide Bronze Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [
@@ -3155,7 +4600,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3DF-GUN226"
+              ],
+              "tyreFront": "265/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3187,7 +4637,26 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Adventure Diesel Turbo 4WD",
@@ -3205,7 +4674,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3DF-GUN226"
+              ],
+              "tyreFront": "265/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3237,7 +4711,30 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "サルファメタリック",
+              "en": "Sulfur Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

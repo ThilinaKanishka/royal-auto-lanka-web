@@ -301,7 +301,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A200A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -317,7 +322,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-A210A",
+                "5BA-A210A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -358,7 +369,59 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ナチュラルベージュマイカメタリック",
+              "en": "Natural Beige Mica Metallic"
+            },
+            {
+              "ja": "マスタードイエローマイカメタリック",
+              "en": "Mustard Yellow Mica Metallic"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            }
+          ]
         },
         {
           "name": "1.0 X S",
@@ -377,7 +440,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A200A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -393,7 +461,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A210A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -434,7 +507,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ナチュラルベージュマイカメタリック",
+              "en": "Natural Beige Mica Metallic"
+            },
+            {
+              "ja": "マスタードイエローマイカメタリック",
+              "en": "Mustard Yellow Mica Metallic"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 G",
@@ -453,7 +562,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A200A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -469,7 +583,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-A210A",
+                "5BA-A210A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -518,7 +638,59 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ナチュラルベージュマイカメタリック",
+              "en": "Natural Beige Mica Metallic"
+            },
+            {
+              "ja": "マスタードイエローマイカメタリック",
+              "en": "Mustard Yellow Mica Metallic"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            }
+          ]
         },
         {
           "name": "1.0 Z",
@@ -537,7 +709,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 980,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A200A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -553,7 +730,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-A210A",
+                "5BA-A210A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -598,7 +781,89 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "ナチュラルベージュマイカメタリック",
+              "en": "Natural Beige Mica Metallic"
+            },
+            {
+              "ja": "マスタードイエローマイカメタリック",
+              "en": "Mustard Yellow Mica Metallic"
+            },
+            {
+              "ja": "ターコイズブルーマイカメタリック",
+              "en": "Turquoise Blue Mica Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ブライトシルバーM",
+              "en": "Black Mica Metallic / Bright Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/ターコイズブルーマイカM",
+              "en": "Black Mica Metallic / Turquoise Blue Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "ブラックマイカM/フォレストカーキM",
+              "en": "Black Mica Metallic / Forest Khaki Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レイクブルーM",
+              "en": "Black Mica Metallic / Lake Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 Z Powerful 4WD",
@@ -616,7 +881,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-A210A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -653,7 +923,63 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/フォレストカーキM",
+              "en": "Black Mica Metallic / Forest Khaki Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レイクブルーM",
+              "en": "Black Mica Metallic / Lake Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 X",
@@ -671,7 +997,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A201A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -704,7 +1035,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 G",
@@ -722,7 +1089,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 970,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A201A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -759,7 +1131,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 Z",
@@ -777,7 +1185,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 980,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A201A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -814,7 +1227,63 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/フォレストカーキM",
+              "en": "Black Mica Metallic / Forest Khaki Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レイクブルーM",
+              "en": "Black Mica Metallic / Lake Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 Z Powerful",
@@ -832,7 +1301,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 980,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-A201A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -869,7 +1343,63 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/フォレストカーキM",
+              "en": "Black Mica Metallic / Forest Khaki Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レイクブルーM",
+              "en": "Black Mica Metallic / Lake Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 Hybrid G",
@@ -887,7 +1417,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1060,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5AA-A202A"
+              ],
+              "tyreFront": "195/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -924,7 +1459,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 Hybrid Z",
@@ -942,7 +1513,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5AA-A202A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -979,7 +1555,63 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/フォレストカーキM",
+              "en": "Black Mica Metallic / Forest Khaki Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レイクブルーM",
+              "en": "Black Mica Metallic / Lake Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.2 Hybrid Z Powerful",
@@ -997,7 +1629,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5AA-A202A"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1034,7 +1671,63 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "ファイアークォーツレッドメタリック",
+              "en": "Fire Quartz Red Metallic"
+            },
+            {
+              "ja": "フォレストカーキメタリック",
+              "en": "Forest Khaki Metallic"
+            },
+            {
+              "ja": "グレイッシュオリーブメタリック",
+              "en": "Grayish Olive Metallic"
+            },
+            {
+              "ja": "レイクブルーメタリック",
+              "en": "Lake Blue Metallic"
+            },
+            {
+              "ja": "クロムグレーメタリック",
+              "en": "Chrome Gray Metallic"
+            },
+            {
+              "ja": "シャイニングホワイトパール",
+              "en": "Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "レーザーブルークリスタルシャイン",
+              "en": "Laser Blue Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/シャイニングホワイトP",
+              "en": "Black Mica Metallic / Shining White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/フォレストカーキM",
+              "en": "Black Mica Metallic / Forest Khaki Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/グレイッシュオリーブM",
+              "en": "Black Mica Metallic / Grayish Olive Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカM/レイクブルーM",
+              "en": "Black Mica Metallic / Lake Blue Metallic",
+              "option": true
+            }
+          ]
         }
       ]
     }

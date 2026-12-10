@@ -137,7 +137,12 @@
                 "mode": "10-15"
               },
               "weightKg": 850,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GH-SCP11"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -152,7 +157,33 @@
             "alloy_wheels": false,
             "front_fog_lamps": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            }
+          ]
         },
         {
           "name": "1.0 F E Package (4AT)",
@@ -170,7 +201,12 @@
                 "mode": "10-15"
               },
               "weightKg": 870,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GH-SCP11"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -185,7 +221,33 @@
             "alloy_wheels": false,
             "front_fog_lamps": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            }
+          ]
         },
         {
           "name": "1.0 F (5MT)",
@@ -203,7 +265,14 @@
                 "mode": "10-15"
               },
               "weightKg": 880,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-SCP11",
+                "TA-SCP11",
+                "GH-SCP11"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -226,7 +295,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 F (4AT)",
@@ -244,7 +348,14 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-SCP11",
+                "TA-SCP11",
+                "GH-SCP11"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -267,7 +378,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 F L Package (5MT)",
@@ -285,7 +431,14 @@
                 "mode": "10-15"
               },
               "weightKg": 880,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-SCP11",
+                "TA-SCP11",
+                "GH-SCP11"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -312,7 +465,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 F Premium Version (5MT)",
@@ -330,7 +518,13 @@
                 "mode": "10-15"
               },
               "weightKg": 870,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-SCP11",
+                "TA-SCP11"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -353,7 +547,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 F L Package (4AT)",
@@ -371,7 +600,14 @@
                 "mode": "10-15"
               },
               "weightKg": 900,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-SCP11",
+                "TA-SCP11",
+                "GH-SCP11"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -398,7 +634,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 F Premium Version (4AT)",
@@ -416,7 +687,13 @@
                 "mode": "10-15"
               },
               "weightKg": 890,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-SCP11",
+                "TA-SCP11"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -439,7 +716,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 F 4WD (5MT)",
@@ -457,7 +769,14 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP16",
+                "TA-NCP16",
+                "GH-NCP16"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -480,7 +799,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 F 4WD (4AT)",
@@ -498,7 +852,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP16",
+                "TA-NCP16",
+                "GH-NCP16"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -521,7 +882,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 F L Package 4WD (5MT)",
@@ -539,7 +935,14 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP16",
+                "TA-NCP16",
+                "GH-NCP16"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -566,7 +969,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 F Premium Version 4WD (5MT)",
@@ -584,7 +1022,12 @@
                 "mode": "10-15"
               },
               "weightKg": 980,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP16"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -607,7 +1050,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 F L Package 4WD (4AT)",
@@ -625,7 +1103,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP16",
+                "TA-NCP16",
+                "GH-NCP16"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -652,7 +1137,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 F Premium Version 4WD (4AT)",
@@ -670,7 +1190,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP16"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -693,7 +1218,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X 4WD (5MT)",
@@ -711,7 +1271,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP16",
+                "TA-NCP16",
+                "GH-NCP16"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -738,7 +1305,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X Premium Version 4WD (5MT)",
@@ -756,7 +1358,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP16"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -779,7 +1386,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X 4WD (4AT)",
@@ -797,7 +1439,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP16",
+                "TA-NCP16",
+                "GH-NCP16"
+              ],
+              "tyreFront": "155/80R13",
+              "wheelSize": 13
             }
           ],
           "features": {
@@ -824,7 +1473,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X Premium Version 4WD (4AT)",
@@ -842,7 +1526,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP16"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -865,7 +1554,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F (5MT)",
@@ -883,7 +1607,14 @@
                 "mode": "10-15"
               },
               "weightKg": 920,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP12",
+                "TA-NCP12",
+                "GH-NCP12"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -906,7 +1637,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F (4AT)",
@@ -924,7 +1690,14 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP12",
+                "TA-NCP12",
+                "GH-NCP12"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -947,7 +1720,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X (5MT)",
@@ -965,7 +1773,14 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP12",
+                "TA-NCP12",
+                "GH-NCP12"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -992,7 +1807,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X Premium Version (5MT)",
@@ -1010,7 +1860,12 @@
                 "mode": "10-15"
               },
               "weightKg": 920,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP12"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1033,7 +1888,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X S Package (5MT)",
@@ -1051,7 +1941,14 @@
                 "mode": "10-15"
               },
               "weightKg": 930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP12",
+                "TA-NCP12",
+                "GH-NCP12"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1074,7 +1971,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X (4AT)",
@@ -1092,7 +2024,14 @@
                 "mode": "10-15"
               },
               "weightKg": 950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP12",
+                "TA-NCP12",
+                "GH-NCP12"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1119,7 +2058,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X Premium Version (4AT)",
@@ -1137,7 +2111,12 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP12"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1160,7 +2139,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X S Package (4AT)",
@@ -1178,7 +2192,14 @@
                 "mode": "10-15"
               },
               "weightKg": 950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP12",
+                "TA-NCP12",
+                "GH-NCP12"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1201,7 +2222,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

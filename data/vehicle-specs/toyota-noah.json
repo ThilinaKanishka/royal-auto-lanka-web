@@ -263,7 +263,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -279,7 +284,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -320,7 +330,26 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ライトローズマイカメタリック",
+              "en": "Light Rose Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X S Edition",
@@ -339,7 +368,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -355,7 +389,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -396,7 +435,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X G Selection (4AT)",
@@ -415,7 +469,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -431,7 +490,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -464,7 +528,26 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ライトローズマイカメタリック",
+              "en": "Light Rose Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X E Selection",
@@ -483,7 +566,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR60G",
+                "CBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -499,7 +588,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR65G",
+                "CBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -540,7 +635,25 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            }
+          ]
         },
         {
           "name": "YY",
@@ -559,7 +672,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1490,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-AZR60G",
+                "CBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -575,7 +694,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-AZR65G",
+                "CBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -624,7 +749,26 @@
             },
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S (4AT)",
@@ -643,7 +787,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -659,7 +808,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -692,7 +846,26 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X V Selection",
@@ -711,7 +884,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -727,7 +905,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -800,7 +983,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ライトローズマイカメタリック",
+              "en": "Light Rose Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X (CVT)",
@@ -819,7 +1034,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR60G",
+                "CBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -835,7 +1056,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR65G",
+                "CBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -888,7 +1115,34 @@
             },
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Limited",
@@ -907,7 +1161,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR60G",
+                "CBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -923,7 +1183,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR65G",
+                "CBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -976,7 +1242,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトパープリッシュブルーマイカ",
+              "en": "Light Purplish Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Special Edition",
@@ -995,7 +1280,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1011,7 +1301,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1064,7 +1359,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトパープリッシュブルーマイカ",
+              "en": "Light Purplish Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Navi Special",
@@ -1083,7 +1397,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1099,7 +1418,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1140,7 +1464,22 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S G Selection",
@@ -1159,7 +1498,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1175,7 +1519,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1204,7 +1553,26 @@
             "navigation": false,
             "rear_camera": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S V Selection",
@@ -1223,7 +1591,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1239,7 +1612,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1308,7 +1686,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "L",
@@ -1327,7 +1724,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1343,7 +1745,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1384,7 +1791,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ライトローズマイカメタリック",
+              "en": "Light Rose Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Elceo Edition",
@@ -1403,7 +1829,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1419,7 +1850,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1460,7 +1896,22 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Elceo Edition Blue Package",
@@ -1479,7 +1930,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1480,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1495,7 +1951,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1536,7 +1997,26 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S (CVT)",
@@ -1555,7 +2035,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR60G",
+                "CBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1571,7 +2057,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR65G",
+                "CBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1628,7 +2120,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "L G Selection",
@@ -1647,7 +2158,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1663,7 +2179,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "TA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1728,7 +2249,39 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ライトローズマイカメタリック",
+              "en": "Light Rose Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X G Selection (CVT)",
@@ -1747,7 +2300,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR60G",
+                "CBA-AZR60G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1763,7 +2322,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-AZR65G",
+                "CBA-AZR65G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1836,7 +2401,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [
@@ -2120,7 +2716,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2136,7 +2737,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2190,7 +2796,26 @@
             "power_back_door": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -2209,7 +2834,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2225,7 +2855,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1650,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2279,7 +2914,38 @@
             "power_back_door": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "シルキーゴールドマイカメタリック",
+              "en": "Silky Gold Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X L Selection",
@@ -2298,7 +2964,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1580,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2314,7 +2985,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2384,7 +3060,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "シルキーゴールドマイカメタリック",
+              "en": "Silky Gold Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Special Edition",
@@ -2403,7 +3110,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2419,7 +3131,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1650,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2469,7 +3186,26 @@
             "power_back_door": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S",
@@ -2488,7 +3224,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1590,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2504,7 +3245,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2570,7 +3316,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Smart Edition",
@@ -2589,7 +3354,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2605,7 +3375,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1650,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2655,7 +3430,50 @@
             "power_back_door": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "シルキーゴールドマイカメタリック",
+              "en": "Silky Gold Mica Metallic"
+            }
+          ]
         },
         {
           "name": "S G Edition",
@@ -2674,7 +3492,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2690,7 +3513,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-ZRR75W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2748,7 +3576,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X G Edition",
@@ -2767,7 +3614,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1590,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2783,7 +3635,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2833,7 +3690,30 @@
             "power_back_door": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si",
@@ -2852,7 +3732,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2868,7 +3753,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2938,7 +3828,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si Raysh",
@@ -2957,7 +3866,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2973,7 +3887,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3023,7 +3942,26 @@
             "power_back_door": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S G’s",
@@ -3037,7 +3975,12 @@
               "powerKw": 116.2,
               "torqueNm": 196,
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3103,7 +4046,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -3122,7 +4084,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1590,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3138,7 +4105,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR75G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3204,7 +4176,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "シルキーゴールドマイカメタリック",
+              "en": "Silky Gold Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si G’s",
@@ -3218,7 +4221,12 @@
               "powerKw": 116.2,
               "torqueNm": 196,
               "weightKg": 1610,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3288,7 +4296,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si G’s Version Edge",
@@ -3302,7 +4329,12 @@
               "powerKw": 116.2,
               "torqueNm": 196,
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR70W"
+              ],
+              "tyreFront": "215/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3372,7 +4404,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [
@@ -3700,7 +4751,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1560,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3716,7 +4772,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1640,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3770,7 +4831,34 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -3789,7 +4877,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80G",
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3805,7 +4899,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1650,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85G",
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3859,7 +4959,35 @@
             },
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Delight Plus",
@@ -3877,7 +5005,12 @@
                 "kmpl": 16,
                 "mode": "JC08"
               },
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3892,7 +5025,12 @@
                 "kmpl": 15,
                 "mode": "JC08"
               },
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3958,7 +5096,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Multi Utility",
@@ -3973,7 +5130,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRR80G",
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -3985,7 +5148,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRR85G",
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4039,7 +5208,47 @@
             },
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si",
@@ -4058,7 +5267,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80W",
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -4074,7 +5289,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85W",
+                "DBA-ZRR85W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -4132,7 +5353,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -4151,7 +5401,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1570,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80G",
+                "DBA-ZRR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -4167,7 +5423,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1660,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85G",
+                "DBA-ZRR85G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4225,7 +5487,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si WxB",
@@ -4244,7 +5534,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -4260,7 +5555,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR85W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -4306,7 +5606,28 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si WxBIII",
@@ -4325,7 +5646,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1610,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -4341,7 +5667,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -4387,7 +5718,48 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si WxBII",
@@ -4406,7 +5778,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1610,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80W",
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -4422,7 +5800,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR85W",
+                "DBA-ZRR85W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -4468,7 +5852,48 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si Multi Utility",
@@ -4483,7 +5908,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRR80W",
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -4495,7 +5926,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRR85W",
+                "DBA-ZRR85W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -4553,7 +5990,48 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si WxBII Multi Utility",
@@ -4568,7 +6046,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRR80W",
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -4580,7 +6064,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRR85W",
+                "DBA-ZRR85W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -4626,7 +6116,48 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si G's",
@@ -4640,7 +6171,12 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "215/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4686,7 +6222,30 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Si GR Sport",
@@ -4700,7 +6259,13 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-ZRR80W",
+                "DBA-ZRR80W"
+              ],
+              "tyreFront": "215/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4742,7 +6307,48 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid X",
@@ -4760,7 +6366,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80G",
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4810,7 +6422,35 @@
             },
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid X Delight Plus",
@@ -4827,7 +6467,12 @@
                 "kmpl": 23.8,
                 "mode": "JC08"
               },
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4873,7 +6518,26 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -4891,7 +6555,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80G",
+                "DAA-ZWR80G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -4937,7 +6607,35 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Si",
@@ -4955,7 +6653,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80W",
+                "DAA-ZWR80W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5001,7 +6705,36 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Si WxB",
@@ -5019,7 +6752,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ZWR80W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5065,7 +6803,28 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Si WxBIII",
@@ -5083,7 +6842,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5129,7 +6893,52 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Si WxBII",
@@ -5147,7 +6956,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR80W",
+                "DAA-ZWR80W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5193,7 +7008,52 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "オーシャンミントメタリック",
+              "en": "Ocean Mint Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ラグジュアリーホワイトPCシャインガラスF",
+              "en": "Luxury White Pearl Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [
@@ -5537,7 +7397,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -5553,7 +7418,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5597,7 +7467,22 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -5616,7 +7501,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -5632,7 +7522,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5688,7 +7583,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-G",
@@ -5707,7 +7626,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1600,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -5723,7 +7647,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5771,7 +7700,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "グリッターブラックガラスフレーク",
+              "en": "Glitter Black Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z",
@@ -5790,7 +7739,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1640,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -5806,7 +7760,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1700,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5858,7 +7817,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-Z",
@@ -5877,7 +7860,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1650,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA90W"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5893,7 +7881,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1710,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6BA-MZRA95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5941,7 +7934,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "グリッターブラックガラスフレーク",
+              "en": "Glitter Black Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid X",
@@ -5960,7 +7973,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1630,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -5976,7 +7994,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -6020,7 +8043,22 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S-X",
@@ -6039,7 +8077,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1630,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -6055,7 +8098,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -6099,7 +8147,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -6118,7 +8185,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1630,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -6134,7 +8206,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -6190,7 +8267,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z",
@@ -6209,7 +8310,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1670,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -6225,7 +8331,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1710,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -6277,7 +8388,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S-G",
@@ -6296,7 +8431,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1640,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR90W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -6312,7 +8452,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1690,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -6360,7 +8505,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S-Z",
@@ -6379,7 +8543,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR90W"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -6395,7 +8564,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1720,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-ZWR95W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -6443,7 +8617,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "アーバンロック",
+              "en": "Urban Rock"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

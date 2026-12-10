@@ -620,3 +620,25 @@ generations to a script like `manual-batch-17-18.mjs`):
 - Banner: `dansala` image (or `DansalaIcon`) inside `DansalaInfo`, which is
   only rendered when the admin filled in the dansala details.
 - Opening order: moon (0 s) → lanterns (1.2 s) → lamps (3.6 s) → petals.
+
+## Chassis Number Check (branch feature/chassis-lookup)
+
+### Progress (update after every step; a new chat continues from here)
+
+- [ ] Step 1: model codes, tyres, interior, colours added to the grade specs
+- [ ] Step 2: colour codes table + admin page with CSV import
+- [ ] Step 3: public page /[locale]/tools/chassis-check
+
+Notes for the next chat:
+- The Carsensor cache still exists at
+  `C:\Users\KMN IT\AppData\Local\Temp\claude\s\805402220421\scratchpad\cache`
+  (29,157 Toyota pages, 116 slugs). Aqua, Vitz, Yaris, Passo and Fortuner are
+  not in it (they were built from `_all-trims`).
+- Plan for step 1: `scripts/research/enrich-carsensor.mjs` rebuilds the grades
+  in memory from the cache and copies only the new fields into the existing
+  JSON files (grade matched by name, variant by 2WD/4WD), so nothing else in
+  the files changes.
+- Carsensor has: 型式 (model code, e.g. DBA-NZT260), タイヤサイズ 前/後,
+  標準色 / オプション色 (Japanese colour names, no colour codes), 本革シート.
+  It has no interior colour and no seat material other than leather.
+  Dimensions are rounded to 10 mm there, so they stay empty.

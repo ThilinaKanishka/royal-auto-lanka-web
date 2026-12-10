@@ -11,6 +11,7 @@
  * - only the 2WD and 4WD versions of one grade are its variants.
  */
 import { FEATURES, OPTION } from "./features.mjs";
+import { colourEn } from "./colours-ja.mjs";
 
 const JP = /[　-ヿ一-鿿＀-￯]/;
 
@@ -140,7 +141,13 @@ export function buildGrades(trims, { translate, prefix = "" }) {
     };
     // Engine size to the nearest 50 cc: catalogues list the same engine as 1494 and 1496 cc
     const key = [row.en.toLowerCase(), row.doors, row.transmission, row.fuelType, row.engineCc ? Math.round(row.engineCc / 50) : null, row.driveType].join("|");
-    if (seen.has(key)) return;
+    // The same trim in an older facelift period: keep its model code too ("CBA-…" and "DBA-…")
+    if (seen.has(key)) {
+      const kept = seen.get(key);
+      if (t.modelCode && !kept.modelCodes.includes(t.modelCode)) kept.modelCodes.push(t.modelCode);
+      return;
+    }
+    row.modelCodes = t.modelCodes ?? (t.modelCode ? [t.modelCode] : []);
     seen.set(key, row);
     rows.push(row);
   });
@@ -221,6 +228,7 @@ export function buildGrades(trims, { translate, prefix = "" }) {
       seats: t.seats ?? null,
     };
     if (t.dimensions) v.dimensions = t.dimensions;
+    Object.assign(v, sizeFields(t));
     return Object.fromEntries(Object.entries(v).filter(([, x]) => x !== null && x !== undefined));
   };
 
@@ -229,6 +237,7 @@ export function buildGrades(trims, { translate, prefix = "" }) {
     return {
       name: u.name.slice(0, 80),
       variants: [u.two, u.four].filter(Boolean).map((t) => variant(t, Boolean(u.two && u.four))),
+      ...gradeExtras(u.two ?? u.four, u.two ? u.four : null),
       features,
     };
   });
@@ -239,6 +248,43 @@ export function buildGrades(trims, { translate, prefix = "" }) {
   const featureKeys = Object.keys(FEATURES).filter((k) => used.has(k));
   for (const g of grades) g.features = Object.fromEntries(featureKeys.map((k) => [k, g.features[k] ?? null]));
   return { grades, featureKeys, problems };
+}
+
+/** Rim diameter in inches from a tyre size: "185/70R14" → 14, "7.00R16-12PR" → 16, "6.50-16" → 16. */
+export function wheelInches(tyre) {
+  const t = String(tyre ?? "");
+  const m = t.match(/Z?R(\d{2})(?!\d)/) ?? t.match(/^\d+(?:\.\d+)?-(\d{2})(?!\d)/);
+  return m ? Number(m[1]) : null;
+}
+
+/** Model codes, tyres and wheel sizes of one variant (rear only when it differs). */
+export function sizeFields(t) {
+  const out = {};
+  if (t.modelCodes?.length) out.modelCodes = t.modelCodes;
+  if (t.tyreFront) {
+    out.tyreFront = t.tyreFront;
+    out.wheelSize = wheelInches(t.tyreFront);
+    if (t.tyreRear && t.tyreRear !== t.tyreFront) {
+      out.tyreRear = t.tyreRear;
+      const r = wheelInches(t.tyreRear);
+      if (r !== out.wheelSize) out.wheelSizeRear = r;
+    }
+  }
+  return Object.fromEntries(Object.entries(out).filter(([, x]) => x !== null && x !== undefined));
+}
+
+export const LEATHER = { en: "Leather", si: "සම්", ta: "தோல்" };
+
+/** Seat material (only when the catalogue lists leather seats as standard) and body colours of a grade. */
+export function gradeExtras(main, other) {
+  const out = {};
+  if (main.leather === true) out.interior = { seatMaterial: LEATHER };
+  const colours = [];
+  for (const c of [...(main.colours ?? []), ...(other?.colours ?? [])]) {
+    if (!colours.some((x) => x.ja === c.ja)) colours.push({ ja: c.ja, en: colourEn(c.ja), ...(c.option ? { option: true } : {}) });
+  }
+  if (colours.length) out.colours = colours;
+  return out;
 }
 
 /** The generation's feature list for the spec file. */
