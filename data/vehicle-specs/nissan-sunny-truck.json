@@ -1,0 +1,91 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Sunny Truck",
+  "tagline": {
+    "en": "Small, simple pickup truck",
+    "si": "කුඩා, සරල පිකප් ට්‍රක් රථය",
+    "ta": "சிறிய, எளிமையான பிக்கப் டிரக்"
+  },
+  "generations": [
+    {
+      "code": "B120",
+      "chassisCodes": [
+        "B120",
+        "B122",
+        "GB122"
+      ],
+      "localName": "B122",
+      "productionStart": 1971,
+      "productionEnd": 1994,
+      "bodyType": "pickup",
+      "features": [],
+      "grades": [
+        {
+          "name": "Standard",
+          "variants": [
+            {
+              "engineCode": "A12",
+              "engineCc": 1171,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 50,
+              "torqueNm": 95,
+              "seats": 2
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Deluxe",
+          "variants": [
+            {
+              "engineCode": "A12",
+              "engineCc": 1171,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 83,
+              "weightKg": 720,
+              "seats": 2
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "Long Body Deluxe",
+          "variants": [
+            {
+              "engineCode": "A12",
+              "engineCc": 1171,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 83,
+              "weightKg": 730,
+              "seats": 2
+            }
+          ],
+          "features": {}
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1983_Datsun_1200_(B120)_utility_(23968716922).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Jeremy from Sydney, Australia / Wikimedia Commons",
+          "license": "CC BY 2.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1971-1977_Datsun_Sunny_Truck_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ]
+    }
+  ]
+}

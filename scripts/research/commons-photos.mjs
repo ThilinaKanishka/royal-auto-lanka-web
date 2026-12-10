@@ -6,13 +6,13 @@
  *
  *   node scripts/research/commons-photos.mjs toyota-allion [toyota-… ]
  *
- * Hints in scripts/research/toyota-models.mjs: "commons": ["Toyota Allion
+ * Hints in scripts/research/toyota-models.mjs and nissan-models.mjs: "commons": ["Toyota Allion
  * (T260)"] on a generation chooses its categories by hand; "aliases":
  * ["Yaris"] on a model also searches its export names.
  */
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { MODELS } from "./toyota-models.mjs";
+import { MODELS } from "./models.mjs";
 
 const API = "https://commons.wikimedia.org/w/api.php";
 const UA = "VehicleSpecsResearch/1.0 (one-off research script)";
@@ -68,7 +68,7 @@ const LICENCE_OK = /^(CC BY(-SA)? \d(\.\d)?( [a-z]{2})?|CC BY(-SA)?|CC0|Public d
 const LICENCE_BAD = /NC|ND|GFDL only|fair use/i;
 
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const brandName = (name) => (/^(Daihatsu|Lexus|Subaru)\b/i.test(name) ? name : `Toyota ${name}`);
+const brandName = (name) => (/^(Daihatsu|Lexus|Subaru|Nissan|Datsun|Infiniti)\b/i.test(name) ? name : `Toyota ${name}`);
 
 /** Codes that identify the generation in a file or category name: XP90, NCP91, KSP90… */
 const genCodes = (gen) => [gen.code, ...(gen.chassisCodes ?? []), gen.localName].filter(Boolean).map(norm);
@@ -204,7 +204,7 @@ if (process.argv[1]?.endsWith("commons-photos.mjs")) {
     const file = path.join(DIR, `${name}.json`);
     const data = JSON.parse(await readFile(file, "utf8"));
     const cfg = MODELS.find((m) => m.file === name);
-    const models = [data.model, ...(cfg?.aliases ?? ALIASES[data.model] ?? [])];
+    const models = [data.model, ...(cfg?.aliases ?? ALIASES[data.model] ?? [])].map((m) => (data.brand === "Toyota" || /^(Nissan|Datsun|Infiniti) /.test(m) ? m : `${data.brand} ${m}`));
     for (const g of data.generations) {
       if (g.images?.length) {
         console.log(`${name} ${g.code}: has ${g.images.length} photos, kept`);

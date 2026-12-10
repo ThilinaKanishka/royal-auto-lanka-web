@@ -1,0 +1,6327 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Bluebird",
+  "tagline": {
+    "en": "Comfortable mid-size sedan",
+    "si": "සුවපහසු මධ්‍යම ප්‍රමාණයේ සෙඩාන් රථය",
+    "ta": "வசதியான நடுத்தர செடான்"
+  },
+  "generations": [
+    {
+      "code": "U12",
+      "chassisCodes": [
+        "ENU12",
+        "EU12",
+        "HNU12",
+        "HU12",
+        "RNU12",
+        "RU12",
+        "SU12",
+        "U12"
+      ],
+      "localName": "RU12",
+      "productionStart": 1987,
+      "productionEnd": 1991,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.6 LE",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 990,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 SE Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 SE Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 FE Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 FE Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 XE Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 XE Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 XE Saloon F (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 XE Saloon F 30th Anniversary Edition (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 XE Saloon F (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 XE Saloon F 30th Anniversary Edition (3AT)",
+          "variants": [
+            {
+              "engineCode": "CA16S",
+              "engineCc": 1598,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 123,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE Saloon (5MT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE Saloon (4AT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon F (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE ATTESA F 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon F 30th Anniversary Edition (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon F (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE ATTESA F 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon F 30th Anniversary Edition (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS (5MT, CA18i)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18DE",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 159,
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon (5MT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS (4AT, CA18i)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1080,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18DE",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 99.3,
+              "torqueNm": 159,
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Super Select (5MT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon (4AT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE ATTESA 4WD (5MT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Super Select (4AT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE ATTESA 4WD (4AT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Twin Cam SSS (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA18DE",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 159,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Twin Cam SSS (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA18DE",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 159,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE ATTESA 4WD (5MT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Twin Cam Super Select (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA18DE",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 159,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE ATTESA 4WD (4AT, CA18i)",
+          "variants": [
+            {
+              "engineCode": "CA18i",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 142,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Twin Cam Super Select (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA18DE",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 99.3,
+              "torqueNm": 159,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS ATTESA Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA18DET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 226,
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": true,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS-R 4WD",
+          "variants": [
+            {
+              "engineCode": "CA18DET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 136.1,
+              "torqueNm": 240,
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": false,
+            "cruise_control": false,
+            "alloy_wheels": true,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS ATTESA Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA18DET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 128.7,
+              "torqueNm": 226,
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": true,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE Saloon (5MT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE Saloon (4AT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 FE Saloon (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon (5MT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS (5MT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE ATTESA 4WD (5MT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Super Select (5MT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 FE Saloon (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE Saloon (4AT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS (4AT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS-X II (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 FE Saloon SV (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 FE ATTESA 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SE ATTESA 4WD (4AT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 Super Select (4AT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 SSS-X II (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 FE Saloon SV (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 FE ATTESA 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE ATTESA 4WD (5MT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.8 XE ATTESA 4WD (4AT, SR18Di)",
+          "variants": [
+            {
+              "engineCode": "SR18Di",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 150,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSS (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSS (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 Super Select (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS ATTESA V 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 Super Select (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS ATTESA V 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSS ATTESA X 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSS ATTESA X 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 103,
+              "torqueNm": 178,
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSS ATTESA Limited 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DET",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 150.8,
+              "torqueNm": 275,
+              "weightKg": 1320,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": true,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SSS ATTESA Limited 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DET",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 150.8,
+              "torqueNm": 275,
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": true,
+            "power_windows": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 FE Saloon SV Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 FE Saloon SV Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SE Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 SE Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 FE Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 FE Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 XE Saloon Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 XE Saloon Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 XE Saloon F Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 XE Saloon F 30th Anniversary Edition Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 XE Saloon F Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 XE Saloon F 30th Anniversary Edition Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 127,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "abs": false,
+            "power_windows": true,
+            "cruise_control": false,
+            "alloy_wheels": false,
+            "sunroof": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_Hardtop_1800_SSS%E3%83%BBX-II_(E-EU12)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_Hardtop_1800_SSS%E3%83%BBX-II_(E-EU12)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "code": "U13",
+      "chassisCodes": [
+        "ENU13",
+        "EU13",
+        "HNU13",
+        "HU13",
+        "PU13",
+        "SNU13",
+        "SU13",
+        "U13"
+      ],
+      "localName": "EU13",
+      "productionStart": 1991,
+      "productionEnd": 1995,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "EEX (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA16DS",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "EEX (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA16DS",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 71.3,
+              "torqueNm": 132,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Business (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Business (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "SSS (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 11.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "SSS-V (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SSS (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 9.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "SSS-V (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SSS-G (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SSS-G S Limited Type II (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SSS-G (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SSS-G S Limited Type II (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SSS-G S Limited Type I",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "airbag_passenger": false,
+            "abs": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SSS Limited ATTESA 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DET",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 154.5,
+              "torqueNm": 275,
+              "fuelEconomy": {
+                "kmpl": 9.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1380,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SSS Limited ATTESA 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DET",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 154.5,
+              "torqueNm": 275,
+              "fuelEconomy": {
+                "kmpl": 7.9,
+                "mode": "10-15"
+              },
+              "weightKg": 1410,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SSS-Z",
+          "variants": [
+            {
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 110.3,
+              "torqueNm": 211,
+              "fuelEconomy": {
+                "kmpl": 9.9,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "EEX-L Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1210,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "EEX-L Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Bluebird_(U13)_SSS_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: M.rJirapat / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Bluebird_(U13)_SSS_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: M.rJirapat / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "U14",
+      "chassisCodes": [
+        "ENU14",
+        "EU14",
+        "HNU14",
+        "HU14",
+        "QU14",
+        "SU14"
+      ],
+      "localName": "HU14",
+      "productionStart": 1996,
+      "productionEnd": 2001,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.8 FE (5MT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Eprise (5MT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 FE (4AT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 L 40th Anniversary (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Eprise (4AT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 SSS-X II (5MT)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Le Grand (5MT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 L 40th Anniversary (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 SSS (5MT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS-X II (4AT)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Le Grand (4AT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS (4AT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 Le Grand (CVT, QG18DD)",
+          "variants": [
+            {
+              "engineCode": "QG18DD",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 95.6,
+              "torqueNm": 174,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS S Selection (5MT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS (CVT, QG18DD)",
+          "variants": [
+            {
+              "engineCode": "QG18DD",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 95.6,
+              "torqueNm": 174,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS S Selection (4AT, QG18DE)",
+          "variants": [
+            {
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 161,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 FE (5MT, SR18DE)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 XE (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Eprise (5MT, SR18DE)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 FE (4AT, SR18DE)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 XE (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Eprise (4AT, SR18DE)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 Le Grand (5MT, SR18DE)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS (5MT, SR18DE)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 Le Grand (4AT, SR18DE)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS Navi Selection (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": true
+          }
+        },
+        {
+          "name": "1.8 SSS (4AT, SR18DE)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS Navi Selection (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": true
+          }
+        },
+        {
+          "name": "1.8 SSS ATTESA X II 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 SSS ATTESA X II 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "1.8 SSS S Selection (5MT, SR18DE)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 SSS S Selection (4AT, SR18DE)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 13.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 91.9,
+              "torqueNm": 157,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS Navi Selection (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": true
+          }
+        },
+        {
+          "name": "2.0 Le Grand (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 Le Grand (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 L 40th Anniversary (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 SSS (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS (CVT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS Navi Selection (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": true
+          }
+        },
+        {
+          "name": "2.0 Le Grand (CVT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1250,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS S Selection (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 L 40th Anniversary (CVT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 SSS S Selection (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 10,
+                "mode": "10-15"
+              },
+              "weightKg": 1370,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS S Selection (CVT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS-Z",
+          "variants": [
+            {
+              "engineCode": "SR20VE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 196,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 110.3,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 13.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 SSS Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 110.3,
+              "torqueNm": 186,
+              "fuelEconomy": {
+                "kmpl": 11.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 XE Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1210,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 Diesel Eprise (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD20E",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 XE Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 Diesel Eprise (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20E",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "2.0 Le Grand Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 Le Grand Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": false,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_2.0_SSS_(HU14)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Bluebird_SSS_(U14)_rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ]
+    }
+  ]
+}

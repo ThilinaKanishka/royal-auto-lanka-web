@@ -1,6 +1,6 @@
 /**
  * Research helper: builds data/vehicle-specs/<file>.json for models in
- * scripts/research/toyota-models.mjs from cached Carsensor pages, with the
+ * scripts/research/toyota-models.mjs and nissan-models.mjs from cached Carsensor pages, with the
  * grades rule (every trim the maker sold is a grade; only 2WD / 4WD versions
  * are variants). Photos, price, pros and cons already in a file are kept.
  *
@@ -11,7 +11,7 @@ import path from "node:path";
 import { parseTrimPage } from "./carsensor-parse.mjs";
 import { buildGrades, featureList, translator } from "./grades.mjs";
 import { NAMES_JA, SKIP_TRIM } from "./names-ja.mjs";
-import { MODELS } from "./toyota-models.mjs";
+import { MODELS } from "./models.mjs";
 
 const [cacheDir, ...wanted] = process.argv.slice(2);
 const OUT = path.join(process.cwd(), "data", "vehicle-specs");
@@ -116,7 +116,7 @@ export async function buildModel(cfg) {
 for (const name of wanted) {
   const cfg = MODELS.find((m) => m.file === name);
   if (!cfg) {
-    console.error(`No model "${name}" in toyota-models.mjs`);
+    console.error(`No model "${name}" in toyota-models.mjs or nissan-models.mjs`);
     problems++;
     continue;
   }

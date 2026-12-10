@@ -1,0 +1,61 @@
+/**
+ * Research helper: the Nissan models in data/vehicle-specs/ built from
+ * Carsensor catalogue pages (same format as toyota-models.mjs). Several pages
+ * can make one generation; `prefix` then goes in front of their grade names.
+ * `localName` is the name used in Sri Lanka (Sunny FB13–FB15).
+ * `commons`: Wikimedia Commons category names for the photos (optional).
+ */
+const t = (en, si, ta) => ({ en, si, ta });
+const nissan = { maker: "nissan", brand: "Nissan" };
+
+export const MODELS = [
+  // ---------------------------------------------------------------- Batch 1
+  {
+    ...nissan,
+    file: "nissan-sunny",
+    model: "Sunny",
+    tagline: t("Simple, reliable family sedan", "සරල, විශ්වාසදායක පවුලේ සෙඩාන් රථය", "எளிமையான, நம்பகமான குடும்ப செடான்"),
+    gens: [
+      { code: "B13", src: ["sunny/F001"], bodyType: "sedan", localName: "FB13" },
+      { code: "B14", src: ["sunny/F002"], bodyType: "sedan", localName: "FB14" },
+      { code: "B15", src: ["sunny/F003"], bodyType: "sedan", localName: "FB15" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-sunny-truck",
+    model: "Sunny Truck",
+    tagline: t("Small, simple pickup truck", "කුඩා, සරල පිකප් ට්‍රක් රථය", "சிறிய, எளிமையான பிக்கப் டிரக்"),
+    gens: [{ code: "B120", src: ["sunny_track/F002"], bodyType: "pickup", localName: "B122", commons: ["Nissan Sunny Truck", "Datsun Sunny Truck B120", "Datsun Sunny (B120) pickup truck"] }],
+  },
+  {
+    ...nissan,
+    file: "nissan-bluebird",
+    model: "Bluebird",
+    tagline: t("Comfortable mid-size sedan", "සුවපහසු මධ්‍යම ප්‍රමාණයේ සෙඩාන් රථය", "வசதியான நடுத்தர செடான்"),
+    gens: [
+      { code: "U12", src: ["bluebird/F001"], bodyType: "sedan" },
+      { code: "U13", src: ["bluebird/F002"], bodyType: "sedan" },
+      { code: "U14", src: ["bluebird/F003"], bodyType: "sedan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-bluebird-sylphy",
+    model: "Bluebird Sylphy",
+    tagline: t("Roomy, comfortable compact sedan", "ඉඩකඩ සහිත, සුවපහසු සංයුක්ත සෙඩාන් රථය", "இடவசதியான, வசதியான சிறிய செடான்"),
+    aliases: ["Sylphy"],
+    gens: [
+      { code: "G10", src: ["bluebird_sylphy/F001"], bodyType: "sedan" },
+      { code: "G11", src: ["bluebird_sylphy/F002"], bodyType: "sedan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-sylphy",
+    model: "Sylphy",
+    tagline: t("Spacious family sedan", "ඉඩකඩ සහිත පවුලේ සෙඩාන් රථය", "இடவசதியான குடும்ப செடான்"),
+    aliases: ["Sentra"],
+    gens: [{ code: "B17", src: ["sylphy/F001"], bodyType: "sedan" }],
+  },
+];

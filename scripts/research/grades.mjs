@@ -104,8 +104,9 @@ function splitSuffix(name) {
   return { base: base.replace(/\s+/g, " ").trim(), doors, trans };
 }
 
-// "4WD", "E-Four", "E-Four advanced", "i-Four", "Four": the words that say a trim is the 4WD one
-const FOUR_WD = /\s*\b(?:Full-time\s+|Part-time\s+)?4WD\b|\s*\b(?:[iE]-)?Four(?:\s+advanced)?(?=\s|$)/gi;
+// "4WD", "E-Four", "E-Four advanced", "i-Four", "Four", Nissan's "ATTESA" and
+// "e-4ORCE": the words that say a trim is the 4WD one
+const FOUR_WD = /\s*\b(?:Full-time\s+|Part-time\s+)?4WD\b|\s*\b(?:[iE]-)?Four(?:\s+advanced)?(?=\s|$)|\s*\bATTESA(?:\s+E-TS)?(?=\s|$)|\s*\be-4ORCE(?=\s|$)/gi;
 const driveless = (s) => s.replace(FOUR_WD, " ").replace(/\s+/g, " ").trim();
 
 /** First number of "1.5 X" style names: the engine size in the name, if any. */
