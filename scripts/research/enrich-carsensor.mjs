@@ -34,6 +34,20 @@ export const EXTRA = [
 const VARIANT_KEYS = ["modelCodes", "tyreFront", "tyreRear", "wheelSize", "wheelSizeRear"];
 const norm = (s) => s.toLowerCase().replace(/\s+/g, " ").trim();
 
+/** Same words in any order: "Athlete 2.0-T" = "2.0 Athlete -T". */
+const words = (s) => norm(s).replace(/-/g, " -").split(" ").filter(Boolean).sort().join(" ");
+const noCc = (s) => norm(s).replace(/^\d\.\d\s+/, "");
+
+/** The built grade for a grade in the file: exact name, then same words, then the name without the engine size; only a single match counts. */
+function findGrade(built, name) {
+  for (const key of [norm, words, noCc]) {
+    const hits = built.filter((g) => key(g.name) === key(name));
+    if (hits.length === 1) return hits[0];
+    if (hits.length > 1) return null;
+  }
+  return null;
+}
+
 let totalGrades = 0;
 let matchedGrades = 0;
 const list = wanted.length ? wanted : [...MODELS.map((m) => m.file), ...EXTRA.map((m) => m.file)];
@@ -58,7 +72,7 @@ for (const name of list) {
     const src = built.generations.find((g) => g.code === gen.code);
     for (const grade of gen.grades ?? []) {
       totalGrades++;
-      const s = src?.grades.find((g) => norm(g.name) === norm(grade.name));
+      const s = src && findGrade(src.grades, grade.name);
       if (!s) {
         missing.push(`${gen.code} ${grade.name}`);
         continue;
