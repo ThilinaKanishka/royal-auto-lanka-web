@@ -447,3 +447,91 @@ generations to a script like `manual-batch-17-18.mjs`):
 7. Before an import, check Docker Desktop is running (`docker ps`); right
    after it starts, the first import can fail with "Could not query the
    database for the schema cache": wait a minute and run it again.
+
+#### Nissan
+
+Made the same way as Toyota, with the same grades rule. The model list is
+`scripts/research/nissan-models.mjs` (`models.mjs` joins it to the Toyota
+list for `build-carsensor.mjs` and `commons-photos.mjs`). Carsensor's Nissan
+pages are cached under `nissan/` in the same cache folder as Toyota.
+
+- **Tool changes:** 4WD trims named "ATTESA" or "e-4ORCE" are paired with
+  the 2WD trim of the same name, like "Four" (e.g. Sunny "1.8 SSS" and
+  "1.8 SSS ATTESA 4WD" are one grade with a 2WD and a 4WD variant). Nissan's
+  welfare conversions (Life Care Vehicle, Anshante, Chair Cab, Driving
+  Helper, transfer types, "Mighty Grip" driver grip) are left out like Welcab.
+  The photo script searches "Nissan <model>" for Nissan files.
+- **Sri Lankan names:** Sunny B13 / B14 / B15 have `localName` FB13 / FB14 /
+  FB15. FB11 and FB12 (B11 / B12, 1981–1990) are not on Carsensor and come
+  in hand-researched batch 13.
+- Batch 1 (Sunny B13 / B14 / B15, Sunny Truck B120, Bluebird U12 / U13 /
+  U14, Bluebird Sylphy G10 / G11, Sylphy B17): built and imported as "Needs
+  review" (checked: 5 files, 10 generations, 318 grades). All have Commons
+  photos.
+- Batch 2 (Pulsar N14 / N15, Presea R10 / R11, Tiida C11, Tiida Latio C11,
+  Latio N17): built and imported as "Needs review" (checked: 5 files, 7
+  generations, 216 grades). All have Commons photos; Tiida Latio's are from
+  "Nissan Tiida (C11) sedan", with the front photo chosen by hand (the
+  automatic pick was a street scene). Pulsar N14 joins the
+  hatchback and sedan pages (doors in the name tell them apart); N15 joins
+  the sedan and the Pulsar Serie hatchback ("Serie …" grades). Latio N17 is
+  the car sold as Sunny N17 / Almera / Versa abroad.
+- Names to check (spelling not confirmed from a Nissan source): Bluebird
+  "Eprise" (エプリース), Sunny "Splend" (スプレンド), Presea "Refina"
+  (レフィナ), Pulsar Serie "Lezzo" (レッツォ).
+- Commons and the import's photo downloads can answer "too many requests":
+  wait a few minutes and run the import again (it only fetches what failed).
+
+#### Nissan: what is left
+
+Done so far: batches 1–2. Left, in this order (2 batches per session; after
+each session import, run `check-db.mts`, commit, push and update this list).
+Carsensor addresses are in brackets.
+
+3. March K10 / K11 / K12 / K13 (`march` F001–F004); Note E11 / E12 / E13
+   (`note` F001–F003) and Note Aura (`noteaura`); Leaf ZE0 / ZE1 / 2025–
+   (`leaf` F001–F003); Dayz (`dayz` F001–F002); Dayz Roox (`dayz_roox`);
+   Roox (`roox` F001–F003).
+4. Wingroad Y10 / Y11 / Y12 (`wingroad`); AD / AD Wagon / AD Van Y10 / Y11 /
+   Y12 (`ad_van`, `ad_wagon`, `ad`, `ad_expert`, `nv150_ad`); Avenir W10 /
+   W11 (`avenir`); Primera P10 / P11 / P12 (`primera`, `primera_wgn`,
+   `primera_camino`); Cefiro A31 / A32 / A33 (`cefiro`, `cefiro_wgn`).
+5. Laurel C33 / C34 / C35 (`laurel`); Cedric and Gloria Y31 / Y32 / Y33 /
+   Y34 (`cedric`, `cedric_sedan`, `gloria`, `gloria_sedan`; the Y31 sedan
+   page runs to 2014); Maxima J30 (`maxima`); Teana J31 / J32 / J33 (`teana`).
+6. Skyline R32 / R33 / R34 / V35 / V36 / V37 (`skyline`, `skyline_coupe`);
+   Silvia S13 / S14 / S15 (`silvia`); Fairlady Z Z31 / Z32 / Z33 / Z34 / RZ34
+   (`fairlady_z`).
+7. Vanette (`vanette`, `vanette_track`, `nv200_vanette`, `nv200_vanette_van`;
+   check the chassis codes to name the generations); Largo GC22 / W30
+   (`vanette_largo`, `largo`); Prairie M11, Prairie Joy, Prairie Liberty,
+   Liberty (`prairie`, `prairie_joy`, `prairie_liberty`, `liberty`); Lafesta
+   B30 and Highway Star (`lafesta`, `lafesta_highwaystar`).
+8. Caravan / Urvan E24 / E25 / E26 (`caravan` F001–F003, `caravan_coach`,
+   `caravan_wagon`, `nv350_caravan`, `nv350_caravan_wagon`,
+   `nv350_caravan_migrobus`); Homy E24 (`homy`, `homy_coach`); Serena C23 /
+   C24 / C25 / C26 / C27 / C28 (`serena` F001–F006, `vanette_serena`,
+   `serena_cargo`).
+9. Elgrand E50 / E51 / E52 / E53 (`elgrand` F001–F004); Presage U30 / U31
+   (`presage`); Bassara (`bassara`).
+10. Safari / Patrol Y60 / Y61 (`safari`); Terrano WD21 / R50 (`terrano`,
+    `terrano_regulus`); Mistral (`mistral`); X-Trail T30 / T31 / T32 / T33
+    (`x-trail` F001–F004).
+11. Murano Z50 / Z51 (`murano`); Dualis J10 (`dualis`); Juke F15 (`juke`);
+    Kicks P15 and 2026– (`kix` F002–F003; F001 is the 2008–2012 Kix kei car);
+    Datsun truck D21 / D22 (`datsun`).
+12. Also common in Sri Lanka: Atlas (`atlas`, one page since 1991: split by
+    chassis code like Dyna), Cube (`cube`, `cube_3`), Clipper / NV100 Clipper
+    (`clipper`, `nv100_clipper`), Fuga (`fuga`), Stagea (`stagea`), Lucino
+    (`lucino`), Moco (`moco`), Otti (`otti`), Sakura (`sakura`), Ariya
+    (`ariya`).
+13. Hand-researched (before Carsensor's catalogue): Sunny B11 (FB11) / B12
+    (FB12), Bluebird 910 / U11, Skyline R30 / R31, Silvia S12, Laurel C32,
+    Cedric / Gloria Y30, Prairie M10, Vanette C120.
+14. Hand-researched (not sold in Japan or before 1987): Patrol 160 / 260 /
+    Y62, Pathfinder, Datsun 620 / 720, Navara D21 / D22 / D40 / D23.
+15. Hand-researched: Sentra, Almera, Maxima outside Japan, Urvan (export),
+    Qashqai, Civilian bus (Carsensor lists no generations).
+16. Final: import everything, `check-db.mts` on every Nissan file, print the
+    table (model, generation, years, grades, photos) and the list of what was
+    not found.
