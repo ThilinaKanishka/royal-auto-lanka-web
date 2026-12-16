@@ -207,7 +207,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-TB17"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -230,7 +235,35 @@
             "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ディープアイリスグレーパールメタリック",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -248,7 +281,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-TB17"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -271,7 +309,35 @@
             "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ディープアイリスグレーパールメタリック",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -289,7 +355,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-TB17"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -312,7 +383,35 @@
             "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ディープアイリスグレーパールメタリック",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring",
@@ -326,7 +425,12 @@
               "powerKw": 96.4,
               "torqueNm": 174,
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-TB17"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -349,7 +453,26 @@
             "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Le Grand",
@@ -367,7 +490,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-TB17"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -390,7 +518,29 @@
             "front_fog_lamps": true,
             "privacy_glass": true,
             "rear_spoiler": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": null,
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

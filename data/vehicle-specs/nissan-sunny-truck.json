@@ -32,7 +32,13 @@
               "driveType": "2wd",
               "powerKw": 50,
               "torqueNm": 95,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "B120"
+              ],
+              "tyreFront": "5.00-12-4PRUT",
+              "tyreRear": "5.00-12-8PRUT",
+              "wheelSize": 12
             }
           ],
           "features": {}
@@ -49,10 +55,33 @@
               "powerKw": 38.2,
               "torqueNm": 83,
               "weightKg": 720,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "R-B122"
+              ],
+              "tyreFront": "155/R12-6PRLT",
+              "wheelSize": 12
             }
           ],
-          "features": {}
+          "features": {},
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブルー",
+              "en": "Blue"
+            },
+            {
+              "ja": "ダークイエロー",
+              "en": "Dark Yellow"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            }
+          ]
         },
         {
           "name": "Long Body Deluxe",
@@ -66,10 +95,33 @@
               "powerKw": 38.2,
               "torqueNm": 83,
               "weightKg": 730,
-              "seats": 2
+              "seats": 2,
+              "modelCodes": [
+                "R-GB122"
+              ],
+              "tyreFront": "155/R12-6PRLT",
+              "wheelSize": 12
             }
           ],
-          "features": {}
+          "features": {},
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブルー",
+              "en": "Blue"
+            },
+            {
+              "ja": "ダークイエロー",
+              "en": "Dark Yellow"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            }
+          ]
         }
       ],
       "images": [
