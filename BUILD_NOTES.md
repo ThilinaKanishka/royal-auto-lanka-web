@@ -197,7 +197,11 @@ This replaces the Phase 3 model and grade tables.
   status. Only Published ones show on the website, and a grade shows only when
   its generation and model are published too. New and imported data starts as
   Needs review. The admin dashboard lists it, and "Publish" there publishes the
-  generation with all its grades (and the model, if needed).
+  generation with all its grades (and the model, if needed). The import never
+  changes the status of an item that already exists (a published item stays
+  published; the import lists the published items it changed). In Models &
+  grades, each brand has a **Publish all** button that publishes all of the
+  brand's models, generations and grades, after a popup with the count.
 - **Feature keys** (`abs`, `airbags`, `navigation`…) line up features across
   generations in Vehicle comparison. Use the same key for the same feature
   everywhere. The key is made from the English name when a feature is added in

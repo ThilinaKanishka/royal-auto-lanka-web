@@ -622,3 +622,63 @@ export async function publishModelAll(id: string): Promise<Result> {
   if (error) return fail(error.message);
   return done("Published: the model with all its generations and grades.");
 }
+
+/** Ids of a brand's models and generations (generations read in pages, so large brands are complete). */
+async function brandTree(db: Awaited<ReturnType<typeof createSessionClient>>, brandId: string) {
+  const { data: models, error } = await db.from("car_models").select("id").eq("brand_id", brandId);
+  if (error) throw new Error(error.message);
+  const modelIds = (models ?? []).map((m) => m.id as string);
+  const genIds: string[] = [];
+  for (let i = 0; i < modelIds.length; i += 100) {
+    const { data, error: e } = await db.from("car_generations").select("id").in("model_id", modelIds.slice(i, i + 100));
+    if (e) throw new Error(e.message);
+    genIds.push(...(data ?? []).map((g) => g.id as string));
+  }
+  return { modelIds, genIds };
+}
+
+const chunks = <T,>(list: T[], size = 100) => Array.from({ length: Math.ceil(list.length / size) }, (_, i) => list.slice(i * size, i * size + size));
+
+/** How many of a brand's models, generations and grades are not published yet (for the "Publish all" popup). */
+export async function brandPublishCount(brandId: string): Promise<Result & { models?: number; generations?: number; grades?: number }> {
+  await requireAdmin();
+  if (!isUuid(brandId)) return fail("Invalid brand");
+  const db = await createSessionClient();
+  try {
+    const { modelIds, genIds } = await brandTree(db, brandId);
+    const count = async (table: string, column: string, ids: string[]) => {
+      let n = 0;
+      for (const part of chunks(ids)) {
+        const { count: c, error } = await db.from(table).select("id", { count: "exact", head: true }).in(column, part).neq("data_status", "published");
+        if (error) throw new Error(error.message);
+        n += c ?? 0;
+      }
+      return n;
+    };
+    const [models, generations, grades] = await Promise.all([count("car_models", "id", modelIds), count("car_generations", "id", genIds), count("car_grades", "generation_id", genIds)]);
+    return { ok: true, models, generations, grades };
+  } catch (e) {
+    return fail((e as Error).message);
+  }
+}
+
+/** Publishes every model, generation and grade of a brand. */
+export async function publishBrandAll(brandId: string): Promise<Result> {
+  await requireAdmin();
+  if (!isUuid(brandId)) return fail("Invalid brand");
+  const db = await createSessionClient();
+  try {
+    const { modelIds, genIds } = await brandTree(db, brandId);
+    const set = { data_status: "published" };
+    const results = await Promise.all([
+      ...chunks(modelIds).map((ids) => db.from("car_models").update(set).in("id", ids).neq("data_status", "published")),
+      ...chunks(genIds).map((ids) => db.from("car_generations").update(set).in("id", ids).neq("data_status", "published")),
+      ...chunks(genIds).map((ids) => db.from("car_grades").update(set).in("generation_id", ids).neq("data_status", "published")),
+    ]);
+    const error = results.find((r) => r.error)?.error;
+    if (error) return fail(error.message);
+    return done("Published: every model, generation and grade of this brand.");
+  } catch (e) {
+    return fail((e as Error).message);
+  }
+}

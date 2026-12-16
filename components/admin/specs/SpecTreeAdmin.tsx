@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { deleteBrand, saveBrand } from "@/app/admin/actions/specs";
+import { brandPublishCount, deleteBrand, publishBrandAll, saveBrand } from "@/app/admin/actions/specs";
 import type { AdminSpecBrand } from "@/lib/admin/specs";
 import { EmptyState, Notice } from "../ui";
 import { IconEdit, IconPlus, IconSearch, IconTrash } from "../icons";
@@ -12,6 +12,7 @@ import { StatusBadge } from "./SpecControls";
 export default function SpecTreeAdmin({ brands }: { brands: AdminSpecBrand[] }) {
   const router = useRouter();
   const [error, setError] = useState("");
+  const [ok, setOk] = useState("");
   const [pending, start] = useTransition();
   const [newBrand, setNewBrand] = useState("");
   const [renaming, setRenaming] = useState<{ id: string; name: string } | null>(null);
@@ -30,6 +31,23 @@ export default function SpecTreeAdmin({ brands }: { brands: AdminSpecBrand[] }) 
     });
   }
 
+  /** Counts what is not published yet, asks, then publishes the whole brand. */
+  function publishAll(id: string, name: string) {
+    setError("");
+    setOk("");
+    start(async () => {
+      const c = await brandPublishCount(id);
+      if (!c.ok) return setError(c.message ?? "Could not count the items");
+      const total = (c.models ?? 0) + (c.generations ?? 0) + (c.grades ?? 0);
+      if (!total) return setOk(`Everything in ${name} is already published.`);
+      if (!confirm(`Publish all of ${name}?\n\n${total} item(s) will be published:\n${c.models} model(s), ${c.generations} generation(s), ${c.grades} grade(s).\n\nThey will appear on the website.`)) return;
+      const res = await publishBrandAll(id);
+      if (!res.ok) return setError(res.message ?? "Could not publish");
+      setOk(`${name}: ${total} item(s) published.`);
+      router.refresh();
+    });
+  }
+
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
   const shown = brands.map((b) => ({
     ...b,
@@ -40,6 +58,7 @@ export default function SpecTreeAdmin({ brands }: { brands: AdminSpecBrand[] }) 
   return (
     <div className="space-y-6">
       {error && <Notice tone="error">{error}</Notice>}
+      {ok && <Notice tone="ok">{ok}</Notice>}
 
       <div className="flex flex-wrap items-center gap-3">
         <div className="relative min-w-60 flex-1">
@@ -92,6 +111,9 @@ export default function SpecTreeAdmin({ brands }: { brands: AdminSpecBrand[] }) 
               <h2 className="font-display text-lg tracking-[0.08em] uppercase">{b.name}</h2>
             )}
             <div className="flex items-center gap-1">
+              <button type="button" disabled={pending} onClick={() => publishAll(b.id, b.name)} className="btn btn-gold min-h-9 px-3.5 py-1.5 text-xs">
+                <span className="btn-label">Publish all</span>
+              </button>
               <Link href={`/admin/tools/models/new?brand=${b.id}`} className="btn btn-ghost min-h-9 px-3.5 py-1.5 text-xs">
                 <IconPlus width={16} height={16} /> Model
               </Link>
