@@ -109,3 +109,143 @@ MODELS.push(
     gens: [{ code: "N17", src: ["latio/F001"], bodyType: "sedan" }],
   },
 );
+
+// ------------------------------------------------------------------ Batch 3
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-march",
+    model: "March",
+    tagline: t("Small, easy city car", "කුඩා, පහසු නගර රථය", "சிறிய, எளிதான நகர கார்"),
+    aliases: ["Micra"],
+    gens: [
+      { code: "K10", src: ["march/F001"], bodyType: "hatchback" },
+      { code: "K11", src: ["march/F002"], bodyType: "hatchback" },
+      { code: "K12", src: ["march/F003"], bodyType: "hatchback" },
+      { code: "K13", src: ["march/F004"], bodyType: "hatchback" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-note",
+    model: "Note",
+    tagline: t("Roomy compact hatchback, petrol and e-Power", "ඉඩකඩ සහිත සංයුක්ත හැච්බැක්, පෙට්‍රල් සහ e-Power", "இடவசதியான சிறிய ஹேட்ச்பேக், பெட்ரோல் மற்றும் e-Power"),
+    gens: [
+      { code: "E11", src: ["note/F001"], bodyType: "hatchback" },
+      { code: "E12", src: ["note/F002"], bodyType: "hatchback" },
+      { code: "E13", src: ["note/F003"], bodyType: "hatchback" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-note-aura",
+    model: "Note Aura",
+    tagline: t("Premium e-Power compact hatchback", "සුඛෝපභෝගී e-Power සංයුක්ත හැච්බැක්", "பிரீமியம் e-Power சிறிய ஹேட்ச்பேக்"),
+    aliases: ["Note"],
+    gens: [{ code: "FE13", src: ["noteaura/F001"], bodyType: "hatchback" }],
+  },
+  {
+    ...nissan,
+    file: "nissan-leaf",
+    model: "Leaf",
+    tagline: t("Fully electric family car", "සම්පූර්ණ විදුලි පවුලේ රථය", "முழு மின்சார குடும்ப கார்"),
+    gens: [
+      { code: "ZE0", src: ["leaf/F001"], bodyType: "hatchback" },
+      { code: "ZE1", src: ["leaf/F002"], bodyType: "hatchback" },
+      { code: "ZE2", src: ["leaf/F003"], bodyType: "suv" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-dayz",
+    model: "Dayz",
+    tagline: t("Economical kei hatchback", "ඉන්ධන පිරිමැසුම් කේ හැච්බැක්", "எரிபொருள் சிக்கனமான கெய் ஹேட்ச்பேக்"),
+    gens: [
+      { code: "B21W", src: ["dayz/F001"], bodyType: "hatchback" },
+      { code: "B43W", src: ["dayz/F002"], bodyType: "hatchback" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-dayz-roox",
+    model: "Dayz Roox",
+    tagline: t("Tall kei car with sliding doors", "ලිස්සන දොරවල් සහිත උස කේ රථය", "சறுக்கும் கதவுகள் கொண்ட உயரமான கெய் கார்"),
+    aliases: ["Roox"],
+    gens: [{ code: "B21A", src: ["dayz_roox/F001"], bodyType: "minivan" }],
+  },
+  {
+    ...nissan,
+    file: "nissan-roox",
+    model: "Roox",
+    tagline: t("Tall kei car with sliding doors", "ලිස්සන දොරවල් සහිත උස කේ රථය", "சறுக்கும் கதவுகள் கொண்ட உயரமான கெய் கார்"),
+    aliases: ["Dayz Roox"],
+    gens: [
+      { code: "ML21S", src: ["roox/F001"], bodyType: "minivan" },
+      { code: "B44A", src: ["roox/F002"], bodyType: "minivan" },
+      { code: "BB1A", src: ["roox/F003"], bodyType: "minivan" },
+    ],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 4
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-wingroad",
+    model: "Wingroad",
+    tagline: t("Practical family station wagon", "ප්‍රායෝගික පවුලේ ස්ටේෂන් වැගන් රථය", "நடைமுறையான குடும்ப ஸ்டேஷன் வேகன்"),
+    gens: [
+      { code: "Y10", src: ["wingroad/F001"], bodyType: "wagon" },
+      { code: "Y11", src: ["wingroad/F002"], bodyType: "wagon" },
+      { code: "Y12", src: ["wingroad/F003"], bodyType: "wagon" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-ad",
+    model: "AD",
+    tagline: t("Hard-working small van and wagon", "කාර්යක්ෂම කුඩා වෑන් සහ වැගන් රථය", "கடினமாக உழைக்கும் சிறிய வேன் மற்றும் வேகன்"),
+    aliases: ["AD Van", "AD Wagon", "AD Expert", "NV150 AD"],
+    gens: [
+      // Y10: the van page and the AD Wagon page ("Wagon …" grades)
+      { code: "Y10", src: ["ad_van/F001", { s: "ad_wagon/F001", prefix: "Wagon" }], bodyType: "van" },
+      { code: "Y11", src: ["ad_van/F002"], bodyType: "van" },
+      // Y12: AD, AD Expert ("Expert …" grades) and the 2016–2021 NV150 AD (same van, renamed)
+      { code: "Y12", src: ["ad/F001", { s: "ad_expert/F001", prefix: "Expert" }, "nv150_ad/F001"], bodyType: "van" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-avenir",
+    model: "Avenir",
+    tagline: t("Comfortable mid-size station wagon", "සුවපහසු මධ්‍යම ප්‍රමාණයේ ස්ටේෂන් වැගන් රථය", "வசதியான நடுத்தர ஸ்டேஷன் வேகன்"),
+    gens: [
+      { code: "W10", src: ["avenir/F001"], bodyType: "wagon" },
+      { code: "W11", src: ["avenir/F002"], bodyType: "wagon" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-primera",
+    model: "Primera",
+    tagline: t("Sharp-handling mid-size sedan and wagon", "හොඳින් හැසිරවිය හැකි මධ්‍යම ප්‍රමාණයේ සෙඩාන් සහ වැගන් රථය", "சிறப்பாக கையாளும் நடுத்தர செடான் மற்றும் வேகன்"),
+    gens: [
+      { code: "P10", src: ["primera/F001"], bodyType: "sedan" },
+      // P11: sedan, wagon ("Wagon …") and the Primera Camino sedan ("Camino …")
+      { code: "P11", src: ["primera/F002", { s: "primera_wgn/F001", prefix: "Wagon" }, { s: "primera_camino/F001", prefix: "Camino" }], bodyType: "sedan" },
+      { code: "P12", src: ["primera/F003", { s: "primera_wgn/F002", prefix: "Wagon" }], bodyType: "sedan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-cefiro",
+    model: "Cefiro",
+    tagline: t("Smooth six-cylinder sedan", "සිලින්ඩර හයේ සුමට සෙඩාන් රථය", "மென்மையான ஆறு சிலிண்டர் செடான்"),
+    gens: [
+      { code: "A31", src: ["cefiro/F001"], bodyType: "sedan" },
+      // A32: the sedan and the Cefiro Wagon ("Wagon …" grades)
+      { code: "A32", src: ["cefiro/F002", { s: "cefiro_wgn/F001", prefix: "Wagon" }], bodyType: "sedan" },
+      { code: "A33", src: ["cefiro/F003"], bodyType: "sedan" },
+    ],
+  },
+);
