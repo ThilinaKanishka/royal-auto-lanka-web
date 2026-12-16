@@ -210,7 +210,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -245,7 +250,45 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         },
         {
           "name": "E Package",
@@ -263,7 +306,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -302,7 +350,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         },
         {
           "name": "X",
@@ -321,7 +407,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G",
+                "UA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -337,7 +429,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G",
+                "UA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -376,7 +474,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         },
         {
           "name": "X Limited",
@@ -395,7 +531,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -411,7 +552,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -454,7 +600,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Neo Edition",
@@ -473,7 +642,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -489,7 +663,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -532,7 +711,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X L Edition",
@@ -551,7 +745,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -567,7 +766,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -610,7 +814,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X S Package",
@@ -629,7 +856,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -645,7 +877,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -688,7 +925,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         },
         {
           "name": "X Aero Sport Package",
@@ -707,7 +982,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -723,7 +1003,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -762,7 +1047,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         },
         {
           "name": "X Aero Sport Package Limited",
@@ -781,7 +1104,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -797,7 +1125,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -840,7 +1173,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Aero Sport Package L Edition",
@@ -859,7 +1215,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZNE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -875,7 +1236,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZNE14G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -918,7 +1284,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Neo Edition",
@@ -936,7 +1325,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1360,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ANE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -983,7 +1377,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -1001,7 +1410,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1360,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANE10G",
+                "UA-ANE10G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1048,7 +1463,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         },
         {
           "name": "Z",
@@ -1066,7 +1519,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1400,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "DBA-ANE11W",
+                "UA-ANE11W"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1109,7 +1568,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            }
+          ]
         }
       ]
     },
@@ -1363,7 +1860,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1340,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1379,7 +1881,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1440,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1431,7 +1938,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 X",
@@ -1450,7 +1980,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1466,7 +2001,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1502,7 +2042,58 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュティールメタリック",
+              "en": "Grayish Teal Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "オレンジメタリック",
+              "en": "Orange Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "サテンブルーマイカメタリック",
+              "en": "Satin Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 A",
@@ -1521,7 +2112,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1537,7 +2133,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1573,7 +2174,42 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "オレンジメタリック",
+              "en": "Orange Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "サテンブルーマイカメタリック",
+              "en": "Satin Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 S",
@@ -1592,7 +2228,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1370,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20W"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1608,7 +2249,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1644,7 +2290,42 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "オレンジメタリック",
+              "en": "Orange Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "サテンブルーマイカメタリック",
+              "en": "Satin Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 A Aero Tourer",
@@ -1659,7 +2340,12 @@
               "powerKw": 105.2,
               "torqueNm": 173,
               "weightKg": 1350,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1671,7 +2357,12 @@
               "powerKw": 95.6,
               "torqueNm": 161,
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1707,7 +2398,22 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 S Monotone",
@@ -1726,7 +2432,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1370,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20W"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1742,7 +2453,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1774,7 +2490,18 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 G",
@@ -1793,7 +2520,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1809,7 +2541,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1841,7 +2578,42 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "オレンジメタリック",
+              "en": "Orange Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "サテンブルーマイカメタリック",
+              "en": "Satin Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 S Aero Tourer",
@@ -1856,7 +2628,12 @@
               "powerKw": 105.2,
               "torqueNm": 173,
               "weightKg": 1370,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE20W"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1868,7 +2645,12 @@
               "powerKw": 95.6,
               "torqueNm": 161,
               "weightKg": 1450,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE25W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1904,7 +2686,22 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.0 G",
@@ -1922,7 +2719,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1380,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ZGE21G"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1966,7 +2768,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュティールメタリック",
+              "en": "Grayish Teal Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.0 Z",
@@ -1984,7 +2821,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1430,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "DBA-ZGE22W"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2016,7 +2858,42 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "オレンジメタリック",
+              "en": "Orange Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "サテンブルーマイカメタリック",
+              "en": "Satin Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.0 Z Aero Tourer",
@@ -2030,7 +2907,12 @@
               "powerKw": 111.8,
               "torqueNm": 193,
               "weightKg": 1430,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "DBA-ZGE22W"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2062,7 +2944,22 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

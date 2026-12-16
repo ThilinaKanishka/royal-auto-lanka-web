@@ -69,10 +69,18 @@ type JsonVariant = {
   weightKg?: number | null;
   seats?: number | null;
   bootL?: number | null;
+  modelCodes?: string[];
+  tyreFront?: string | null;
+  tyreRear?: string | null;
+  wheelSize?: number | null;
+  wheelSizeRear?: number | null;
 };
+type JsonColour = { ja: string; en?: string | null; code?: string | null; option?: boolean };
 type JsonGrade = {
   name: string;
   description?: string | Localized;
+  interior?: { seatMaterial?: string | Localized; colour?: string | Localized };
+  colours?: JsonColour[];
   variants: JsonVariant[];
   features?: Record<string, FeatureValue>;
   images?: JsonImage[];
@@ -368,6 +376,23 @@ function variantColumns(g: JsonVariant) {
     weight_kg: g.weightKg ?? null,
     seats: g.seats ?? null,
     boot_l: g.bootL ?? null,
+    model_codes: (g.modelCodes ?? []).map((c) => c.trim().toUpperCase()).filter(Boolean),
+    tyre_front: g.tyreFront ?? null,
+    tyre_rear: g.tyreRear ?? null,
+    wheel_size_in: g.wheelSize ?? null,
+    wheel_size_rear_in: g.wheelSizeRear ?? null,
+  };
+}
+
+/** Interior and body colours of a grade; left out of the update when the file doesn't have them, so admin edits stay. */
+function gradeExtraColumns(gr: JsonGrade) {
+  return {
+    ...(gr.interior !== undefined
+      ? { seat_material: gr.interior.seatMaterial ? loc(gr.interior.seatMaterial) : null, interior_colour: gr.interior.colour ? loc(gr.interior.colour) : null }
+      : {}),
+    ...(gr.colours !== undefined
+      ? { colours: gr.colours.map((c) => ({ ja: c.ja, ...(c.en ? { en: c.en } : {}), ...(c.code ? { code: c.code.toUpperCase() } : {}), ...(c.option ? { option: true } : {}) })) }
+      : {}),
   };
 }
 
@@ -520,7 +545,7 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
         db,
         "car_grades",
         existing,
-        { generation_id: gen.id, name: gr.name.trim(), slug, sort_order: ri + 1, ...(gr.description !== undefined ? { description: loc(gr.description) } : {}) },
+        { generation_id: gen.id, name: gr.name.trim(), slug, sort_order: ri + 1, ...(gr.description !== undefined ? { description: loc(gr.description) } : {}), ...gradeExtraColumns(gr) },
         stats.grades,
         cellsChanged || variantsChanged,
       );

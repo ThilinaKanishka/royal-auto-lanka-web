@@ -356,7 +356,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1850,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -372,7 +377,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1930,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -431,7 +441,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z Platinum Selection",
@@ -450,7 +483,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1890,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -466,7 +504,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -529,7 +572,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z Platinum Selection II",
@@ -548,7 +610,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1890,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -564,7 +631,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -627,7 +699,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z",
@@ -646,7 +737,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1890,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -662,7 +758,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -721,7 +822,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z Platinum Selection II Type Gold",
@@ -740,7 +868,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1900,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -756,7 +889,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1970,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -819,7 +957,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z Platinum Selection II Type Gold II",
@@ -838,7 +995,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1890,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -854,7 +1016,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -917,7 +1084,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z Golden Eyes",
@@ -936,7 +1122,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1890,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -952,7 +1143,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1011,7 +1207,29 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 V",
@@ -1030,7 +1248,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1900,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -1046,7 +1269,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1109,7 +1337,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z Golden Eyes II",
@@ -1128,7 +1379,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1890,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -1144,7 +1400,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1203,7 +1464,29 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z G Edition",
@@ -1222,7 +1505,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1940,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -1238,7 +1526,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2010,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1305,7 +1598,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid X 4WD",
@@ -1323,7 +1643,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2080,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1382,7 +1707,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Z G's",
@@ -1396,7 +1744,12 @@
               "powerKw": 125,
               "torqueNm": 224,
               "weightKg": 1900,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-ANH20W"
+              ],
+              "tyreFront": "245/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -1455,7 +1808,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid V 4WD",
@@ -1473,7 +1849,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2100,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1548,7 +1929,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid ZR 4WD",
@@ -1566,7 +1970,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2110,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1641,7 +2050,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid V L Edition 4WD",
@@ -1659,7 +2095,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2180,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1718,7 +2159,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid ZR G Edition 4WD",
@@ -1736,7 +2207,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1795,7 +2271,41 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid V Premium Seat Edition 4WD",
@@ -1813,7 +2323,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1872,7 +2387,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid ZR Premium Seat Edition 4WD",
@@ -1890,7 +2435,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2200,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1949,7 +2499,41 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid Royal Lounge 4WD",
@@ -1963,7 +2547,12 @@
               "powerKw": 110.3,
               "torqueNm": 190,
               "weightKg": 2220,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2022,7 +2611,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Hybrid Royal Lounge LE 4WD",
@@ -2036,7 +2655,12 @@
               "powerKw": 110.3,
               "torqueNm": 190,
               "weightKg": 2230,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DAA-ATH20W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2091,7 +2715,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 X",
@@ -2110,7 +2764,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1920,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2126,7 +2785,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1990,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2189,7 +2853,30 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z Platinum Selection",
@@ -2208,7 +2895,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1950,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2224,7 +2916,12 @@
                 "mode": "10-15"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2287,7 +2984,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z Platinum Selection II",
@@ -2306,7 +3022,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1950,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2322,7 +3043,12 @@
                 "mode": "10-15"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2385,7 +3111,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z",
@@ -2404,7 +3149,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1950,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2420,7 +3170,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2479,7 +3234,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z Platinum Selection II Type Gold",
@@ -2498,7 +3280,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2514,7 +3301,12 @@
                 "mode": "10-15"
               },
               "weightKg": 2040,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2577,7 +3369,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z Platinum Selection II Type Gold II",
@@ -2596,7 +3407,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1950,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2612,7 +3428,12 @@
                 "mode": "10-15"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2675,7 +3496,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z Golden Eyes",
@@ -2694,7 +3534,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1950,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2710,7 +3555,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2769,7 +3619,29 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 V",
@@ -2788,7 +3660,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2804,7 +3681,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2879,7 +3761,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z Golden Eyes II",
@@ -2898,7 +3803,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1950,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2914,7 +3824,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2973,7 +3888,29 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z G Edition",
@@ -2992,7 +3929,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2000,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -3008,7 +3950,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2080,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3087,7 +4034,34 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Z G's",
@@ -3101,7 +4075,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "245/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -3160,7 +4139,30 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 V L Edition",
@@ -3179,7 +4181,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3195,7 +4202,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2100,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3262,7 +4274,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 V Premium Seat Edition",
@@ -3281,7 +4323,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2040,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3297,7 +4344,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2110,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3364,7 +4416,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Royal Lounge",
@@ -3379,7 +4461,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2070,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3391,7 +4478,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2140,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3458,7 +4550,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Royal Lounge LE",
@@ -3473,7 +4595,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2080,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH20W"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3485,7 +4612,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2150,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH25W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3548,7 +4680,37 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -3900,7 +5062,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1920,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "3BA-AGH30W",
+                "DBA-AGH30W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -3916,7 +5084,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1980,
-              "seats": 8
+              "seats": 8,
+              "modelCodes": [
+                "3BA-AGH35W",
+                "DBA-AGH35W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3979,7 +5153,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z",
@@ -3998,7 +5196,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH30W",
+                "DBA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4014,7 +5218,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2020,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH35W",
+                "DBA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4077,7 +5287,36 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z A Edition Golden Eyes",
@@ -4096,7 +5335,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1990,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4112,7 +5356,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2050,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4183,7 +5432,27 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z A Edition",
@@ -4202,7 +5471,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1980,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4218,7 +5492,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2040,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4285,7 +5564,36 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Golden Eyes II",
@@ -4304,7 +5612,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1970,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4320,7 +5633,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4379,7 +5697,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Golden Eyes",
@@ -4398,7 +5727,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1960,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4414,7 +5748,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2020,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4477,7 +5816,28 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Golden Eyes III",
@@ -4496,7 +5856,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1970,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4512,7 +5877,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2030,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4571,7 +5941,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "V",
@@ -4590,7 +5971,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2000,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH30W",
+                "DBA-AGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -4606,7 +5993,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2060,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH35W",
+                "DBA-AGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -4669,7 +6062,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Z G Edition",
@@ -4688,7 +6113,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2010,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH30W",
+                "DBA-AGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4704,7 +6135,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2070,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-AGH35W",
+                "DBA-AGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4767,7 +6204,36 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "ZA",
@@ -4786,7 +6252,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2040,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4802,7 +6273,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2100,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4869,7 +6345,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "ZA Golden Eyes",
@@ -4888,7 +6393,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2050,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4904,7 +6414,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2110,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4971,7 +6486,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "ZA G Edition",
@@ -4990,7 +6525,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2070,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5006,7 +6546,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2130,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5081,7 +6626,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "VL",
@@ -5100,7 +6674,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2110,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH30W",
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5116,7 +6696,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2170,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH35W",
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5175,7 +6761,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "ZG",
@@ -5194,7 +6804,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2090,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH30W",
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5210,7 +6826,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2150,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH35W",
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "235/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5269,7 +6891,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Executive Lounge",
@@ -5288,7 +6939,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2150,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH30W",
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5304,7 +6961,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2210,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH35W",
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5351,7 +7014,38 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Executive Lounge Z",
@@ -5370,7 +7064,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2150,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH30W",
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5386,7 +7086,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 2210,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "3BA-GGH35W",
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5433,7 +7139,42 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Royal Lounge",
@@ -5448,7 +7189,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2080,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5460,7 +7206,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2140,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5503,7 +7254,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Royal Lounge SP",
@@ -5518,7 +7300,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2100,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5530,7 +7317,12 @@
               "powerKw": 205.9,
               "torqueNm": 344,
               "weightKg": 2160,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5573,7 +7365,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Executive Lounge Royal Lounge",
@@ -5588,7 +7411,12 @@
               "powerKw": 221.4,
               "torqueNm": 361,
               "weightKg": 2150,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5600,7 +7428,12 @@
               "powerKw": 221.4,
               "torqueNm": 361,
               "weightKg": 2210,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5643,7 +7476,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Executive Lounge Z Royal Lounge",
@@ -5658,7 +7522,12 @@
               "powerKw": 221.4,
               "torqueNm": 361,
               "weightKg": 2150,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5670,7 +7539,12 @@
               "powerKw": 221.4,
               "torqueNm": 361,
               "weightKg": 2210,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-GGH35W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5713,7 +7587,42 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            }
+          ]
         },
         {
           "name": "Hybrid X E-Four 4WD",
@@ -5731,7 +7640,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2110,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -5790,7 +7705,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z E-Four 4WD",
@@ -5808,7 +7747,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2140,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5867,7 +7812,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Golden Eyes E-Four 4WD",
@@ -5885,7 +7859,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2140,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5944,7 +7923,28 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Golden Eyes II E-Four 4WD",
@@ -5962,7 +7962,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2150,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6017,7 +8022,18 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Golden Eyes III E-Four 4WD",
@@ -6035,7 +8051,12 @@
                 "mode": "JC08"
               },
               "weightKg": 2150,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6090,7 +8111,18 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid V E-Four 4WD",
@@ -6108,7 +8140,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2160,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6167,7 +8205,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid ZR E-Four 4WD",
@@ -6185,7 +8247,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2160,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6244,7 +8312,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid V L Edition E-Four 4WD",
@@ -6262,7 +8359,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6321,7 +8424,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid ZR G Edition E-Four 4WD",
@@ -6339,7 +8466,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6398,7 +8531,36 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Executive Lounge Z E-Four 4WD",
@@ -6416,7 +8578,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2240,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6463,7 +8631,43 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Executive Lounge E-Four 4WD",
@@ -6481,7 +8685,13 @@
                 "mode": "JC08"
               },
               "weightKg": 2240,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AYH30W",
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6528,7 +8738,38 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Royal Lounge E-Four 4WD",
@@ -6542,7 +8783,12 @@
               "powerKw": 111.8,
               "torqueNm": 206,
               "weightKg": 2200,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6585,7 +8831,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Royal Lounge SP E-Four 4WD",
@@ -6599,7 +8876,12 @@
               "powerKw": 111.8,
               "torqueNm": 206,
               "weightKg": 2220,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6642,7 +8924,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Executive Lounge Royal Lounge E-Four 4WD",
@@ -6656,7 +8969,12 @@
               "powerKw": 111.8,
               "torqueNm": 206,
               "weightKg": 2240,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6699,7 +9017,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Executive Lounge Z Royal Lounge E-Four 4WD",
@@ -6713,7 +9062,12 @@
               "powerKw": 111.8,
               "torqueNm": 206,
               "weightKg": 2240,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DAA-AYH30W"
+              ],
+              "tyreFront": "225/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -6756,7 +9110,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グラファイトメタリック",
+              "en": "Graphite Metallic"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "バーニングブラッククリスタルSガラスF",
+              "en": "Burning Black Crystal Shine Glass Flake",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -7099,7 +9484,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2180,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-TAHA40W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD",
@@ -7115,7 +9505,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2240,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "5BA-TAHA45W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -7161,7 +9556,30 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プレシャスメタル",
+              "en": "Precious Metal",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Premier",
@@ -7180,7 +9598,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AAHH40W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -7196,7 +9619,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2250,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AAHH45W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -7242,7 +9670,30 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プレシャスメタル",
+              "en": "Precious Metal",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Executive Lounge",
@@ -7261,7 +9712,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2250,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AAHH40W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -7277,7 +9733,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "6AA-AAHH45W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -7319,7 +9780,30 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プレシャスメタル",
+              "en": "Precious Metal",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Plug-in Hybrid Executive Lounge E-Four 4WD",
@@ -7337,7 +9821,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 2470,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "6LA-AAHP45W"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -7379,7 +9868,30 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プレシャスメタル",
+              "en": "Precious Metal",
+              "option": true
+            }
+          ]
         }
       ]
     }

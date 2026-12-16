@@ -24,6 +24,8 @@ import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
 import BootScript from "@/components/layout/BootScript";
 import CompareBar from "@/components/vehicles/CompareBar";
 import LeadTracker from "@/components/layout/LeadTracker";
+import SeasonalTheme from "@/components/themes/SeasonalTheme";
+import { getSiteThemes } from "@/lib/data/themes";
 
 // --- Fonts -------------------------------------------------------------------
 // English: Cinzel (headings) + Inter (body).
@@ -96,6 +98,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   // Enable static rendering for this language
   setRequestLocale(locale);
   const t = await getTranslations("common");
+  // Usually an empty list: then no theme code is downloaded at all.
+  const themes = await getSiteThemes().catch(() => []);
 
   return (
     <html lang={locale} className={fontVars} suppressHydrationWarning>
@@ -112,6 +116,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <SmoothScroll />
             <Splash />
             <Navbar />
+            <SeasonalTheme themes={themes} />
             <main id="main">{children}</main>
             <Footer />
             <CompareBar />

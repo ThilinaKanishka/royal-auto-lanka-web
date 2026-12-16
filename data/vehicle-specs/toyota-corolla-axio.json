@@ -284,7 +284,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -321,7 +326,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "X (5MT)",
@@ -339,7 +354,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -380,7 +400,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Business Package (CVT)",
@@ -399,7 +450,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -415,7 +471,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -452,7 +513,17 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "X (CVT)",
@@ -471,7 +542,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -487,7 +563,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -528,7 +609,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X HID Limited (5MT)",
@@ -546,7 +658,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -583,7 +700,25 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            }
+          ]
         },
         {
           "name": "X HID Selection (5MT)",
@@ -601,7 +736,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -642,7 +782,21 @@
             },
             "rear_camera": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュマイカメタリック",
+              "en": "Beige Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X Special Edition (5MT)",
@@ -660,7 +814,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -701,7 +860,29 @@
             },
             "rear_camera": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュマイカメタリック",
+              "en": "Beige Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            }
+          ]
         },
         {
           "name": "X HID Extra Limited",
@@ -720,7 +901,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -736,7 +922,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -773,7 +964,30 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X HID Limited (CVT)",
@@ -792,7 +1006,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -808,7 +1027,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -845,7 +1069,25 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            }
+          ]
         },
         {
           "name": "G (5MT)",
@@ -863,7 +1105,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -916,7 +1163,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X HID Selection (CVT)",
@@ -935,7 +1213,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -951,7 +1234,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -996,7 +1284,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュマイカメタリック",
+              "en": "Beige Mica Metallic"
+            }
+          ]
         },
         {
           "name": "X Special Edition (CVT)",
@@ -1015,7 +1317,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1031,7 +1338,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1076,7 +1388,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュマイカメタリック",
+              "en": "Beige Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            }
+          ]
         },
         {
           "name": "X Simplea (5MT)",
@@ -1090,7 +1424,12 @@
               "powerKw": 80.9,
               "torqueNm": 140,
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1131,7 +1470,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "G (CVT)",
@@ -1150,7 +1503,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1166,7 +1524,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1219,7 +1582,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Simplea (CVT)",
@@ -1233,7 +1627,12 @@
               "powerKw": 80.9,
               "torqueNm": 140,
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1274,7 +1673,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "G Classico",
@@ -1289,7 +1702,12 @@
               "powerKw": 80.9,
               "torqueNm": 140,
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1301,7 +1719,12 @@
               "powerKw": 77.2,
               "torqueNm": 135,
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1342,7 +1765,30 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Simplea (5MT)",
@@ -1356,7 +1802,12 @@
               "powerKw": 80.9,
               "torqueNm": 140,
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1409,7 +1860,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "G Simplea (CVT)",
@@ -1423,7 +1888,12 @@
               "powerKw": 80.9,
               "torqueNm": 140,
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1476,7 +1946,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "GT",
@@ -1490,7 +1974,12 @@
               "powerKw": 110.3,
               "torqueNm": 196,
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE141"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1523,7 +2012,21 @@
             "navigation": false,
             "rear_camera": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "Luxel",
@@ -1542,7 +2045,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRE142"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1558,7 +2066,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRE144"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1611,7 +2124,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Luxel Sport M",
@@ -1625,7 +2169,12 @@
               "powerKw": 105.9,
               "torqueNm": 186,
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRE142"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1678,7 +2227,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "Luxel Simplea",
@@ -1692,7 +2267,12 @@
               "powerKw": 100,
               "torqueNm": 175,
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRE142"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1745,7 +2325,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "Luxel Alpha Edition",
@@ -1763,7 +2357,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRE142"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1800,7 +2399,38 @@
             },
             "rear_camera": true,
             "parking_assist": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Luxel Alpha Edition Sport M",
@@ -1814,7 +2444,12 @@
               "powerKw": 105.9,
               "torqueNm": 186,
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZRE142"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1851,7 +2486,33 @@
             },
             "rear_camera": true,
             "parking_assist": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         }
       ]
     },
@@ -2150,7 +2811,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE160"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2185,7 +2851,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X",
@@ -2203,7 +2902,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE160"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2238,7 +2942,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X G Edition",
@@ -2256,7 +2993,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE160"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2299,7 +3041,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "メローシルバーメタリック",
+              "en": "Mellow Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 EX (CVT)",
@@ -2318,7 +3091,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NRE161",
+                "DBA-NRE161"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2334,7 +3113,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NZE164",
+                "DBA-NZE164"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2365,7 +3150,25 @@
             "rear_camera": false,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            }
+          ]
         },
         {
           "name": "1.5 X Business Package (5MT)",
@@ -2383,7 +3186,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE161"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2414,7 +3222,40 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X (5MT)",
@@ -2432,7 +3273,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE161"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2463,7 +3309,40 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X Business Package (CVT)",
@@ -2482,7 +3361,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE161"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2498,7 +3382,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE164"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2533,7 +3422,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X (CVT)",
@@ -2552,7 +3474,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE161",
+                "DBA-NZE161"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2568,7 +3496,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE164"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2603,7 +3536,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 EX (5MT)",
@@ -2621,7 +3587,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NZE161",
+                "DBA-NZE161"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2652,7 +3624,25 @@
             "rear_camera": true,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            }
+          ]
         },
         {
           "name": "1.5 G (5MT)",
@@ -2670,7 +3660,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE161"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2709,7 +3704,40 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G (CVT)",
@@ -2728,7 +3756,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE161",
+                "DBA-NZE161"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2744,7 +3778,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE164"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2783,7 +3822,40 @@
             "rear_camera": false,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Luxel",
@@ -2802,7 +3874,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE161"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2818,7 +3895,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE164"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2857,7 +3939,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "メローシルバーメタリック",
+              "en": "Mellow Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G WxB",
@@ -2876,7 +3989,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NRE161"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2892,7 +4010,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NZE164"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2923,7 +4046,28 @@
             "rear_camera": false,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid Seat Heater",
@@ -2941,7 +4085,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NKE165"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2972,7 +4121,42 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "メローシルバーメタリック",
+              "en": "Mellow Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid",
@@ -2990,7 +4174,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NKE165"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3025,7 +4214,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid G Seat Heater",
@@ -3043,7 +4265,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NKE165"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3086,7 +4313,42 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "メローシルバーメタリック",
+              "en": "Mellow Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid EX",
@@ -3104,7 +4366,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-NKE165",
+                "DAA-NKE165"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3135,7 +4403,25 @@
             "rear_camera": false,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid G",
@@ -3153,7 +4439,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NKE165"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3192,7 +4483,40 @@
             "rear_camera": false,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ヴィンテージブラウンパールクリスタルS",
+              "en": "Vintage Brown Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "クールボルドーガラスフレーク",
+              "en": "Cool Bordeaux Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid G 50 Limited",
@@ -3210,7 +4534,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NKE165"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3245,7 +4574,18 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid G WxB",
@@ -3263,7 +4603,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NKE165"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3298,7 +4643,28 @@
             "rear_camera": false,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

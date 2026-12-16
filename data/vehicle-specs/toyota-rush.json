@@ -245,7 +245,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J200E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -261,7 +266,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -304,7 +314,43 @@
             },
             "navigation": false,
             "center_diff_lock": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X",
@@ -323,7 +369,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J200E",
+                "CBA-J200E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -339,7 +391,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E",
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -386,7 +444,43 @@
             },
             "navigation": false,
             "center_diff_lock": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X 4WD",
@@ -404,7 +498,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E",
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -447,7 +547,39 @@
             },
             "navigation": false,
             "center_diff_lock": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Limited",
@@ -466,7 +598,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-J200E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -482,7 +619,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -529,7 +671,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "center_diff_lock": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -548,7 +709,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J200E",
+                "CBA-J200E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -564,7 +731,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E",
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -611,7 +784,43 @@
             },
             "navigation": false,
             "center_diff_lock": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G 4WD",
@@ -629,7 +838,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E",
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -684,7 +899,39 @@
             },
             "navigation": false,
             "center_diff_lock": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "X Smart Edition 4WD",
@@ -702,7 +949,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -745,7 +997,43 @@
             },
             "navigation": false,
             "center_diff_lock": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G L Package",
@@ -764,7 +1052,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J200E",
+                "CBA-J200E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -780,7 +1074,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E",
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -823,7 +1123,43 @@
             },
             "navigation": false,
             "center_diff_lock": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "アズキマイカ",
+              "en": "Azuki Mica"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G L Package 4WD",
@@ -841,7 +1177,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ABA-J210E",
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -888,7 +1230,39 @@
             },
             "navigation": false,
             "center_diff_lock": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "シャイニングレッド",
+              "en": "Shining Red"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "シャンパンゴールドメタリック",
+              "en": "Champagne Gold Metallic"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            },
+            {
+              "ja": "ブロンズオリーブパールメタリック",
+              "en": "Bronze Olive Pearl Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Limited 4WD",
@@ -906,7 +1280,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-J210E"
+              ],
+              "tyreFront": "215/65R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -965,7 +1344,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "center_diff_lock": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブライトシルバーメタリック",
+              "en": "Bright Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカメタリック",
+              "en": "Black Mica Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "パールホワイトIII",
+              "en": "Pearl White III",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

@@ -9,12 +9,18 @@ import ColumnChart from "@/components/admin/charts/ColumnChart";
 import RankedBars from "@/components/admin/charts/RankedBars";
 import NeedsReview from "@/components/admin/specs/NeedsReview";
 import { listNeedsReview } from "@/lib/admin/specs";
+import { listThemesForAdmin } from "@/lib/admin/themes";
+import ThemeDateReminder from "@/components/admin/ThemeDateReminder";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
 export default async function DashboardPage() {
   await requireAdmin();
-  const [d, review] = await Promise.all([getDashboard(), listNeedsReview().catch(() => ({ items: [], models: [] }))]);
+  const [d, review, themes] = await Promise.all([
+    getDashboard(),
+    listNeedsReview().catch(() => ({ items: [], models: [] })),
+    listThemesForAdmin().catch(() => []),
+  ]);
 
   const cards = [
     { label: "Available vehicles", value: d.cards.available, href: "/admin/vehicles?filter=available" },
@@ -45,6 +51,8 @@ export default async function DashboardPage() {
           </Link>
         ))}
       </div>
+
+      <ThemeDateReminder themes={themes} />
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         <ColumnChart

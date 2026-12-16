@@ -203,7 +203,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -219,7 +224,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -249,7 +259,25 @@
             },
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            }
+          ]
         },
         {
           "name": "XS150 Wise Selection Navi Special",
@@ -268,7 +296,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -284,7 +317,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -306,7 +344,30 @@
             "rear_spoiler": true,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "XS150 Wise Selection Navi Special II",
@@ -325,7 +386,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -341,7 +407,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -363,7 +434,30 @@
             "rear_spoiler": true,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "XS150",
@@ -382,7 +476,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -398,7 +499,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -448,7 +556,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "XS150 Wise Selection",
@@ -467,7 +606,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -483,7 +629,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -517,7 +670,26 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "XS150 G Edition",
@@ -536,7 +708,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -552,7 +731,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -606,7 +792,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "XS150 S Edition",
@@ -625,7 +842,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -641,7 +865,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NZE124",
+                "UA-NZE124",
+                "TA-NZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -695,7 +926,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "XS180",
@@ -714,7 +976,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ZZE122",
+                "UA-ZZE122"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -730,7 +998,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ZZE124",
+                "UA-ZZE124"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -776,7 +1050,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "RS180 S Edition (6MT)",
@@ -794,7 +1099,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -824,7 +1134,33 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ダークパープルマイカ",
+              "en": "Dark Purple Mica"
+            }
+          ]
         },
         {
           "name": "RS180 S Edition (4AT)",
@@ -842,7 +1178,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -872,7 +1213,33 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "ダークパープルマイカ",
+              "en": "Dark Purple Mica"
+            }
+          ]
         },
         {
           "name": "RS180 (6MT)",
@@ -890,7 +1257,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -936,7 +1308,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            }
+          ]
         },
         {
           "name": "RS180 (4AT)",
@@ -954,7 +1352,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ZZE123"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1000,7 +1403,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ローズメタリック",
+              "en": "Rose Metallic"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            }
+          ]
         }
       ]
     }

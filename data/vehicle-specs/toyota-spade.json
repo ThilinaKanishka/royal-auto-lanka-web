@@ -255,7 +255,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NSP140"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -295,7 +300,26 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シトラスマイカメタリック",
+              "en": "Citrus Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X",
@@ -313,7 +337,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NSP140"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -373,7 +402,42 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シトラスマイカメタリック",
+              "en": "Citrus Mica Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブラウンマイカメタリック",
+              "en": "Dark Brown Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 V",
@@ -391,7 +455,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -431,7 +500,26 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シトラスマイカメタリック",
+              "en": "Citrus Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F Jack",
@@ -450,7 +538,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -466,7 +559,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -514,7 +612,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X",
@@ -533,7 +646,14 @@
                 "mode": "JC08"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141",
+                "DBA-NSP141",
+                "DBA-NCP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -549,7 +669,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145",
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -609,7 +735,39 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "フレッシュグリーンマイカメタリック",
+              "en": "Fresh Green Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F Queen",
@@ -627,7 +785,12 @@
                 "kmpl": 22.2,
                 "mode": "JC08"
               },
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -642,7 +805,12 @@
                 "kmpl": 16,
                 "mode": "JC08"
               },
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -686,7 +854,27 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スパイシーカーキパールクリスタルS",
+              "en": "Spicy Khaki Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F",
@@ -705,7 +893,14 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141",
+                "DBA-NSP141",
+                "DBA-NCP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -721,7 +916,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145",
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -781,7 +982,39 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "フレッシュグリーンマイカメタリック",
+              "en": "Fresh Green Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Y",
@@ -800,7 +1033,14 @@
                 "mode": "JC08"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141",
+                "DBA-NSP141",
+                "DBA-NCP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -816,7 +1056,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145",
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -876,7 +1122,43 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "フレッシュグリーンマイカメタリック",
+              "en": "Fresh Green Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            }
+          ]
         },
         {
           "name": "1.5 F Glamper",
@@ -895,7 +1177,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -911,7 +1198,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -967,7 +1259,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            },
+            {
+              "ja": "グレイッシュブルー",
+              "en": "Grayish Blue"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F Queen II",
@@ -985,7 +1296,12 @@
                 "kmpl": 22.2,
                 "mode": "JC08"
               },
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1000,7 +1316,12 @@
                 "kmpl": 16,
                 "mode": "JC08"
               },
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1044,7 +1365,27 @@
             "rear_camera": false,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F Safety Edition",
@@ -1063,7 +1404,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1079,7 +1425,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1119,7 +1470,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F Queen III",
@@ -1138,7 +1509,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1154,7 +1530,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1202,7 +1583,27 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G",
@@ -1221,7 +1622,14 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141",
+                "DBA-NSP141",
+                "DBA-NCP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1237,7 +1645,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145",
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1293,7 +1707,39 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "フレッシュグリーンマイカメタリック",
+              "en": "Fresh Green Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 F Noble Collection",
@@ -1312,7 +1758,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141",
+                "DBA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1328,7 +1780,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145",
+                "DBA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1380,7 +1838,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G Safety Edition",
@@ -1399,7 +1877,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-NSP141"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1415,7 +1898,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NCP145"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1455,7 +1943,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         }
       ]
     }

@@ -210,7 +210,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP60",
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -241,7 +247,25 @@
             "rear_spoiler": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F Aqua Version",
@@ -259,7 +283,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -310,7 +339,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            }
+          ]
         },
         {
           "name": "F Aqua Version L Edition",
@@ -328,7 +363,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -379,7 +419,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection",
@@ -397,7 +443,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -440,7 +491,43 @@
             },
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F",
@@ -458,7 +545,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP60",
+                "CBA-NCP60",
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -505,7 +599,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection Navi Special",
@@ -523,7 +652,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1020,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -566,7 +700,43 @@
             },
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition",
@@ -584,7 +754,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP60",
+                "CBA-NCP60",
+                "UA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -631,7 +808,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection II",
@@ -649,7 +861,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -692,7 +909,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection III",
@@ -710,7 +962,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -753,7 +1010,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A",
@@ -771,7 +1063,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP60"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -806,7 +1103,29 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "S Aqua Version",
@@ -825,7 +1144,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1020,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP61"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -841,7 +1165,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -880,7 +1209,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            }
+          ]
         },
         {
           "name": "F E Edition 4WD",
@@ -898,7 +1233,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65",
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -929,7 +1270,25 @@
             "rear_spoiler": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "F Aqua Version 4WD",
@@ -947,7 +1306,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -998,7 +1362,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            }
+          ]
         },
         {
           "name": "S Aqua Version L Edition",
@@ -1017,7 +1387,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP61"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1033,7 +1408,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1072,7 +1452,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            }
+          ]
         },
         {
           "name": "S",
@@ -1091,7 +1477,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1020,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP61",
+                "UA-NCP61"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1107,7 +1499,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65",
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1154,7 +1552,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F Aqua Version L Edition 4WD",
@@ -1172,7 +1605,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1223,7 +1661,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection 4WD",
@@ -1241,7 +1685,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1284,7 +1733,43 @@
             },
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S L Edition",
@@ -1303,7 +1788,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP61",
+                "UA-NCP61"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1319,7 +1810,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65",
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1366,7 +1863,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F 4WD",
@@ -1384,7 +1916,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65",
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1431,7 +1969,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection Navi Special 4WD",
@@ -1449,7 +2022,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1492,7 +2070,43 @@
             },
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A-S",
@@ -1511,7 +2125,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP61"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1527,7 +2146,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1570,7 +2194,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "F L Edition 4WD",
@@ -1588,7 +2234,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65",
+                "UA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1635,7 +2287,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection II 4WD",
@@ -1653,7 +2340,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1696,7 +2388,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F L Edition HID Selection III 4WD",
@@ -1714,7 +2441,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1757,7 +2489,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトオリーブメタリック",
+              "en": "Light Olive Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S L Edition Aero Sport Package",
@@ -1776,7 +2543,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP61"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -1792,7 +2564,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1835,7 +2612,29 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グレーマイカメタリック",
+              "en": "Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "A 4WD",
@@ -1853,7 +2652,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP65"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1888,7 +2692,29 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            }
+          ]
         }
       ]
     },
@@ -2103,7 +2929,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP110"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2119,7 +2950,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP115"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2155,7 +2991,46 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "150X Special Edition",
@@ -2174,7 +3049,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP110"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2190,7 +3070,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP115"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2214,7 +3099,30 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "150G HID Selection",
@@ -2233,7 +3141,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP110"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2249,7 +3162,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP115"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2273,7 +3191,22 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "150X",
@@ -2292,7 +3225,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP110"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2308,7 +3246,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP115"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2344,7 +3287,46 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "150G",
@@ -2363,7 +3345,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP110"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2379,7 +3366,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCP115"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2415,7 +3407,46 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "180G",
@@ -2433,7 +3464,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSP110"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2477,7 +3513,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "カッパーマイカメタリック",
+              "en": "Copper Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

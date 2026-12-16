@@ -305,7 +305,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRE210W",
+                "3BA-NRE210W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -350,7 +356,33 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラックマイカ/プラチナホワイトPマイカ",
+              "en": "Black Mica / Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X",
@@ -368,7 +400,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1260,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MZEA17W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -417,7 +454,26 @@
             },
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G",
@@ -435,7 +491,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MZEA17W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -488,7 +549,45 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "アティチュードブラック/プラチナホワイトP",
+              "en": "Attitude Black / Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "Aブラックマイカ/センシュアルレッドM",
+              "en": "A Black Mica / Sensual Red Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 WxB",
@@ -506,7 +605,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1300,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MZEA17W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -547,7 +651,42 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "アティチュードブラック/プラチナホワイトP",
+              "en": "Attitude Black / Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "Aブラックマイカ/センシュアルレッドM",
+              "en": "A Black Mica / Sensual Red Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 G-X",
@@ -565,7 +704,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1290,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRE212W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -614,7 +758,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 G-X Plus",
@@ -632,7 +795,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1290,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRE212W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -673,7 +841,35 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 S",
@@ -691,7 +887,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1310,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRE212W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -736,7 +937,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ/プラチナホワイトPマイカ",
+              "en": "Black Mica / Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 WxB",
@@ -754,7 +988,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1330,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-ZRE212W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -799,7 +1038,33 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラックマイカ/プラチナホワイトPマイカ",
+              "en": "Black Mica / Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.0 2000 Limited",
@@ -817,7 +1082,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MZEA12W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -850,7 +1120,26 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.0 Active Ride",
@@ -868,7 +1157,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MZEA12W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -901,7 +1195,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アーバンカーキ",
+              "en": "Urban Khaki"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/アーバンカーキ",
+              "en": "Black Mica / Urban Khaki",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid X",
@@ -920,7 +1234,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE219W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -936,7 +1255,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE215W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -981,7 +1305,26 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid G-X",
@@ -1000,7 +1343,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE211W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -1016,7 +1364,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1410,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE214W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1069,7 +1422,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid G-X Plus",
@@ -1088,7 +1460,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE211W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -1104,7 +1481,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1410,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE214W"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1149,7 +1531,35 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid S",
@@ -1168,7 +1578,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE211W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -1184,7 +1599,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1430,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE214W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1233,7 +1653,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラックマイカ/プラチナホワイトPマイカ",
+              "en": "Black Mica / Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid G",
@@ -1252,7 +1705,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE219W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -1268,7 +1726,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1420,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE215W"
+              ],
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1309,7 +1772,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ニュートラルブラック/プラチナホワイトPM",
+              "en": "Neutral Black / Platinum White PM",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid WxB 50 Million Edition",
@@ -1328,7 +1824,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE211W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -1344,7 +1845,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE214W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1385,7 +1891,27 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "アーミーロックメタリック",
+              "en": "Army Rock Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ/アーミーロックメタリック",
+              "en": "Black Mica / Army Rock Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid WxB",
@@ -1404,7 +1930,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE219W",
+                "6AA-ZWE211W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -1420,7 +1952,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE215W",
+                "6AA-ZWE214W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1457,7 +1995,32 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ニュートラルブラック/プラチナホワイトPM",
+              "en": "Neutral Black / Platinum White PM",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 Hybrid Active Sport",
@@ -1476,7 +2039,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE219W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -1492,7 +2060,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZWE215W"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1525,7 +2098,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ニュートラルブラック/アッシュ",
+              "en": "Neutral Black / Ash",
+              "option": true
+            }
+          ]
         }
       ]
     }

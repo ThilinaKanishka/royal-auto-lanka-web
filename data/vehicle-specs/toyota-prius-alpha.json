@@ -290,7 +290,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -334,7 +340,30 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S L Selection",
@@ -352,7 +381,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "DAA-ZVW41W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -388,7 +423,43 @@
             "rear_camera": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S",
@@ -406,7 +477,15 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "6AA-ZVW40W",
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -446,7 +525,43 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Tune Black II",
@@ -464,7 +579,15 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "6AA-ZVW40W",
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -504,7 +627,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Tune Black",
@@ -522,7 +664,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -574,7 +722,30 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection",
@@ -592,7 +763,15 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "6AA-ZVW40W",
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -632,7 +811,43 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -650,7 +865,15 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "6AA-ZVW40W",
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "205/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -690,7 +913,43 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection G's",
@@ -704,7 +963,13 @@
               "powerKw": 72.8,
               "torqueNm": 142,
               "weightKg": 1480,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -736,7 +1001,34 @@
             "rear_camera": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Touring Selection Skylight Package",
@@ -754,7 +1046,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1490,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -806,7 +1103,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "クリアーストリームメタリック",
+              "en": "Clear Stream Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Touring Selection",
@@ -824,7 +1156,15 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "6AA-ZVW40W",
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -864,7 +1204,43 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ダークシェリーマイカメタリック",
+              "en": "Dark Sherry Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection GR Sport",
@@ -878,7 +1254,15 @@
               "powerKw": 72.8,
               "torqueNm": 142,
               "weightKg": 1480,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW41W",
+                "6AA-ZVW40W",
+                "DAA-ZVW41W",
+                "DAA-ZVW40W"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -910,7 +1294,35 @@
             "rear_camera": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

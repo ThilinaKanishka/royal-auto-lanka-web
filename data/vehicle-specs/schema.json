@@ -14,16 +14,7 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 60,
-      "examples": [
-        "Toyota",
-        "Nissan",
-        "Honda",
-        "Mitsubishi",
-        "Suzuki",
-        "Mazda",
-        "Daihatsu",
-        "Subaru"
-      ]
+      "examples": ["Toyota", "Nissan", "Honda", "Mitsubishi", "Suzuki", "Mazda", "Daihatsu", "Subaru"]
     },
     "model": {
       "type": "string",
@@ -104,15 +95,7 @@
           "description": "Direct image URL, or a Wikimedia Commons file page (https://commons.wikimedia.org/wiki/File:...)"
         },
         "category": {
-          "enum": [
-            "exterior_front",
-            "exterior_side",
-            "exterior_rear",
-            "interior",
-            "dashboard",
-            "seats",
-            "boot"
-          ]
+          "enum": ["exterior_front", "exterior_side", "exterior_rear", "interior", "dashboard", "seats", "boot"]
         },
         "credit": {
           "type": "string",
@@ -220,14 +203,7 @@
           "maximum": 10000
         },
         "fuelType": {
-          "enum": [
-            "petrol",
-            "diesel",
-            "hybrid",
-            "plugin_hybrid",
-            "electric",
-            null
-          ]
+          "enum": ["petrol", "diesel", "hybrid", "plugin_hybrid", "electric", null]
         },
         "transmission": {
           "enum": ["manual", "automatic", "cvt", "dct", "amt", null]
@@ -302,6 +278,43 @@
           "minimum": 0,
           "maximum": 5000,
           "description": "Boot space in litres"
+        },
+        "modelCodes": {
+          "type": "array",
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$",
+            "maxLength": 40
+          },
+          "examples": [
+            ["DBA-NZT260", "CBA-NZT260"]
+          ],
+          "description": "Model codes (katashiki) as shown on the manufacturer plate, newest first, e.g. DBA-KSP90. A grade sold in several facelift periods can have several."
+        },
+        "tyreFront": {
+          "type": ["string", "null"],
+          "maxLength": 40,
+          "examples": ["185/70R14"],
+          "description": "Front tyre size (both axles when tyreRear is left out)"
+        },
+        "tyreRear": {
+          "type": ["string", "null"],
+          "maxLength": 40,
+          "description": "Rear tyre size, only when it differs from the front"
+        },
+        "wheelSize": {
+          "type": ["integer", "null"],
+          "minimum": 8,
+          "maximum": 30,
+          "description": "Wheel (rim) diameter in inches, front"
+        },
+        "wheelSizeRear": {
+          "type": ["integer", "null"],
+          "minimum": 8,
+          "maximum": 30,
+          "description": "Rear wheel diameter in inches, only when it differs"
         }
       }
     },
@@ -339,6 +352,74 @@
             "$ref": "#/$defs/variant"
           }
         },
+        "images": {
+          "$ref": "#/$defs/images"
+        },
+        "interior": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Interior, only what the catalogue lists",
+          "properties": {
+            "seatMaterial": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 60
+                },
+                {
+                  "$ref": "#/$defs/shortLocalized"
+                }
+              ],
+              "description": "e.g. Leather, Fabric: English text or {\"en\", \"si\", \"ta\"}"
+            },
+            "colour": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 60
+                },
+                {
+                  "$ref": "#/$defs/shortLocalized"
+                }
+              ],
+              "description": "Interior colour, e.g. Black"
+            }
+          }
+        },
+        "colours": {
+          "type": "array",
+          "maxItems": 60,
+          "description": "Body colours offered for the grade",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ja"],
+            "properties": {
+              "ja": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "description": "Colour name in Japanese as in the maker's catalogue"
+              },
+              "en": {
+                "type": ["string", "null"],
+                "maxLength": 80,
+                "description": "English name"
+              },
+              "code": {
+                "type": ["string", "null"],
+                "pattern": "^[A-Z0-9]{2,4}$",
+                "description": "Manufacturer colour code (e.g. 070, 1F7), only from an official source"
+              },
+              "option": {
+                "type": "boolean",
+                "description": "true = extra-cost option colour"
+              }
+            }
+          }
+        },
         "features": {
           "type": "object",
           "description": "Feature key → value. Keys must be in the generation's feature list.",
@@ -348,9 +429,6 @@
           "additionalProperties": {
             "$ref": "#/$defs/featureValue"
           }
-        },
-        "images": {
-          "$ref": "#/$defs/images"
         }
       }
     },
@@ -377,7 +455,9 @@
             "type": "string",
             "pattern": "^[A-Z0-9-]{1,20}$"
           },
-          "examples": [["FB15", "QB15", "JB15"]]
+          "examples": [
+            ["FB15", "QB15", "JB15"]
+          ]
         },
         "localName": {
           "type": ["string", "null"],
@@ -393,18 +473,7 @@
           "description": "null = still made"
         },
         "bodyType": {
-          "enum": [
-            "sedan",
-            "hatchback",
-            "wagon",
-            "suv",
-            "minivan",
-            "van",
-            "pickup",
-            "coupe",
-            "convertible",
-            null
-          ]
+          "enum": ["sedan", "hatchback", "wagon", "suv", "minivan", "van", "pickup", "coupe", "convertible", null]
         },
         "priceRange": {
           "type": ["object", "null"],

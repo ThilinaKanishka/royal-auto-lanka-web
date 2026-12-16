@@ -100,7 +100,13 @@
                 "mode": "10-15"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP19",
+                "GH-NCP19"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -115,7 +121,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            },
+            {
+              "ja": "バニラホワイト",
+              "en": "Vanilla White"
+            },
+            {
+              "ja": "ホワイティシュラベンダー",
+              "en": "Whitish Lavender"
+            }
+          ]
         },
         {
           "name": "Canvas Top",
@@ -133,7 +165,13 @@
                 "mode": "10-15"
               },
               "weightKg": 950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-NCP19",
+                "GH-NCP19"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -148,7 +186,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            },
+            {
+              "ja": "バニラホワイト",
+              "en": "Vanilla White"
+            },
+            {
+              "ja": "ホワイティシュラベンダー",
+              "en": "Whitish Lavender"
+            }
+          ]
         }
       ]
     }

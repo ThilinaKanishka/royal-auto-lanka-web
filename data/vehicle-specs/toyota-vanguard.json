@@ -273,7 +273,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA38W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -289,7 +294,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA33W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -335,7 +345,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークスチールマイカ",
+              "en": "Dark Steel Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "240S S Package",
@@ -354,7 +399,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1540,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA38W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -370,7 +420,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA33W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -408,7 +463,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークスチールマイカ",
+              "en": "Dark Steel Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "240S S Package Alcantara Limited",
@@ -427,7 +517,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA38W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -443,7 +538,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA33W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -473,7 +573,33 @@
             "rear_spoiler": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレイッシュブルーマイカメタリック",
+              "en": "Grayish Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "240S G Package",
@@ -492,7 +618,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1540,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA38W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -508,7 +639,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ACA33W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -550,7 +686,49 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークスチールマイカ",
+              "en": "Dark Steel Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "350S 4WD",
@@ -568,7 +746,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSA33W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -610,7 +793,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークスチールマイカ",
+              "en": "Dark Steel Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "350S G Package 4WD",
@@ -628,7 +846,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSA33W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -670,7 +893,49 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークスチールマイカ",
+              "en": "Dark Steel Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

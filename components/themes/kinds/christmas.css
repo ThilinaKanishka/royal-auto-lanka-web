@@ -1,0 +1,173 @@
+/* Holder for the snow along the top of the navbar */
+.xmas-navbar-deco {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0;
+  overflow: visible;
+}
+/* Santa hat on the navbar logo */
+.xmas-hat {
+  position: absolute;
+  top: -14px;
+  left: -11px;
+  width: 40px;
+  height: auto;
+  transform: rotate(-20deg);
+  transform-origin: 70% 80%;
+  filter: drop-shadow(0 2px 2px rgb(0 0 0 / 0.35));
+  z-index: 1;
+}
+@media (min-width: 640px) { .xmas-hat { width: 46px; top: -16px; left: -13px; } }
+
+/* A thin red-and-gold line under the navbar */
+html[data-season="christmas"] header[data-season-anchor="navbar"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c8323c 20%, var(--color-gold) 50%, #c8323c 80%, transparent);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Everything fades in when the page opens
+--------------------------------------------------------------------------- */
+@keyframes xmas-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.xmas-in {
+  animation: xmas-fade 1.4s ease-out both;
+  animation-delay: var(--in, 0s);
+}
+
+/* ---------------------------------------------------------------------------
+   Snow caps: snow lying on the top edge, hanging over a little
+--------------------------------------------------------------------------- */
+.xmas-snowcap,
+html[data-xmas-deco] [data-season-anchor="home-cards"] > article::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 12' preserveAspectRatio='none'%3E%3Cpath d='M0 0H60V5Q55 9 50 6Q45 11 38 7Q32 10 26 6Q19 12 12 6Q6 9 0 5Z' fill='%23f4f8fb'/%3E%3Cpath d='M0 3.5Q30 5 60 3.5' stroke='%23dfe9f1' stroke-width='1' fill='none'/%3E%3C/svg%3E") repeat-x;
+  background-size: 60px 100%;
+  filter: drop-shadow(0 1.5px 1.5px rgb(0 0 0 / 0.3));
+}
+.xmas-snowcap-nav {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 8px;
+  opacity: 0.95;
+}
+@media (max-width: 767px) { .xmas-snowcap-nav { height: 6px; } }
+html[data-xmas-deco] [data-season-anchor="home-cards"] > article::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 5;
+  height: 13px;
+  pointer-events: none;
+  /* fades in when it first appears; a CSS animation here would be held back
+     by the cards' scroll-reveal script, so this uses an entry transition */
+  opacity: 1;
+  transition: opacity 1.4s ease-out 0.6s;
+  @starting-style { opacity: 0; }
+}
+
+/* ---------------------------------------------------------------------------
+   Ornaments swinging like pendulums from the top edge
+--------------------------------------------------------------------------- */
+.xmas-orn-wrap {
+  position: absolute;
+  top: 0;
+  width: 44px;
+  margin-left: -22px;
+}
+@media (max-width: 767px) { .xmas-orn-wrap { width: 30px; margin-left: -15px; } }
+.xmas-orn {
+  transform-origin: 50% 0;
+  animation: xmas-swing var(--dur) ease-in-out infinite alternate;
+  animation-delay: var(--delay);
+  will-change: transform;
+}
+@keyframes xmas-swing {
+  from { transform: rotate(calc(var(--amp) * -1)); }
+  to { transform: rotate(var(--amp)); }
+}
+.xmas-orn-string {
+  width: 1px;
+  /* hangs from the top of the screen to below the navbar */
+  height: calc(var(--theme-banner-h, 0px) + 4.75rem + var(--len));
+  margin: 0 auto;
+  background: linear-gradient(to bottom, rgb(210 188 148 / 0.15), rgb(210 188 148 / 0.7));
+}
+.xmas-orn-ball {
+  position: relative;
+  margin-top: -2px;
+  filter: drop-shadow(0 5px 6px rgb(0 0 0 / 0.35));
+}
+.xmas-orn-ball > :first-child { display: block; width: 100%; height: auto; }
+/* a shine that sweeps across the ball now and then */
+.xmas-orn-shine {
+  position: absolute;
+  left: 4%;
+  top: 24%;
+  width: 92%;
+  height: 74%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.xmas-orn-shine::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: linear-gradient(115deg, transparent 38%, rgb(255 255 255 / 0.6) 50%, transparent 62%);
+  transform: translateX(-130%);
+  mix-blend-mode: screen;
+  animation: xmas-shine var(--shine) ease-in-out infinite;
+  animation-delay: var(--shine-delay);
+}
+@keyframes xmas-shine {
+  0%, 72% { transform: translateX(-130%); }
+  88%, 100% { transform: translateX(130%); }
+}
+
+/* ---------------------------------------------------------------------------
+   Small tree, bottom right, just left of the WhatsApp button (desktop only)
+--------------------------------------------------------------------------- */
+.xmas-tree {
+  position: absolute;
+  bottom: 4px;
+  right: calc(1.5rem + 4rem + 18px);
+  height: 110px;
+  aspect-ratio: 260 / 368;
+}
+.xmas-tree > img,
+.xmas-tree > svg { position: relative; display: block; width: 100%; height: 100%; }
+.xmas-tree-star {
+  position: absolute;
+  left: 50%;
+  top: 4%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 238 175 / 0.95) 0%, rgb(242 193 78 / 0.4) 32%, transparent 68%);
+  transform: translate(-50%, -50%);
+  animation: xmas-star 3.2s ease-in-out infinite alternate;
+}
+@keyframes xmas-star {
+  from { opacity: 0.45; transform: translate(-50%, -50%) scale(0.85); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
+}
+.xmas-tree-light {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  margin: -2px 0 0 -2px;
+  border-radius: 50%;
+  background: var(--bulb);
+  box-shadow: 0 0 4px 1px var(--bulb);
+  animation: xmas-tree-twinkle 2.4s ease-in-out infinite;
+}
+@keyframes xmas-tree-twinkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.7); }
+  50% { opacity: 1; transform: scale(1.15); }
+}

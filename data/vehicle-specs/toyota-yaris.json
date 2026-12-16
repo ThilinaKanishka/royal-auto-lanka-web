@@ -323,7 +323,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-KSP210"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -356,7 +361,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 G",
@@ -374,7 +411,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 980,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-KSP210"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -411,7 +453,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X B Package",
@@ -429,7 +503,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-KSP210"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -470,7 +549,77 @@
             "parking_sensors": false,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アイスピンクメタリック",
+              "en": "Ice Pink Metallic"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シアンメタリック",
+              "en": "Cyan Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "コーラルクリスタルシャイン",
+              "en": "Coral Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "サーモテクトライムグリーン",
+              "en": "Thermotect Lime Green",
+              "option": true
+            },
+            {
+              "ja": "ブラック/シアンメタリック",
+              "en": "Black / Cyan Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/アバンギャルドブロンズM",
+              "en": "Black / Avant-garde Bronze Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/コーラルクリスタルシャイン",
+              "en": "Black / Coral Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/アイスピンクメタリック",
+              "en": "Black / Ice Pink Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X (CVT)",
@@ -489,7 +638,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -505,7 +659,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA15"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -538,7 +697,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X (6MT)",
@@ -556,7 +747,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -589,7 +785,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G (CVT)",
@@ -608,7 +836,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -624,7 +857,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA15"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -661,7 +899,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G (6MT)",
@@ -679,7 +949,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1000,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -716,7 +991,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Z (CVT)",
@@ -735,7 +1042,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -751,7 +1063,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA15"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -792,7 +1109,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Z (6MT)",
@@ -810,7 +1163,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -851,7 +1209,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Z Urbano (CVT)",
@@ -870,7 +1264,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -886,7 +1285,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA15"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -923,7 +1327,22 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック/マッシブグレー",
+              "en": "Black / Massive Gray"
+            },
+            {
+              "ja": "ブラック/マスタード",
+              "en": "Black / Mustard"
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Z Urbano (6MT)",
@@ -941,7 +1360,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1010,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -978,7 +1402,22 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック/マッシブグレー",
+              "en": "Black / Massive Gray"
+            },
+            {
+              "ja": "ブラック/マスタード",
+              "en": "Black / Mustard"
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 G KINTO Touring Selection",
@@ -996,7 +1435,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1020,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "5BA-MXPA10"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1037,7 +1481,27 @@
             },
             "parking_assist": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid X",
@@ -1056,7 +1520,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH14",
+                "6AA-MXPH10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD (E-Four)",
@@ -1072,7 +1542,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH17",
+                "6AA-MXPH15"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1105,7 +1581,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid U",
@@ -1124,7 +1632,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1050,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH14"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD (E-Four)",
@@ -1140,7 +1653,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH17"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1181,7 +1699,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid G",
@@ -1200,7 +1750,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1060,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH14",
+                "6AA-MXPH10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD (E-Four)",
@@ -1216,7 +1772,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH17",
+                "6AA-MXPH15"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1253,7 +1815,39 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid Z",
@@ -1272,7 +1866,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH14",
+                "6AA-MXPH10"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -1288,7 +1888,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH17",
+                "6AA-MXPH15"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1329,7 +1935,43 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アバンギャルドブロンズメタリック",
+              "en": "Avant-garde Bronze Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "マッシブグレー",
+              "en": "Massive Gray"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid Z Urbano",
@@ -1348,7 +1990,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH14"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD (E-Four)",
@@ -1364,7 +2011,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH17"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1401,7 +2053,22 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック/マッシブグレー",
+              "en": "Black / Massive Gray"
+            },
+            {
+              "ja": "ブラック/マスタード",
+              "en": "Black / Mustard"
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 Hybrid G KINTO Touring Selection",
@@ -1419,7 +2086,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1070,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXPH10"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1460,7 +2132,27 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

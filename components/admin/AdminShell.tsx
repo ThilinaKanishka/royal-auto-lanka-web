@@ -21,6 +21,7 @@ import {
   IconPlus,
   IconSettings,
   IconShip,
+  IconSparkle,
   IconTag,
   IconTools,
 } from "./icons";
@@ -38,6 +39,7 @@ const ICONS: Record<NavIcon, typeof IconCar> = {
   chart: IconChart,
   gauge: IconGauge,
   tag: IconTag,
+  sparkle: IconSparkle,
 };
 
 function isActive(pathname: string, item: NavItem) {

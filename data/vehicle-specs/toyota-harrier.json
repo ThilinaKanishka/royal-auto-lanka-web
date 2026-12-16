@@ -240,7 +240,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -256,7 +261,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -298,7 +308,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.2 Aero Tourer II",
@@ -317,7 +338,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -333,7 +359,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -375,7 +406,17 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "2.2 Standard",
@@ -393,7 +434,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -435,7 +481,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "グリーンマイカ",
+              "en": "Green Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.2 G Package",
@@ -454,7 +532,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -470,7 +553,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -512,7 +600,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "グリーンマイカ",
+              "en": "Green Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.2 Extra G Package",
@@ -531,7 +651,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -547,7 +672,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -581,7 +711,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカ",
+              "en": "Super White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.2 FOUR 4WD",
@@ -599,7 +740,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -641,7 +787,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "グリーンマイカ",
+              "en": "Green Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.2 S Package",
@@ -660,7 +838,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -676,7 +859,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-SXU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -714,7 +902,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "グリーンマイカ",
+              "en": "Green Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Aero Tourer",
@@ -733,7 +953,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -749,7 +974,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -791,7 +1021,17 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "2.4 iR Version Aero Tourer",
@@ -810,7 +1050,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -826,7 +1071,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -864,7 +1114,17 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "2.4 Standard",
@@ -882,7 +1142,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -924,7 +1189,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 G Package",
@@ -943,7 +1240,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -959,7 +1261,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1001,7 +1308,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Prime Selection",
@@ -1020,7 +1359,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1036,7 +1380,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1074,7 +1423,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 FOUR 4WD",
@@ -1092,7 +1452,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1134,7 +1499,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 iR Version",
@@ -1153,7 +1550,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1169,7 +1571,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1207,7 +1614,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Prime Navi Selection",
@@ -1226,7 +1665,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1242,7 +1686,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-ACU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1276,7 +1725,18 @@
             "rear_spoiler": true,
             "roof_rails": true,
             "navigation": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 Aero Tourer",
@@ -1295,7 +1755,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W",
+                "GF-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1311,7 +1777,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W",
+                "GF-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1361,7 +1833,43 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 iR Version Aero Tourer",
@@ -1380,7 +1888,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1396,7 +1909,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1442,7 +1960,17 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "3.0 Aero Tourer II",
@@ -1461,7 +1989,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1477,7 +2010,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1523,7 +2061,17 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            }
+          ]
         },
         {
           "name": "3.0 Standard",
@@ -1541,7 +2089,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W",
+                "GF-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1591,7 +2145,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 G Package",
@@ -1610,7 +2196,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W",
+                "GF-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1626,7 +2218,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W",
+                "GF-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1680,7 +2278,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 Extra G Package",
@@ -1699,7 +2329,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1715,7 +2350,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1749,7 +2389,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカ",
+              "en": "Super White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 Prime Selection",
@@ -1768,7 +2419,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1784,7 +2440,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1826,7 +2487,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 FOUR 4WD",
@@ -1844,7 +2516,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W",
+                "GF-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1894,7 +2572,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 iR Version",
@@ -1913,7 +2623,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1929,7 +2644,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1975,7 +2695,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグレーマイカメタリック",
+              "en": "Dark Gray Mica Metallic"
+            },
+            {
+              "ja": "グレーイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 S Package",
@@ -1994,7 +2746,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2010,7 +2767,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2052,7 +2814,39 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカ",
+              "en": "Red Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "グリーンマイカ",
+              "en": "Green Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "スパークリングゴールドメタリック",
+              "en": "Sparkling Gold Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 Prime Navi Selection",
@@ -2071,7 +2865,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU10W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2087,7 +2886,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-MCU15W"
+              ],
+              "tyreFront": "215/70R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2125,7 +2929,18 @@
             "rear_spoiler": true,
             "roof_rails": true,
             "navigation": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -2429,7 +3244,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W",
+                "UA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2445,7 +3266,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W",
+                "UA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2498,7 +3325,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G L Package Limited",
@@ -2517,7 +3379,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2533,7 +3400,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2582,7 +3454,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G L Package Alcantara Selection",
@@ -2601,7 +3488,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2617,7 +3509,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2666,7 +3563,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G L Package",
@@ -2685,7 +3597,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W",
+                "UA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2701,7 +3619,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W",
+                "UA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2762,7 +3686,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G Aero Tourer",
@@ -2781,7 +3740,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W",
+                "UA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2797,7 +3762,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W",
+                "UA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2850,7 +3821,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "2.4 240G Premium L Package",
@@ -2869,7 +3850,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W",
+                "UA-ACU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -2885,7 +3872,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W",
+                "UA-ACU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2950,7 +3943,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G L Package Aero Tourer",
@@ -2969,7 +3997,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W",
+                "UA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2985,7 +4019,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W",
+                "UA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3046,7 +4086,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "2.4 240G Alcantara Version",
@@ -3065,7 +4115,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W",
+                "UA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3081,7 +4137,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W",
+                "UA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3126,7 +4188,26 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G L Package Prime Selection",
@@ -3145,7 +4226,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3161,7 +4247,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3206,7 +4297,22 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 240G L Package Alcantara Prime Version",
@@ -3225,7 +4331,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -3241,7 +4352,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3286,7 +4402,33 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.4 Zagato",
@@ -3301,7 +4443,12 @@
               "powerKw": 117.7,
               "torqueNm": 221,
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -3313,7 +4460,12 @@
               "powerKw": 117.7,
               "torqueNm": 221,
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-ACU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3366,7 +4518,46 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 300G",
@@ -3385,7 +4576,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU30W",
+                "UA-MCU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3401,7 +4598,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU35W",
+                "UA-MCU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3462,7 +4665,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 300G L Package",
@@ -3481,7 +4719,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU30W",
+                "UA-MCU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3497,7 +4741,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU35W",
+                "UA-MCU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3566,7 +4816,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 300G Aero Tourer",
@@ -3585,7 +4870,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU30W",
+                "UA-MCU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3601,7 +4892,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU35W",
+                "UA-MCU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3662,7 +4959,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "3.0 300G Premium L Package",
@@ -3681,7 +4988,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU30W",
+                "UA-MCU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -3697,7 +5010,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU35W",
+                "UA-MCU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3778,7 +5097,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 300G L Package Aero Tourer",
@@ -3797,7 +5151,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU30W",
+                "UA-MCU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3813,7 +5173,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU35W",
+                "UA-MCU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3882,7 +5248,17 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "3.0 300G Alcantara Version",
@@ -3901,7 +5277,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU30W",
+                "UA-MCU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -3917,7 +5299,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU35W",
+                "UA-MCU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3962,7 +5350,26 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカ",
+              "en": "Dark Red Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.0 AIRS",
@@ -3981,7 +5388,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU31W",
+                "UA-MCU31W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -3997,7 +5410,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1830,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-MCU36W",
+                "UA-MCU36W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4070,7 +5489,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.3 Hybrid 4WD",
@@ -4088,7 +5542,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1930,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-MHU38W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -4141,7 +5600,30 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "カッパーブラウンマイカ",
+              "en": "Copper Brown Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトオリーブマイカメタリック",
+              "en": "Light Olive Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.3 Hybrid L Package 4WD",
@@ -4159,7 +5641,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-MHU38W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4212,7 +5699,30 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "カッパーブラウンマイカ",
+              "en": "Copper Brown Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトオリーブマイカメタリック",
+              "en": "Light Olive Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.3 Hybrid Premium S Package 4WD",
@@ -4230,7 +5740,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-MHU38W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4283,7 +5798,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "カッパーブラウンマイカ",
+              "en": "Copper Brown Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトオリーブマイカメタリック",
+              "en": "Light Olive Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.3 Hybrid L Package Alcantara Prime Version 4WD",
@@ -4301,7 +5846,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1960,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-MHU38W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4346,7 +5896,33 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350G",
@@ -4365,7 +5941,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -4381,7 +5962,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -4434,7 +6020,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350G L Package",
@@ -4453,7 +6074,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -4469,7 +6095,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -4530,7 +6161,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350G Premium L Package",
@@ -4549,7 +6215,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4565,7 +6236,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4638,7 +6314,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 AIRS",
@@ -4657,7 +6368,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU31W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4673,7 +6389,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1830,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU36W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4746,7 +6467,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350G L Package Prime Selection",
@@ -4765,7 +6521,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU30W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -4781,7 +6542,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU35W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -4826,7 +6592,22 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350G L Package Alcantara Prime Version",
@@ -4845,7 +6626,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4861,7 +6647,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1790,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4906,7 +6697,33 @@
             "navigation": true,
             "rear_camera": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Zagato",
@@ -4921,7 +6738,12 @@
               "powerKw": 205.9,
               "torqueNm": 346,
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU30W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -4933,7 +6755,12 @@
               "powerKw": 205.9,
               "torqueNm": 346,
               "weightKg": 1790,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GSU35W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4986,7 +6813,46 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "ライトブルーメタリック",
+              "en": "Light Blue Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -5302,7 +7168,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5318,7 +7189,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5377,7 +7253,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブラウンメタリック",
+              "en": "Dark Brown Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elegance",
@@ -5396,7 +7305,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -5412,7 +7326,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -5459,7 +7378,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Style Mauve",
@@ -5473,7 +7420,12 @@
               "driveType": "2wd",
               "powerKw": 111.1,
               "torqueNm": 193,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5484,7 +7436,12 @@
               "driveType": "4wd",
               "powerKw": 111.1,
               "torqueNm": 193,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5531,7 +7488,32 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Style Ash",
@@ -5550,7 +7532,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5566,7 +7553,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5621,7 +7613,32 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elegance G's",
@@ -5636,7 +7653,12 @@
               "powerKw": 111.1,
               "torqueNm": 193,
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/50R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD",
@@ -5648,7 +7670,12 @@
               "powerKw": 111.1,
               "torqueNm": 193,
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -5691,7 +7718,40 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブラウンメタリック",
+              "en": "Dark Brown Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium",
@@ -5710,7 +7770,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5726,7 +7791,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5773,7 +7843,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Style Noir",
@@ -5792,7 +7890,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5808,7 +7911,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5847,7 +7955,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elegance GR Sport",
@@ -5862,7 +7986,12 @@
               "powerKw": 111.1,
               "torqueNm": 193,
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/50R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD",
@@ -5874,7 +8003,12 @@
               "powerKw": 111.1,
               "torqueNm": 193,
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -5917,7 +8051,35 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Metal and Leather Package",
@@ -5936,7 +8098,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -5952,7 +8119,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -5999,7 +8171,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Advanced Package",
@@ -6018,7 +8225,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6034,7 +8246,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6081,7 +8298,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブラウンメタリック",
+              "en": "Dark Brown Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Advanced Package Style Mauve",
@@ -6095,7 +8345,12 @@
               "driveType": "2wd",
               "powerKw": 111.1,
               "torqueNm": 193,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6106,7 +8361,12 @@
               "driveType": "4wd",
               "powerKw": 111.1,
               "torqueNm": 193,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6145,7 +8405,32 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Premium Advanced Package Style Ash",
@@ -6164,7 +8449,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6180,7 +8470,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6219,7 +8514,32 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Progress Style Bluish",
@@ -6238,7 +8558,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6254,7 +8579,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6293,7 +8623,18 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Progress",
@@ -6312,7 +8653,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6328,7 +8674,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6367,7 +8718,35 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Progress Style Bluish Metal and Leather Package",
@@ -6386,7 +8765,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6402,7 +8786,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6441,7 +8830,46 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            }
+          ]
         },
         {
           "name": "Progress Metal and Leather Package",
@@ -6460,7 +8888,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1620,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6476,7 +8909,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ZSU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6515,7 +8953,42 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Elegance",
@@ -6534,7 +9007,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6550,7 +9028,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6597,7 +9080,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Premium",
@@ -6616,7 +9127,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6632,7 +9148,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6679,7 +9200,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Premium Metal and Leather Package",
@@ -6698,7 +9247,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6714,7 +9268,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6761,7 +9320,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Elegance GR Sport 4WD",
@@ -6775,7 +9369,12 @@
               "powerKw": 169.9,
               "torqueNm": 350,
               "weightKg": 1720,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -6818,7 +9417,35 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Progress Style Bluish",
@@ -6837,7 +9464,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6853,7 +9485,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6892,7 +9529,18 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Progress",
@@ -6911,7 +9559,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -6927,7 +9580,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -6966,7 +9624,35 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Progress Style Bluish Metal and Leather Package",
@@ -6985,7 +9671,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -7001,7 +9692,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1740,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7040,7 +9736,25 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Turbo Progress Metal and Leather Package",
@@ -7059,7 +9773,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU60W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -7075,7 +9794,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1740,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-ASU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7114,7 +9838,42 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Grand 4WD",
@@ -7132,7 +9891,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -7191,7 +9955,40 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブラウンメタリック",
+              "en": "Dark Brown Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Elegance 4WD",
@@ -7209,7 +10006,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -7256,7 +10058,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium Style Mauve 4WD",
@@ -7269,7 +10099,12 @@
               "driveType": "4wd",
               "powerKw": 111.8,
               "torqueNm": 206,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7316,7 +10151,32 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium Style Ash 4WD",
@@ -7334,7 +10194,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7389,7 +10254,32 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium 4WD",
@@ -7407,7 +10297,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7454,7 +10349,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium Metal and Leather Package 4WD",
@@ -7472,7 +10395,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7519,7 +10447,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium Advanced Package 4WD",
@@ -7537,7 +10500,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1800,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7584,7 +10552,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ダークブラウンメタリック",
+              "en": "Dark Brown Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Progress Style Bluish 4WD",
@@ -7602,7 +10603,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1800,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7641,7 +10647,18 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Progress 4WD",
@@ -7659,7 +10676,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1800,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7698,7 +10720,35 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium Advanced Package Style Mauve 4WD",
@@ -7711,7 +10761,12 @@
               "driveType": "4wd",
               "powerKw": 111.8,
               "torqueNm": 206,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7750,7 +10805,32 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Premium Advanced Package Style Ash 4WD",
@@ -7768,7 +10848,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1800,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7807,7 +10892,32 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Progress Style Bluish Metal and Leather PKG 4WD",
@@ -7825,7 +10935,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7864,7 +10979,25 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid E-Four Progress Metal and Leather Package 4WD",
@@ -7882,7 +11015,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AVU65W"
+              ],
+              "tyreFront": "235/55R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -7921,7 +11059,42 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -8237,7 +11410,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA80"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -8253,7 +11431,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA85"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -8292,7 +11475,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スレートグレーメタリック",
+              "en": "Slate Gray Metallic"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -8311,7 +11527,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA80"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -8327,7 +11548,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA85"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -8362,7 +11588,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Leather Package",
@@ -8381,7 +11623,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA80"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -8397,7 +11644,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA85"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -8436,7 +11688,47 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スレートグレーメタリック",
+              "en": "Slate Gray Metallic"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z",
@@ -8455,7 +11747,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1590,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA80"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD",
@@ -8471,7 +11768,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -8506,7 +11808,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z Leather Package",
@@ -8525,7 +11843,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA80"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD",
@@ -8541,7 +11864,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6BA-MXUA85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -8576,7 +11904,30 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S",
@@ -8595,7 +11946,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1620,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -8611,7 +11967,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/65R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -8650,7 +12011,40 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スレートグレーメタリック",
+              "en": "Slate Gray Metallic"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Leather Package",
@@ -8669,7 +12063,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD (E-Four)",
@@ -8685,7 +12084,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -8724,7 +12128,47 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スレートグレーメタリック",
+              "en": "Slate Gray Metallic"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -8743,7 +12187,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD (E-Four)",
@@ -8759,7 +12208,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1720,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/60R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -8794,7 +12248,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z",
@@ -8813,7 +12283,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -8829,7 +12304,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1740,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -8864,7 +12344,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Night Shade",
@@ -8883,7 +12379,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -8899,7 +12400,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1740,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -8934,7 +12440,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Leather Package",
@@ -8953,7 +12475,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -8969,7 +12496,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -9004,7 +12536,30 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid Z Leather Package Night Shade",
@@ -9023,7 +12578,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH80"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -9039,7 +12599,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-AXUH85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -9074,7 +12639,30 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Plug-in Hybrid G E-Four 4WD",
@@ -9092,7 +12680,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1920,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6LA-AXUP85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -9127,7 +12720,23 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Plug-in Hybrid Z E-Four 4WD",
@@ -9145,7 +12754,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1950,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6LA-AXUP85"
+              ],
+              "tyreFront": "225/55R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -9180,7 +12794,30 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

@@ -137,7 +137,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP70"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -156,7 +161,37 @@
             },
             "front_fog_lamps": true,
             "privacy_glass": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ギン",
+              "en": "Gin"
+            },
+            {
+              "ja": "コン",
+              "en": "Kon"
+            },
+            {
+              "ja": "アオ",
+              "en": "Ao"
+            },
+            {
+              "ja": "キ",
+              "en": "Ki"
+            },
+            {
+              "ja": "アカ",
+              "en": "Aka"
+            },
+            {
+              "ja": "シロ",
+              "en": "Shiro"
+            },
+            {
+              "ja": "ダイダイ",
+              "en": "Daidai"
+            }
+          ]
         },
         {
           "name": "Standard 4WD",
@@ -174,7 +209,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-NCP75"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -197,7 +237,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "privacy_glass": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ギン",
+              "en": "Gin"
+            },
+            {
+              "ja": "コン",
+              "en": "Kon"
+            },
+            {
+              "ja": "アオ",
+              "en": "Ao"
+            },
+            {
+              "ja": "キ",
+              "en": "Ki"
+            },
+            {
+              "ja": "アカ",
+              "en": "Aka"
+            },
+            {
+              "ja": "シロ",
+              "en": "Shiro"
+            },
+            {
+              "ja": "ダイダイ",
+              "en": "Daidai"
+            }
+          ]
         }
       ]
     }

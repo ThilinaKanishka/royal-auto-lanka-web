@@ -173,7 +173,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -189,7 +194,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -224,7 +234,45 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Remix Package Check Design Version",
@@ -243,7 +291,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -259,7 +313,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15",
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -294,7 +354,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Remix Package Navy Blue Version",
@@ -313,7 +384,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -329,7 +406,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15",
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -364,7 +447,18 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "イエローパールマイカ",
+              "en": "Yellow Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Limited Version",
@@ -383,7 +477,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -399,7 +498,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -434,7 +538,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ダークターコイズマイカ",
+              "en": "Dark Turquoise Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Red Edition C Package",
@@ -453,7 +576,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -469,7 +597,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -500,7 +633,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            }
+          ]
         },
         {
           "name": "E Package",
@@ -518,7 +657,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1080,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -541,7 +686,31 @@
             "roof_rails": false,
             "navigation": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックチェリーマイカ",
+              "en": "Black Cherry Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "コスミックシャドートーニング",
+              "en": "Cosmic Shadow Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Standard",
@@ -560,7 +729,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -576,7 +751,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15",
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -607,7 +788,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックチェリーマイカ",
+              "en": "Black Cherry Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "コスミックシャドートーニング",
+              "en": "Cosmic Shadow Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Separate",
@@ -626,7 +831,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -642,7 +853,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -673,7 +889,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Separate Wise Selection",
@@ -692,7 +939,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -708,7 +960,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -735,7 +992,31 @@
             },
             "navigation": false,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "シルキーホワイトトーニング",
+              "en": "Silky White Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "B Package",
@@ -754,7 +1035,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -770,7 +1056,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -805,7 +1096,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックチェリーマイカ",
+              "en": "Black Cherry Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "コスミックシャドートーニング",
+              "en": "Cosmic Shadow Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Pair Bench",
@@ -824,7 +1139,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -840,7 +1161,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -871,7 +1197,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Flat Deck",
@@ -889,7 +1246,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -916,7 +1278,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Package",
@@ -935,7 +1328,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -951,7 +1350,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15",
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -982,7 +1387,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックチェリーマイカ",
+              "en": "Black Cherry Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "コスミックシャドートーニング",
+              "en": "Cosmic Shadow Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "White Edition C Package",
@@ -1001,7 +1430,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1017,7 +1451,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1048,7 +1487,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "Black Edition C Package",
@@ -1067,7 +1512,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1083,7 +1533,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1114,7 +1569,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            }
+          ]
         },
         {
           "name": "Separate C Package",
@@ -1133,7 +1594,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1149,7 +1616,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1184,7 +1656,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Separate Special Edition",
@@ -1203,7 +1706,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1219,7 +1727,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1254,7 +1767,27 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ペールローズメタリックオパール",
+              "en": "Pale Rose Metallic Opal"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "シルキーホワイトトーニング",
+              "en": "Silky White Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Pair Bench C Package",
@@ -1273,7 +1806,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1289,7 +1828,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1324,7 +1868,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Flat Deck C Package",
@@ -1342,7 +1917,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1373,7 +1953,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elegant Edition C Package",
@@ -1392,7 +2003,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1408,7 +2024,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1439,7 +2060,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "Separate Wise Selection Navi Special",
@@ -1458,7 +2085,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1474,7 +2106,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1501,7 +2138,31 @@
             },
             "navigation": true,
             "parking_sensors": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シャンパンメタリック",
+              "en": "Champagne Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "シルキーホワイトトーニング",
+              "en": "Silky White Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Package",
@@ -1520,7 +2181,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1536,7 +2203,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15",
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1571,7 +2244,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックチェリーマイカ",
+              "en": "Black Cherry Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "コスミックシャドートーニング",
+              "en": "Cosmic Shadow Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "White Edition G Package",
@@ -1590,7 +2287,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1606,7 +2308,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1641,7 +2348,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            }
+          ]
         },
         {
           "name": "Black Edition G Package",
@@ -1660,7 +2373,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1676,7 +2394,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1711,7 +2434,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            }
+          ]
         },
         {
           "name": "Red Edition G Package",
@@ -1730,7 +2459,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1746,7 +2480,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1781,7 +2520,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            }
+          ]
         },
         {
           "name": "Separate G Package",
@@ -1800,7 +2545,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1816,7 +2567,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1851,7 +2607,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Pair Bench G Package",
@@ -1870,7 +2657,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -1886,7 +2679,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1921,7 +2719,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Flat Deck G Package",
@@ -1939,7 +2768,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1970,7 +2804,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Elegant Edition G Package",
@@ -1989,7 +2854,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2005,7 +2875,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2040,7 +2915,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "Separate S Package",
@@ -2059,7 +2940,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1090,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2075,7 +2962,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2114,7 +3006,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Pair Bench S Package",
@@ -2133,7 +3056,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1100,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-EXZ10",
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2149,7 +3078,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2188,7 +3122,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "モーブグラファイトマイカ",
+              "en": "Mauve Graphite Mica"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Flat Deck S Package",
@@ -2206,7 +3171,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2241,7 +3211,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Package",
@@ -2260,7 +3261,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ10",
+                "E-EXZ10"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2276,7 +3283,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1210,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-EXZ15",
+                "E-EXZ15"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2311,7 +3324,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ブラックチェリーマイカ",
+              "en": "Black Cherry Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "コスミックシャドートーニング",
+              "en": "Cosmic Shadow Toning",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -2517,7 +3554,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ20",
+                "UA-NCZ20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2533,7 +3576,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ25",
+                "UA-NCZ25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2568,7 +3617,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンマイカメタリック",
+              "en": "Light Green Mica Metallic"
+            },
+            {
+              "ja": "クリームパールマイカ",
+              "en": "Cream Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Standard",
@@ -2587,7 +3667,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ20",
+                "UA-NCZ20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2603,7 +3689,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ25",
+                "UA-NCZ25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2642,7 +3734,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンマイカメタリック",
+              "en": "Light Green Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ペールオレンジマイカメタリック",
+              "en": "Pale Orange Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Package Neo Edition",
@@ -2661,7 +3784,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2677,7 +3805,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCA25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2712,7 +3845,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ライトグリーンマイカメタリック",
+              "en": "Light Green Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "HID Selection",
@@ -2731,7 +3883,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2747,7 +3904,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2786,7 +3948,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Smile Edition",
@@ -2805,7 +3990,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCZ20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2821,7 +4011,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NCZ25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2852,7 +4047,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンマイカメタリック",
+              "en": "Light Green Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Package",
@@ -2871,7 +4089,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ20",
+                "UA-NCZ20"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2887,7 +4111,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ25",
+                "UA-NCZ25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2938,7 +4168,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンマイカメタリック",
+              "en": "Light Green Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ペールオレンジマイカメタリック",
+              "en": "Pale Orange Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Package",
@@ -2957,7 +4218,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1150,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ20",
+                "UA-NCZ20"
+              ],
+              "tyreFront": "185/55R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2973,7 +4240,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCZ25",
+                "UA-NCZ25"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -3020,7 +4293,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンマイカメタリック",
+              "en": "Light Green Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドV",
+              "en": "Super Red V"
+            },
+            {
+              "ja": "ペールオレンジマイカメタリック",
+              "en": "Pale Orange Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

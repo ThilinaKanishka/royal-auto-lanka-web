@@ -22,7 +22,8 @@ export default async function LatestArrivals() {
           <ArrowRight className="transition-transform duration-500 group-hover:translate-x-1" />
         </Link>
       </div>
-      <div className="grid gap-6 sm:grid-cols-2 lg:gap-8 xl:grid-cols-3">
+      {/* data-season-anchor: seasonal themes can decorate these cards (e.g. Christmas snow) */}
+      <div data-season-anchor="home-cards" className="grid gap-6 sm:grid-cols-2 lg:gap-8 xl:grid-cols-3">
         {vehicles.map((v) => (
           <VehicleCard key={v.slug} vehicle={v} reveal />
         ))}

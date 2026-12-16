@@ -120,9 +120,39 @@ export function parseTrimPage(html) {
     if (v !== null && v !== undefined) features[key] = v;
   }
 
+  // Model code (katashiki) exactly as shown: "DBA-NZT260", "E-AE100"
+  const modelCode = chassisFull.normalize("NFKC").replace(/\s+/g, "").toUpperCase();
+
+  // Tyres: the two cells after the "タイヤサイズ" header (前 = front, 後 = rear)
+  // "185/70R14", "195/65R15 91S", "7.00R16-12PR", "165R13-6PR", "6.50-16"
+  const tyre = (v) => {
+    const t = (v ?? "").normalize("NFKC").replace(/\s+/g, " ").trim().toUpperCase();
+    return /^\d{3}\/\d{2}Z?R\d{2}|^\d{3}R\d{2}|^\d+(\.\d+)?R?-?\d{2}/.test(t) ? t : null;
+  };
+  const tyreAt = c.findIndex(([k, v]) => k === "前" && tyre(v));
+  const tyreFront = tyreAt >= 0 ? tyre(c[tyreAt][1]) : null;
+  const tyreRear = tyreAt >= 0 && c[tyreAt + 1]?.[0] === "後" ? tyre(c[tyreAt + 1][1]) : null;
+
+  // Body colours: Japanese names; "、" separates them
+  const colourList = (v) =>
+    (v ?? "")
+      .normalize("NFKC")
+      .split(/[、,]/)
+      .map((s) => s.trim())
+      .filter((s) => s && s !== "-");
+  const colours = [
+    ...colourList(get("標準色")).map((ja) => ({ ja, option: false })),
+    ...colourList(get("オプション色")).map((ja) => ({ ja, option: true })),
+  ];
+
   return {
     name,
     chassis,
+    modelCode: /^[A-Z0-9]+(-[A-Z0-9]+)*$/.test(modelCode) ? modelCode : null,
+    tyreFront,
+    tyreRear,
+    colours,
+    leather: mark(get("本革シート")),
     period: period(periodText),
     doors: num(get("ドア数")),
     ...transmission(get("ミッション") ?? ""),

@@ -163,7 +163,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "HK-NHW10"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -181,7 +186,25 @@
             "rear_spoiler": false,
             "navigation": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトパープルメタリック",
+              "en": "Light Purple Metallic"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            }
+          ]
         },
         {
           "name": "S",
@@ -199,7 +222,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ZA-NHW11"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -229,7 +257,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Selection",
@@ -247,7 +310,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "HK-NHW10"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -265,7 +333,20 @@
             "rear_spoiler": false,
             "navigation": false,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "Navi Package",
@@ -283,7 +364,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "HK-NHW10"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -301,7 +387,25 @@
             "rear_spoiler": false,
             "navigation": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトパープルメタリック",
+              "en": "Light Purple Metallic"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            }
+          ]
         },
         {
           "name": "G",
@@ -319,7 +423,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ZA-NHW11"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -345,7 +454,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "ダークグリーンマイカ",
+              "en": "Dark Green Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Navi Special",
@@ -363,7 +507,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ZA-NHW11"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -381,7 +530,21 @@
             "rear_spoiler": false,
             "navigation": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "S Premium 21",
@@ -399,7 +562,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ZA-NHW11"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -417,7 +585,21 @@
             "rear_spoiler": false,
             "navigation": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "S Premium",
@@ -435,7 +617,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ZA-NHW11"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -453,7 +640,21 @@
             "rear_spoiler": false,
             "navigation": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "G Selection Navi Package",
@@ -471,7 +672,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "HK-NHW10"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -489,7 +695,20 @@
             "rear_spoiler": false,
             "navigation": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールマイカ",
+              "en": "White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "G Navi Special",
@@ -507,7 +726,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "ZA-NHW11"
+              ],
+              "tyreFront": "165/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -525,7 +749,21 @@
             "rear_spoiler": false,
             "navigation": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         }
       ],
       "images": [
@@ -793,7 +1031,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1260,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -821,7 +1064,37 @@
             "rear_camera": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "S",
@@ -839,7 +1112,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1260,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20",
+                "ZA-NHW20"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -887,7 +1166,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "S Touring Selection",
@@ -905,7 +1214,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20",
+                "ZA-NHW20"
+              ],
+              "tyreFront": "195/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -953,7 +1268,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "G",
@@ -971,7 +1316,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1280,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20",
+                "ZA-NHW20"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1019,7 +1370,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection Premium",
@@ -1037,7 +1423,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20"
+              ],
+              "tyreFront": "195/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1073,7 +1464,22 @@
             "rear_camera": false,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S 10th Anniversary Edition",
@@ -1091,7 +1497,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1260,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1127,7 +1538,17 @@
             "rear_camera": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ライトパープリッシュブルーマイカM",
+              "en": "Light Purplish Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "G Touring Selection",
@@ -1145,7 +1566,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1300,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20",
+                "ZA-NHW20"
+              ],
+              "tyreFront": "195/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1193,7 +1620,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         },
         {
           "name": "G Touring Selection Premium",
@@ -1211,7 +1668,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20"
+              ],
+              "tyreFront": "195/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1247,7 +1709,22 @@
             "rear_camera": false,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Touring Selection Leather Package",
@@ -1265,7 +1742,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1300,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-NHW20"
+              ],
+              "tyreFront": "195/55R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1293,7 +1775,44 @@
             "rear_camera": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ライトグリーンメタリック",
+              "en": "Light Green Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            }
+          ]
         }
       ],
       "images": [
@@ -1615,7 +2134,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1310,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1649,7 +2173,42 @@
             "rear_camera": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "フロスティーグリーンマイカ",
+              "en": "Frosty Green Mica"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S LED Edition",
@@ -1667,7 +2226,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1717,7 +2281,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ブロンズメタリック",
+              "en": "Bronze Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S",
@@ -1735,7 +2334,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1789,7 +2393,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "フロスティーグリーンマイカ",
+              "en": "Frosty Green Mica"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S My Code",
@@ -1807,7 +2446,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1861,7 +2505,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -1879,7 +2550,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1945,7 +2621,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "フロスティーグリーンマイカ",
+              "en": "Frosty Green Mica"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection",
@@ -1963,7 +2674,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2017,7 +2733,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "フロスティーグリーンマイカ",
+              "en": "Frosty Green Mica"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection My Code",
@@ -2035,7 +2786,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2089,7 +2845,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ディープアメジストマイカメタリック",
+              "en": "Deep Amethyst Mica Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G LED Edition",
@@ -2107,7 +2890,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2165,7 +2953,49 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ダークバイオレットマイカメタリック",
+              "en": "Dark Violet Mica Metallic"
+            },
+            {
+              "ja": "ブロンズメタリック",
+              "en": "Bronze Metallic"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Touring Selection",
@@ -2183,7 +3013,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2249,7 +3084,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "フロスティーグリーンマイカ",
+              "en": "Frosty Green Mica"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection G's",
@@ -2263,7 +3133,12 @@
               "powerKw": 72.8,
               "torqueNm": 142,
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "215/40R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2297,7 +3172,34 @@
             "rear_camera": false,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Touring Selection Leather Package",
@@ -2315,7 +3217,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW30"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2357,7 +3264,49 @@
             "rear_camera": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ボルドーマイカメタリック",
+              "en": "Bordeaux Mica Metallic"
+            },
+            {
+              "ja": "フロスティーグリーンマイカ",
+              "en": "Frosty Green Mica"
+            },
+            {
+              "ja": "ライトパープルマイカメタリック",
+              "en": "Light Purple Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [
@@ -2681,7 +3630,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1320,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2719,7 +3674,21 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            }
+          ]
         },
         {
           "name": "S Safety Plus",
@@ -2738,7 +3707,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW50"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -2754,7 +3728,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2796,7 +3775,26 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "スティールブロンドメタリック",
+              "en": "Steel Blonde Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S",
@@ -2815,7 +3813,14 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51",
+                "DAA-ZVW50"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -2831,7 +3836,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55",
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2869,7 +3880,44 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Safety Plus Two-tone",
@@ -2888,7 +3936,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW50"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -2904,7 +3957,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2942,7 +4000,22 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "Aブラックマイカ/スティールブロンドM",
+              "en": "A Black Mica / Steel Blonde Metallic"
+            },
+            {
+              "ja": "アティチュードブラックM/ダークブルーMM",
+              "en": "Attitude Black Mica / Dark Blue MM"
+            },
+            {
+              "ja": "アティチュードブラックM/ホワイトパールCS",
+              "en": "Attitude Black Mica / White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Safety Plus II",
@@ -2961,7 +4034,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -2977,7 +4055,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3011,7 +4094,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection",
@@ -3030,7 +4132,14 @@
                 "mode": "WLTC"
               },
               "weightKg": 1360,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51",
+                "DAA-ZVW50"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3046,7 +4155,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55",
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3080,7 +4195,44 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S Touring Selection Black Edition",
@@ -3099,7 +4251,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1360,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3115,7 +4272,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3149,7 +4311,38 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックP/プラチナホワイトP",
+              "en": "Precious Black Pearl / Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックP/グレーメタリック",
+              "en": "Precious Black Pearl / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A",
@@ -3168,7 +4361,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1360,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -3184,7 +4383,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55",
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3218,7 +4423,44 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Touring Selection",
@@ -3237,7 +4479,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3253,7 +4501,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55",
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3287,7 +4541,44 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Touring Selection Black Edition",
@@ -3306,7 +4597,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3322,7 +4618,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3356,7 +4657,38 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックP/プラチナホワイトP",
+              "en": "Precious Black Pearl / Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックP/グレーメタリック",
+              "en": "Precious Black Pearl / Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Premium",
@@ -3375,7 +4707,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1370,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD (E-Four)",
@@ -3391,7 +4729,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55",
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -3429,7 +4773,51 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Premium Touring Selection",
@@ -3448,7 +4836,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1380,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW51",
+                "DAA-ZVW51"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3464,7 +4858,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW55",
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3498,7 +4898,51 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Premium Touring Selection 20th Anniversary Limited",
@@ -3517,7 +4961,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW51"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3533,7 +4982,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZVW55"
+              ],
+              "tyreFront": "215/45R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3567,7 +5021,25 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "アティチュードブラックM/ホワイトパールCS",
+              "en": "Attitude Black Mica / White Pearl Crystal Shine"
+            },
+            {
+              "ja": "Aブラックマイカ/エモーショナルレッド",
+              "en": "A Black Mica / Emotional Red",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [
@@ -3894,7 +5366,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1350,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW60"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3910,7 +5387,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1410,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW65"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3952,7 +5434,18 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "U",
@@ -3971,7 +5464,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1360,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW60"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD (E-Four)",
@@ -3987,7 +5485,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1420,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZVW65"
+              ],
+              "tyreFront": "195/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -4033,7 +5536,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -4052,7 +5579,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXWH60"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -4068,7 +5600,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1460,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXWH65"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4102,7 +5639,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Z",
@@ -4121,7 +5677,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1420,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXWH60"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD (E-Four)",
@@ -4137,7 +5698,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1480,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-MXWH65"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4171,7 +5737,35 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Plug-in Hybrid G",
@@ -4189,7 +5783,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6LA-MXWH61"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4223,7 +5822,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Plug-in Hybrid G Night Shade",
@@ -4241,7 +5859,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6LA-MXWH61"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4275,7 +5898,26 @@
             "parking_sensors": true,
             "parking_assist": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "アティチュードブラックマイカ",
+              "en": "Attitude Black Mica"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Plug-in Hybrid Z",
@@ -4293,7 +5935,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6LA-MXWH61"
+              ],
+              "tyreFront": "195/50R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4327,7 +5974,35 @@
             "parking_sensors": true,
             "parking_assist": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "アッシュ",
+              "en": "Ash"
+            },
+            {
+              "ja": "マスタード",
+              "en": "Mustard"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ニュートラルブラック",
+              "en": "Neutral Black"
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

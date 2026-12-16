@@ -181,7 +181,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-AE111N",
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -205,7 +211,34 @@
             },
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ナイトシェードトーニングII",
+              "en": "Nightshade Toning II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Remix",
@@ -223,7 +256,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -255,7 +293,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ターコイズブルー",
+              "en": "Turquoise Blue"
+            }
+          ]
         },
         {
           "name": "Concept by Miki House",
@@ -273,7 +325,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "GF-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -321,7 +378,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "Standard",
@@ -339,7 +410,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GF-AE111N",
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -371,7 +448,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            }
+          ]
         },
         {
           "name": "White Pearl Limited",
@@ -389,7 +496,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -429,7 +541,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトパールマイカ",
+              "en": "Super White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "G Package",
@@ -447,7 +565,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GF-AE111N",
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -479,7 +603,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            }
+          ]
         },
         {
           "name": "S Package",
@@ -497,7 +651,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -521,7 +680,39 @@
             "roof_rails": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアライントーニング",
+              "en": "Aqua Line Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Black Sport Package",
@@ -539,7 +730,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -563,7 +759,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Aero Tourer",
@@ -581,7 +808,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GF-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -613,7 +845,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            }
+          ]
         },
         {
           "name": "White Pearl G Package",
@@ -631,7 +877,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -663,7 +914,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールトーニング",
+              "en": "White Pearl Toning"
+            }
+          ]
         },
         {
           "name": "L Package",
@@ -681,7 +938,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -705,7 +967,34 @@
             "roof_rails": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Black Sport G Package",
@@ -723,7 +1012,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -747,7 +1041,38 @@
             "roof_rails": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "White Pearl L Package",
@@ -765,7 +1090,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE111N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -797,7 +1127,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールトーニング",
+              "en": "White Pearl Toning"
+            }
+          ]
         },
         {
           "name": "V Package 4WD",
@@ -815,7 +1151,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-AE115N",
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -839,7 +1181,34 @@
             },
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ナイトシェードトーニングII",
+              "en": "Nightshade Toning II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Remix 4WD",
@@ -857,7 +1226,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -889,7 +1263,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ターコイズブルー",
+              "en": "Turquoise Blue"
+            }
+          ]
         },
         {
           "name": "Concept by Miki House 4WD",
@@ -907,7 +1295,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 6
+              "seats": 6,
+              "modelCodes": [
+                "GF-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -955,7 +1348,21 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            }
+          ]
         },
         {
           "name": "Standard 4WD",
@@ -973,7 +1380,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GF-AE115N",
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1005,7 +1418,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            }
+          ]
         },
         {
           "name": "White Pearl Limited 4WD",
@@ -1023,7 +1466,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GF-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1063,7 +1511,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトパールマイカ",
+              "en": "Super White Pearl Mica"
+            }
+          ]
         },
         {
           "name": "G Package 4WD",
@@ -1081,7 +1535,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GF-AE115N",
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1113,7 +1573,37 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブルーマイカ",
+              "en": "Blue Mica"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "グリーンマイカメタリック",
+              "en": "Green Mica Metallic"
+            }
+          ]
         },
         {
           "name": "S Package 4WD",
@@ -1131,7 +1621,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1155,7 +1650,39 @@
             "roof_rails": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ダークグリーンマイカメタリック",
+              "en": "Dark Green Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "アクアライントーニング",
+              "en": "Aqua Line Toning",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Black Sport Package 4WD",
@@ -1173,7 +1700,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1197,7 +1729,38 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Aero Tourer 4WD",
@@ -1215,7 +1778,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "GF-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1247,7 +1815,21 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            }
+          ]
         },
         {
           "name": "White Pearl G Package 4WD",
@@ -1265,7 +1847,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1297,7 +1884,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールトーニング",
+              "en": "White Pearl Toning"
+            }
+          ]
         },
         {
           "name": "L Package 4WD",
@@ -1315,7 +1908,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1339,7 +1937,34 @@
             "roof_rails": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Black Sport G Package 4WD",
@@ -1357,7 +1982,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1381,7 +2011,38 @@
             "roof_rails": true,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "スーパーレッドII",
+              "en": "Super Red II"
+            },
+            {
+              "ja": "イエローグリーンメタリックオパール",
+              "en": "Yellow Green Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "オレンジマイカメタリック",
+              "en": "Orange Mica Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "White Pearl L Package 4WD",
@@ -1399,7 +2060,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1290,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "E-AE115N"
+              ],
+              "tyreFront": "185/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1431,7 +2097,13 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイトパールトーニング",
+              "en": "White Pearl Toning"
+            }
+          ]
         }
       ]
     },
@@ -1637,7 +2309,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-NZE121N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1676,7 +2353,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.5 V",
@@ -1694,7 +2389,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-NZE121"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1737,7 +2437,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.5 X Limited",
@@ -1755,7 +2485,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-NZE121N"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1794,7 +2529,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.5 V Limited Navi Special",
@@ -1812,7 +2565,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-NZE121N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1843,7 +2601,25 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.5 X",
@@ -1861,7 +2637,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1888,7 +2671,42 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X S Limited",
@@ -1906,7 +2724,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1180,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-NZE121N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1949,7 +2772,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "1.5 X Extra Selection",
@@ -1967,7 +2808,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NZE121N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -1998,7 +2844,30 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X G Edition",
@@ -2016,7 +2885,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NZE121",
+                "UA-NZE121",
+                "TA-NZE121"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2071,7 +2947,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X Limited Special Package",
@@ -2089,7 +3000,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-NZE121N"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2120,7 +3036,25 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.5 X Extra Selection Navi Package",
@@ -2138,7 +3072,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1190,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NZE121N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2169,7 +3108,30 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 X Extra Selection Special Package",
@@ -2187,7 +3149,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1200,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-NZE121N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2218,7 +3185,30 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 X",
@@ -2237,7 +3227,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE122N",
+                "UA-ZZE122N",
+                "TA-ZZE122N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2253,7 +3250,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE124N",
+                "UA-ZZE124N",
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2280,7 +3284,42 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 X Limited 4WD",
@@ -2298,7 +3337,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2337,7 +3381,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.8 V Limited 4WD",
@@ -2355,7 +3417,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2394,7 +3461,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.8 V 4WD",
@@ -2412,7 +3497,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2455,7 +3545,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ボルドーマイカ",
+              "en": "Bordeaux Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "ゴールドメタリック",
+              "en": "Gold Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.8 X G Edition",
@@ -2474,7 +3594,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE122N",
+                "UA-ZZE122N",
+                "TA-ZZE122N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -2490,7 +3617,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE124N",
+                "UA-ZZE124N",
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2545,7 +3679,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 V Limited Navi Special 4WD",
@@ -2563,7 +3732,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1300,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2594,7 +3768,25 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.8 X S Limited 4WD",
@@ -2612,7 +3804,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1310,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2655,7 +3852,25 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックメタリック",
+              "en": "Black Metallic"
+            },
+            {
+              "ja": "ブルーマイカメタリック",
+              "en": "Blue Mica Metallic"
+            }
+          ]
         },
         {
           "name": "1.8 X Extra Selection 4WD",
@@ -2673,7 +3888,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2704,7 +3924,30 @@
             "roof_rails": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 S Aero Tourer",
@@ -2723,7 +3966,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE122N",
+                "UA-ZZE122N",
+                "TA-ZZE122N"
+              ],
+              "tyreFront": "195/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -2739,7 +3989,14 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE124N",
+                "UA-ZZE124N",
+                "TA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2790,7 +4047,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 X Limited Special Package 4WD",
@@ -2808,7 +4100,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1330,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "UA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2839,7 +4136,25 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            }
+          ]
         },
         {
           "name": "1.8 X Extra Selection Navi Package 4WD",
@@ -2857,7 +4172,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1320,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2888,7 +4208,30 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 X Extra Selection Special Package 4WD",
@@ -2906,7 +4249,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1330,
-              "seats": 7
+              "seats": 7,
+              "modelCodes": [
+                "CBA-ZZE124N"
+              ],
+              "tyreFront": "185/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -2937,7 +4285,30 @@
             "roof_rails": false,
             "navigation": true,
             "rear_camera": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "スーパーホワイトII",
+              "en": "Super White II"
+            },
+            {
+              "ja": "ライトアクアメタリックオパール",
+              "en": "Light Aqua Metallic Opal"
+            },
+            {
+              "ja": "シルバーメタリックグラファイト",
+              "en": "Silver Metallic Graphite"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

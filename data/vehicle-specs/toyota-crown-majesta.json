@@ -166,7 +166,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-JZS149"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -200,7 +205,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグリーンM.I.O.トーニングG",
+              "en": "Bluish Green M.I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Type S",
@@ -218,7 +247,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1600,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-JZS147"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -260,7 +294,32 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグリーンM.I.O.トーニングG",
+              "en": "Bluish Green M.I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Type",
@@ -274,7 +333,12 @@
               "powerKw": 169.2,
               "torqueNm": 284,
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-JZS149"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -308,7 +372,33 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ダークモーブM.I.OトーニングG",
+              "en": "Dark Mauve M.I.O Toning G"
+            },
+            {
+              "ja": "ダークブルーイッシュグレーMトーニングG",
+              "en": "Dark Bluish Gray Metallic Toning G"
+            },
+            {
+              "ja": "ダークグリーンメタリックトーニングG",
+              "en": "Dark Green Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G"
+            }
+          ]
         },
         {
           "name": "B Type with Electro Multivision",
@@ -322,7 +412,12 @@
               "powerKw": 169.2,
               "torqueNm": 284,
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-JZS149"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -348,7 +443,33 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーイッシュグレーメタリック",
+              "en": "Dark Bluish Gray Metallic"
+            },
+            {
+              "ja": "ダークグリーンメタリック",
+              "en": "Dark Green Metallic"
+            },
+            {
+              "ja": "ダークモーブM.I.O.",
+              "en": "Dark Mauve M.I.O."
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニン",
+              "en": "Dark Blue Mica Phthalocyanine"
+            },
+            {
+              "ja": "ウォームグレーパールマイカ",
+              "en": "Warm Gray Pearl Mica"
+            }
+          ]
         },
         {
           "name": "C Type with Electro Multivision",
@@ -366,7 +487,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS141"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -396,7 +522,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグリーンM.I.O.トーニングG",
+              "en": "Bluish Green M.I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type",
@@ -415,7 +565,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS141"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -431,7 +586,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS143"
+              ],
+              "tyreFront": "215/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -461,7 +621,31 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグリーンM.I.O.トーニングG",
+              "en": "Bluish Green M.I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type S",
@@ -479,7 +663,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1640,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS141"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -517,7 +706,32 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグリーンM.I.O.トーニングG",
+              "en": "Bluish Green M.I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type i-Four Active 4WS 4WD",
@@ -535,7 +749,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS145"
+              ],
+              "tyreFront": "215/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -569,7 +788,31 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ウォームグレーパールマイカトーニングG",
+              "en": "Warm Gray Pearl Mica Toning G"
+            },
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニンG",
+              "en": "Dark Blue Mica Phthalocyanine G",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグリーンM.I.O.トーニングG",
+              "en": "Bluish Green M.I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type 3.5 Million Sales Anniversary",
@@ -583,7 +826,12 @@
               "powerKw": 191.2,
               "torqueNm": 353,
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS141"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -601,7 +849,33 @@
             "front_fog_lamps": true,
             "sunroof": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーイッシュグレーメタリック",
+              "en": "Dark Bluish Gray Metallic"
+            },
+            {
+              "ja": "ダークグリーンメタリック",
+              "en": "Dark Green Metallic"
+            },
+            {
+              "ja": "ダークモーブM.I.O.",
+              "en": "Dark Mauve M.I.O."
+            },
+            {
+              "ja": "ダークブルーマイカフタロシアニン",
+              "en": "Dark Blue Mica Phthalocyanine"
+            },
+            {
+              "ja": "ホワイトパールマイカトーニングG",
+              "en": "White Pearl Mica Toning G"
+            }
+          ]
         }
       ]
     },
@@ -798,7 +1072,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1610,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-JZS155"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -828,7 +1107,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカトーニングG",
+              "en": "Super White Pearl Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "マルーンマイカトーニングG",
+              "en": "Maroon Mica Toning G"
+            },
+            {
+              "ja": "ダークグリーンマイカP.I.O.トーニングG",
+              "en": "Dark Green Mica Pearl .I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Type",
@@ -846,7 +1152,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1630,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-JZS155"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -880,7 +1191,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカトーニングG",
+              "en": "Super White Pearl Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "マルーンマイカトーニングG",
+              "en": "Maroon Mica Toning G"
+            },
+            {
+              "ja": "ダークグリーンマイカP.I.O.トーニングG",
+              "en": "Dark Green Mica Pearl .I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F Type",
@@ -898,7 +1236,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1650,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS157"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -932,7 +1275,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカトーニングG",
+              "en": "Super White Pearl Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "マルーンマイカトーニングG",
+              "en": "Maroon Mica Toning G"
+            },
+            {
+              "ja": "ダークグリーンマイカP.I.O.トーニングG",
+              "en": "Dark Green Mica Pearl .I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type",
@@ -951,7 +1321,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS151"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -967,7 +1342,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS155"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -997,7 +1377,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカトーニングG",
+              "en": "Super White Pearl Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "マルーンマイカトーニングG",
+              "en": "Maroon Mica Toning G"
+            },
+            {
+              "ja": "ダークグリーンマイカP.I.O.トーニングG",
+              "en": "Dark Green Mica Pearl .I.O. Toning G",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type GPS Voice Navigation EMV",
@@ -1015,7 +1422,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "E-UZS151"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1045,7 +1457,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "navigation": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "スーパーホワイトパールマイカトーニングG",
+              "en": "Super White Pearl Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "マルーンマイカトーニングG",
+              "en": "Maroon Mica Toning G"
+            },
+            {
+              "ja": "ダークグリーンマイカP.I.O.トーニングG",
+              "en": "Dark Green Mica Pearl .I.O. Toning G",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -1269,7 +1708,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-JZS177",
+                "GH-JZS177"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1306,7 +1751,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャインG",
+              "en": "White Pearl Crystal Shine G"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラキッシュグリーンマイカトーニングG",
+              "en": "Blackish Green Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "ボイドーマイカトーニングG",
+              "en": "Bordeaux Mica Toning G"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ]
         },
         {
           "name": "3.0 C Type",
@@ -1324,7 +1799,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1680,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-JZS177",
+                "GH-JZS177"
+              ],
+              "tyreFront": "215/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -1365,7 +1846,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャインG",
+              "en": "White Pearl Crystal Shine G"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラキッシュグリーンマイカトーニングG",
+              "en": "Blackish Green Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "ボイドーマイカトーニングG",
+              "en": "Bordeaux Mica Toning G"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ]
         },
         {
           "name": "3.0 C Type 10th Anniversary Edition",
@@ -1383,7 +1894,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-JZS177"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1412,7 +1928,32 @@
             "front_fog_lamps": true,
             "sunroof": true,
             "navigation": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャインG",
+              "en": "White Pearl Crystal Shine G"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            }
+          ]
         },
         {
           "name": "4.0 A Type",
@@ -1430,7 +1971,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1660,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-UZS175",
+                "GH-UZS175"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1467,7 +2014,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャインG",
+              "en": "White Pearl Crystal Shine G"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラキッシュグリーンマイカトーニングG",
+              "en": "Blackish Green Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "ボイドーマイカトーニングG",
+              "en": "Bordeaux Mica Toning G"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ]
         },
         {
           "name": "4.0 C Type",
@@ -1486,7 +2063,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1700,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-UZS171",
+                "GH-UZS171"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1502,7 +2085,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GH-UZS173"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1543,7 +2131,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャインG",
+              "en": "White Pearl Crystal Shine G"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ブラキッシュグリーンマイカトーニングG",
+              "en": "Blackish Green Mica Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            },
+            {
+              "ja": "ボイドーマイカトーニングG",
+              "en": "Bordeaux Mica Toning G"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ]
         },
         {
           "name": "4.0 C Type 10th Anniversary Edition",
@@ -1562,7 +2180,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-UZS171"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1578,7 +2201,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GH-UZS173"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1607,7 +2235,32 @@
             "front_fog_lamps": true,
             "sunroof": true,
             "navigation": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラックトーニングG",
+              "en": "Black Toning G"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャインG",
+              "en": "White Pearl Crystal Shine G"
+            },
+            {
+              "ja": "シルバーメタリックトーニングG",
+              "en": "Silver Metallic Toning G"
+            },
+            {
+              "ja": "ダークブルーマイカトーニングG",
+              "en": "Dark Blue Mica Toning G"
+            }
+          ]
         }
       ]
     },
@@ -1892,7 +2545,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1670,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1940,7 +2598,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type",
@@ -1959,7 +2648,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -1975,7 +2669,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1760,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS187"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2031,7 +2730,38 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type F Package",
@@ -2050,7 +2780,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2066,7 +2801,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS187"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2106,7 +2846,45 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type F Package 60th Special Edition",
@@ -2125,7 +2903,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -2141,7 +2924,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS187"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2173,7 +2961,33 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Type Supercharger",
@@ -2187,7 +3001,12 @@
               "powerKw": 250.1,
               "torqueNm": 540,
               "weightKg": 1690,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2235,7 +3054,38 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type Supercharger",
@@ -2249,7 +3099,12 @@
               "powerKw": 250.1,
               "torqueNm": 540,
               "weightKg": 1710,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2305,7 +3160,38 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type F Package Supercharger",
@@ -2319,7 +3205,12 @@
               "powerKw": 250.1,
               "torqueNm": 540,
               "weightKg": 1730,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS186"
+              ],
+              "tyreFront": "215/55R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2359,7 +3250,45 @@
             "navigation": true,
             "rear_camera": true,
             "parking_sensors": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -2662,7 +3591,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-UZS207"
+              ],
+              "tyreFront": "235/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2724,7 +3658,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "サテンゴールドメタリック",
+              "en": "Satin Gold Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Type",
@@ -2742,7 +3703,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1750,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-URS206"
+              ],
+              "tyreFront": "235/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2796,7 +3762,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "サテンゴールドメタリック",
+              "en": "Satin Gold Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "A Type L Package",
@@ -2814,7 +3807,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-URS206"
+              ],
+              "tyreFront": "235/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2864,7 +3862,41 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "サテンゴールドメタリック",
+              "en": "Satin Gold Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "C Type",
@@ -2882,7 +3914,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1770,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-URS206"
+              ],
+              "tyreFront": "235/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -2948,7 +3985,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "サテンゴールドメタリック",
+              "en": "Satin Gold Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Type",
@@ -2966,7 +4030,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1780,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-URS206"
+              ],
+              "tyreFront": "235/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3016,7 +4085,41 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "サテンゴールドメタリック",
+              "en": "Satin Gold Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G Type F Package",
@@ -3034,7 +4137,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1820,
-              "seats": 4
+              "seats": 4,
+              "modelCodes": [
+                "DBA-URS206"
+              ],
+              "tyreFront": "235/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3088,7 +4196,41 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "サテンゴールドメタリック",
+              "en": "Satin Gold Metallic"
+            },
+            {
+              "ja": "プレミアムシルバーパール",
+              "en": "Premium Silver Pearl",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -3364,7 +4506,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AWS215"
+              ],
+              "tyreFront": "225/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3403,7 +4550,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスシルバー",
+              "en": "Precious Silver",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Four J Frontier 4WD",
@@ -3421,7 +4603,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-AWS215"
+              ],
+              "tyreFront": "225/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3460,7 +4647,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスシルバー",
+              "en": "Precious Silver",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Standard",
@@ -3478,7 +4700,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1810,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-GWS214"
+              ],
+              "tyreFront": "225/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3517,7 +4744,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスシルバー",
+              "en": "Precious Silver",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F Version",
@@ -3535,7 +4790,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1830,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-GWS214"
+              ],
+              "tyreFront": "225/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3574,7 +4834,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスシルバー",
+              "en": "Precious Silver",
+              "option": true
+            }
+          ]
         },
         {
           "name": "F Version J Frontier",
@@ -3592,7 +4887,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1830,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-GWS214"
+              ],
+              "tyreFront": "225/50R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -3631,7 +4931,42 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスシルバー",
+              "en": "Precious Silver",
+              "option": true
+            }
+          ]
         }
       ]
     }

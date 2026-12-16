@@ -1,0 +1,79 @@
+/* Row of clay oil lamps (pahan) along the bottom of the screen */
+.lamp-row {
+  position: absolute;
+  inset: auto 0 0;
+  height: 72px;
+  background: linear-gradient(to top, rgb(255 190 90 / 0.10), transparent);
+}
+.lamp {
+  position: absolute;
+  bottom: 4px;
+}
+.lamp-body > * { display: block; width: 100%; height: auto; }
+
+/* flame: its base sits on the wick; a little taller than the lamp's own art */
+.lamp-flame {
+  position: absolute;
+  width: var(--fw);
+  height: calc(var(--fw) * 2.2);
+  margin: calc(var(--fw) * -2.07) 0 0 calc(var(--fw) / -2);
+  transform-origin: 50% 94%;
+}
+.lamp-fire {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: 50% 100%;
+  animation: lamp-flicker var(--flicker, 2.2s) ease-in-out infinite;
+  animation-delay: var(--flicker-delay, 0s);
+  filter: drop-shadow(0 0 3px rgb(255 170 60 / 0.8));
+}
+.lamp-halo {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: 640%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  translate: -50% -50%;
+  background: radial-gradient(circle, rgb(255 196 110 / 0.55) 0%, rgb(255 150 60 / 0.18) 38%, transparent 68%);
+  animation: lamp-glow var(--glow, 3.4s) ease-in-out infinite alternate;
+  animation-delay: var(--flicker-delay, 0s);
+}
+
+/* small, uneven changes in height and brightness — never a flash */
+@keyframes lamp-flicker {
+  0% { transform: scale(1, 1) skewX(0deg); opacity: 0.95; }
+  17% { transform: scale(0.96, 1.07) skewX(var(--lean)); opacity: 1; }
+  31% { transform: scale(1.02, 0.94) skewX(calc(var(--lean) * -0.5)); opacity: 0.88; }
+  48% { transform: scale(0.97, 1.04) skewX(calc(var(--lean) * 0.7)); opacity: 0.97; }
+  66% { transform: scale(1.03, 0.92) skewX(calc(var(--lean) * -1)); opacity: 0.86; }
+  83% { transform: scale(0.98, 1.09) skewX(calc(var(--lean) * 0.4)); opacity: 1; }
+  100% { transform: scale(1, 1) skewX(0deg); opacity: 0.95; }
+}
+@keyframes lamp-glow {
+  from { opacity: 0.7; scale: 0.94; }
+  to { opacity: 1; scale: 1.04; }
+}
+
+/* lighting up one by one (Vesak): lamp warms, flame grows from the wick */
+.lamp-row[data-ignite] .lamp-body {
+  animation: lamp-warm 1.4s ease-out both;
+  animation-delay: var(--ignite);
+}
+.lamp-row[data-ignite] .lamp-flame {
+  animation: lamp-ignite 1.1s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  animation-delay: var(--ignite);
+}
+@keyframes lamp-warm {
+  from { filter: brightness(0.5) saturate(0.7); }
+  to { filter: none; }
+}
+@keyframes lamp-ignite {
+  from { opacity: 0; scale: 0.15; }
+  40% { opacity: 1; }
+  to { opacity: 1; scale: 1; }
+}
+.lamp-brass .lamp-halo { width: 520%; }

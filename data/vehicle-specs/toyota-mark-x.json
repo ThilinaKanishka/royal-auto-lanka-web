@@ -282,7 +282,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -298,7 +303,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -349,7 +359,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G F Package Limited",
@@ -368,7 +405,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -384,7 +426,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -423,7 +470,22 @@
             },
             "rear_camera": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G F Package Smart Edition",
@@ -442,7 +504,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -458,7 +525,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -505,7 +577,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G Prime Selection",
@@ -524,7 +611,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -540,7 +632,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -579,7 +676,26 @@
             },
             "rear_camera": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G F Package Vertiga",
@@ -598,7 +714,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1505,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -614,7 +735,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1565,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -665,7 +791,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G",
@@ -684,7 +825,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -700,7 +846,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -763,7 +914,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G Limited",
@@ -782,7 +960,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -798,7 +981,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -837,7 +1025,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ミディアムシルバーメタリック",
+              "en": "Medium Silver Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G S Package",
@@ -855,7 +1062,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1500,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -926,7 +1138,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G Vertiga",
@@ -945,7 +1184,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1515,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -961,7 +1205,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1575,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1024,7 +1273,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G L Package",
@@ -1043,7 +1307,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1059,7 +1328,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1122,7 +1396,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G S Package Vertiga",
@@ -1140,7 +1441,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1505,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1207,7 +1513,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "250G L Package Vertiga",
@@ -1226,7 +1547,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1515,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -1242,7 +1568,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1575,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX125"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1305,7 +1636,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Special Version",
@@ -1323,7 +1669,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1515,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX120"
+              ],
+              "tyreFront": "235/35ZR19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -1382,7 +1733,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G",
@@ -1400,7 +1766,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1459,7 +1830,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G Vertiga",
@@ -1477,7 +1875,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1525,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1536,7 +1939,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G S Package",
@@ -1554,7 +1972,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1609,7 +2032,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G Premium",
@@ -1627,7 +2077,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1686,7 +2141,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G S Package Vertiga",
@@ -1704,7 +2186,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1525,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1759,7 +2246,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G Premium S Package",
@@ -1777,7 +2279,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1828,7 +2335,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ライトブルーマイカメタリック",
+              "en": "Light Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G Premium Vertiga",
@@ -1846,7 +2380,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1535,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -1905,7 +2444,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G S Package Supercharger",
@@ -1919,7 +2485,12 @@
               "powerKw": 235.4,
               "torqueNm": 412,
               "weightKg": 1540,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1974,7 +2545,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "300G Premium Supercharger",
@@ -1988,7 +2586,12 @@
               "powerKw": 235.4,
               "torqueNm": 412,
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "225/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -2047,7 +2650,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ブラッキッシュレッドマイカ",
+              "en": "Blackish Red Mica"
+            },
+            {
+              "ja": "ターコイズマイカメタリック",
+              "en": "Turquoise Mica Metallic"
+            },
+            {
+              "ja": "クールホワイトパールクリスタルシャイン",
+              "en": "Cool White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Special Version Supercharger",
@@ -2061,7 +2691,12 @@
               "powerKw": 235.4,
               "torqueNm": 412,
               "weightKg": 1555,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX121"
+              ],
+              "tyreFront": "235/35ZR19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -2112,7 +2747,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "グレーメタリック",
+              "en": "Gray Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     },
@@ -2416,7 +3066,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2450,7 +3105,34 @@
             "rear_camera": false,
             "parking_sensors": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G F Package Vertiga",
@@ -2469,7 +3151,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2485,7 +3172,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2519,7 +3211,22 @@
             "rear_camera": false,
             "parking_sensors": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Relax Selection",
@@ -2537,7 +3244,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2591,7 +3303,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G F Package",
@@ -2610,7 +3349,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2626,7 +3370,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2664,7 +3413,35 @@
             "rear_camera": false,
             "parking_sensors": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Relax Selection Black Limited",
@@ -2682,7 +3459,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2732,7 +3514,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Yellow Label",
@@ -2751,7 +3564,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2767,7 +3585,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2825,7 +3648,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アウェイクンイエロー",
+              "en": "Awaken Yellow"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G",
@@ -2844,7 +3686,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2860,7 +3707,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2898,7 +3750,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Vertiga",
@@ -2917,7 +3797,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -2933,7 +3818,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -2983,7 +3873,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Relax Selection Black Leather Limited",
@@ -3001,7 +3906,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3051,7 +3961,45 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Four Black Limited 4WD",
@@ -3069,7 +4017,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3119,7 +4072,38 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package Relax Selection",
@@ -3137,7 +4121,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3195,7 +4184,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Relax Selection Vertiga",
@@ -3213,7 +4229,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3263,7 +4284,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 Premium",
@@ -3282,7 +4318,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -3298,7 +4339,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3356,7 +4402,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package",
@@ -3374,7 +4447,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3432,7 +4510,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package Yellow Label",
@@ -3450,7 +4555,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3500,7 +4610,26 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アウェイクンイエロー",
+              "en": "Awaken Yellow"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package Vertiga",
@@ -3518,7 +4647,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1510,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3568,7 +4702,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G Four Black Leather Limited 4WD",
@@ -3586,7 +4735,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3636,7 +4790,45 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package Relax Selection Vertiga",
@@ -3654,7 +4846,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3712,7 +4909,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250S",
@@ -3731,7 +4943,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             },
             {
               "name": "4WD",
@@ -3747,7 +4964,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3793,7 +5015,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250S Final Edition",
@@ -3812,7 +5062,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -3828,7 +5083,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1570,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX135"
+              ],
+              "tyreFront": "215/60R16",
+              "wheelSize": 16
             }
           ],
           "features": {
@@ -3866,7 +5126,23 @@
             "rear_camera": false,
             "parking_sensors": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250RDS",
@@ -3884,7 +5160,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -3930,7 +5211,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package G's",
@@ -3944,7 +5253,12 @@
               "powerKw": 149.3,
               "torqueNm": 243,
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "235/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -3986,7 +5300,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250G S Package G's Carbon Roof Ver.",
@@ -4000,7 +5341,12 @@
               "powerKw": 149.3,
               "torqueNm": 243,
               "weightKg": 1520,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "235/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4042,7 +5388,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "2.5 250S GR Sport",
@@ -4056,7 +5429,12 @@
               "powerKw": 149.3,
               "torqueNm": 243,
               "weightKg": 1530,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX130"
+              ],
+              "tyreFront": "235/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4098,7 +5476,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Premium Vertiga",
@@ -4116,7 +5522,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4178,7 +5589,22 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350S",
@@ -4196,7 +5622,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4250,7 +5681,34 @@
             },
             "parking_sensors": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350S Vertiga",
@@ -4268,7 +5726,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4330,7 +5793,22 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Premium L Package",
@@ -4348,7 +5826,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4402,7 +5885,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350RDS",
@@ -4420,7 +5930,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4466,7 +5981,35 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Premium",
@@ -4484,7 +6027,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4538,7 +6086,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350S G's",
@@ -4552,7 +6127,12 @@
               "powerKw": 233.9,
               "torqueNm": 380,
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4590,7 +6170,34 @@
             "rear_camera": false,
             "parking_sensors": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350S G's Carbon Roof Ver.",
@@ -4604,7 +6211,12 @@
               "powerKw": 233.9,
               "torqueNm": 380,
               "weightKg": 1540,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4642,7 +6254,34 @@
             "rear_camera": false,
             "parking_sensors": true,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350RDS GR Sport",
@@ -4656,7 +6295,12 @@
               "powerKw": 233.9,
               "torqueNm": 380,
               "weightKg": 1550,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/40R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4694,7 +6338,35 @@
             "rear_camera": false,
             "parking_sensors": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "トゥルーブルーマイカメタリック",
+              "en": "True Blue Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 GRMN",
@@ -4708,7 +6380,13 @@
               "powerKw": 233.9,
               "torqueNm": 380,
               "weightKg": 1560,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/40R19",
+              "tyreRear": "255/35R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -4742,7 +6420,31 @@
             "rear_camera": false,
             "parking_sensors": false,
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "プレシャスブラックパール",
+              "en": "Precious Black Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Premium L Package +M Supercharger",
@@ -4756,7 +6458,12 @@
               "powerKw": 264.8,
               "torqueNm": 498,
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4810,7 +6517,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ジンジャーレッドマイカメタリック",
+              "en": "Ginger Red Mica Metallic"
+            },
+            {
+              "ja": "ブロンズマイカメタリック",
+              "en": "Bronze Mica Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 350S +M Supercharger",
@@ -4824,7 +6558,12 @@
               "powerKw": 264.8,
               "torqueNm": 498,
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4882,7 +6621,34 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "parking_assist": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "3.5 Premium +M Supercharger",
@@ -4896,7 +6662,12 @@
               "powerKw": 264.8,
               "torqueNm": 498,
               "weightKg": 1580,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-GRX133"
+              ],
+              "tyreFront": "235/45R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -4950,7 +6721,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "アイスチタニウムマイカメタリック",
+              "en": "Ice Titanium Mica Metallic"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "ダークレッドマイカメタリック",
+              "en": "Dark Red Mica Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

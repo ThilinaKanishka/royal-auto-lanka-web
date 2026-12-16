@@ -220,7 +220,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KSP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -254,7 +259,17 @@
             },
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            }
+          ]
         },
         {
           "name": "1.0 X Business B Package",
@@ -272,7 +287,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KSP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -306,7 +326,17 @@
             },
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            }
+          ]
         },
         {
           "name": "1.0 X",
@@ -324,7 +354,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KSP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -362,7 +397,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ターコイズメタリック",
+              "en": "Turquoise Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.0 X S Package",
@@ -380,7 +450,12 @@
                 "mode": "10-15"
               },
               "weightKg": 990,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KSP92"
+              ],
+              "tyreFront": "175/65R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -414,7 +489,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X Business A Package",
@@ -433,7 +527,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SCP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -449,7 +548,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP96"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -483,7 +587,17 @@
             },
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            }
+          ]
         },
         {
           "name": "1.3 X Business B Package",
@@ -502,7 +616,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SCP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -518,7 +637,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP96"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -552,7 +676,17 @@
             },
             "rear_spoiler": false,
             "navigation": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            }
+          ]
         },
         {
           "name": "1.3 X",
@@ -571,7 +705,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SCP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -587,7 +726,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP96"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -629,7 +773,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ターコイズメタリック",
+              "en": "Turquoise Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X L Package",
@@ -648,7 +827,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SCP92"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             },
             {
               "name": "4WD",
@@ -664,7 +848,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP96"
+              ],
+              "tyreFront": "165/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -706,7 +895,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ターコイズメタリック",
+              "en": "Turquoise Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 X S Package",
@@ -725,7 +949,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SCP92"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -741,7 +970,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP96"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -779,7 +1013,26 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.3 G",
@@ -798,7 +1051,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SCP92"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -814,7 +1072,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-NCP96"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -864,7 +1127,42 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッドマイカメタリック",
+              "en": "Red Mica Metallic"
+            },
+            {
+              "ja": "ダークグレーマイカ",
+              "en": "Dark Gray Mica"
+            },
+            {
+              "ja": "シルバーマイカメタリック",
+              "en": "Silver Mica Metallic"
+            },
+            {
+              "ja": "ターコイズメタリック",
+              "en": "Turquoise Metallic"
+            },
+            {
+              "ja": "グレイッシュブルーメタリック",
+              "en": "Grayish Blue Metallic"
+            },
+            {
+              "ja": "ブルーメタリック",
+              "en": "Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         }
       ]
     }

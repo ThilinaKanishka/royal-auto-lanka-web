@@ -199,7 +199,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-GSJ15W"
+              ],
+              "tyreFront": "265/70R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -233,7 +238,33 @@
             },
             "rear_spoiler": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ツートーンイエロー",
+              "en": "Two-tone Yellow"
+            },
+            {
+              "ja": "ツートーンブラック",
+              "en": "Two-tone Black"
+            },
+            {
+              "ja": "ツートーンベージュ",
+              "en": "Two-tone Beige"
+            },
+            {
+              "ja": "ツートーンセメントグレーメタリック",
+              "en": "Two-tone Cement Gray Metallic"
+            },
+            {
+              "ja": "ツートーンスモーキーブルー",
+              "en": "Two-tone Smoky Blue"
+            }
+          ]
         },
         {
           "name": "Red Colour Package 4WD",
@@ -251,7 +282,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-GSJ15W"
+              ],
+              "tyreFront": "265/70R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -281,7 +317,13 @@
             },
             "rear_spoiler": false,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "レッド",
+              "en": "Red"
+            }
+          ]
         },
         {
           "name": "Colour Package 4WD",
@@ -299,7 +341,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-GSJ15W"
+              ],
+              "tyreFront": "265/70R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -333,7 +380,33 @@
             },
             "rear_spoiler": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ツートーンイエロー",
+              "en": "Two-tone Yellow"
+            },
+            {
+              "ja": "ツートーンブラック",
+              "en": "Two-tone Black"
+            },
+            {
+              "ja": "ツートーンベージュ",
+              "en": "Two-tone Beige"
+            },
+            {
+              "ja": "ツートーンセメントグレーメタリック",
+              "en": "Two-tone Cement Gray Metallic"
+            },
+            {
+              "ja": "ツートーンスモーキーブルー",
+              "en": "Two-tone Smoky Blue"
+            }
+          ]
         },
         {
           "name": "Black Colour Package 4WD",
@@ -351,7 +424,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-GSJ15W"
+              ],
+              "tyreFront": "265/70R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -381,7 +459,13 @@
             },
             "rear_spoiler": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ツートーンブラック",
+              "en": "Two-tone Black"
+            }
+          ]
         },
         {
           "name": "Off-road Package 4WD",
@@ -399,7 +483,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-GSJ15W"
+              ],
+              "tyreFront": "265/70R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -433,7 +522,33 @@
             },
             "rear_spoiler": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ツートーンイエロー",
+              "en": "Two-tone Yellow"
+            },
+            {
+              "ja": "ツートーンブラック",
+              "en": "Two-tone Black"
+            },
+            {
+              "ja": "ツートーンベージュ",
+              "en": "Two-tone Beige"
+            },
+            {
+              "ja": "ツートーンセメントグレーメタリック",
+              "en": "Two-tone Cement Gray Metallic"
+            },
+            {
+              "ja": "ツートーンスモーキーブルー",
+              "en": "Two-tone Smoky Blue"
+            }
+          ]
         },
         {
           "name": "Final Edition 4WD",
@@ -451,7 +566,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1940,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-GSJ15W"
+              ],
+              "tyreFront": "245/60R20",
+              "wheelSize": 20
             }
           ],
           "features": {
@@ -477,7 +597,13 @@
             },
             "rear_spoiler": true,
             "parking_sensors": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ベージュ",
+              "en": "Beige"
+            }
+          ]
         }
       ]
     }

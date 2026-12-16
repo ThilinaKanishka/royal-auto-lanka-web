@@ -292,7 +292,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX10"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -308,7 +313,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX50"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -344,7 +354,83 @@
             },
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブラウンマイカメタリック",
+              "en": "Dark Brown Mica Metallic"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "ラディアントグリーンメタリック",
+              "en": "Radiant Green Metallic"
+            },
+            {
+              "ja": "ネビュラブルーメタリック",
+              "en": "Nebula Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ブラックマイカ",
+              "en": "White / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ダークブラウンマイカメタリック",
+              "en": "White / Dark Brown Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/イエロー",
+              "en": "Black / Yellow",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ラディアントグリーンメタリック",
+              "en": "White / Radiant Green Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ネビュラブルーメタリック",
+              "en": "White / Nebula Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-T (6MT)",
@@ -362,7 +448,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -398,7 +489,54 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "セメントグレーメタリック",
+              "en": "Cement Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-T (CVT)",
@@ -417,7 +555,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10",
+                "DBA-NGX10"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             },
             {
               "name": "4WD",
@@ -433,7 +577,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX50",
+                "DBA-NGX50"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -469,7 +619,54 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "セメントグレーメタリック",
+              "en": "Cement Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-T LED Edition 4WD",
@@ -487,7 +684,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX50"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -523,7 +725,47 @@
             },
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ブラックマイカ",
+              "en": "White / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T Mode Nero",
@@ -542,7 +784,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -558,7 +805,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -590,7 +842,64 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "メタルストリームM/ブラックマイカ",
+              "en": "Metal Stream Metallic / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "メタルストリームM/ブラッキッシュアゲハGF",
+              "en": "Metal Stream Metallic / Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T Mode Bruno",
@@ -609,7 +918,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -625,7 +939,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -657,7 +976,44 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "メタルストリームM/ブラックマイカ",
+              "en": "Metal Stream Metallic / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ダークブラウンMM/ホワイトパールCS",
+              "en": "Dark Brown MM / White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T (6MT)",
@@ -675,7 +1031,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1390,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -711,7 +1072,61 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "セメントグレーメタリック",
+              "en": "Cement Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T Mode Nero Safety Plus",
@@ -730,7 +1145,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -746,7 +1166,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -782,7 +1207,57 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "オキサイドブロンズメタリック",
+              "en": "Oxide Bronze Metallic"
+            }
+          ]
         },
         {
           "name": "G-T Mode Nero Safety Plus II",
@@ -801,7 +1276,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -817,7 +1297,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -853,7 +1338,58 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "オキサイドブロンズメタリック",
+              "en": "Oxide Bronze Metallic"
+            }
+          ]
         },
         {
           "name": "G-T (CVT)",
@@ -872,7 +1408,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10",
+                "DBA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -888,7 +1430,13 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX50",
+                "DBA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -932,7 +1480,61 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "セメントグレーメタリック",
+              "en": "Cement Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T Mode Nero Safety Plus III",
@@ -951,7 +1553,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             },
             {
               "name": "4WD",
@@ -967,7 +1574,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1003,7 +1615,44 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イナズマスパーキングブラックガラスF",
+              "en": "Inazuma Sparking Black Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-T GR Sport (6MT)",
@@ -1021,7 +1670,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1400,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -1057,7 +1711,50 @@
             "rear_camera": true,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "G-T LED Edition 4WD",
@@ -1075,7 +1772,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1470,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NGX50"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1111,7 +1813,54 @@
             },
             "parking_sensors": true,
             "idle_stop": false
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ブラックマイカ",
+              "en": "White / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "S-T GR Sport (CVT)",
@@ -1130,7 +1879,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1410,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX10"
+              ],
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
             },
             {
               "name": "4WD",
@@ -1146,7 +1900,12 @@
                 "mode": "WLTC"
               },
               "weightKg": 1480,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "3BA-NGX50"
+              ],
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -1182,7 +1941,50 @@
             "rear_camera": true,
             "parking_sensors": false,
             "idle_stop": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S LED Package",
@@ -1200,7 +2002,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1236,7 +2043,83 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブラウンマイカメタリック",
+              "en": "Dark Brown Mica Metallic"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "ラディアントグリーンメタリック",
+              "en": "Radiant Green Metallic"
+            },
+            {
+              "ja": "ネビュラブルーメタリック",
+              "en": "Nebula Blue Metallic"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ブラックマイカ",
+              "en": "White / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ダークブラウンマイカメタリック",
+              "en": "White / Dark Brown Mica Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/イエロー",
+              "en": "Black / Yellow",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ラディアントグリーンメタリック",
+              "en": "White / Radiant Green Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ネビュラブルーメタリック",
+              "en": "White / Nebula Blue Metallic",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S LED Edition",
@@ -1254,7 +2137,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1290,7 +2178,47 @@
             },
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ブラックマイカ",
+              "en": "White / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S",
@@ -1308,7 +2236,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZYX11",
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
             }
           ],
           "features": {
@@ -1348,7 +2282,61 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "セメントグレーメタリック",
+              "en": "Cement Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G LED Edition",
@@ -1366,7 +2354,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1402,7 +2395,54 @@
             },
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト/ブラックマイカ",
+              "en": "White / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Mode Nero",
@@ -1420,7 +2460,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1452,7 +2497,64 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "センシュアルレッドマイカ",
+              "en": "Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/センシュアルレッドマイカ",
+              "en": "Black / Sensual Red Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラッキッシュアゲハガラスフレーク",
+              "en": "Blackish Ageha Glass Flake",
+              "option": true
+            },
+            {
+              "ja": "メタルストリームM/ブラックマイカ",
+              "en": "Metal Stream Metallic / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "メタルストリームM/ブラッキッシュアゲハGF",
+              "en": "Metal Stream Metallic / Blackish Ageha Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Mode Bruno",
@@ -1470,7 +2572,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1502,7 +2609,44 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "メタルストリームM/ブラックマイカ",
+              "en": "Metal Stream Metallic / Black Mica",
+              "option": true
+            },
+            {
+              "ja": "ダークブラウンMM/ホワイトパールCS",
+              "en": "Dark Brown MM / White Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Mode Nero Safety Plus",
@@ -1520,7 +2664,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZYX11"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1552,7 +2701,53 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ダークブルーマイカ",
+              "en": "Dark Blue Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Mode Nero Safety Plus II",
@@ -1570,7 +2765,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZYX11"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1602,7 +2802,54 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ホワイトパールクリスタルシャイン",
+              "en": "White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ホワイトパールクリスタルS",
+              "en": "Black / White Pearl Crystal Shine",
+              "option": true
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "スパークリングブラックPクリスタルS",
+              "en": "Sparkling Black Pearl Crystal Shine",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G",
@@ -1620,7 +2867,13 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZYX11",
+                "DAA-ZYX10"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1656,7 +2909,61 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "セメントグレーメタリック",
+              "en": "Cement Gray Metallic"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid G Mode Nero Safety Plus III",
@@ -1674,7 +2981,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1440,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZYX11"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
             }
           ],
           "features": {
@@ -1706,7 +3018,44 @@
             "rear_camera": true,
             "parking_sensors": true,
             "idle_stop": true
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "イナズマスパーキングブラックガラスF",
+              "en": "Inazuma Sparking Black Glass Flake",
+              "option": true
+            }
+          ]
         },
         {
           "name": "Hybrid S GR Sport",
@@ -1724,7 +3073,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1450,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZYX11"
+              ],
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
             }
           ],
           "features": {
@@ -1760,7 +3114,50 @@
             "rear_camera": true,
             "parking_sensors": false,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "メタルストリームメタリック",
+              "en": "Metal Stream Metallic"
+            },
+            {
+              "ja": "ブラックマイカ",
+              "en": "Black Mica"
+            },
+            {
+              "ja": "イエロー",
+              "en": "Yellow"
+            },
+            {
+              "ja": "ダークブルーマイカメタリック",
+              "en": "Dark Blue Mica Metallic"
+            },
+            {
+              "ja": "ブラック/メタルストリームメタリック",
+              "en": "Black / Metal Stream Metallic",
+              "option": true
+            },
+            {
+              "ja": "エモーショナルレッドII",
+              "en": "Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "ブラック/エモーショナルレッドII",
+              "en": "Black / Emotional Red II",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパールマイカ",
+              "en": "Platinum White Pearl Mica",
+              "option": true
+            },
+            {
+              "ja": "ブラック/プラチナホワイトPマイカ",
+              "en": "Black / Platinum White Pearl Mica",
+              "option": true
+            }
+          ]
         }
       ]
     }

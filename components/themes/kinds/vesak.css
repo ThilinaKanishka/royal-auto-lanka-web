@@ -1,0 +1,27 @@
+/* Vesak: warm golden glow (lanterns, lotus: lanterns.css; lamps: lamps.css). Slow and calm only — no flashing. */
+
+/* very soft warm golden light over the whole page */
+.vk-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 45% at 50% 0%, rgb(233 196 106 / 0.13), transparent 70%),
+    radial-gradient(ellipse 90% 30% at 50% 100%, rgb(255 190 90 / 0.11), transparent 75%),
+    rgb(255 214 140 / 0.035);
+  animation:
+    vk-fade 2.5s ease-out both,
+    vk-breathe 12s ease-in-out 2.5s infinite alternate;
+}
+@keyframes vk-fade {
+  from { opacity: 0; }
+}
+@keyframes vk-breathe {
+  from { opacity: 1; }
+  to { opacity: 0.75; }
+}
+.vk-in {
+  position: absolute;
+  inset: 0;
+  animation: vk-fade var(--in-dur, 2s) ease-out both;
+  animation-delay: var(--in, 0s);
+}
