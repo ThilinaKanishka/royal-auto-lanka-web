@@ -14,9 +14,11 @@
  * - Safe to run again: rows are matched by name (brand, model, generation code,
  *   grade name, feature key, photo URL) and updated, never duplicated. A
  *   grade's variants are replaced as a set when any of them changed.
- * - New or changed models, generations and grades get the status "Needs
- *   review", so nothing appears on the website until an admin publishes it.
- *   Unchanged rows keep their status.
+ * - New models, generations and grades get the status "Needs review", so
+ *   they don't appear on the website until an admin publishes them. Rows that
+ *   already exist NEVER change status, even when their values change: a
+ *   published row stays published, and the output lists the published rows
+ *   whose values (or photos) changed.
  * - Photos are downloaded once, resized (max 1920 px), converted to WebP and
  *   uploaded to Supabase Storage. Wikimedia Commons file pages are supported.
  * - Nothing is deleted unless you pass --prune: then grades and features of
@@ -248,20 +250,28 @@ const stats = {
   variants: 0,
   pruned: 0,
   images: { downloaded: 0, existing: 0, failed: 0, skipped: 0 },
+  /** Published rows whose values changed (they stay published). */
+  publishedChanged: new Set<string>(),
 };
+
+/** Notes a published row that the import changed (its status is not touched). */
+function notePublished(existing: Record<string, unknown> | null, label: string) {
+  if (existing?.data_status === "published") stats.publishedChanged.add(label);
+}
 
 function check<T>(res: { data: T; error: { message: string } | null }, what: string): T {
   if (res.error) throw new Error(`${what}: ${res.error.message}`);
   return res.data;
 }
 
-/** Insert, or update when something differs. Changed rows go back to "needs_review". */
+/** Insert (as "needs_review"), or update when something differs. An existing row's status is never changed. */
 async function upsertRow(
   db: SupabaseClient,
   table: string,
   existing: Record<string, unknown> | null,
   desired: Record<string, unknown>,
   counts: Counts,
+  label: string,
   forceChanged = false,
 ): Promise<{ id: string; changed: boolean }> {
   if (!existing) {
@@ -278,7 +288,8 @@ async function upsertRow(
     counts.unchanged++;
     return { id: existing.id as string, changed: false };
   }
-  check(await db.from(table).update({ ...desired, data_status: "needs_review" }).eq("id", existing.id as string), `update ${table}`);
+  check(await db.from(table).update(desired).eq("id", existing.id as string), `update ${table}`);
+  notePublished(existing, label);
   counts.updated++;
   return { id: existing.id as string, changed: true };
 }
@@ -432,12 +443,13 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
 
   // Model (matched by brand + name)
   const modelSlug = file.slug ?? slugify(`${brand.slug} ${file.model}`);
-  const models = check(await db.from("car_models").select("id, brand_id, name, slug, tagline").eq("brand_id", brand.id), "read models") as {
+  const models = check(await db.from("car_models").select("id, brand_id, name, slug, tagline, data_status").eq("brand_id", brand.id), "read models") as {
     id: string;
     brand_id: string;
     name: string;
     slug: string;
     tagline: unknown;
+    data_status: string;
   }[];
   const existingModel = models.find((m) => m.name.toLowerCase() === file.model.trim().toLowerCase()) ?? null;
   const model = await upsertRow(
@@ -446,6 +458,7 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
     existingModel,
     { brand_id: brand.id, name: file.model.trim(), slug: modelSlug, ...(file.tagline !== undefined ? { tagline: loc(file.tagline) } : {}) },
     stats.models,
+    `${file.brand} ${file.model}`,
   );
 
   const gens = check(await db.from("car_generations").select("*").eq("model_id", model.id), "read generations") as Record<string, unknown>[];
@@ -473,6 +486,7 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
         ...(g.cons !== undefined ? { cons: g.cons.map(loc) } : {}),
       },
       stats.generations,
+      genLabel,
     );
 
     // Features (matched by key)
@@ -547,6 +561,7 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
         existing,
         { generation_id: gen.id, name: gr.name.trim(), slug, sort_order: ri + 1, ...(gr.description !== undefined ? { description: loc(gr.description) } : {}), ...gradeExtraColumns(gr) },
         stats.grades,
+        `${genLabel} ${gr.name.trim()}`,
         cellsChanged || variantsChanged,
       );
 
@@ -564,7 +579,7 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
       }
 
       const photosChanged = await syncImages(db, { column: "grade_id", id: row.id }, gr.images ?? [], `${genLabel} ${gr.name}`);
-      if (photosChanged && !row.changed) check(await db.from("car_grades").update({ data_status: "needs_review" }).eq("id", row.id), "mark grade");
+      if (photosChanged) notePublished(existing, `${genLabel} ${gr.name.trim()}`);
     }
 
     if (PRUNE) {
@@ -584,7 +599,7 @@ async function importFile(db: SupabaseClient, name: string, file: SpecFile) {
     }
 
     const photosChanged = await syncImages(db, { column: "generation_id", id: gen.id }, g.images ?? [], genLabel);
-    if ((photosChanged || featuresChanged) && !gen.changed) check(await db.from("car_generations").update({ data_status: "needs_review" }).eq("id", gen.id), "mark generation");
+    if (photosChanged || featuresChanged) notePublished(existingGen, genLabel);
     console.log(`  ${g.code}: ${g.grades.length} grades, ${(g.features ?? []).length} features`);
   }
 }
@@ -630,7 +645,13 @@ async function main() {
   console.log(
     `Photos:      ${stats.images.downloaded} downloaded, ${stats.images.existing} already there${stats.images.skipped ? `, ${stats.images.skipped} skipped (--no-images)` : ""}${stats.images.failed ? `, ${stats.images.failed} failed` : ""}`,
   );
-  console.log("\nNew and changed data is in “Needs review”: check it in Admin › Dashboard or Models & grades, then publish.");
+  const pub = [...stats.publishedChanged];
+  if (pub.length) {
+    console.log(`\n${pub.length} published item(s) changed and stay published:`);
+    for (const p of pub.slice(0, 50)) console.log(`  - ${p}`);
+    if (pub.length > 50) console.log(`  … and ${pub.length - 50} more`);
+  }
+  console.log("\nNew data is in “Needs review”: check it in Admin › Dashboard or Models & grades, then publish. Existing items kept their status.");
   if (warnings) {
     console.warn(`\n${warnings} problem(s) above.`);
     process.exit(1);

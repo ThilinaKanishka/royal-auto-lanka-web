@@ -92,6 +92,9 @@ export const COLOUR_WORDS = {
   エバーレスト: "Everest", ミドリ: "Midori", シロ: "Shiro", ダイダイ: "Daidai", ベル: "Belle", バニラ: "Vanilla",
   ホワイティシュ: "Whitish", サルファ: "Sulfur",
   // two-tone joints: "ホワイト×ブラック"
+  // Nissan
+  ベルベット: "Velvet", スタイリッシュ: "Stylish", シャーベット: "Sherbet", スパー: "Super", オーガニック: "Organic", ハーベスト: "Harvest", メディタラニアン: "Mediterranean", カスタード: "Custard", コート: "Coat", ハーブ: "Herb", サクラ: "Sakura", フランボワーズ: "Framboise", ライラック: "Lilac", ルミナス: "Luminous", ビーンズ: "Beans", ショコラ: "Chocolat", シトロン: "Citron", キウイ: "Kiwi", マンゴー: "Mango", パプリカ: "Paprika", アイリッシュ: "Irish", パシフィック: "Pacific", チャイナ: "China", ダイアモンド: "Diamond", カモミール: "Chamomile", ビター: "Bitter", シャンパーニュ: "Champagne", ベール: "Veil", スプリング: "Spring", ナデシコ: "Nadeshiko", カプリ: "Capri", ホライズン: "Horizon", コロナ: "Corona", ニスモ: "NISMO", チャンピオン: "Champion", スカッシュ: "Squash", ウォーター: "Water", オアシス: "Oasis", ユーカリ: "Eucalyptus", ライトイニング: "Lightning", カベルネ: "Cabernet", マルチフレックス: "Multiflex", ギャラクシー: "Galaxy", キャニオン: "Canyon", ビートニック: "Beatnik", サーフ: "Surf", バーガンディ: "Burgundy", バーガンディー: "Burgundy", オペラ: "Opera", トーン: "Tone", スミレ: "Sumire", ステルス: "Stealth", サンライズ: "Sunrise", タンジェリン: "Tangerine", フレア: "Flare", スオミ: "Suomi", シャイニー: "Shiny", プリズム: "Prism", シェル: "Shell", レモン: "Lemon", ブロッサム: "Blossom", スターリング: "Sterling", アゼリア: "Azalea", フローズン: "Frozen", ソルベ: "Sorbet", セラドン: "Celadon", シナモン: "Cinnamon", ラテ: "Latte", カンジュク: "Kanjuku", カシス: "Cassis", ブルーム: "Bloom", ルナ: "Luna", カクタス: "Cactus",
+  バブルガム: "Bubblegum", ジェット: "Jet", アスリート: "Athlete", ソード: "Sword", シリカ: "Silica", ブレス: "Breath", レイクショアー: "Lakeshore", キングフィッシャー: "Kingfisher", ラズベリー: "Raspberry", イエロイッシュ: "Yellowish", ハイライト: "Highlight",
   "×": "×",
 };
 

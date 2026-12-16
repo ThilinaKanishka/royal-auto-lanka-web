@@ -1,0 +1,5797 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Roox",
+  "tagline": {
+    "en": "Tall kei car with sliding doors",
+    "si": "ලිස්සන දොරවල් සහිත උස කේ රථය",
+    "ta": "சறுக்கும் கதவுகள் கொண்ட உயரமான கெய் கார்"
+  },
+  "generations": [
+    {
+      "code": "ML21S",
+      "chassisCodes": [
+        "ML21S"
+      ],
+      "localName": "ML21S",
+      "productionStart": 2009,
+      "productionEnd": 2013,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "power_sliding_doors",
+          "section": "comfort",
+          "label": {
+            "en": "Power sliding doors",
+            "si": "විදුලි ස්ලයිඩින් දොරවල්",
+            "ta": "மின் சறுக்கு கதவுகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "660 E",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 20.8,
+                "mode": "JC08"
+              },
+              "weightKg": 920,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "155/65R13",
+              "wheelSize": 13
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "JC08"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "155/65R13",
+              "wheelSize": 13
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ブルームピンクメタリック",
+              "en": "Bloom Pink Metallic"
+            },
+            {
+              "ja": "アクアペールブルーパールメタリック",
+              "en": "Aqua Pale Blue Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "front_seat_heaters": false,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 G Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 20.2,
+                "mode": "JC08"
+              },
+              "weightKg": 930,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 18.6,
+                "mode": "JC08"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ブルームピンクメタリック",
+              "en": "Bloom Pink Metallic"
+            },
+            {
+              "ja": "アクアペールブルーパールメタリック",
+              "en": "Aqua Pale Blue Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 20.2,
+                "mode": "JC08"
+              },
+              "weightKg": 930,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 18.6,
+                "mode": "JC08"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ブルームピンクメタリック",
+              "en": "Bloom Pink Metallic"
+            },
+            {
+              "ja": "アクアペールブルーパールメタリック",
+              "en": "Aqua Pale Blue Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 X Idling Stop",
+          "variants": [
+            {
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 22.2,
+                "mode": "JC08"
+              },
+              "weightKg": 940,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "155/65R13",
+              "wheelSize": 13
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ブルームピンクメタリック",
+              "en": "Bloom Pink Metallic"
+            },
+            {
+              "ja": "アクアペールブルーパールメタリック",
+              "en": "Aqua Pale Blue Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 X 4WD",
+          "variants": [
+            {
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 18.6,
+                "mode": "JC08"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ブルームピンクメタリック",
+              "en": "Bloom Pink Metallic"
+            },
+            {
+              "ja": "アクアペールブルーパールメタリック",
+              "en": "Aqua Pale Blue Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 20.2,
+                "mode": "JC08"
+              },
+              "weightKg": 930,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 18.6,
+                "mode": "JC08"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 20.8,
+                "mode": "JC08"
+              },
+              "weightKg": 930,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 18.6,
+                "mode": "JC08"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star à Van Selection",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 20.8,
+                "mode": "JC08"
+              },
+              "weightKg": 930,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 18.6,
+                "mode": "JC08"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star Idling Stop",
+          "variants": [
+            {
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 22.2,
+                "mode": "JC08"
+              },
+              "weightKg": 940,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star Turbo Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "JC08"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "CBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "JC08"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S",
+                "CBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "CBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star Idling Stop à Van Selection",
+          "variants": [
+            {
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "fuelEconomy": {
+                "kmpl": 22.2,
+                "mode": "JC08"
+              },
+              "weightKg": 940,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star Turbo à Van Selection",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "JC08"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S",
+                "CBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "fuelEconomy": {
+                "kmpl": 17.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "CBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star à Van Selection Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "weightKg": 940,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 39.7,
+              "torqueNm": 63,
+              "weightKg": 990,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": true,
+            "idle_stop": false
+          }
+        },
+        {
+          "name": "660 Highway Star Turbo à Van Selection Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "DBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "K6A",
+              "engineCc": 658,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 95,
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "CBA-ML21S"
+              ],
+              "tyreFront": "165/55R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルキーシルバーメタリック",
+              "en": "Silky Silver Metallic"
+            },
+            {
+              "ja": "ブルーイッシュブラックパール",
+              "en": "Bluish Black Pearl"
+            },
+            {
+              "ja": "クリアベージュメタリック",
+              "en": "Clear Beige Metallic"
+            },
+            {
+              "ja": "ルナグレーパールメタリック",
+              "en": "Luna Gray Pearl Metallic"
+            },
+            {
+              "ja": "スノーパールホワイト3コートパール",
+              "en": "Snow Pearl White 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ミステリアスバイオレットパール",
+              "en": "Mysterious Violet Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "abs": true,
+            "brake_assist": true,
+            "isofix": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "front_seat_heaters": false,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": true,
+            "idle_stop": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Roox_Highway_Star_(1st_generation)_in_Snow_Pearl_White,_front_left.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_ROOX_G_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_ROOX_Highway_STAR_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "code": "B40A",
+      "chassisCodes": [
+        "B44A",
+        "B45A",
+        "B47A",
+        "B48A"
+      ],
+      "localName": "B44A",
+      "productionStart": 2020,
+      "productionEnd": 2025,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "power_sliding_doors",
+          "section": "comfort",
+          "label": {
+            "en": "Power sliding doors",
+            "si": "විදුලි ස්ලයිඩින් දොරවල්",
+            "ta": "மின் சறுக்கு கதவுகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "660 S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 950,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スターリングシルバーメタリック",
+              "en": "Sterling Silver Metallic"
+            },
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "スパークリングレッドメタリック",
+              "en": "Sparkling Red Metallic"
+            },
+            {
+              "ja": "カクタスグリーンパールメタリック",
+              "en": "Cactus Green Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンメタリック",
+              "en": "Ash Brown Metallic",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルーPM/ホワイトパール3P2トーン",
+              "en": "Sorbet Blue PM / White Pearl 3P2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/バブルガムピンク2トーン",
+              "en": "White Pearl 3P / Bubblegum Pink 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラパールM/PSオレンジM",
+              "en": "Frozen Vanilla Pearl Metallic / PS Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "シルキーライラックパールメタリック",
+              "en": "Silky Lilac Pearl Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 950,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スターリングシルバーメタリック",
+              "en": "Sterling Silver Metallic"
+            },
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "スパークリングレッドメタリック",
+              "en": "Sparkling Red Metallic"
+            },
+            {
+              "ja": "カクタスグリーンパールメタリック",
+              "en": "Cactus Green Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンメタリック",
+              "en": "Ash Brown Metallic",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルーPM/ホワイトパール3P2トーン",
+              "en": "Sorbet Blue PM / White Pearl 3P2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/バブルガムピンク2トーン",
+              "en": "White Pearl 3P / Bubblegum Pink 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラパールM/PSオレンジM",
+              "en": "Frozen Vanilla Pearl Metallic / PS Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "シルキーライラックパールメタリック",
+              "en": "Silky Lilac Pearl Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 AUTECH X Base",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "ブロッサムピンクメタリック",
+              "en": "Blossom Pink Metallic"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドP/ブラックP2トーン",
+              "en": "Sparkling Red Pearl / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンM/ブラックパール2トーン",
+              "en": "Ash Brown Metallic / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラックパール2トーン",
+              "en": "White Pearl / Black Pearl 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 X Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B45A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1030,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B48A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スターリングシルバーメタリック",
+              "en": "Sterling Silver Metallic"
+            },
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "スパークリングレッドメタリック",
+              "en": "Sparkling Red Metallic"
+            },
+            {
+              "ja": "カクタスグリーンパールメタリック",
+              "en": "Cactus Green Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンメタリック",
+              "en": "Ash Brown Metallic",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルーPM/ホワイトパール3P2トーン",
+              "en": "Sorbet Blue PM / White Pearl 3P2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/バブルガムピンク2トーン",
+              "en": "White Pearl 3P / Bubblegum Pink 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラパールM/PSオレンジM",
+              "en": "Frozen Vanilla Pearl Metallic / PS Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "シルキーライラックパールメタリック",
+              "en": "Silky Lilac Pearl Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 AUTECH X Turbo Base",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B45A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1030,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B48A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "ブロッサムピンクメタリック",
+              "en": "Blossom Pink Metallic"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドP/ブラックP2トーン",
+              "en": "Sparkling Red Pearl / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンM/ブラックパール2トーン",
+              "en": "Ash Brown Metallic / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラックパール2トーン",
+              "en": "White Pearl / Black Pearl 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムサンシャインオレンジメタリック",
+              "en": "Premium Sun Shine Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラ/アッシュブラウン2トーン",
+              "en": "Frozen Vanilla / Ash Brown 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/カンジュクカシスP2トーン",
+              "en": "White Pearl / Kanjuku Cassis Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンM/フローズンバニラP",
+              "en": "Ash Brown Metallic / Frozen Vanilla Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ホワイトパール3P",
+              "en": "Kanjuku Cassis Pearl / White Pearl 3P",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star X Urban Chrome",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ブラックP2トーン",
+              "en": "Kanjuku Cassis Pearl / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ブラックP/スターリングシルバーM2トーン",
+              "en": "Black Pearl / Sterling Silver Metallic 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/ブラックP2トーン",
+              "en": "White Pearl 3P / Black Pearl 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 X BEAMS Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 950,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スターリングシルバーメタリック",
+              "en": "Sterling Silver Metallic"
+            },
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルーPM/ホワイトパール3P2トーン",
+              "en": "Sorbet Blue PM / White Pearl 3P2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star X ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1040,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムサンシャインオレンジメタリック",
+              "en": "Premium Sun Shine Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラ/アッシュブラウン2トーン",
+              "en": "Frozen Vanilla / Ash Brown 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/カンジュクカシスP2トーン",
+              "en": "White Pearl / Kanjuku Cassis Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンM/フローズンバニラP",
+              "en": "Ash Brown Metallic / Frozen Vanilla Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ホワイトパール3P",
+              "en": "Kanjuku Cassis Pearl / White Pearl 3P",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star G Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 990,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B45A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1040,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B48A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムサンシャインオレンジメタリック",
+              "en": "Premium Sun Shine Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラ/アッシュブラウン2トーン",
+              "en": "Frozen Vanilla / Ash Brown 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/カンジュクカシスP2トーン",
+              "en": "White Pearl / Kanjuku Cassis Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンM/フローズンバニラP",
+              "en": "Ash Brown Metallic / Frozen Vanilla Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ホワイトパール3P",
+              "en": "Kanjuku Cassis Pearl / White Pearl 3P",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star X Urban Chrome ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 20.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B44A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 19,
+                "mode": "WLTC"
+              },
+              "weightKg": 1040,
+              "seats": 4,
+              "modelCodes": [
+                "5AA-B47A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ブラックP2トーン",
+              "en": "Kanjuku Cassis Pearl / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ブラックP/スターリングシルバーM2トーン",
+              "en": "Black Pearl / Sterling Silver Metallic 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/ブラックP2トーン",
+              "en": "White Pearl 3P / Black Pearl 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star G Turbo Urban Chrome",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 990,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B45A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1040,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B48A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ブラックP2トーン",
+              "en": "Kanjuku Cassis Pearl / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ブラックP/スターリングシルバーM2トーン",
+              "en": "Black Pearl / Sterling Silver Metallic 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/ブラックP2トーン",
+              "en": "White Pearl 3P / Black Pearl 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star G Turbo ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B45A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1060,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B48A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムサンシャインオレンジメタリック",
+              "en": "Premium Sun Shine Orange Metallic",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラ/アッシュブラウン2トーン",
+              "en": "Frozen Vanilla / Ash Brown 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/カンジュクカシスP2トーン",
+              "en": "White Pearl / Kanjuku Cassis Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンM/フローズンバニラP",
+              "en": "Ash Brown Metallic / Frozen Vanilla Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ホワイトパール3P",
+              "en": "Kanjuku Cassis Pearl / White Pearl 3P",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star G Turbo Urban Chrome ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B45A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06-SM21",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1060,
+              "seats": 4,
+              "modelCodes": [
+                "4AA-B48A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムグレーメタリック",
+              "en": "Titanium Gray Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパールメタリック",
+              "en": "Ocean Blue Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "スパークリングレッドM/ブラックパール",
+              "en": "Sparkling Red Metallic / Black Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスパール",
+              "en": "Kanjuku Cassis Pearl",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシスP/ブラックP2トーン",
+              "en": "Kanjuku Cassis Pearl / Black Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ブラックP/スターリングシルバーM2トーン",
+              "en": "Black Pearl / Sterling Silver Metallic 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3P/ブラックP2トーン",
+              "en": "White Pearl 3P / Black Pearl 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_HighwaySTAR_X_2WD_(5AA-B44A)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_HighwaySTAR_X_2WD_(5AA-B44A)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_HighwaySTAR_X_(5AA-B44A)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "BB1A",
+      "chassisCodes": [
+        "BB1A",
+        "BB2A",
+        "BB5A",
+        "BB6A"
+      ],
+      "localName": "BB1A",
+      "productionStart": 2025,
+      "productionEnd": null,
+      "bodyType": "minivan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "power_sliding_doors",
+          "section": "comfort",
+          "label": {
+            "en": "Power sliding doors",
+            "si": "විදුලි ස්ලයිඩින් දොරවල්",
+            "ta": "மின் சறுக்கு கதவுகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "660 S",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スターリングシルバー",
+              "en": "Sterling Silver"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラックパール",
+              "en": "Black Pearl"
+            },
+            {
+              "ja": "スターリングシルバーメタリック",
+              "en": "Sterling Silver Metallic"
+            },
+            {
+              "ja": "フローズンバニラパールメタリック",
+              "en": "Frozen Vanilla Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルーパールメタリック",
+              "en": "Sorbet Blue Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "シルキーライラックパールメタリック",
+              "en": "Silky Lilac Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "アッシュブラウンメタリック",
+              "en": "Ash Brown Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": false,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スターリングシルバー",
+              "en": "Sterling Silver"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラパール",
+              "en": "Frozen Vanilla Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1030,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/フローズンバニラP2トーン",
+              "en": "White Pearl / Frozen Vanilla Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セラドングリーン2トーン",
+              "en": "White Pearl / Celadon Green 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セトブルー2トーン",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/Fバニラプレミアム2トーン",
+              "en": "White Pearl / F Vanilla Premium 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ/Fバニラプレミアム2トーン",
+              "en": "Cinnamon Latte / F Vanilla Premium 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 X Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 18.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 990,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17,
+                "mode": "WLTC"
+              },
+              "weightKg": 1040,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "スターリングシルバー",
+              "en": "Sterling Silver"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "フローズンバニラパール",
+              "en": "Frozen Vanilla Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_sliding_doors": {
+              "en": "One side",
+              "si": "එක් පැත්තක්",
+              "ta": "ஒரு பக்கம்"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 AUTECH Line",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "weightKg": 960,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star X ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 21,
+                "mode": "WLTC"
+              },
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "fuelEconomy": {
+                "kmpl": 18.8,
+                "mode": "WLTC"
+              },
+              "weightKg": 1030,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/フローズンバニラP2トーン",
+              "en": "White Pearl / Frozen Vanilla Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セラドングリーン2トーン",
+              "en": "White Pearl / Celadon Green 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セトブルー2トーン",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/Fバニラプレミアム2トーン",
+              "en": "White Pearl / F Vanilla Premium 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ/Fバニラプレミアム2トーン",
+              "en": "Cinnamon Latte / F Vanilla Premium 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Rock Creek",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "weightKg": 980,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "weightKg": 1020,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "165/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star G Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 18.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 990,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A",
+                "4BA-BB2A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17,
+                "mode": "WLTC"
+              },
+              "weightKg": 1050,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A",
+                "4BA-BB6A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/フローズンバニラP2トーン",
+              "en": "White Pearl / Frozen Vanilla Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セラドングリーン2トーン",
+              "en": "White Pearl / Celadon Green 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セトブルー2トーン",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/Fバニラプレミアム2トーン",
+              "en": "White Pearl / F Vanilla Premium 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ/Fバニラプレミアム2トーン",
+              "en": "Cinnamon Latte / F Vanilla Premium 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 AUTECH Line ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "weightKg": 970,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB1A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 38.2,
+              "torqueNm": 60,
+              "weightKg": 1030,
+              "seats": 4,
+              "modelCodes": [
+                "5BA-BB5A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Highway Star G Turbo ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 18.9,
+                "mode": "WLTC"
+              },
+              "weightKg": 1000,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A",
+                "4BA-BB2A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "fuelEconomy": {
+                "kmpl": 17,
+                "mode": "WLTC"
+              },
+              "weightKg": 1050,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A",
+                "4BA-BB6A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/フローズンバニラP2トーン",
+              "en": "White Pearl / Frozen Vanilla Pearl 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セラドングリーン2トーン",
+              "en": "White Pearl / Celadon Green 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/セトブルー2トーン",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/Fバニラプレミアム2トーン",
+              "en": "White Pearl / F Vanilla Premium 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ/Fバニラプレミアム2トーン",
+              "en": "Cinnamon Latte / F Vanilla Premium 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 AUTECH Line Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 990,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A",
+                "4BA-BB2A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1050,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A",
+                "4BA-BB6A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Rock Creek Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1000,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A"
+              ],
+              "tyreFront": "155/65R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1060,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A"
+              ],
+              "tyreFront": "165/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "adaptive_cruise": false,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 AUTECH Line Turbo ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1000,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A",
+                "4BA-BB2A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1050,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A",
+                "4BA-BB6A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "カンジュクカシス",
+              "en": "Kanjuku Cassis",
+              "option": true
+            },
+            {
+              "ja": "セトブルー",
+              "en": null,
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "660 Rock Creek Turbo ProPILOT Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1010,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB2A"
+              ],
+              "tyreFront": "165/55R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "BR06",
+              "engineCc": 659,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "4wd",
+              "powerKw": 47.1,
+              "torqueNm": 100,
+              "weightKg": 1060,
+              "seats": 4,
+              "modelCodes": [
+                "3BA-BB6A"
+              ],
+              "tyreFront": "165/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "チタニウムグレー",
+              "en": "Titanium Gray"
+            },
+            {
+              "ja": "ホワイトパール",
+              "en": "White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ソルベブルー",
+              "en": "Sorbet Blue",
+              "option": true
+            },
+            {
+              "ja": "シナモンラテ",
+              "en": "Cinnamon Latte",
+              "option": true
+            },
+            {
+              "ja": "セラドングリーン",
+              "en": "Celadon Green",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール/ブラック2トーン",
+              "en": "White Pearl / Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "チタニウムグレー/ブラック2トーン",
+              "en": "Titanium Gray / Black 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "front_seat_heaters": true,
+            "power_sliding_doors": {
+              "en": "Both sides",
+              "si": "දෙපැත්තේම",
+              "ta": "இரு பக்கமும்"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_X_(5BA-BB1A)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_X_(5BA-BB1A)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Roox_X_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ]
+    }
+  ]
+}

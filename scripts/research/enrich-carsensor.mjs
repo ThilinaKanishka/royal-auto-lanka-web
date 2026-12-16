@@ -13,7 +13,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { makeModel, setCacheDir } from "./build-carsensor.mjs";
-import { MODELS } from "./toyota-models.mjs";
+import { MODELS } from "./models.mjs";
 
 const [cacheDir, ...wanted] = process.argv.slice(2);
 if (!cacheDir) {

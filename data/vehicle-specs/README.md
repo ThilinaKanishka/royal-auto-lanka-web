@@ -45,8 +45,10 @@ in `.env.local` for the run, or set them in the shell.
   - variants: a grade's variants are replaced as a set when any of them changed
   - features by key
   - photos by their URL
-- **Nothing is published by the import.** New or changed models, generations and grades get
-  the status **Needs review**. Unchanged ones keep their status. Review them in
+- **Nothing is published by the import.** New models, generations and grades get the status
+  **Needs review**. Items that already exist never change status, even when the import
+  changes their values: published items stay published, and the import lists the published
+  items it changed. Review new items in
   Admin › Dashboard (“Vehicle specs: needs review”) or Admin › Models & grades, then press
   **Publish**.
 - **Nothing is deleted** unless you add `--prune`. Without it, grades and features removed

@@ -144,7 +144,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-N17"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -168,7 +173,17 @@
             "push_start": false,
             "power_windows": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "S",
@@ -186,7 +201,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1030,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-N17"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -202,7 +222,29 @@
             "push_start": false,
             "power_windows": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            }
+          ]
         },
         {
           "name": "X",
@@ -220,7 +262,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-N17"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -240,7 +287,35 @@
             "push_start": false,
             "power_windows": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ディープアイリスグレーパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         },
         {
           "name": "G",
@@ -258,7 +333,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1040,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-N17"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
             }
           ],
           "features": {
@@ -278,7 +358,35 @@
             "push_start": true,
             "power_windows": true,
             "idle_stop": true
-          }
+          },
+          "colours": [
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ディープアイリスグレーパールメタリック",
+              "en": null,
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

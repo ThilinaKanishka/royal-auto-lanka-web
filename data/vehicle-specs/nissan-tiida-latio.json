@@ -186,7 +186,12 @@
               "driveType": "2wd",
               "powerKw": 80.2,
               "torqueNm": 148,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -207,7 +212,17 @@
             "privacy_glass": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "1.5 15B (CVT)",
@@ -225,7 +240,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -246,7 +266,17 @@
             "privacy_glass": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "1.5 15S (4AT)",
@@ -265,7 +295,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -281,7 +316,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1200,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SNC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -306,7 +346,34 @@
             "privacy_glass": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 15S (CVT)",
@@ -324,7 +391,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1120,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -345,7 +417,21 @@
             "privacy_glass": false,
             "navigation": false,
             "rear_camera": false
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ]
         },
         {
           "name": "1.5 15M",
@@ -364,7 +450,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -380,7 +471,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SNC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -417,7 +513,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 15S FOUR Plus Navi HDD Safety 4WD",
@@ -435,7 +554,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SNC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -464,7 +588,30 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 15G",
@@ -482,7 +629,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -515,7 +667,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 AXIS",
@@ -530,7 +712,12 @@
               "powerKw": 80.2,
               "torqueNm": 148,
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             },
             {
               "name": "4WD",
@@ -542,7 +729,12 @@
               "powerKw": 80.2,
               "torqueNm": 148,
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SNC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -575,7 +767,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "ウォームシルバーチタンメタリック",
+              "en": "Warm Silver Titanium Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.5 15G Plus Navi HDD Safety",
@@ -593,7 +811,12 @@
                 "mode": "JC08"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -622,7 +845,37 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 18G (CVT)",
@@ -640,7 +893,13 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SJC11",
+                "CBA-SJC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -677,7 +936,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 18G (6MT)",
@@ -695,7 +981,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1140,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SJC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -732,7 +1023,34 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "colours": [
+            {
+              "ja": "シルキーベージュチタンメタリック",
+              "en": "Silky Beige Titanium Metallic"
+            },
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         },
         {
           "name": "1.8 AXIS",
@@ -746,7 +1064,12 @@
               "powerKw": 94.1,
               "torqueNm": 176,
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-SJC11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -779,7 +1102,33 @@
               "si": "විකල්ප",
               "ta": "விருப்பத்தேர்வு"
             }
-          }
+          },
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "ウォームシルバーチタンメタリック",
+              "en": "Warm Silver Titanium Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ]
         }
       ],
       "images": [

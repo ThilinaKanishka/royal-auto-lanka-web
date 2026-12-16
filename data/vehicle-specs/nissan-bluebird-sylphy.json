@@ -20,6 +20,26 @@
       "productionStart": 2000,
       "productionEnd": 2005,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_SYLPHY_18Vi_(UA-QG10)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_SYLPHY_18Vi_(UA-QG10)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NissanSunnyinterior.JPG",
+          "category": "interior",
+          "credit": "Photo: User:Paul 1953 / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -192,7 +212,22 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
             }
           ],
           "features": {
@@ -235,7 +270,22 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
             }
           ],
           "features": {
@@ -278,7 +328,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ミスティグリーンチタンパールメタリック",
+              "en": "Misty Green Titanium Pearl Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルー",
+              "en": "Excellent Blue"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -321,7 +399,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ミスティグリーンチタンパールメタリック",
+              "en": "Misty Green Titanium Pearl Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルー",
+              "en": "Excellent Blue"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -364,7 +470,36 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-FG10",
+                "UA-FG10",
+                "TA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -415,7 +550,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ミスティグリーンチタンパールメタリック",
+              "en": "Misty Green Titanium Pearl Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルー",
+              "en": "Excellent Blue"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -458,7 +621,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1110,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-FG10",
+                "UA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -509,7 +700,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1130,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "CBA-FG10",
+                "UA-FG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -560,7 +779,22 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "175/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
             }
           ],
           "features": {
@@ -603,7 +837,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルーパール",
+              "en": "Excellent Blue Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -646,7 +908,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -705,7 +972,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ミスティグリーンチタンパールメタリック",
+              "en": "Misty Green Titanium Pearl Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルー",
+              "en": "Excellent Blue"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -744,6 +1039,7 @@
           "name": "18Vi",
           "variants": [
             {
+              "name": "2WD",
               "engineCode": "QG18DE",
               "engineCc": 1769,
               "fuelType": "petrol",
@@ -756,7 +1052,56 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10",
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "QG18DE",
+              "engineCc": 1769,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 86.1,
+              "torqueNm": 163,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -819,7 +1164,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1170,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルーパール",
+              "en": "Excellent Blue Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -878,7 +1251,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -949,7 +1327,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャンパンシルバーチタンメタリック",
+              "en": "Champagne Silver Titanium Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1004,7 +1410,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルーパール",
+              "en": "Excellent Blue Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1059,7 +1493,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャンパンシルバーチタンメタリック",
+              "en": "Champagne Silver Titanium Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1114,7 +1576,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10",
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -1177,7 +1667,38 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "ウォーターブルーメタリック",
+              "en": "Water Blue Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
             }
           ],
           "features": {
@@ -1236,7 +1757,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャンパンシルバーチタンメタリック",
+              "en": "Champagne Silver Titanium Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1299,7 +1848,34 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -1323,69 +1899,6 @@
           }
         },
         {
-          "name": "18Vi-4 4WD",
-          "variants": [
-            {
-              "engineCode": "QG18DE",
-              "engineCc": 1769,
-              "fuelType": "petrol",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 86.1,
-              "torqueNm": 163,
-              "fuelEconomy": {
-                "kmpl": 12.2,
-                "mode": "10-15"
-              },
-              "weightKg": 1270,
-              "seats": 5
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": true,
-            "airbag_side": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "abs": true,
-            "brake_assist": true,
-            "keyless_entry": true,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "leather_seats": false,
-            "power_driver_seat": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "hid_headlamps": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "front_fog_lamps": true,
-            "privacy_glass": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "navigation": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_camera": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            }
-          }
-        },
-        {
           "name": "18Vi-4 Premium Interior 4WD",
           "variants": [
             {
@@ -1401,7 +1914,38 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "ウォーターブルーメタリック",
+              "en": "Water Blue Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
             }
           ],
           "features": {
@@ -1460,7 +2004,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "UA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャンパンシルバーチタンメタリック",
+              "en": "Champagne Silver Titanium Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1519,7 +2091,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャンパンシルバーチタンメタリック",
+              "en": "Champagne Silver Titanium Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1574,7 +2174,34 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-QG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -1613,7 +2240,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャンパンシルバーチタンメタリック",
+              "en": "Champagne Silver Titanium Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1668,7 +2323,34 @@
                 "mode": "10-15"
               },
               "weightKg": 1270,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "TA-QNG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -1707,7 +2389,35 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GH-TG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "チタニウムシルバー",
+              "en": "Titanium Silver"
+            },
+            {
+              "ja": "ミスティグリーンチタンパールメタリック",
+              "en": "Misty Green Titanium Pearl Metallic"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "エクセレントブルー",
+              "en": "Excellent Blue"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -1762,7 +2472,34 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "GH-TG10"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl"
+            },
+            {
+              "ja": "ボルドーレッドパール",
+              "en": "Bordeaux Red Pearl"
+            },
+            {
+              "ja": "シャンパンシルバーメタリック",
+              "en": "Champagne Silver Metallic"
+            },
+            {
+              "ja": "チタニウムシルバーメタリック",
+              "en": "Titanium Silver Metallic"
+            },
+            {
+              "ja": "ディープターコイズパール",
+              "en": "Deep Turquoise Pearl"
             }
           ],
           "features": {
@@ -1805,26 +2542,6 @@
             }
           }
         }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_SYLPHY_18Vi_(UA-QG10)_front.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_SYLPHY_18Vi_(UA-QG10)_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:NissanSunnyinterior.JPG",
-          "category": "interior",
-          "credit": "Photo: User:Paul 1953 / Wikimedia Commons",
-          "license": "CC BY-SA 3.0"
-        }
       ]
     },
     {
@@ -1838,6 +2555,26 @@
       "productionStart": 2005,
       "productionEnd": 2012,
       "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_SYLPHY_20S_(DBA-KG11)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_BLUEBIRD_SYLPHY_G11_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bluebird_sylphy_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Ypy31 / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -2010,7 +2747,44 @@
                 "mode": "10-15"
               },
               "weightKg": 1160,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-G11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "フランボワーズレッド2コートパール",
+              "en": "Framboise Red 2 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2061,7 +2835,43 @@
                 "mode": "10-15"
               },
               "weightKg": 1250,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NG11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "セシルブルー",
+              "en": null
+            },
+            {
+              "ja": "ミスティラベンダー",
+              "en": "Misty Lavender"
+            },
+            {
+              "ja": "ローズレッドパール",
+              "en": "Rose Red Pearl"
+            },
+            {
+              "ja": "シルキーベージュ",
+              "en": "Silky Beige"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2124,7 +2934,43 @@
                 "mode": "10-15"
               },
               "weightKg": 1250,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NG11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "セシルブルー",
+              "en": null
+            },
+            {
+              "ja": "ミスティラベンダー",
+              "en": "Misty Lavender"
+            },
+            {
+              "ja": "ローズレッドパール",
+              "en": "Rose Red Pearl"
+            },
+            {
+              "ja": "シルキーベージュ",
+              "en": "Silky Beige"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2187,7 +3033,44 @@
                 "mode": "10-15"
               },
               "weightKg": 1250,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-NG11"
+              ],
+              "tyreFront": "185/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "フランボワーズレッド2コートパール",
+              "en": "Framboise Red 2 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2242,7 +3125,44 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "フランボワーズレッド2コートパール",
+              "en": "Framboise Red 2 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2301,7 +3221,31 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "アメジストグレーパールメタリック",
+              "en": "Amethyst Gray Pearl Metallic"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2360,7 +3304,43 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "セシルブルー",
+              "en": null
+            },
+            {
+              "ja": "ミスティラベンダー",
+              "en": "Misty Lavender"
+            },
+            {
+              "ja": "ローズレッドパール",
+              "en": "Rose Red Pearl"
+            },
+            {
+              "ja": "シルキーベージュ",
+              "en": "Silky Beige"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2431,7 +3411,43 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダイヤモンドシルバーメタリック",
+              "en": "Diamond Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "セシルブルー",
+              "en": null
+            },
+            {
+              "ja": "ミスティラベンダー",
+              "en": "Misty Lavender"
+            },
+            {
+              "ja": "ローズレッドパール",
+              "en": "Rose Red Pearl"
+            },
+            {
+              "ja": "シルキーベージュ",
+              "en": "Silky Beige"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2498,7 +3514,44 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "フランボワーズレッド2コートパール",
+              "en": "Framboise Red 2 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2557,7 +3610,38 @@
               "powerKw": 97.8,
               "torqueNm": 191,
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2612,7 +3696,44 @@
                 "mode": "10-15"
               },
               "weightKg": 1230,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "スチールブルーメタリック",
+              "en": "Steel Blue Metallic"
+            },
+            {
+              "ja": "タイタニウムグレーチタンメタリック",
+              "en": null
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "フランボワーズレッド2コートパール",
+              "en": "Framboise Red 2 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2659,7 +3780,38 @@
               "powerKw": 97.8,
               "torqueNm": 191,
               "weightKg": 1240,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/60R16",
+              "wheelSize": 16
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "サファイアブラックパール",
+              "en": "Sapphire Black Pearl"
+            },
+            {
+              "ja": "ホワイトパール3コートパール",
+              "en": "White Pearl 3 Coat Pearl",
+              "option": true
             }
           ],
           "features": {
@@ -2714,7 +3866,12 @@
                 "mode": "10-15"
               },
               "weightKg": 1220,
-              "seats": 5
+              "seats": 5,
+              "modelCodes": [
+                "DBA-KG11"
+              ],
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
             }
           ],
           "features": {
@@ -2760,26 +3917,6 @@
               "ta": "விருப்பத்தேர்வு"
             }
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Nissan_BLUEBIRD_SYLPHY_20S_(DBA-KG11)_front.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_BLUEBIRD_SYLPHY_G11_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: TTTNIS / Wikimedia Commons",
-          "license": "Public domain"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Bluebird_sylphy_interior.jpg",
-          "category": "interior",
-          "credit": "Photo: Ypy31 / Wikimedia Commons",
-          "license": "Public domain"
         }
       ]
     }
