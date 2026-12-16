@@ -1,0 +1,306 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Latio",
+  "tagline": {
+    "en": "Economical sedan, the Sunny N17",
+    "si": "ඉන්ධන පිරිමැසුම් සෙඩාන් රථය, සනී N17",
+    "ta": "எரிபொருள் சிக்கனமான செடான், சன்னி N17"
+  },
+  "generations": [
+    {
+      "code": "N17",
+      "chassisCodes": [
+        "N17"
+      ],
+      "localName": "N17",
+      "productionStart": 2012,
+      "productionEnd": 2016,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "B",
+          "variants": [
+            {
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 106,
+              "fuelEconomy": {
+                "kmpl": 22.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "S",
+          "variants": [
+            {
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 106,
+              "fuelEconomy": {
+                "kmpl": 22.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X",
+          "variants": [
+            {
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 106,
+              "fuelEconomy": {
+                "kmpl": 22.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G",
+          "variants": [
+            {
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 106,
+              "fuelEconomy": {
+                "kmpl": 22.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sunny_XL_sedan,_front_view.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: EurovisionNim / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Versa_Sedan_N17_1.6SV_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Versa_Sedan_N17_1.6SV_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ]
+    }
+  ]
+}

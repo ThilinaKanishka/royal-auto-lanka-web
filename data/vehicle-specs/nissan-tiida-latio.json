@@ -1,0 +1,801 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Tiida Latio",
+  "tagline": {
+    "en": "Comfortable compact sedan",
+    "si": "සුවපහසු සංයුක්ත සෙඩාන් රථය",
+    "ta": "வசதியான சிறிய செடான்"
+  },
+  "generations": [
+    {
+      "code": "C11",
+      "chassisCodes": [
+        "SC11",
+        "SJC11",
+        "SNC11"
+      ],
+      "localName": "SC11",
+      "productionStart": 2004,
+      "productionEnd": 2012,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.5 15B (4AT)",
+          "variants": [
+            {
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "1.5 15B (CVT)",
+          "variants": [
+            {
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "JC08"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "1.5 15S (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 16.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "1.5 15S (CVT)",
+          "variants": [
+            {
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "JC08"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "navigation": false,
+            "rear_camera": false
+          }
+        },
+        {
+          "name": "1.5 15M",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "JC08"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 15S FOUR Plus Navi HDD Safety 4WD",
+          "variants": [
+            {
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 16,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 15G",
+          "variants": [
+            {
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 18,
+                "mode": "JC08"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 AXIS",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "weightKg": 1140,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.5 15G Plus Navi HDD Safety",
+          "variants": [
+            {
+              "engineCode": "HR15DE",
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 148,
+              "fuelEconomy": {
+                "kmpl": 17.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 18G (CVT)",
+          "variants": [
+            {
+              "engineCode": "MR18DE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 94.1,
+              "torqueNm": 176,
+              "fuelEconomy": {
+                "kmpl": 16.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 18G (6MT)",
+          "variants": [
+            {
+              "engineCode": "MR18DE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 94.1,
+              "torqueNm": 176,
+              "fuelEconomy": {
+                "kmpl": 14,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 AXIS",
+          "variants": [
+            {
+              "engineCode": "MR18DE",
+              "engineCc": 1797,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 94.1,
+              "torqueNm": 176,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:%2707-%2709_Nissan_Tiida_Sedan_--_Front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Bull-Doser at English Wikipedia / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2009_Nissan_Tiida_saloon_(rear).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Charlie from United Kingdom / Wikimedia Commons",
+          "license": "CC BY 2.0"
+        }
+      ]
+    }
+  ]
+}

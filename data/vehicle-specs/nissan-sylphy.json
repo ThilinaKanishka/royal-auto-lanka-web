@@ -1,0 +1,418 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Sylphy",
+  "tagline": {
+    "en": "Spacious family sedan",
+    "si": "ඉඩකඩ සහිත පවුලේ සෙඩාන් රථය",
+    "ta": "இடவசதியான குடும்ப செடான்"
+  },
+  "generations": [
+    {
+      "code": "B17",
+      "chassisCodes": [
+        "TB17"
+      ],
+      "localName": "TB17",
+      "productionStart": 2012,
+      "productionEnd": 2021,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "S",
+          "variants": [
+            {
+              "engineCode": "MRA8DE",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96.4,
+              "torqueNm": 174,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X",
+          "variants": [
+            {
+              "engineCode": "MRA8DE",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96.4,
+              "torqueNm": 174,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": false,
+            "hid_headlamps": false,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "G",
+          "variants": [
+            {
+              "engineCode": "MRA8DE",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96.4,
+              "torqueNm": 174,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "S Touring",
+          "variants": [
+            {
+              "engineCode": "MRA8DE",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96.4,
+              "torqueNm": 174,
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "G Le Grand",
+          "variants": [
+            {
+              "engineCode": "MRA8DE",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96.4,
+              "torqueNm": 174,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1240,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "leather_seats": true,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sylphy_B17_Facelift_(front).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: JamesYoung8167 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sylphy_B17_G_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sylphy_B17_G_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ]
+    }
+  ]
+}

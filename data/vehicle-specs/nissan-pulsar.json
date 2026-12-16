@@ -1,0 +1,4777 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Pulsar",
+  "tagline": {
+    "en": "Compact hatchback and sedan",
+    "si": "සංයුක්ත හැච්බැක් සහ සෙඩාන් රථය",
+    "ta": "சிறிய ஹேட்ச்பேக் மற்றும் செடான்"
+  },
+  "generations": [
+    {
+      "code": "N14",
+      "chassisCodes": [
+        "EN14",
+        "FN14",
+        "FNN14",
+        "HN14",
+        "N14",
+        "RNN14",
+        "SN14"
+      ],
+      "localName": "FN14",
+      "productionStart": 1990,
+      "productionEnd": 1994,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "rear_entertainment",
+          "section": "comfort",
+          "label": {
+            "en": "Rear-seat screen",
+            "si": "පසු ආසන තිරය",
+            "ta": "பின் இருக்கை திரை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "V1 (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA13DS",
+              "engineCc": 1295,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 104,
+              "weightKg": 940,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "V1 (4-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA13DS",
+              "engineCc": 1295,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 104,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "V1 (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA13DS",
+              "engineCc": 1295,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 104,
+              "weightKg": 970,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "V1 (4-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA13DS",
+              "engineCc": 1295,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 104,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X1 (4-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "M1 (4-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 980,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "M1 (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 950,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "J1J-SV (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "J1J-SV (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "M1 (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 980,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "K1 (4-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 970,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "M1 (4-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1010,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "K1 (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "K1 (4-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1000,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "K1 (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X1 (3-door, 5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 990,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "M1-SV (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "M1-SV (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "J1J (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X1 (3-door, 4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1020,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1 (4-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "J1J (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1060,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "X1 (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1 (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DS",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.1,
+              "torqueNm": 126,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1R (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 15,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1R (4-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1R (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1R (4-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1R (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 14.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1R (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.9,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI (3-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI (3-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 11.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI (4-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI (5-door, 5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI (4-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI (5-door, 4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI-R Base Spec 4WD",
+          "variants": [
+            {
+              "engineCode": "SR20DET",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 169.2,
+              "torqueNm": 284,
+              "weightKg": 1200,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GTI-R 4WD",
+          "variants": [
+            {
+              "engineCode": "SR20DET",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 169.2,
+              "torqueNm": 284,
+              "weightKg": 1230,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "K1 Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD17",
+              "engineCc": 1680,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 104,
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "K1 Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD17",
+              "engineCc": 1680,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 104,
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "rear_entertainment": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "M1 Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD17",
+              "engineCc": 1680,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 104,
+              "weightKg": 1040,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "M1 Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD17",
+              "engineCc": 1680,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 104,
+              "weightKg": 1060,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "J1J Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD17",
+              "engineCc": 1680,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 104,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "J1J Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD17",
+              "engineCc": 1680,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 40.5,
+              "torqueNm": 104,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "rear_entertainment": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_PULSAR_SEDAN_M1_2WD_(E-FN14)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_PULSAR_SEDAN_M1_2WD_(E-FN14)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "N15",
+      "chassisCodes": [
+        "EN15",
+        "FN15",
+        "FNN15",
+        "HN15",
+        "JN15",
+        "SN15",
+        "SNN15"
+      ],
+      "localName": "FN15",
+      "productionStart": 1995,
+      "productionEnd": 2000,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "CJ-I G (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie X1 Excel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie X1 Excel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie Lezzo Primary (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 19.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1000,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie Lezzo Primary (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie Lezzo Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie Lezzo Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie Lezzo (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I Primary (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie F Limited (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie Lezzo (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I Primary (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie F Limited (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II Excel (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II Excel (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie F (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I G (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie F (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie X1 (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1030,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "CJ-I (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie X1 Sound Selection (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1020,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie X1 (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1060,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie X1 Sound Selection (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1180,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "CJ-I G Excel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1040,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I G Excel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie X1-B 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1170,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1 (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Serie X1-B 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1190,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1 Excel (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1 Excel (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1 (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "CJ-II (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 18.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA15DE",
+              "engineCc": 1497,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 14.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1080,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie VZ-R N1 Version II",
+          "variants": [
+            {
+              "engineCode": "SR16VE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 147.1,
+              "torqueNm": 181,
+              "weightKg": 1100,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Serie X1R (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 145,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1050,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie X1R (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 145,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "X1R (5MT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 145,
+              "fuelEconomy": {
+                "kmpl": 15.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1070,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "X1R (4AT)",
+          "variants": [
+            {
+              "engineCode": "GA16DE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 145,
+              "fuelEconomy": {
+                "kmpl": 13,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Serie VZ-R",
+          "variants": [
+            {
+              "engineCode": "SR16VE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 128.7,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "VZ-R",
+          "variants": [
+            {
+              "engineCode": "SR16VE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 128.7,
+              "torqueNm": 162,
+              "fuelEconomy": {
+                "kmpl": 12.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie VZ-R N1",
+          "variants": [
+            {
+              "engineCode": "SR16VE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 147.1,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Serie VZ-R N1 Race Base",
+          "variants": [
+            {
+              "engineCode": "SR16VE",
+              "engineCc": 1596,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 147.1,
+              "torqueNm": 181,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Serie GTi (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie GTi (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1150,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT (4AT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 11,
+                "mode": "10-15"
+              },
+              "weightKg": 1160,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "GT (5MT)",
+          "variants": [
+            {
+              "engineCode": "SR18DE",
+              "engineCc": 1838,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 103,
+              "torqueNm": 167,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Serie Autech Version",
+          "variants": [
+            {
+              "engineCode": "SR20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 128.7,
+              "torqueNm": 186,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": false,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "CJ-I G Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1100,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1270,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I Primary Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1090,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I G Excel Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1110,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I G Excel Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I Primary Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1110,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II Excel Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II Excel Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1110,
+              "seats": 5
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1280,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I G Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "brake_assist": false,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-I Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1130,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1120,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "CJ-II Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "CD20",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 132,
+              "weightKg": 1140,
+              "seats": 5
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": false,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": false
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_PUSLAR_SERIE_S-RV_(N15)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_N15_Pulsar_4Door_CJ-%E2%85%A1_Rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: DY5W-sport / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

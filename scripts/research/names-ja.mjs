@@ -426,7 +426,34 @@ export const NAMES_JA = {
   "エクステージ": "Extage",
   "エアロストームエディション": "Aero Storm Edition",
   "エクサーブ": "Excerv",
+
+  // Nissan (spellings as Nissan writes them where known)
+  "アテーサ": "ATTESA",
+  "ルグラン": "Le Grand",
+  "エプリース": "Eprise",
+  "アクシス": "AXIS",
+  "スプレンド": "Splend",
+  "ナチュラル": "Natural",
+  "モダン": "Modern",
+  "ブロアム": "Brougham",
+  "クール": "Cool",
+  "ロングボデー": "Long Body",
+  "プライマリー": "Primary",
+  "エクセル": "Excel",
+  "レフィナ": "Refina",
+  "パフォーマンススペック": "Performance Spec",
+  "レッツオ": "Lezzo",
+  "レッツォ": "Lezzo",
+  "ブラックスター": "Black Star",
+  "プラズマ": "Plasma",
+  "サウンド": "Sound",
+  "ポーラスター": "Polar Star",
+  "黒本革仕様": "Black Leather",
+  "ベース仕様": "Base Spec",
+  "オーテックバージョン": "Autech Version",
+  "ネクスト": "Next",
+  "レースベース車": "Race Base",
 };
 
 /** Welfare (Welcab) and driving-school conversions are not grades: they are left out. */
-export const SKIP_TRIM = /ウェルキャブ|福祉|教習|車いす|車イス|回転スライドシート|回転シート|フレンドマチック|ウェルジョイン|サイドリフトアップ|リフトアップシート|スロープ/;
+export const SKIP_TRIM = /ウェルキャブ|マイティグリップ|ライフケアビークル|アンシャンテ|チェアキャブ|ドライビングヘルパー|送迎|福祉|教習|車いす|車イス|回転スライドシート|回転シート|フレンドマチック|ウェルジョイン|サイドリフトアップ|リフトアップシート|スロープ/;
