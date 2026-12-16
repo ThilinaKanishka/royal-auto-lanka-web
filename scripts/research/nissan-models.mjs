@@ -111,6 +111,8 @@ MODELS.push(
 );
 
 // ------------------------------------------------------------------ Batch 3
+// Dayz / Roox second generation: Nissan's series code B40W / B40A (as Commons
+// names it); its chassis codes B43W–B48W / B44A–B48A are listed on it.
 MODELS.push(
   {
     ...nissan,
@@ -162,7 +164,7 @@ MODELS.push(
     tagline: t("Economical kei hatchback", "ඉන්ධන පිරිමැසුම් කේ හැච්බැක්", "எரிபொருள் சிக்கனமான கெய் ஹேட்ச்பேக்"),
     gens: [
       { code: "B21W", src: ["dayz/F001"], bodyType: "hatchback" },
-      { code: "B43W", src: ["dayz/F002"], bodyType: "hatchback" },
+      { code: "B40W", src: ["dayz/F002"], bodyType: "hatchback" },
     ],
   },
   {
@@ -171,7 +173,7 @@ MODELS.push(
     model: "Dayz Roox",
     tagline: t("Tall kei car with sliding doors", "ලිස්සන දොරවල් සහිත උස කේ රථය", "சறுக்கும் கதவுகள் கொண்ட உயரமான கெய் கார்"),
     aliases: ["Roox"],
-    gens: [{ code: "B21A", src: ["dayz_roox/F001"], bodyType: "minivan" }],
+    gens: [{ code: "B21A", src: ["dayz_roox/F001"], bodyType: "minivan", commons: ["Nissan Dayz Roox"] }],
   },
   {
     ...nissan,
@@ -181,8 +183,9 @@ MODELS.push(
     aliases: ["Dayz Roox"],
     gens: [
       { code: "ML21S", src: ["roox/F001"], bodyType: "minivan" },
-      { code: "B44A", src: ["roox/F002"], bodyType: "minivan" },
-      { code: "BB1A", src: ["roox/F003"], bodyType: "minivan" },
+      { code: "B40A", src: ["roox/F002"], bodyType: "minivan", commons: ["Nissan Roox (B40A)", "Nissan Roox Highway Star (B40A)"] },
+      // Commons files the 2025 Roox as "BA2"
+      { code: "BB1A", src: ["roox/F003"], bodyType: "minivan", commons: ["Nissan Roox (BA2)"] },
     ],
   },
 );

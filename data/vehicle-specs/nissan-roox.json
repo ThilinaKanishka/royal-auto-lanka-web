@@ -1580,10 +1580,30 @@
             "idle_stop": false
           }
         }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Roox_Highway_Star_(1st_generation)_in_Snow_Pearl_White,_front_left.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_ROOX_G_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_ROOX_Highway_STAR_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        }
       ]
     },
     {
-      "code": "B44A",
+      "code": "B40A",
       "chassisCodes": [
         "B44A",
         "B45A",
@@ -3691,6 +3711,26 @@
             "idle_stop": true
           }
         }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_HighwaySTAR_X_2WD_(5AA-B44A)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_HighwaySTAR_X_2WD_(5AA-B44A)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_HighwaySTAR_X_(5AA-B44A)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
       ]
     },
     {
@@ -5730,6 +5770,26 @@
             "parking_sensors": true,
             "idle_stop": true
           }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_X_(5BA-BB1A)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_ROOX_X_(5BA-BB1A)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Roox_X_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "CC0"
         }
       ]
     }

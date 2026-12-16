@@ -483,23 +483,55 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
 - Names to check (spelling not confirmed from a Nissan source): Bluebird
   "Eprise" (エプリース), Sunny "Splend" (スプレンド), Presea "Refina"
   (レフィナ), Pulsar Serie "Lezzo" (レッツォ).
+- **New spec fields** (model codes, tyre and wheel sizes, leather seats, body
+  colours) were added to batches 1–2 with `enrich-carsensor.mjs` (it now
+  reads the joint Toyota + Nissan list in `models.mjs`; 534 of 534 grades
+  matched). Batches 3 onwards get them from `build-carsensor.mjs` directly.
+  Nissan colour words were added to `colours-ja.mjs`; colour names it can't
+  split keep only the Japanese name (122 of 10,664, e.g. スペクトルブルー,
+  グラスグリーン, セトブルー, and Carsensor typos such as "グリ ン").
+- **More 4WD pairing (grades.mjs):** Nissan's "-four" ("14e-four") and a "4"
+  on the grade name right before "4WD" ("20L4 4WD", "G-4 4WD") now mark the
+  4WD version of a grade. Because of this, Bluebird Sylphy G10 "18Vi-4 4WD"
+  became the 4WD variant of "18Vi" (the file was rebuilt; the old separate
+  grade was removed with `--prune`). Where the 4WD had a different engine
+  (Wingroad / AD 1.8 4WD, March K12 1.4 e-four) it stays its own grade.
+- **More welfare trims left out:** passenger slide-up seat (助手席スライドアップ
+  / スライドUP), assist grip, boarding grip, strap grip, safety grip package
+  and auto step trims.
+- Batch 3 (March K10 / K11 / K12 / K13, Note E11 / E12 / E13, Note Aura
+  FE13, Leaf ZE0 / ZE1 / ZE2, Dayz B21W / B43W, Dayz Roox B21A, Roox ML21S /
+  B40A / BB1A): built and imported as "Needs review" (checked: 7 files, 17
+  generations, 566 grades). Every generation has Commons photos; Note Aura
+  FE13 and Dayz B21W have only an interior photo (Commons search found no
+  exterior; pick by hand).
+- Batch 4 (Wingroad Y10 / Y11 / Y12, AD Y10 / Y11 / Y12, Avenir W10 / W11,
+  Primera P10 / P11 / P12, Cefiro A31 / A32 / A33): built and imported as
+  "Needs review" (checked: 5 files, 14 generations, 660 grades). Every
+  generation has Commons photos (front and rear; few have an interior).
+  Cefiro A33's are of the Taiwan-built A33 (same body).
+  AD Y10 joins the AD Van and AD Wagon pages ("Wagon …" grades); AD Y12
+  joins AD, AD Expert ("Expert …") and NV150 AD (2016–2021, the same van
+  renamed). Primera P11 joins the sedan, wagon ("Wagon …") and Primera Camino
+  ("Camino …"); P12 the sedan and wagon. Cefiro A32 joins the sedan and the
+  Cefiro Wagon ("Wagon …"). Dayz / Roox second generations are named by their
+  series code as Commons names them: B40W (chassis B43W–B48W)
+  and B40A (B44A–B48A); the 2025 Roox is BB1A (BB1A–BB6A; Commons files it
+  as "BA2"). Leaf ZE2 (2025–) is filed as an SUV (crossover body).
+- More names to check: March K11 "C Sharp" / "E Flat" (Cシャープ / Eフラット),
+  "Rafeet" (ラフィート), Roox "Rock Creek" (ロック クリーク, Commons spells it so), Note "Kagayaki
+  Edition", Avenir "Salut" (サリュー), Cefiro "Excimo" (エクシモ), "Ecsaine
+  Selection" (エクセーヌセレクション), Dayz "Rider" trims whose names Carsensor
+  cut short ("Rider Highway Star X V Selection +SafetyII … -less Base").
 - Commons and the import's photo downloads can answer "too many requests":
   wait a few minutes and run the import again (it only fetches what failed).
 
 #### Nissan: what is left
 
-Done so far: batches 1–2. Left, in this order (2 batches per session; after
+Done so far: batches 1–4. Left, in this order (2 batches per session; after
 each session import, run `check-db.mts`, commit, push and update this list).
 Carsensor addresses are in brackets.
 
-3. March K10 / K11 / K12 / K13 (`march` F001–F004); Note E11 / E12 / E13
-   (`note` F001–F003) and Note Aura (`noteaura`); Leaf ZE0 / ZE1 / 2025–
-   (`leaf` F001–F003); Dayz (`dayz` F001–F002); Dayz Roox (`dayz_roox`);
-   Roox (`roox` F001–F003).
-4. Wingroad Y10 / Y11 / Y12 (`wingroad`); AD / AD Wagon / AD Van Y10 / Y11 /
-   Y12 (`ad_van`, `ad_wagon`, `ad`, `ad_expert`, `nv150_ad`); Avenir W10 /
-   W11 (`avenir`); Primera P10 / P11 / P12 (`primera`, `primera_wgn`,
-   `primera_camino`); Cefiro A31 / A32 / A33 (`cefiro`, `cefiro_wgn`).
 5. Laurel C33 / C34 / C35 (`laurel`); Cedric and Gloria Y31 / Y32 / Y33 /
    Y34 (`cedric`, `cedric_sedan`, `gloria`, `gloria_sedan`; the Y31 sedan
    page runs to 2014); Maxima J30 (`maxima`); Teana J31 / J32 / J33 (`teana`).
