@@ -518,26 +518,42 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
   series code as Commons names them: B40W (chassis B43W–B48W)
   and B40A (B44A–B48A); the 2025 Roox is BB1A (BB1A–BB6A; Commons files it
   as "BA2"). Leaf ZE2 (2025–) is filed as an SUV (crossover body).
+- Batch 5 (Laurel C33 / C34 / C35, Cedric and Gloria Y31 / Y32 / Y33 / Y34,
+  Maxima J30, Teana J31 / J32 / L33): built and imported as "Needs review"
+  (checked: 5 files, 15 generations, 576 grades). Every generation has
+  Commons photos.
+  Cedric / Gloria Y31 join the hardtop page and both sedan pages ("Sedan …"
+  grades; the Y31 sedan was built until 2014, taxi versions included). The
+  third Teana is L33 (the list said J33).
+- Batch 6 (Skyline R32 / R33 / R34 / V35 / V36 / V37, Silvia S13 / S14 /
+  S15, Fairlady Z Z31 / Z32 / Z33 / Z34 / RZ34): built and imported as
+  "Needs review" (checked: 3 files, 14 generations, 484 grades). Every
+  generation has Commons photos. Two colour names keep only the Japanese
+  (ストラフィアブルー, ライトイングイエロー).
+  Every Skyline generation joins the sedan and coupe pages ("Coupe …"
+  grades). Carsensor's 2013– Skyline page also has the V36 sedan that was
+  sold next to the V37: it is split by chassis code into V36. Skyline GT-R
+  (R32–R34) is not included (it was not in the list).
+- Names to check from batches 5–6: Laurel "Serencia" (セレンシア), Silvia
+  "Dia Selection" / "Dia Package" (ダイヤ…), Silvia "Almighty" (オールマイティ).
 - More names to check: March K11 "C Sharp" / "E Flat" (Cシャープ / Eフラット),
   "Rafeet" (ラフィート), Roox "Rock Creek" (ロック クリーク, Commons spells it so), Note "Kagayaki
   Edition", Avenir "Salut" (サリュー), Cefiro "Excimo" (エクシモ), "Ecsaine
   Selection" (エクセーヌセレクション), Dayz "Rider" trims whose names Carsensor
   cut short ("Rider Highway Star X V Selection +SafetyII … -less Base").
+- `commons-photos.mjs` saves a file only when it has finished all its
+  generations, so do not stop it early; a run that stalls can be stopped and
+  started again (generations with photos are kept). Never run two at once
+  on the same file.
 - Commons and the import's photo downloads can answer "too many requests":
   wait a few minutes and run the import again (it only fetches what failed).
 
 #### Nissan: what is left
 
-Done so far: batches 1–4. Left, in this order (2 batches per session; after
+Done so far: batches 1–6. Left, in this order (2 batches per session; after
 each session import, run `check-db.mts`, commit, push and update this list).
 Carsensor addresses are in brackets.
 
-5. Laurel C33 / C34 / C35 (`laurel`); Cedric and Gloria Y31 / Y32 / Y33 /
-   Y34 (`cedric`, `cedric_sedan`, `gloria`, `gloria_sedan`; the Y31 sedan
-   page runs to 2014); Maxima J30 (`maxima`); Teana J31 / J32 / J33 (`teana`).
-6. Skyline R32 / R33 / R34 / V35 / V36 / V37 (`skyline`, `skyline_coupe`);
-   Silvia S13 / S14 / S15 (`silvia`); Fairlady Z Z31 / Z32 / Z33 / Z34 / RZ34
-   (`fairlady_z`).
 7. Vanette (`vanette`, `vanette_track`, `nv200_vanette`, `nv200_vanette_van`;
    check the chassis codes to name the generations); Largo GC22 / W30
    (`vanette_largo`, `largo`); Prairie M11, Prairie Joy, Prairie Liberty,

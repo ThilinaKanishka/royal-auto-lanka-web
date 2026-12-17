@@ -1,0 +1,643 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Maxima",
+  "tagline": {
+    "en": "V6 front-wheel-drive sedan",
+    "si": "V6 ඉදිරි රෝද ධාවන සෙඩාන් රථය",
+    "ta": "V6 முன்சக்கர இயக்க செடான்"
+  },
+  "generations": [
+    {
+      "code": "J30",
+      "chassisCodes": [
+        "J30",
+        "PJ30"
+      ],
+      "localName": "PJ30",
+      "productionStart": 1988,
+      "productionEnd": 1993,
+      "bodyType": "sedan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1990-1992_Nissan_Maxima_(J30)_M_sedan_(16419520313).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: TuRbO_J from Adelaide, Australia / Wikimedia Commons",
+          "license": "CC BY 2.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1992_Nissan_Maxima_GXE_in_Autumn_Brown_Pearl,_rear_left,_08-13-2022.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Cutlass / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "SV",
+          "variants": [
+            {
+              "engineCode": "VG30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 117.7,
+              "torqueNm": 248,
+              "weightKg": 1370,
+              "seats": 5,
+              "modelCodes": [
+                "E-J30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ベルベットブルーパール",
+              "en": "Velvet Blue Pearl"
+            },
+            {
+              "ja": "バーガンディパールメタリック",
+              "en": "Burgundy Pearl Metallic"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": true,
+            "power_windows": false,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Type A",
+          "variants": [
+            {
+              "engineCode": "VE30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 143.4,
+              "torqueNm": 261,
+              "weightKg": 1400,
+              "seats": 5,
+              "modelCodes": [
+                "E-PJ30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ベルベットブルーパール",
+              "en": "Velvet Blue Pearl"
+            },
+            {
+              "ja": "スーパーレッド",
+              "en": "Super Red"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "スーパーホワイト",
+              "en": "Super White"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "ブラウングラファイトパール",
+              "en": "Brown Graphite Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Type B",
+          "variants": [
+            {
+              "engineCode": "VE30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 143.4,
+              "torqueNm": 261,
+              "weightKg": 1410,
+              "seats": 5,
+              "modelCodes": [
+                "E-PJ30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ベルベットブルーパール",
+              "en": "Velvet Blue Pearl"
+            },
+            {
+              "ja": "スーパーレッド",
+              "en": "Super Red"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "スーパーホワイト",
+              "en": "Super White"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "ブラウングラファイトパール",
+              "en": "Brown Graphite Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "SE",
+          "variants": [
+            {
+              "engineCode": "VE30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 143.4,
+              "torqueNm": 261,
+              "weightKg": 1410,
+              "seats": 5,
+              "modelCodes": [
+                "E-PJ30",
+                "E-J30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ベルベットブルーパール",
+              "en": "Velvet Blue Pearl"
+            },
+            {
+              "ja": "スーパーレッド",
+              "en": "Super Red"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "スーパーホワイト",
+              "en": "Super White"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "ブラウングラファイトパール",
+              "en": "Brown Graphite Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Type I",
+          "variants": [
+            {
+              "engineCode": "VG30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 117.7,
+              "torqueNm": 248,
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "E-J30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "バーガンディパールメタリック",
+              "en": "Burgundy Pearl Metallic"
+            },
+            {
+              "ja": "スーパーホワイト",
+              "en": "Super White"
+            },
+            {
+              "ja": "サンドグレイメタリック",
+              "en": "Sand Gray Metallic"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": true,
+            "power_windows": false,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Type C",
+          "variants": [
+            {
+              "engineCode": "VE30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 143.4,
+              "torqueNm": 261,
+              "weightKg": 1410,
+              "seats": 5,
+              "modelCodes": [
+                "E-PJ30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ベルベットブルーパール",
+              "en": "Velvet Blue Pearl"
+            },
+            {
+              "ja": "スーパーレッド",
+              "en": "Super Red"
+            },
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "スーパーホワイト",
+              "en": "Super White"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "ブラウングラファイトパール",
+              "en": "Brown Graphite Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": true,
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Type II",
+          "variants": [
+            {
+              "engineCode": "VG30E",
+              "engineCc": 2960,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 117.7,
+              "torqueNm": 248,
+              "weightKg": 1370,
+              "seats": 5,
+              "modelCodes": [
+                "E-J30"
+              ],
+              "tyreFront": "205/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "バーガンディパールメタリック",
+              "en": "Burgundy Pearl Metallic"
+            },
+            {
+              "ja": "スーパーホワイト",
+              "en": "Super White"
+            },
+            {
+              "ja": "サンドグレイメタリック",
+              "en": "Sand Gray Metallic"
+            },
+            {
+              "ja": "チャコールパール",
+              "en": "Charcoal Pearl"
+            },
+            {
+              "ja": "サテンホワイトパール",
+              "en": "Satin White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": false,
+            "abs": true,
+            "power_windows": false,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        }
+      ]
+    }
+  ]
+}

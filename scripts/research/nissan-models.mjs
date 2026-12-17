@@ -252,3 +252,108 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 5
+// Cedric / Gloria Y31: the hardtop page and the sedan pages ("Sedan …"
+// grades; the Y31 sedan was built until 2014, taxis included).
+const y3x = (slug) => [
+  { code: "Y31", src: [`${slug}/F001`, { s: `${slug}_sedan/F001`, prefix: "Sedan" }, { s: `${slug}_sedan/F002`, prefix: "Sedan" }], bodyType: "sedan" },
+  { code: "Y32", src: [`${slug}/F002`], bodyType: "sedan" },
+  { code: "Y33", src: [`${slug}/F003`], bodyType: "sedan" },
+  { code: "Y34", src: [`${slug}/F004`], bodyType: "sedan" },
+];
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-laurel",
+    model: "Laurel",
+    tagline: t("Refined rear-wheel-drive sedan", "සුමට පසු රෝද ධාවන සෙඩාන් රථය", "மென்மையான பின்சக்கர இயக்க செடான்"),
+    gens: [
+      { code: "C33", src: ["laurel/F001"], bodyType: "sedan" },
+      { code: "C34", src: ["laurel/F002"], bodyType: "sedan" },
+      { code: "C35", src: ["laurel/F003"], bodyType: "sedan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-cedric",
+    model: "Cedric",
+    tagline: t("Large luxury sedan", "විශාල සුඛෝපභෝගී සෙඩාන් රථය", "பெரிய சொகுசு செடான்"),
+    aliases: ["Gloria"],
+    gens: y3x("cedric"),
+  },
+  {
+    ...nissan,
+    file: "nissan-gloria",
+    model: "Gloria",
+    tagline: t("Large luxury sedan", "විශාල සුඛෝපභෝගී සෙඩාන් රථය", "பெரிய சொகுசு செடான்"),
+    aliases: ["Cedric"],
+    gens: y3x("gloria"),
+  },
+  {
+    ...nissan,
+    file: "nissan-maxima",
+    model: "Maxima",
+    tagline: t("V6 front-wheel-drive sedan", "V6 ඉදිරි රෝද ධාවන සෙඩාන් රථය", "V6 முன்சக்கர இயக்க செடான்"),
+    gens: [{ code: "J30", src: ["maxima/F001"], bodyType: "sedan" }],
+  },
+  {
+    ...nissan,
+    file: "nissan-teana",
+    model: "Teana",
+    tagline: t("Spacious, comfortable executive sedan", "ඉඩකඩ සහිත, සුවපහසු විධායක සෙඩාන් රථය", "இடவசதியான, வசதியான நிர்வாக செடான்"),
+    aliases: ["Altima"],
+    gens: [
+      { code: "J31", src: ["teana/F001"], bodyType: "sedan" },
+      { code: "J32", src: ["teana/F002"], bodyType: "sedan" },
+      // The third Teana is L33 (sometimes called J33)
+      { code: "L33", src: ["teana/F003"], bodyType: "sedan" },
+    ],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 6
+const coupe = (s) => ({ s, prefix: "Coupe" });
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-skyline",
+    model: "Skyline",
+    tagline: t("Sporty rear-wheel-drive sedan and coupe", "ක්‍රීඩාමය පසු රෝද ධාවන සෙඩාන් සහ කූපේ රථය", "விளையாட்டு பின்சக்கர இயக்க செடான் மற்றும் கூபே"),
+    gens: [
+      // Each generation: the sedan page and the coupe page ("Coupe …" grades)
+      { code: "R32", src: ["skyline/F001", coupe("skyline_coupe/F001")], bodyType: "sedan" },
+      { code: "R33", src: ["skyline/F002", coupe("skyline_coupe/F002")], bodyType: "sedan" },
+      { code: "R34", src: ["skyline/F003", coupe("skyline_coupe/F003")], bodyType: "sedan" },
+      { code: "V35", src: ["skyline/F004", coupe("skyline_coupe/F004")], bodyType: "sedan" },
+      // The V36 sedan was still sold next to the V37 (2014–): those trims are on the V37 page
+      { code: "V36", src: ["skyline/F005", { s: "skyline/F006", chassis: /V36$/ }, coupe("skyline_coupe/F005")], bodyType: "sedan" },
+      { code: "V37", src: [{ s: "skyline/F006", chassis: /V37$/ }], bodyType: "sedan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-silvia",
+    model: "Silvia",
+    tagline: t("Light rear-wheel-drive sports coupe", "සැහැල්ලු පසු රෝද ධාවන ක්‍රීඩා කූපේ රථය", "இலகுவான பின்சக்கர இயக்க ஸ்போர்ட்ஸ் கூபே"),
+    gens: [
+      { code: "S13", src: ["silvia/F001"], bodyType: "coupe" },
+      { code: "S14", src: ["silvia/F002"], bodyType: "coupe" },
+      { code: "S15", src: ["silvia/F003"], bodyType: "coupe" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-fairlady-z",
+    model: "Fairlady Z",
+    tagline: t("Classic Nissan sports car", "සම්භාව්‍ය නිසාන් ක්‍රීඩා රථය", "கிளாசிக் நிசான் ஸ்போர்ட்ஸ் கார்"),
+    aliases: ["300ZX", "350Z", "370Z", "Nissan Z"],
+    gens: [
+      { code: "Z31", src: ["fairlady_z/F001"], bodyType: "coupe" },
+      { code: "Z32", src: ["fairlady_z/F002"], bodyType: "coupe" },
+      { code: "Z33", src: ["fairlady_z/F003"], bodyType: "coupe" },
+      { code: "Z34", src: ["fairlady_z/F004"], bodyType: "coupe" },
+      { code: "RZ34", src: ["fairlady_z/F005"], bodyType: "coupe" },
+    ],
+  },
+);
