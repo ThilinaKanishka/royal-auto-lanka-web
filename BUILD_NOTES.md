@@ -599,6 +599,9 @@ Carsensor addresses are in brackets.
 - [x] Step 5: Vesak animation
 - [x] Step 6: Poson animation (+ dansala)
 - [x] Step 7: /public/themes/README.md asset list, final checks (all steps done)
+- [x] Step 8: Christmas without the hanging ornaments and the corner tree; dates 15–30 Dec
+  (migration `20261217000001_christmas_dates.sql`)
+- [ ] Step 9: New Year theme (31 Dec–3 Jan): fireworks, confetti, gold year, countdown
 
 ### How it is built
 
@@ -612,7 +615,7 @@ Carsensor addresses are in brackets.
   `app/admin/actions/themes.ts`). Vesak/Poson banners refuse offer/discount
   words. The dashboard shows `ThemeDateReminder` for themes that do not
   repeat yearly when their dates passed or are within 4 months.
-- **Starting data:** all four themes are switched on. Christmas (15 Dec–2 Jan)
+- **Starting data:** all four themes are switched on. Christmas (15–30 Dec)
   and New Year (8–20 Apr) repeat yearly. 2026's Vesak and Poson had passed
   when this was built (Dec 2026), so they start at the **2027** full moon
   weeks: Vesak 17–23 May 2027 (poya 20 May), Poson 15–21 June 2027 (full moon

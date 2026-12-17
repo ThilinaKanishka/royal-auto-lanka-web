@@ -43,38 +43,3 @@ export const SUV_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440
 <circle cx="88" cy="190" r="34" fill="#1c2226"/><circle cx="88" cy="190" r="17" fill="#9aa3a9"/>
 <circle cx="350" cy="190" r="34" fill="#1c2226"/><circle cx="350" cy="190" r="17" fill="#9aa3a9"/>
 </svg>`;
-
-/** Glass bauble with a gold cap. 120 × 151, the ball centred low like the owner's files. */
-export function Ornament({ colour, className }: { colour: "red" | "gold" | "silver"; className?: string }) {
-  const c = { red: ["#ff6b6b", "#c8232f", "#6e0f16"], gold: ["#fff0b3", "#d4a94f", "#7a5a1c"], silver: ["#ffffff", "#c9d0d6", "#5e676d"] }[colour];
-  const id = `orn-${colour}`;
-  return (
-    <svg viewBox="0 0 120 151" className={className} aria-hidden>
-      <defs>
-        <radialGradient id={id} cx="38%" cy="34%" r="70%">
-          <stop offset="0" stopColor={c[0]} />
-          <stop offset=".55" stopColor={c[1]} />
-          <stop offset="1" stopColor={c[2]} />
-        </radialGradient>
-      </defs>
-      <circle cx="60" cy="6" r="5" fill="none" stroke="#c9a86a" strokeWidth="2.5" />
-      <rect x="46" y="10" width="28" height="18" rx="3" fill="#d4a94f" />
-      <circle cx="60" cy="92" r="56" fill={`url(#${id})`} />
-      <ellipse cx="40" cy="70" rx="12" ry="18" fill="#fff" opacity=".35" transform="rotate(30 40 70)" />
-    </svg>
-  );
-}
-
-/** Small decorated tree with a star on top. 260 × 368. */
-export function ChristmasTree({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 260 368" className={className} aria-hidden>
-      <path d="M130 30 L200 140 H170 L222 230 H186 L246 320 H14 L74 230 H38 L90 140 H60Z" fill="#2f6b3f" />
-      <path d="M130 30 L150 62 L110 62Z" fill="#3f8f5a" />
-      <path d="M70 180 C110 200 160 196 196 170M52 270 C110 300 170 296 214 262" stroke="#d4a94f" strokeWidth="5" fill="none" />
-      <path d="M112 320 h36 v22 h-36Z" fill="#6e4526" />
-      <path d="M92 340 h76 l-8 22 h-60Z" fill="#d4a94f" />
-      <path d="M130 2 l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2Z" fill="#f2c14e" />
-    </svg>
-  );
-}

@@ -9,7 +9,7 @@ export const THEME_KINDS = ["christmas", "avurudu", "vesak", "poson", "banner"] 
 export type ThemeKind = (typeof THEME_KINDS)[number];
 
 export const KIND_LABELS: Record<ThemeKind, string> = {
-  christmas: "Christmas (snow, fairy lights, Santa hat)",
+  christmas: "Christmas (snow, Santa sleigh, Santa hat)",
   avurudu: "Sinhala and Tamil New Year (koha bird, erabadu flowers, nakath)",
   vesak: "Vesak (lanterns, oil lamps, golden glow)",
   poson: "Poson (full moon, Mihintale, oil lamps, dansala)",
