@@ -40,6 +40,22 @@ phone screens.
 
 Drawn by code (no file needed): the snow along the top of the navbar, the snow on the home page vehicle cards, the sleigh's star trail.
 
+## newyear/ (New Year, 1 January)
+
+No files are needed: everything is drawn by code, and there are no files to
+replace yet.
+
+- **Confetti:** gold and white pieces tumble down for about 4 seconds when the
+  page opens, then stop.
+- **Fireworks:** after the confetti, a firework every few seconds in the upper
+  part of the screen (gold, red, white and soft blue): a rising trail, a burst
+  of sparks with gravity, fading sparkles and a soft glow. At most 2 at once
+  (1 on phones; 1 / 3 for low / high intensity).
+- **Banner:** the new year in gold with a slow shimmer (the coming year on
+  31 December, the current year from 1 January). On 31 December it shows a
+  live countdown to midnight Sri Lanka time; at midnight it changes to the
+  greeting and a big burst of fireworks runs for about 10 seconds.
+
 ## avurudu/ (Sinhala and Tamil New Year)
 
 | File name    | What it is                                  | Shown at        | Notes |

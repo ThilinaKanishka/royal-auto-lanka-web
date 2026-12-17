@@ -13,6 +13,7 @@ import "./themes.css";
 // Each festival's drawings are a separate download.
 const ANIMATIONS: Partial<Record<ThemeKind, ComponentType<AnimProps>>> = {
   christmas: dynamic(() => import("./kinds/Christmas"), { ssr: false }),
+  newyear: dynamic(() => import("./kinds/NewYear"), { ssr: false }),
   avurudu: dynamic(() => import("./kinds/Avurudu"), { ssr: false }),
   vesak: dynamic(() => import("./kinds/Vesak"), { ssr: false }),
   poson: dynamic(() => import("./kinds/Poson"), { ssr: false }),

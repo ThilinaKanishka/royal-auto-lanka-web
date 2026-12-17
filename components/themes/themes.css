@@ -1,6 +1,7 @@
 /* Seasonal themes: loaded only while a theme is showing. */
 
 html[data-season="christmas"] { --season-accent: #c8323c; --season-glow: 200 50 60; }
+html[data-season="newyear"] { --season-accent: #e8c46a; --season-glow: 232 196 106; }
 html[data-season="avurudu"] { --season-accent: #e0623f; --season-glow: 224 98 63; }
 html[data-season="vesak"] { --season-accent: #e9c46a; --season-glow: 233 196 106; }
 html[data-season="poson"] { --season-accent: #d8dfe9; --season-glow: 216 223 233; }
@@ -103,6 +104,30 @@ html[data-season-paused] .season-deco * { animation-play-state: paused !importan
   background: #111619;
 }
 
+/* New Year: the year in gold with a slow shimmer moving across it */
+.ny-year {
+  font-family: var(--font-display, inherit);
+  font-size: 1.15em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: #e8c46a;
+  background: linear-gradient(100deg, #b8892e 0%, #e8c46a 30%, #fff4cc 45%, #e8c46a 60%, #b8892e 100%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 6px rgb(232 196 106 / 0.35));
+  animation: ny-shimmer 4.5s linear infinite;
+}
+@keyframes ny-shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: -66.667% 0; } /* one tile width: a seamless loop */
+}
+html[data-season-paused] .ny-year { animation-play-state: paused; }
+
 @media (prefers-reduced-motion: reduce) {
   .season-layer, .season-deco { display: none !important; }
+  .ny-year { animation: none; background-position: 50% 0; }
 }

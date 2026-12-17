@@ -5,11 +5,12 @@
 import type { Localized } from "@/lib/i18n-content";
 import { toLocalized } from "@/lib/i18n-content";
 
-export const THEME_KINDS = ["christmas", "avurudu", "vesak", "poson", "banner"] as const;
+export const THEME_KINDS = ["christmas", "newyear", "avurudu", "vesak", "poson", "banner"] as const;
 export type ThemeKind = (typeof THEME_KINDS)[number];
 
 export const KIND_LABELS: Record<ThemeKind, string> = {
   christmas: "Christmas (snow, Santa sleigh, Santa hat)",
+  newyear: "New Year (fireworks, confetti, countdown to midnight)",
   avurudu: "Sinhala and Tamil New Year (koha bird, erabadu flowers, nakath)",
   vesak: "Vesak (lanterns, oil lamps, golden glow)",
   poson: "Poson (full moon, Mihintale, oil lamps, dansala)",
@@ -111,6 +112,20 @@ export function resolveActiveTheme<T extends Dated>(themes: T[], today: string):
 
 /** A Sri Lanka local "YYYY-MM-DDTHH:mm" as a timestamp. */
 export const sriLankaTime = (local: string) => Date.parse(`${local}:00+05:30`);
+
+/**
+ * The New Year theme's clock. `year` is the year being welcomed: the coming
+ * year in December, the current year from 1 January. `midnight` is the moment
+ * the new year starts in Sri Lanka, only while it is still ahead (in
+ * December); `countdown` is true on 31 December before midnight.
+ */
+export function newYearClock(now: number = Date.now()) {
+  const today = sriLankaToday(new Date(now));
+  const y = +today.slice(0, 4);
+  if (today.slice(5, 7) !== "12") return { year: y, midnight: null, countdown: false };
+  const midnight = sriLankaTime(`${y + 1}-01-01T00:00`);
+  return { year: y + 1, midnight, countdown: today.slice(5) === "12-31" && now < midnight };
+}
 
 // ---------------------------------------------------------------------------
 // Database rows

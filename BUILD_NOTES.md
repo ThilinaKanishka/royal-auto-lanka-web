@@ -601,12 +601,15 @@ Carsensor addresses are in brackets.
 - [x] Step 7: /public/themes/README.md asset list, final checks (all steps done)
 - [x] Step 8: Christmas without the hanging ornaments and the corner tree; dates 15–30 Dec
   (migration `20261217000001_christmas_dates.sql`)
-- [ ] Step 9: New Year theme (31 Dec–3 Jan): fireworks, confetti, gold year, countdown
+- [x] Step 9: New Year theme (31 Dec–3 Jan, every year): fireworks, confetti, gold year,
+  countdown to midnight and a 10 s finale (`kinds/NewYear.tsx`, migration
+  `20261217000002_new_year_theme.sql`). Checked on desktop and phone with a faked
+  browser clock (countdown, midnight, 2 Jan).
 
 ### How it is built
 
 - **Table** `seasonal_themes` (migration `20261209000001_seasonal_themes.sql`).
-  `kind` picks the animation (christmas, avurudu, vesak, poson, banner) and is
+  `kind` picks the animation (christmas, newyear, avurudu, vesak, poson, banner) and is
   also the asset folder name `/public/themes/<kind>/`. Avurudu nakath and the
   Poson dansala live in the `extras` JSON column.
 - **Rules** are in `lib/themes.ts` (shared by server, admin and browser):
@@ -615,8 +618,8 @@ Carsensor addresses are in brackets.
   `app/admin/actions/themes.ts`). Vesak/Poson banners refuse offer/discount
   words. The dashboard shows `ThemeDateReminder` for themes that do not
   repeat yearly when their dates passed or are within 4 months.
-- **Starting data:** all four themes are switched on. Christmas (15–30 Dec)
-  and New Year (8–20 Apr) repeat yearly. 2026's Vesak and Poson had passed
+- **Starting data:** all five themes are switched on. Christmas (15–30 Dec),
+  New Year (31 Dec–3 Jan) and Sinhala and Tamil New Year (8–20 Apr) repeat yearly. 2026's Vesak and Poson had passed
   when this was built (Dec 2026), so they start at the **2027** full moon
   weeks: Vesak 17–23 May 2027 (poya 20 May), Poson 15–21 June 2027 (full moon
   about 18 June; please confirm against the gazetted 2027 poya calendar).
