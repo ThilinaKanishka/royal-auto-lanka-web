@@ -32,6 +32,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin/tools/tax", label: "Tax rates", icon: "tag" },
       { href: "/admin/tools/fuel-prices", label: "Fuel prices", icon: "gauge" },
       { href: "/admin/tools/car-finder", label: "Car finder quiz", icon: "chart" },
+      { href: "/admin/tools/ownership-costs", label: "Ownership cost rates", icon: "tag" },
       { href: "/admin/tools/auction-codes", label: "Auction sheet codes", icon: "article" },
     ],
   },

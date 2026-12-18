@@ -301,6 +301,14 @@
         "metaTitle": "Which Car Suits Me? Free Car Finder Quiz",
         "metaDescription": "Answer 7 simple questions about budget, family, roads and fuel, and see the 3 vehicles that suit you best, with matching cars in stock in Sri Lanka.",
         "wa": "Hello Royal Auto Lanka, I took the car finder quiz on your website. Can you help me choose a vehicle?"
+      },
+      "ownershipCost": {
+        "title": "5-year cost of ownership",
+        "short": "What a vehicle really costs over 5 years.",
+        "intro": "Pick up to 3 vehicles and how far you drive in a year. See the fuel, revenue licence, insurance, service, tyres and value lost over 5 years, and which one is cheapest to own.",
+        "metaTitle": "5-Year Cost of Ownership Calculator for Sri Lanka",
+        "metaDescription": "Compare up to 3 vehicles: fuel, revenue licence, insurance, service, tyres and resale value over 5 years, with a yearly breakdown and chart.",
+        "wa": "Hello Royal Auto Lanka, I used the cost of ownership calculator on your website. Can you help me choose a vehicle?"
       }
     },
     "grade": {
@@ -762,6 +770,48 @@
       "copied": "Link copied",
       "restart": "Start again",
       "disclaimer": "Results are a guide based on published specs. Prices and condition of used vehicles vary, so ask us before deciding."
+    },
+    "ownership": {
+      "distance": "How far do you drive in a year?",
+      "kmPerYear": "km per year",
+      "vehicleN": "Vehicle {n}",
+      "remove": "Remove",
+      "choose": "Choose a vehicle",
+      "choosePlaceholder": "From our stock or any model…",
+      "ourStock": "Our stock",
+      "value": "Price / value today (Rs.)",
+      "fuel": "Fuel",
+      "kmpl": "km per litre",
+      "evEnergy": "Uses about {kwh} kWh per 100 km",
+      "engineCc": "Engine (cc)",
+      "body": "Body type",
+      "rim": "Wheel size",
+      "rimInch": "{size} inch",
+      "needMore": "Enter the price and km per litre to include this vehicle.",
+      "addVehicle": "Add another vehicle",
+      "resultsHeading": "Your {years}-year costs",
+      "cheapest": "Cheapest to own",
+      "totalCost": "Total cost over 5 years",
+      "perYear": "Per year",
+      "running": "Running costs",
+      "resale": "Estimated value after 5 years",
+      "chartHeading": "Total cost over 5 years, by type",
+      "costs": {
+        "fuel": "Fuel",
+        "licence": "Revenue licence",
+        "insurance": "Insurance",
+        "service": "Service and repairs",
+        "tyres": "Tyres",
+        "depreciation": "Value lost"
+      },
+      "cost": "Cost (Rs.)",
+      "yearN": "Year {n}",
+      "total": "Total",
+      "resaleNote": "Estimated resale value after 5 years: {amount}",
+      "estimateTitle": "These are estimates",
+      "estimateNote": "Real costs depend on how and where you drive, the vehicle's condition, insurance cover and future prices. Use the results to compare vehicles, not as a quote.",
+      "ratesUpdated": "Rates last updated {date}",
+      "fuelUpdated": "Fuel prices updated {date}"
     }
   },
   "forms": {

@@ -796,7 +796,7 @@ Notes for the next chat:
 - [x] Phase 1: "Royal Certified" inspection report
 - [x] Phase 2: Hybrid and EV battery health (+ draft article)
 - [x] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
-- [ ] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
+- [x] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
 - [ ] Phase 5: Happy customers gallery
 - [ ] Phase 6: Digital service book and reminders
 - [ ] Phase 7: Auto reels for social media
@@ -912,3 +912,34 @@ tried against the real database yet.
 - Translations to check: `tools.finder` in si / ta. The Tamil budget answers
   use lakhs and crores (ரூ. 50 – 80 லட்சம்); change them to மில்லியன் if you
   prefer.
+
+### Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
+
+- **Page:** `/[locale]/tools/ownership-cost` (in the Tools menu after the fuel
+  calculator). Yearly distance (with 10k / 15k / 20k / 30k buttons) and up to
+  3 vehicles, each chosen from our stock or from any published model
+  generation. The choice fills in price, fuel, km/l, engine cc, body type and a
+  usual wheel size; every value can be changed (price must be entered when a
+  model has no price range).
+- **Results:** a card per vehicle (5-year total, per year, running costs,
+  value after 5 years) with "Cheapest to own" on the lowest total; a stacked
+  bar chart of the 5-year total by type (hover a segment for its amount;
+  colours checked for colour-blind readers on the dark panel); and a table
+  per vehicle with every year and the total. A clear "these are estimates"
+  note with the dates the rates and the fuel prices were last updated.
+- **Rules** (`lib/ownership-cost.ts`): fuel = km ÷ km/l × the admin fuel
+  price (petrol 92 for petrol and hybrid, auto diesel for diesel; electric =
+  kWh per 100 km × electricity price). Revenue licence = the cc band (hybrid:
+  a % of the petrol fee; electric: one fee). Insurance = % of that year's
+  value. Service = LKR per km by body type × a fuel %. Tyres = km ÷ tyre life
+  × 4 × the price per tyre for the wheel size. Value after 5 years = price ×
+  (1 − depreciation % for the body type + the fuel adjustment); the value
+  falls by the same share each year (used for insurance). Total = running
+  costs + value lost.
+- **Admin:** Tools › Ownership cost rates: every rate above, plus licence
+  bands you can add or remove. Saved in `settings` (key `ownership_costs`);
+  saving sets the "last updated" date. **The starting values are examples,
+  not official figures; please replace them** (especially the licence fees,
+  which also differ by province). Until you save, the calculator uses the
+  examples and shows no "last updated" date for the rates.
+- No migration for this phase.
