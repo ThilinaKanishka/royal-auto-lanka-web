@@ -797,7 +797,7 @@ Notes for the next chat:
 - [x] Phase 2: Hybrid and EV battery health (+ draft article)
 - [x] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
 - [x] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
-- [ ] Phase 5: Happy customers gallery
+- [x] Phase 5: Happy customers gallery
 - [ ] Phase 6: Digital service book and reminders
 - [ ] Phase 7: Auto reels for social media
 
@@ -807,7 +807,7 @@ first after adding a route), lint, commit, push, update this list.
 (they were on main before this branch).
 
 **Apply the migrations** in `supabase/migrations/` (newest:
-`20261218000003_car_finder.sql`) to the live database before
+`20261218000004_customer_stories.sql`) to the live database before
 deploying this branch: the website now reads `vehicles.certified`, so pages
 that list vehicles fail until the migration has run. On 2026-12-18 the
 Supabase project address did not resolve (paused?), so nothing here has been
@@ -943,3 +943,26 @@ tried against the real database yet.
   which also differ by province). Until you save, the calculator uses the
   examples and shows no "last updated" date for the rates.
 - No migration for this phase.
+
+### Phase 5: Happy customers gallery
+
+- **Admin:** Happy customers (main menu): add / edit / hide / delete
+  stories. Fields: photo (customer with the vehicle or keys), first name,
+  town, vehicle, delivery date, review in the customer's own words (and its
+  language, so it is shown as written, not translated), star rating, and the
+  required "Customer gave permission to publish" tick, plus "Show on the
+  website".
+- **Permission is enforced by the database:** a story can't be shown without
+  permission (table check), and the public can only read stories that are
+  shown and have permission (Row Level Security). Photos are in `media` under
+  `customers/`; replaced or deleted photos are removed.
+- **Public:** `/[locale]/happy-customers` (grid, in the footer and the
+  sitemap) and a swipeable slider on the home page after "Why us" (up to 10
+  newest; hidden until the first story is shown).
+- **Structured data: none, on purpose.** Google does not allow review rich
+  results for reviews a business collects and shows about itself on its own
+  website ("self-serving reviews" for LocalBusiness / Organization), and
+  marking them up can lead to a manual action. These stories are about our
+  service, not about a product page, so there is no place on the site where
+  review markup is allowed for them. Google reviews (Google Business
+  Profile) are the place for star ratings in search.
