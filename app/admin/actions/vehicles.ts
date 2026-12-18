@@ -167,9 +167,15 @@ export async function deleteVehicle(id: string): Promise<FormState> {
   await requireAdmin();
   const supabase = await createSessionClient();
   const { data: v } = await supabase.from("vehicles").select("images").eq("id", id).single();
+  // Inspection photos too (the inspection row is deleted with the vehicle)
+  const { data: insp } = await supabase.from("vehicle_inspections").select("items").eq("vehicle_id", id).maybeSingle();
+  const inspectionPhotos = Object.values((insp?.items ?? {}) as Record<string, { photos?: unknown }>).flatMap((it) =>
+    Array.isArray(it?.photos) ? it.photos.filter((p): p is string => typeof p === "string") : [],
+  );
+  const { data: battery } = await supabase.from("vehicle_battery_checks").select("photo").eq("vehicle_id", id).maybeSingle();
   const { error } = await supabase.from("vehicles").delete().eq("id", id);
   if (error) return { ok: false, message: error.message };
-  await removeImages(v?.images ?? []);
+  await removeImages([...(v?.images ?? []), ...inspectionPhotos, ...(battery?.photo ? [battery.photo] : [])]);
   refreshPublicVehicles();
   return { ok: true };
 }

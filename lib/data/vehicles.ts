@@ -3,6 +3,8 @@ import { unstable_cache } from "next/cache";
 import { createPublicClient } from "@/lib/supabase/public";
 import { toLocalized } from "@/lib/i18n-content";
 import type { Fuel, Transmission, Vehicle } from "@/lib/vehicles";
+import { rowToInspection, type Inspection } from "@/lib/inspection";
+import { BATTERY_COLUMNS, rowToBattery, type BatteryCheck, type BatteryRow } from "@/lib/battery";
 
 /** Cache tag for every public vehicle query. Admin saves call updateTag(VEHICLES_TAG). */
 export const VEHICLES_TAG = "vehicles";
@@ -26,6 +28,7 @@ export type VehicleRow = {
   sold: boolean;
   sold_at: string | null;
   featured: boolean;
+  certified: boolean;
   published: boolean;
   added_date: string;
   images: string[];
@@ -36,7 +39,7 @@ export type VehicleRow = {
 };
 
 export const VEHICLE_COLUMNS =
-  "id, slug, brand, model, manufacture_year, registration_year, mileage_km, engine_cc, fuel_economy_kmpl, fuel, transmission, colour, owners, price, negotiable, sold, sold_at, featured, published, added_date, images, condition_notes, description, created_at, updated_at";
+  "id, slug, brand, model, manufacture_year, registration_year, mileage_km, engine_cc, fuel_economy_kmpl, fuel, transmission, colour, owners, price, negotiable, sold, sold_at, featured, certified, published, added_date, images, condition_notes, description, created_at, updated_at";
 
 export function rowToVehicle(r: VehicleRow): Vehicle {
   return {
@@ -57,6 +60,7 @@ export function rowToVehicle(r: VehicleRow): Vehicle {
     negotiable: r.negotiable,
     sold: r.sold,
     featured: r.featured,
+    certified: r.certified ?? false,
     addedDate: r.added_date,
     images: r.images ?? [],
     conditionNotes: toLocalized(r.condition_notes),
@@ -101,3 +105,42 @@ export async function getRelatedVehicles(current: Vehicle, limit = 3): Promise<V
     .sort((a, b) => Math.abs(a.price - current.price) - Math.abs(b.price - current.price))
     .slice(0, limit);
 }
+
+/** Cache tag for public inspection reports. The admin's inspection save calls updateTag(INSPECTIONS_TAG). */
+export const INSPECTIONS_TAG = "inspections";
+
+export const INSPECTION_COLUMNS = "vehicle_id, inspector_name, inspected_on, items, paint, tyres, documents, complete, updated_at";
+
+/** The complete inspection report of a published vehicle (RLS hides the rest). */
+export const getInspection = unstable_cache(
+  async (vehicleId: string): Promise<Inspection | null> => {
+    const { data, error } = await createPublicClient()
+      .from("vehicle_inspections")
+      .select(INSPECTION_COLUMNS)
+      .eq("vehicle_id", vehicleId)
+      .eq("complete", true)
+      .maybeSingle();
+    if (error) throw new Error(`Could not load the inspection: ${error.message}`);
+    return data ? rowToInspection(data) : null;
+  },
+  ["inspections:one"],
+  { tags: [INSPECTIONS_TAG, VEHICLES_TAG], revalidate: 3600 },
+);
+
+/** Cache tag for battery health checks. The admin's battery save calls updateTag(BATTERY_TAG). */
+export const BATTERY_TAG = "battery-checks";
+
+/** The battery health check of a published hybrid or electric vehicle, if there is one. */
+export const getBatteryCheck = unstable_cache(
+  async (vehicleId: string): Promise<BatteryCheck | null> => {
+    const { data, error } = await createPublicClient()
+      .from("vehicle_battery_checks")
+      .select(BATTERY_COLUMNS)
+      .eq("vehicle_id", vehicleId)
+      .maybeSingle();
+    if (error) throw new Error(`Could not load the battery check: ${error.message}`);
+    return data ? rowToBattery(data as BatteryRow) : null;
+  },
+  ["battery:one"],
+  { tags: [BATTERY_TAG, VEHICLES_TAG], revalidate: 3600 },
+);

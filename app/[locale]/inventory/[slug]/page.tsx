@@ -7,18 +7,23 @@ import { Link } from "@/i18n/navigation";
 import { siteConfig, whatsappLink } from "@/config/site";
 import { localeAlternates, localeUrl, ogLocale } from "@/lib/seo";
 import { formatNumber, vehicleName, type Vehicle } from "@/lib/vehicles";
-import { getAllVehicles, getRelatedVehicles, getVehicle } from "@/lib/data/vehicles";
+import { getAllVehicles, getBatteryCheck, getInspection, getRelatedVehicles, getVehicle } from "@/lib/data/vehicles";
+import { getArticle } from "@/lib/data/articles";
+import { BATTERY_ARTICLE_SLUG } from "@/lib/battery";
 import { getTestDriveSettings } from "@/lib/data/calculators";
 import { tr } from "@/lib/i18n-content";
 import { absoluteImageUrl } from "@/lib/images";
 import VehicleGallery from "@/components/vehicles/VehicleGallery";
 import VehicleCard from "@/components/vehicles/VehicleCard";
 import SaveButton from "@/components/vehicles/SaveButton";
+import CertifiedBadge from "@/components/vehicles/CertifiedBadge";
+import InspectionReport from "@/components/vehicles/InspectionReport";
+import BatteryHealthCard from "@/components/vehicles/BatteryHealthCard";
 import TestDriveBooking from "@/components/vehicles/TestDriveBooking";
 import PriceAlertForm from "@/components/forms/PriceAlertForm";
 import { VehicleView } from "@/components/layout/LeadTracker";
 import Reveal from "@/components/ui/Reveal";
-import { ArrowLeft, Phone, WhatsApp } from "@/components/ui/icons";
+import { ArrowLeft, Document, Phone, WhatsApp } from "@/components/ui/icons";
 
 // Vehicles added in the admin panel after the build are rendered on first visit.
 export const dynamicParams = true;
@@ -98,6 +103,12 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
   ];
 
   const related = await getRelatedVehicles(v, 3);
+  const inspection = v.certified ? await getInspection(v.id).catch(() => null) : null;
+  const ti = await getTranslations({ locale, namespace: "inspection" });
+  const hasBattery = v.fuel === "hybrid" || v.fuel === "electric";
+  const battery = hasBattery ? await getBatteryCheck(v.id).catch(() => null) : null;
+  // The battery guide is linked only once it is published
+  const batteryGuide = battery ? await getArticle(BATTERY_ARTICLE_SLUG).catch(() => undefined) : undefined;
   const testDrive = v.sold ? null : await getTestDriveSettings();
   const description = tr(v.description, locale);
   const conditionNotes = tr(v.conditionNotes, locale);
@@ -146,6 +157,11 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <div className="flex flex-wrap items-center gap-2">
               <p className="eyebrow">{v.brand}</p>
+              {inspection && (
+                <a href="#inspection-report" className="rounded-full focus-visible:outline-2 focus-visible:outline-gold">
+                  <CertifiedBadge />
+                </a>
+              )}
               {v.sold && (
                 <span className="rounded-full bg-cream px-3 py-1 text-xs font-semibold text-ink">
                   <span className="btn-label">{t("sold")}</span>
@@ -225,6 +241,34 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
             </table>
           </section>
         </Reveal>
+
+        {battery && (
+          <div className="mt-16 max-w-3xl">
+            <BatteryHealthCard check={battery} fuel={v.fuel === "electric" ? "electric" : "hybrid"} articleHref={batteryGuide ? `/articles/${batteryGuide.slug}` : undefined} />
+          </div>
+        )}
+
+        {inspection && (
+          <section id="inspection-report" className="mt-20 scroll-mt-28">
+            <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <h2 className="eyebrow">{ti("heading")}</h2>
+                  <CertifiedBadge />
+                </div>
+                <p className="mt-3 max-w-2xl text-sm text-mist">{ti("intro")}</p>
+              </div>
+              <div className="flex flex-col items-start gap-1.5 sm:items-end">
+                <Link href={`/inventory/${v.slug}/inspection-report`} className="btn btn-ghost" prefetch={false}>
+                  <Document />
+                  <span className="btn-label">{ti("download")}</span>
+                </Link>
+                <span className="text-xs text-mist">{ti("downloadHint")}</span>
+              </div>
+            </div>
+            <InspectionReport inspection={inspection} />
+          </section>
+        )}
 
         {related.length > 0 && (
           <Reveal as="section" className="mt-28">

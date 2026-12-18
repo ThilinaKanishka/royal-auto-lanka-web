@@ -3,12 +3,14 @@ import type { Localized } from "@/lib/i18n-content";
 
 /** Every tool page, in menu order. */
 export const TOOLS = [
+  { key: "carFinder", path: "/tools/car-finder" },
   { key: "gradeComparison", path: "/tools/grade-comparison" },
   { key: "vehicleComparison", path: "/tools/vehicle-comparison" },
   { key: "shippingSchedule", path: "/tools/shipping-schedule" },
   { key: "manufactureYear", path: "/tools/manufacture-year" },
   { key: "taxCalculator", path: "/tools/tax-calculator" },
   { key: "fuelCalculator", path: "/tools/fuel-calculator" },
+  { key: "ownershipCost", path: "/tools/ownership-cost" },
   { key: "auctionSheet", path: "/tools/auction-sheet" },
 ] as const;
 export type ToolKey = (typeof TOOLS)[number]["key"];

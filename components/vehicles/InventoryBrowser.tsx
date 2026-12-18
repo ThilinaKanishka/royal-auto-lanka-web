@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { whatsappLink } from "@/config/site";
 import { formatNumber, sortVehicles, FUELS, TRANSMISSIONS, type SortKey, type Vehicle } from "@/lib/vehicles";
 import VehicleCard from "./VehicleCard";
-import { Filters as FiltersIcon, Search, WhatsApp } from "@/components/ui/icons";
+import { Filters as FiltersIcon, Search, ShieldCheck, WhatsApp } from "@/components/ui/icons";
 
 const PRICE_STEPS = [2_500_000, 5_000_000, 7_500_000, 10_000_000, 15_000_000, 20_000_000, 30_000_000, 50_000_000];
 
@@ -19,6 +19,7 @@ type FilterState = {
   transmission: string;
   sort: SortKey;
   hideSold: boolean;
+  certified: boolean;
 };
 
 const EMPTY: FilterState = {
@@ -31,6 +32,7 @@ const EMPTY: FilterState = {
   transmission: "",
   sort: "newest",
   hideSold: false,
+  certified: false,
 };
 
 export default function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
@@ -45,6 +47,8 @@ export default function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) 
   const brands = useMemo(() => [...new Set(vehicles.map((v) => v.brand))].sort(), [vehicles]);
   const years = useMemo(() => [...new Set(vehicles.map((v) => v.manufactureYear))].sort((a, b) => b - a), [vehicles]);
   const fuels = FUELS.filter((fu) => vehicles.some((v) => v.fuel === fu));
+  // The filter only appears once at least one vehicle is certified
+  const hasCertified = vehicles.some((v) => v.certified);
 
   const results = useMemo(() => {
     const q = f.q.trim().toLowerCase();
@@ -57,12 +61,13 @@ export default function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) 
       if (f.fuel && v.fuel !== f.fuel) return false;
       if (f.transmission && v.transmission !== f.transmission) return false;
       if (f.hideSold && v.sold) return false;
+      if (f.certified && !v.certified) return false;
       return true;
     });
     return sortVehicles(list, f.sort);
   }, [vehicles, f]);
 
-  const activeCount = [f.q, f.brand, f.min, f.max, f.year, f.fuel, f.transmission, f.hideSold].filter(Boolean).length;
+  const activeCount = [f.q, f.brand, f.min, f.max, f.year, f.fuel, f.transmission, f.hideSold, f.certified].filter(Boolean).length;
   const price = (n: number) => tv("price", { amount: formatNumber(n) });
   const label = "mb-2 block text-xs text-mist";
 
@@ -176,6 +181,19 @@ export default function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) 
             />
             {t("hideSold")}
           </label>
+
+          {hasCertified && (
+            <label className="flex cursor-pointer items-center gap-3 text-sm text-cream/85">
+              <input
+                type="checkbox"
+                checked={f.certified}
+                onChange={(e) => set("certified", e.target.checked)}
+                className="h-5 w-5 shrink-0 accent-[#b59a6e]"
+              />
+              <ShieldCheck width={16} height={16} className="shrink-0 text-gold" aria-hidden="true" />
+              {t("certifiedOnly")}
+            </label>
+          )}
 
           {activeCount > 0 && (
             <button type="button" onClick={() => setF({ ...EMPTY, sort: f.sort })} className="text-left text-sm text-gold hover:text-gold-light">

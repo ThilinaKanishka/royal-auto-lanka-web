@@ -11,6 +11,7 @@ import LatestArrivals from "@/components/home/LatestArrivals";
 import LatestArticles from "@/components/home/LatestArticles";
 import AboutSection from "@/components/home/AboutSection";
 import WhyUs from "@/components/home/WhyUs";
+import HappyCustomers from "@/components/home/HappyCustomers";
 import FinalCTA from "@/components/home/FinalCTA";
 
 // Scheduled articles appear in "Latest articles" within 5 minutes
@@ -50,6 +51,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <LatestArrivals />
       <AboutSection />
       <WhyUs />
+      <HappyCustomers />
       <LatestArticles />
       <FinalCTA />
     </>
