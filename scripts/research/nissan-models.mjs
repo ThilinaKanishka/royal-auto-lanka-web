@@ -357,3 +357,127 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 7
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-vanette",
+    model: "Vanette",
+    tagline: t("Practical cab-over van and minibus", "ප්‍රායෝගික කැබ්-ඕවර් වෑන් සහ කුඩා බස් රථය", "நடைமுறையான கேப்-ஓவர் வேன் மற்றும் மினிபஸ்"),
+    aliases: ["Vanette Van", "Vanette Coach"],
+    // Carsensor's first Vanette page mixes the last C22 Coach (VJC22, VUJC22 …)
+    // with the Mazda Bongo-based S20 (SS28 / SS88); S21 = SK22 / SK82 / SKF2 / SKP2 (Bongo SK)
+    gens: [
+      { code: "C22", src: [{ s: "vanette/F001", chassis: /C22$/ }], bodyType: "van" },
+      { code: "S20", src: [{ s: "vanette/F001", chassis: /^SS/ }], bodyType: "van" },
+      { code: "S21", src: ["vanette/F002"], bodyType: "van" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-vanette-truck",
+    model: "Vanette Truck",
+    // The Vanette Truck is the Mazda Bongo Truck (SE / SK) sold by Nissan: photos of the twin
+    tagline: t("Small cab-over truck", "කුඩා කැබ්-ඕවර් ට්‍රක් රථය", "சிறிய கேப்-ஓவர் டிரக்"),
+    gens: [
+      { code: "S20", src: ["vanette_track/F001"], bodyType: "pickup", commons: ["Mazda Bongo Truck (fourth generation)"] },
+      { code: "S21", src: ["vanette_track/F002"], bodyType: "pickup", commons: ["Mazda Bongo Truck (fifth generation)"] },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-nv200-vanette",
+    model: "NV200 Vanette",
+    tagline: t("Compact, roomy van and wagon", "සංයුක්ත, ඉඩකඩ සහිත වෑන් සහ වැගන් රථය", "சிறிய, இடவசதியான வேன் மற்றும் வேகன்"),
+    aliases: ["NV200", "Vanette"],
+    gens: [{ code: "M20", src: ["nv200_vanette/F001", { s: "nv200_vanette_van/F001", prefix: "Van" }], bodyType: "van", commons: ["Nissan NV200"] }],
+  },
+  {
+    ...nissan,
+    file: "nissan-largo",
+    model: "Largo",
+    tagline: t("Spacious family minivan", "ඉඩකඩ සහිත පවුලේ මිනිවෑන් රථය", "இடவசதியான குடும்ப மினிவேன்"),
+    aliases: ["Vanette Largo"],
+    gens: [
+      { code: "GC22", src: ["vanette_largo/F001"], bodyType: "minivan" },
+      { code: "W30", src: ["largo/F001"], bodyType: "minivan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-prairie",
+    model: "Prairie",
+    tagline: t("Roomy family wagon with sliding doors", "ලිස්සන දොරවල් සහිත ඉඩකඩ සහිත පවුලේ වැගන් රථය", "சறுக்கும் கதவுகளுடன் இடவசதியான குடும்ப வேகன்"),
+    aliases: ["Prairie Joy", "Prairie Liberty", "Liberty"],
+    gens: [
+      // Prairie Joy (1995–1998) is the M11 after its facelift
+      { code: "M11", src: ["prairie/F001", { s: "prairie_joy/F001", prefix: "Joy" }], bodyType: "minivan" },
+      // Prairie Liberty (1998–2001) was renamed Liberty (2001–2004): the same M12
+      { code: "M12", src: ["prairie_liberty/F001", { s: "liberty/F001", prefix: "Liberty" }], bodyType: "minivan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-lafesta",
+    model: "Lafesta",
+    tagline: t("Comfortable family minivan with seven seats", "ආසන හතක් සහිත සුවපහසු පවුලේ මිනිවෑන් රථය", "ஏழு இருக்கைகளுடன் வசதியான குடும்ப மினிவேன்"),
+    aliases: ["Lafesta Highway Star"],
+    gens: [
+      { code: "B30", src: ["lafesta/F001"], bodyType: "minivan" },
+      // Lafesta Highway Star (2011–2018) is the Mazda Premacy (CW) sold by Nissan
+      { code: "B35", src: ["lafesta_highwaystar/F001"], bodyType: "minivan", commons: ["Nissan Lafesta Highway Star", "Mazda Premacy (CW)"] },
+    ],
+  },
+);
+
+// ------------------------------------------------------------------ Batch 8
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-caravan",
+    model: "Caravan",
+    tagline: t("Large van and minibus for work and family", "වැඩට සහ පවුලට විශාල වෑන් සහ කුඩා බස් රථය", "வேலைக்கும் குடும்பத்திற்கும் பெரிய வேன் மற்றும் மினிபஸ்"),
+    aliases: ["Urvan", "NV350 Caravan", "NV350"],
+    gens: [
+      { code: "E24", src: ["caravan/F001", { s: "caravan_coach/F001", prefix: "Coach" }], bodyType: "van" },
+      { code: "E25", src: ["caravan/F002", { s: "caravan_coach/F002", prefix: "Coach" }], bodyType: "van" },
+      // E26 was sold as NV350 Caravan (2012–2022), then renamed Caravan (2021–)
+      {
+        code: "E26",
+        src: [
+          "nv350_caravan/F001",
+          "caravan/F003",
+          { s: "nv350_caravan_wagon/F001", prefix: "Wagon" },
+          { s: "caravan_wagon/F001", prefix: "Wagon" },
+          { s: "nv350_caravan_migrobus/F001", prefix: "Microbus" },
+        ],
+        bodyType: "van",
+      },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-homy",
+    model: "Homy",
+    tagline: t("Large van and minibus, twin of the Caravan", "කැරවෑන් හා සමාන විශාල වෑන් සහ කුඩා බස් රථය", "கேரவனின் இரட்டையான பெரிய வேன் மற்றும் மினிபஸ்"),
+    aliases: ["Caravan"],
+    gens: [{ code: "E24", src: ["homy/F001", { s: "homy_coach/F001", prefix: "Coach" }], bodyType: "van" }],
+  },
+  {
+    ...nissan,
+    file: "nissan-serena",
+    model: "Serena",
+    tagline: t("Popular family minivan with sliding doors", "ලිස්සන දොරවල් සහිත ජනප්‍රිය පවුලේ මිනිවෑන් රථය", "சறுக்கும் கதவுகளுடன் பிரபலமான குடும்ப மினிவேன்"),
+    aliases: ["Vanette Serena"],
+    gens: [
+      // C23 was first sold as Vanette Serena (1991–1994); Serena Cargo is its van
+      { code: "C23", src: ["vanette_serena/F001", "serena/F001", { s: "serena_cargo/F001", prefix: "Cargo" }], bodyType: "minivan" },
+      { code: "C24", src: ["serena/F002"], bodyType: "minivan" },
+      { code: "C25", src: ["serena/F003"], bodyType: "minivan" },
+      { code: "C26", src: ["serena/F004"], bodyType: "minivan" },
+      { code: "C27", src: ["serena/F005"], bodyType: "minivan" },
+      { code: "C28", src: ["serena/F006"], bodyType: "minivan" },
+    ],
+  },
+);
