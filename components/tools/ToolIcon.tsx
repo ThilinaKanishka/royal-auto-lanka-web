@@ -4,6 +4,7 @@ import type { ToolKey } from "@/lib/tools";
 const base = { viewBox: "0 0 24 24", width: 22, height: 22, fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
 
 const PATHS: Record<string, string> = {
+  carFinder: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4M8 11.5l2 2 3.5-3.5",
   gradeComparison: "M4 5h16v14H4zM4 10h16M10 5v14M13 13.5l1.5 1.5 3-3",
   vehicleComparison: "M9 4v16M15 4v16M4 8h5M4 16h5M15 8h5M15 16h5",
   shippingSchedule: "M3 17l2 3h14l2-3-9-3zM6 14V8h12v6M10 8V4h4v4",

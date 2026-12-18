@@ -293,6 +293,14 @@
         "metaTitle": "How to Read a Japanese Auction Sheet",
         "metaDescription": "Japanese auction sheet explained: grades, interior and exterior grades, damage codes like A1, U2 and W1, and a free translation service.",
         "wa": "Hello Royal Auto Lanka, can you help me understand a Japanese auction sheet?"
+      },
+      "carFinder": {
+        "title": "Which car suits me?",
+        "short": "Answer 7 quick questions and see your top 3 matches.",
+        "intro": "Tell us your budget, family, roads and what matters most. We compare your answers with our vehicle specs and show the three best matches, with vehicles from our stock.",
+        "metaTitle": "Which Car Suits Me? Free Car Finder Quiz",
+        "metaDescription": "Answer 7 simple questions about budget, family, roads and fuel, and see the 3 vehicles that suit you best, with matching cars in stock in Sri Lanka.",
+        "wa": "Hello Royal Auto Lanka, I took the car finder quiz on your website. Can you help me choose a vehicle?"
       }
     },
     "grade": {
@@ -638,6 +646,122 @@
       },
       "economyNote": "Fuel economy is the official Japanese figure. 10-15 and JC08 figures are higher than real driving; WLTC is the closest to real driving.",
       "priceNote": "Prices are a guide to the usual market price in Sri Lanka. They change with year, mileage and condition. Ask us for a current quote."
+    },
+    "finder": {
+      "progress": "Question {n} of {total}",
+      "back": "Back",
+      "questions": {
+        "budget": {
+          "title": "What is your budget?",
+          "hint": "An approximate range is fine.",
+          "options": {
+            "u5": "Under Rs. 5 million",
+            "5to8": "Rs. 5 – 8 million",
+            "8to12": "Rs. 8 – 12 million",
+            "12to20": "Rs. 12 – 20 million",
+            "o20": "Over Rs. 20 million"
+          }
+        },
+        "family": {
+          "title": "How many people usually travel?",
+          "hint": "Count everyone in the family who rides along.",
+          "options": {
+            "1-2": "1 – 2 people",
+            "3-4": "3 – 4 people",
+            "5-6": "5 – 6 people",
+            "7+": "7 or more"
+          }
+        },
+        "distance": {
+          "title": "How far do you drive each day?",
+          "hint": "On a normal day.",
+          "options": {
+            "u20": "Under 20 km",
+            "20to50": "20 – 50 km",
+            "50to100": "50 – 100 km",
+            "o100": "Over 100 km"
+          }
+        },
+        "roads": {
+          "title": "Which roads do you drive on most?",
+          "hint": "Choose the one that fits best.",
+          "options": {
+            "city": "City roads",
+            "village": "Village roads",
+            "hill": "Hill country",
+            "mixed": "A mix of everything"
+          }
+        },
+        "fuel": {
+          "title": "Which fuel do you prefer?",
+          "hint": "Choose “No preference” if you are open to all.",
+          "options": {
+            "petrol": "Petrol",
+            "hybrid": "Hybrid",
+            "electric": "Electric",
+            "diesel": "Diesel",
+            "any": "No preference"
+          }
+        },
+        "body": {
+          "title": "Which type of vehicle?",
+          "hint": "Car includes sedans, hatchbacks and wagons.",
+          "options": {
+            "car": "Car",
+            "suv": "SUV",
+            "van": "Van",
+            "pickup": "Pickup",
+            "any": "No preference"
+          }
+        },
+        "priority": {
+          "title": "What matters most to you?",
+          "hint": "Pick the one you care about the most.",
+          "options": {
+            "fuel": "Fuel saving",
+            "comfort": "Comfort",
+            "space": "Space",
+            "maintenance": "Low maintenance",
+            "resale": "Resale value"
+          }
+        }
+      },
+      "resultsHeading": "Your top matches",
+      "resultsIntro": "Based on your answers and our vehicle specs. Tap a model to compare its grades.",
+      "match": "{score}% match",
+      "whyHeading": "Why it suits you",
+      "reasons": {
+        "budget": "Usually sold within your budget",
+        "seats": "Up to {seats} seats, enough for your family",
+        "fuel_petrol": "Available with a petrol engine, as you prefer",
+        "fuel_hybrid": "Available as a hybrid, as you prefer",
+        "fuel_electric": "Fully electric, as you prefer",
+        "fuel_diesel": "Available with a diesel engine, as you prefer",
+        "body": "{body}, the body type you chose",
+        "electricDaily": "No fuel at all for your daily distance",
+        "economy": "Up to {kmpl} km per litre: low fuel cost",
+        "economyGood": "Economical on fuel",
+        "city": "Compact and easy to park in the city",
+        "village": "Higher body or 4WD for village roads",
+        "hill": "Higher body for hill country roads",
+        "hill4wd": "4WD available for hill country roads",
+        "comfort": "A comfortable body type with enough power",
+        "space": "Plenty of space for people and luggage",
+        "maintenance": "{brand}: parts are easy to find and affordable",
+        "resale": "{brand} keeps its value well",
+        "balanced": "A good all-round match for your answers"
+      },
+      "seeGrades": "Compare its grades",
+      "inStock": "{count, plural, one {# vehicle in our stock} other {# vehicles in our stock}}",
+      "notInStock": "Not in our stock right now. We can find one for you.",
+      "findForMe": "Find one for me",
+      "noMatches": "No matches yet. We are adding vehicle specs, so ask us and we will help you choose.",
+      "shareWhatsapp": "Share on WhatsApp",
+      "shareText": "My car finder results from Royal Auto Lanka:",
+      "copyLink": "Copy link",
+      "copied": "Link copied",
+      "restart": "Start again",
+      "disclaimer": "Results are a guide based on published specs. Prices and condition of used vehicles vary, so ask us before deciding."
     }
   },
   "forms": {

@@ -3,6 +3,7 @@ import type { Localized } from "@/lib/i18n-content";
 
 /** Every tool page, in menu order. */
 export const TOOLS = [
+  { key: "carFinder", path: "/tools/car-finder" },
   { key: "gradeComparison", path: "/tools/grade-comparison" },
   { key: "vehicleComparison", path: "/tools/vehicle-comparison" },
   { key: "shippingSchedule", path: "/tools/shipping-schedule" },

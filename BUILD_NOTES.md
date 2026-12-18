@@ -795,7 +795,7 @@ Notes for the next chat:
 
 - [x] Phase 1: "Royal Certified" inspection report
 - [x] Phase 2: Hybrid and EV battery health (+ draft article)
-- [ ] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
+- [x] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
 - [ ] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
 - [ ] Phase 5: Happy customers gallery
 - [ ] Phase 6: Digital service book and reminders
@@ -807,7 +807,7 @@ first after adding a route), lint, commit, push, update this list.
 (they were on main before this branch).
 
 **Apply the migrations** in `supabase/migrations/` (newest:
-`20261218000002_battery_health.sql`) to the live database before
+`20261218000003_car_finder.sql`) to the live database before
 deploying this branch: the website now reads `vehicles.certified`, so pages
 that list vehicles fail until the migration has run. On 2026-12-18 the
 Supabase project address did not resolve (paused?), so nothing here has been
@@ -874,3 +874,41 @@ tried against the real database yet.
   published. Please check the Sinhala and Tamil wording, and the facts in it
   (Leaf bars: the first bar goes at about 85% health, then about 6–7 points
   per bar; apps named: Dr. Prius, Hybrid Assistant, LeafSpy).
+
+### Phase 3: "Which car suits me?" quiz (/tools/car-finder)
+
+- **Page:** `/[locale]/tools/car-finder`, first in the Tools menu and the
+  sitemap (it is in `TOOLS` in `lib/tools.ts`). 7 questions, one per screen
+  with big buttons: budget, family size, daily distance, roads, fuel, body
+  type, what matters most. A Back button and a progress bar.
+- **Results:** the top 3 models (the best generation of each), each with its
+  match %, up to 3 "why it suits you" reasons, a link to its Grade Comparison
+  page, and matching vehicles from our stock (same brand, model name at the
+  start of the vehicle's model, e.g. "Vezel" → "Vezel Z Hybrid"). No stock =
+  "Find one for me" (Find a vehicle form).
+- **Share:** the answers are in the address (`?b=5to8&f=3-4&d=…`), so the
+  link opens the same results. "Share on WhatsApp" (any contact) and "Copy
+  link".
+- **Rules** (`lib/car-finder.ts`): each part scores 0–1 and the match % is the
+  weighted average. Budget: the generation's price range (Models & grades ›
+  generation › price) against the band; no price = neutral. Seats: enough for
+  the family. Fuel and body type: also filters (relaxed only when nothing
+  matches). Fuel economy: best km/l, 8 km/l = 0 up to 25 km/l = 1, electric =
+  best (except over 100 km a day); counts up to 2× for long distances. Roads:
+  city prefers compact (hatchback or up to 1500 cc); village / hill prefer
+  SUV, pickup or 4WD, and hill country also wants 1300 cc+, hybrid or
+  electric. Ground clearance is not in the specs data, so body type and 4WD
+  stand in for it. What matters most: fuel saving = economy; comfort =
+  sedan / SUV / minivan, 1500 cc+; space = 7+ seats or van / minivan / wagon /
+  SUV; low maintenance and resale = the brand lists below.
+- **Admin:** Tools › Car finder quiz: the 7 weights (0–10, 0 = off) and the
+  "low maintenance" and "resale value" brand lists. Stored in `settings`
+  (key `car_finder`); defaults come with the migration.
+- **Data:** database view `car_finder_generations` (one row per generation,
+  summing up its published grades; it respects Row Level Security). Only
+  published generations appear. Filling in generation price ranges in
+  Models & grades makes the budget question much more useful (most are
+  empty now).
+- Translations to check: `tools.finder` in si / ta. The Tamil budget answers
+  use lakhs and crores (ரூ. 50 – 80 லட்சம்); change them to மில்லியன் if you
+  prefer.
