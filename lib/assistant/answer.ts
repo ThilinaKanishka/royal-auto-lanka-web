@@ -332,28 +332,30 @@ async function compareCard(c: Ctx, targets: Target[]): Promise<{ card: Card; key
 async function stockCards(c: Ctx): Promise<{ cards: Card[]; found: boolean; query: string }> {
   const tg = c.p.targets[0];
   const query = tg ? `${tg.model.brand} ${tg.model.name}` : (c.p.brand ?? c.p.modelChoices[0]?.name ?? "");
-  let rows: VehicleRow[] = [];
-  if (query) {
-    const gen = tg?.generation && (tg.generation.start || tg.generation.end) && !c.p.year ? tg.generation : null;
-    const { data } = await createPublicClient().rpc("assistant_find_stock", {
-      q: tg ? tg.model.name : query,
-      year_from: c.p.year ? c.p.year - 1 : (gen?.start ?? null),
-      year_to: c.p.year ? c.p.year + 1 : (gen?.end ?? null),
-      max_rows: 4,
-    });
-    rows = ((data ?? []) as VehicleRow[]).filter((r) => !tg || `${r.brand} ${r.model}`.toLowerCase().includes(tg.model.name.toLowerCase()) || r.model.toLowerCase().includes(tg.model.name.toLowerCase()));
-    // If the database function is not there yet, search the cached list instead
-    if (!data) {
-      const all = await getAllVehicles();
-      const qn = (tg ? tg.model.name : query).toLowerCase();
-      const list = all.filter((v) => !v.sold && `${v.brand} ${v.model}`.toLowerCase().includes(qn)).slice(0, 4);
-      return finishStock(c, list, query);
-    }
-  } else {
+  if (!query) {
     const all = await getAllVehicles();
     return finishStock(c, all.filter((v) => !v.sold).slice(0, 4), "", true);
   }
-  return finishStock(c, rows.map(rowToVehicle), query);
+  // "Corolla Axio" may be listed as "Axio": try the full name, then its last word
+  const names = tg ? [...new Set([tg.model.name, tg.model.name.split(/\s+/).pop()!])] : [query];
+  const matches = (brand: string, model: string) => {
+    const hay = `${brand} ${model}`.toLowerCase();
+    return names.some((n) => hay.includes(n.toLowerCase()));
+  };
+  const yearFrom = c.p.year ? c.p.year - 1 : null;
+  const yearTo = c.p.year ? c.p.year + 1 : null;
+  for (const name of names) {
+    const { data, error } = await createPublicClient().rpc("assistant_find_stock", { q: name, year_from: yearFrom, year_to: yearTo, max_rows: 4 });
+    if (error) {
+      // The database function is not there yet: search the cached list instead
+      const all = await getAllVehicles();
+      const list = all.filter((v) => !v.sold && matches(v.brand, v.model) && (!c.p.year || Math.abs(v.manufactureYear - c.p.year) <= 1));
+      return finishStock(c, list.slice(0, 4), query);
+    }
+    const rows = ((data ?? []) as VehicleRow[]).filter((r) => matches(r.brand, r.model));
+    if (rows.length) return finishStock(c, rows.map(rowToVehicle), query);
+  }
+  return finishStock(c, [], query);
 }
 
 function finishStock(c: Ctx, list: ReturnType<typeof rowToVehicle>[], query: string, latest = false) {
