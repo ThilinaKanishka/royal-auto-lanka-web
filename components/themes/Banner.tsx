@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { tr } from "@/lib/i18n-content";
-import { sriLankaTime, type Dansala, type Nakath, type PublicTheme } from "@/lib/themes";
+import { newYearClock, sriLankaTime, type Dansala, type Nakath, type PublicTheme } from "@/lib/themes";
 import { ThemeArt } from "./assets";
 import { DansalaIcon } from "./art/poson";
 import { KeviliIcon, KevumIcon, RabanIcon } from "./art/avurudu";
@@ -43,7 +43,7 @@ export default function Banner({ theme, locale, onClose }: { theme: PublicTheme;
       <div className="mx-auto flex max-w-[1400px] items-center gap-2 px-4 py-1.5 sm:px-8">
         <div className="flex min-w-0 flex-1 flex-wrap items-center justify-center gap-x-3 gap-y-0.5 text-center">
           {theme.kind === "avurudu" && <ThemeArt theme="avurudu" name="raban" className="season-banner-icon avu-raban" fallback={<RabanIcon className="season-banner-icon avu-raban" />} />}
-          <span className="font-medium">{greeting}</span>
+          {theme.kind === "newyear" ? <NewYearLine greeting={greeting} /> : <span className="font-medium">{greeting}</span>}
           {theme.kind === "avurudu" && theme.nakath.length > 0 && <NextNakath list={theme.nakath} locale={locale} />}
           {theme.kind === "poson" && theme.dansala && <DansalaInfo d={theme.dansala} locale={locale} />}
           {theme.kind === "avurudu" && <ThemeArt theme="avurudu" name="kevum" className="season-banner-icon" fallback={<KevumIcon className="season-banner-icon" />} />}
@@ -79,6 +79,40 @@ function BannerLink({ href, children }: { href: string; children: ReactNode }) {
     <Link href={href} className={cls}>
       {children}
     </Link>
+  );
+}
+
+/**
+ * New Year: the year being welcomed in shimmering gold, then the greeting.
+ * On 31 December a live countdown to midnight (Sri Lanka time) shows instead
+ * of the greeting; at midnight it changes to the greeting by itself.
+ */
+function NewYearLine({ greeting }: { greeting: ReactNode }) {
+  const t = useTranslations("season");
+  const [now, setNow] = useState(() => Date.now());
+  const { year, midnight, countdown } = newYearClock(now);
+  useEffect(() => {
+    if (!countdown) return;
+    const id = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, [countdown]);
+
+  let text: ReactNode = greeting;
+  if (countdown && midnight) {
+    const left = Math.max(0, Math.ceil((midnight - now) / 1000));
+    text = (
+      <span className="tabular-nums" aria-live="off">
+        {t("newYearIn", { h: Math.floor(left / 3600), m: Math.floor((left % 3600) / 60), s: left % 60 })}
+      </span>
+    );
+  }
+  return (
+    <span className="flex items-center gap-2.5 font-medium">
+      <span className="ny-year" data-text={year}>
+        {year}
+      </span>
+      {text}
+    </span>
   );
 }
 

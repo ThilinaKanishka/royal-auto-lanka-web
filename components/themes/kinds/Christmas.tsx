@@ -5,14 +5,13 @@ import { createPortal } from "react-dom";
 import type { Intensity } from "@/lib/themes";
 import { particleCount, rand, useCanvasScene, type AnimProps, type Size } from "../engine";
 import { ThemeArt, useAssetImage, useAssetImageOr } from "../assets";
-import { ChristmasTree, Ornament, SantaHat, SLEIGH_SVG, SUV_SVG } from "../art/christmas";
+import { SantaHat, SLEIGH_SVG, SUV_SVG } from "../art/christmas";
 import "./christmas.css";
 
 /**
  * Christmas: soft snow, Santa's sleigh about once a minute, an SUV driving
- * along the bottom every 40–60 s, swinging ornaments, a small tree, snow on
- * the navbar, snow on the home page vehicle cards and a
- * Santa hat on the logo. Everything fades in when the page opens.
+ * along the bottom every 40–60 s, snow on the navbar, snow on the home page
+ * vehicle cards and a Santa hat on the logo. Everything fades in when the page opens.
  */
 export default function Christmas({ intensity, mobile, paused }: AnimProps) {
   // Turns on the CSS-only snow caps (navbar and home page vehicle cards)
@@ -26,11 +25,9 @@ export default function Christmas({ intensity, mobile, paused }: AnimProps) {
 
   return (
     <>
-      {!mobile && <Tree />}
       <div className="xmas-in" style={{ ["--in" as string]: "0s" }}>
         <Sky intensity={intensity} mobile={mobile} paused={paused} />
       </div>
-      <Ornaments intensity={intensity} mobile={mobile} />
       <NavbarSnow />
       <Hat paused={paused} />
     </>
@@ -234,92 +231,6 @@ function Sky({ intensity, mobile, paused }: Pick<AnimProps, "intensity" | "mobil
     };
   });
   return <canvas ref={ref} />;
-}
-
-// ---------------------------------------------------------------------------
-// Ornaments hanging from the top edge, swinging like pendulums
-// ---------------------------------------------------------------------------
-
-const ORNAMENT_COUNT: Record<Intensity, number> = { low: 5, medium: 6, high: 7 };
-// Left-to-right spots. On phones only the ones at the edges stay (`phone`).
-const SPOTS = [
-  { left: 4, phone: true },
-  { left: 16, phone: false },
-  { left: 29, phone: false },
-  { left: 71, phone: false },
-  { left: 84, phone: true },
-  { left: 95.5, phone: true },
-  { left: 42, phone: false },
-];
-const COLOURS = ["red", "gold", "silver"] as const;
-
-function Ornaments({ intensity, mobile }: { intensity: Intensity; mobile: boolean }) {
-  const [swings] = useState(() =>
-    SPOTS.map((_, i) => ({
-      len: [30, 95, 55, 115, 45, 75, 20][i] + rand(0, 12),
-      dur: rand(3.2, 5),
-      delay: -rand(0, 5),
-      amp: rand(4, 7),
-      shineEvery: rand(6, 10),
-      shineDelay: rand(0, 6),
-    })),
-  );
-  const spots = SPOTS.slice(0, ORNAMENT_COUNT[intensity]);
-
-  return (
-    <>
-      {spots.map((spot, i) => {
-        if (mobile && !spot.phone) return null;
-        const sw = swings[i];
-        const colour = COLOURS[i % 3];
-        return (
-          <div key={i} className="xmas-in xmas-orn-wrap" style={{ left: `${spot.left}%`, ["--in" as string]: `${0.2 + i * 0.15}s` }}>
-            <div
-              className="xmas-orn"
-              style={{
-                ["--len" as string]: `${Math.round(mobile ? sw.len * 0.7 : sw.len)}px`,
-                ["--dur" as string]: `${sw.dur.toFixed(2)}s`,
-                ["--delay" as string]: `${sw.delay.toFixed(2)}s`,
-                ["--amp" as string]: `${sw.amp.toFixed(1)}deg`,
-              }}
-            >
-              <div className="xmas-orn-string" />
-              <div className="xmas-orn-ball">
-                <ThemeArt theme="christmas" name={`ornament-${colour}`} fallback={<Ornament colour={colour} />} />
-                <span className="xmas-orn-shine" style={{ ["--shine" as string]: `${sw.shineEvery.toFixed(1)}s`, ["--shine-delay" as string]: `${sw.shineDelay.toFixed(1)}s` }} />
-              </div>
-            </div>
-          </div>
-        );
-      })}
-    </>
-  );
-}
-
-// ---------------------------------------------------------------------------
-// Small tree in the bottom-right corner (desktop only), left of the WhatsApp button
-// ---------------------------------------------------------------------------
-
-// Lights placed inside the tree's outline (percent of the image box)
-const TREE_LIGHTS = [
-  [50, 22], [42, 33], [58, 36], [36, 47], [53, 50], [66, 46], [30, 61], [45, 64], [61, 63], [72, 59], [26, 75], [40, 78], [56, 77], [70, 74],
-];
-const TREE_LIGHT_COLOURS = ["#fff1d0", "#e0414b", "#f2d39b", "#fff1d0", "#d4a94f"];
-
-function Tree() {
-  return (
-    <div className="xmas-in xmas-tree" style={{ ["--in" as string]: "0.8s" }}>
-      <span className="xmas-tree-star" />
-      <ThemeArt theme="christmas" name="christmas-tree" fallback={<ChristmasTree />} />
-      {TREE_LIGHTS.map(([x, y], i) => (
-        <span
-          key={i}
-          className="xmas-tree-light"
-          style={{ left: `${x}%`, top: `${y}%`, ["--bulb" as string]: TREE_LIGHT_COLOURS[i % TREE_LIGHT_COLOURS.length], animationDelay: `${((i * 0.37) % 2.4).toFixed(2)}s` }}
-        />
-      ))}
-    </div>
-  );
 }
 
 // ---------------------------------------------------------------------------
