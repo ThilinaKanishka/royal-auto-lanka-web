@@ -137,7 +137,8 @@
     "filters": "පෙරහන්",
     "results": "{count, plural, one {වාහන එකක්} other {වාහන #ක්}}",
     "empty": "ඔබේ සෙවීමට ගැළපෙන වාහන නැත.",
-    "emptyHint": "පෙරහනක් ඉවත් කර බලන්න. නැත්නම් අපිට පණිවිඩයක් එවන්න, එවැනි වාහනයක් ආපු ගමන් අපි ඔබට දන්වන්නම්."
+    "emptyHint": "පෙරහනක් ඉවත් කර බලන්න. නැත්නම් අපිට පණිවිඩයක් එවන්න, එවැනි වාහනයක් ආපු ගමන් අපි ඔබට දන්වන්නම්.",
+    "certifiedOnly": "Royal Certified පමණක්"
   },
   "about": {
     "eyebrow": "අපි කවුද",
@@ -969,5 +970,80 @@
     "dansala": "අපගේ දන්සල",
     "from": "{time} සිට",
     "newYearIn": "නව වසරට තව පැය {h} මිනිත්තු {m} තත්පර {s}"
+  },
+  "inspection": {
+    "badge": "Royal Certified",
+    "heading": "පරීක්ෂණ වාර්තාව",
+    "intro": "විකිණීමට පෙර අපගේ කණ්ඩායම සෑම අංශයක්ම පරීක්ෂා කළා. ඡායාරූපයක් සම්පූර්ණ තිරයෙන් බැලීමට එය ඔබන්න.",
+    "score": "ලකුණු",
+    "summary": "සමත් {pass} · අවධානය අවශ්‍ය {attention} · අසමත් {fail}",
+    "inspector": "පරීක්ෂක",
+    "date": "පරීක්ෂා කළ දිනය",
+    "status": {
+      "pass": "සමත්",
+      "attention": "අවධානය අවශ්‍යයි",
+      "fail": "අසමත්"
+    },
+    "items": {
+      "paint": "බාහිර තීන්ත",
+      "body": "බොඩිය සහ මලකඩ",
+      "tyres": "ටයර්",
+      "engine": "එන්ජිම",
+      "gearbox": "ගියර් පෙට්ටිය",
+      "obd": "OBD ස්කෑන් ප්‍රතිඵලය",
+      "suspension": "සස්පෙන්ෂන්",
+      "brakes": "තිරිංග",
+      "ac": "වායු සමීකරණය (AC)",
+      "electrics": "විදුලි පද්ධතිය",
+      "interior": "ඇතුළත",
+      "underbody": "යටි කොටස",
+      "documents": "ලියකියවිලි"
+    },
+    "paintHeading": "තීන්ත ඝනකම (මයික්‍රෝන)",
+    "paintHint": "නැවත තීන්ත ගාන ලද පැනලයක කියවීම අනෙක් ඒවාට වඩා බොහෝ වැඩියි.",
+    "panels": {
+      "bonnet": "බොනට්",
+      "roof": "වහල",
+      "boot": "ඩිකිය",
+      "frontBumper": "ඉදිරි බම්පරය",
+      "rearBumper": "පසු බම්පරය",
+      "frontLeftFender": "ඉදිරි වම් ෆෙන්ඩරය",
+      "frontRightFender": "ඉදිරි දකුණු ෆෙන්ඩරය",
+      "frontLeftDoor": "ඉදිරි වම් දොර",
+      "frontRightDoor": "ඉදිරි දකුණු දොර",
+      "rearLeftDoor": "පසු වම් දොර",
+      "rearRightDoor": "පසු දකුණු දොර",
+      "rearLeftQuarter": "පසු වම් ක්වාටර් පැනලය",
+      "rearRightQuarter": "පසු දකුණු ක්වාටර් පැනලය"
+    },
+    "tyresHeading": "ටයර්",
+    "treadDepth": "ටයර් කට්ට ගැඹුර",
+    "tyreYear": "ටයර් නිෂ්පාදිත වර්ෂය",
+    "mm": "මි.මී. {value}",
+    "positions": {
+      "frontLeft": "ඉදිරි වම",
+      "frontRight": "ඉදිරි දකුණ",
+      "rearLeft": "පසු වම",
+      "rearRight": "පසු දකුණ",
+      "spare": "අමතර ටයරය"
+    },
+    "documentsHeading": "ලියකියවිලි",
+    "registration": "ලියාපදිංචි සහතිකය (CR) පරීක්ෂා කළා",
+    "owners": "හිමිකරුවන් ගණන",
+    "originalBook": "මුල් පොත",
+    "yes": "ඔව්",
+    "no": "නැත",
+    "photoCount": "ඡායාරූප {count}",
+    "openPhoto": "{item}: ඡායාරූපය {n} විවෘත කරන්න",
+    "close": "වසන්න",
+    "prev": "පෙර ඡායාරූපය",
+    "next": "ඊළඟ ඡායාරූපය",
+    "download": "PDF බාගන්න",
+    "downloadHint": "මුද්‍රණය කළ හැකි වාර්තාව විවෘත වේ. “Save as PDF” තෝරන්න.",
+    "reportTitle": "Royal Certified පරීක්ෂණ වාර්තාව",
+    "printNow": "PDF ලෙස සුරකින්න / මුද්‍රණය කරන්න",
+    "backToVehicle": "වාහනය වෙත ආපසු",
+    "disclaimer": "මෙම වාර්තාව පරීක්ෂා කළ දිනයේ වාහනයේ තත්ත්වය පෙන්වයි. මිලදී ගැනීමට පෙර කරුණාකර වාහනය ඔබම පරීක්ෂා කර හෝ ධාවනය කර බලන්න.",
+    "metaTitle": "පරීක්ෂණ වාර්තාව: {year} {name}"
   }
 }

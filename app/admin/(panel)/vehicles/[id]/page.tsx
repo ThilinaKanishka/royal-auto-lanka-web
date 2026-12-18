@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin/auth";
-import { getVehicleForAdmin } from "@/lib/admin/vehicles";
+import { getInspectionForAdmin, getVehicleForAdmin } from "@/lib/admin/vehicles";
 import { toLocalized } from "@/lib/i18n-content";
 import VehicleForm from "@/components/admin/VehicleForm";
+import InspectionForm from "@/components/admin/InspectionForm";
 
 export const metadata: Metadata = { title: "Edit vehicle" };
 
@@ -13,6 +14,7 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
   if (!/^[0-9a-f-]{36}$/i.test(id)) notFound();
   const v = await getVehicleForAdmin(id);
   if (!v) notFound();
+  const inspection = await getInspectionForAdmin(v.id);
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -45,6 +47,15 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
           condition_notes: toLocalized(v.condition_notes),
         }}
       />
+
+      {/* Separate form: saving the inspection doesn't touch the vehicle details */}
+      <section id="inspection" className="mt-10 scroll-mt-24 rounded-2xl border border-line bg-panel/50 p-4 sm:p-6">
+        <h2 className="text-xs font-semibold tracking-[0.2em] text-gold uppercase">Royal Certified inspection</h2>
+        <p className="mt-2 mb-5 text-sm text-mist">
+          Fill in every item, the inspector and the date. The badge and the public report appear when the inspection is complete.
+        </p>
+        <InspectionForm key={inspection.updatedAt ?? "new"} initial={inspection} folder={`vehicles/${v.id}/inspection`} />
+      </section>
     </div>
   );
 }

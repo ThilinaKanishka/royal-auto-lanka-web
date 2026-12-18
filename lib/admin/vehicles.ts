@@ -1,6 +1,7 @@
 import "server-only";
 import { createSessionClient } from "@/lib/supabase/server";
-import { VEHICLE_COLUMNS, type VehicleRow } from "@/lib/data/vehicles";
+import { INSPECTION_COLUMNS, VEHICLE_COLUMNS, type VehicleRow } from "@/lib/data/vehicles";
+import { emptyInspection, rowToInspection, type Inspection } from "@/lib/inspection";
 
 /** Every vehicle, including hidden ones (admins only, enforced by RLS). */
 export async function listVehiclesForAdmin(): Promise<VehicleRow[]> {
@@ -18,6 +19,13 @@ export async function getVehicleForAdmin(id: string): Promise<VehicleRow | null>
   const supabase = await createSessionClient();
   const { data } = await supabase.from("vehicles").select(VEHICLE_COLUMNS).eq("id", id).maybeSingle();
   return (data as VehicleRow | null) ?? null;
+}
+
+/** The vehicle's inspection (complete or not), or an empty one to start from. */
+export async function getInspectionForAdmin(vehicleId: string): Promise<Inspection> {
+  const supabase = await createSessionClient();
+  const { data } = await supabase.from("vehicle_inspections").select(INSPECTION_COLUMNS).eq("vehicle_id", vehicleId).maybeSingle();
+  return data ? rowToInspection(data) : emptyInspection(vehicleId);
 }
 
 /** Whole days since the vehicle arrived (or until it was sold). */

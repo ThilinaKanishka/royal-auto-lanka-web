@@ -137,7 +137,8 @@
     "filters": "Filters",
     "results": "{count, plural, one {# vehicle} other {# vehicles}}",
     "empty": "No vehicles match your search.",
-    "emptyHint": "Try removing a filter, or message us and we’ll let you know when one arrives."
+    "emptyHint": "Try removing a filter, or message us and we’ll let you know when one arrives.",
+    "certifiedOnly": "Royal Certified only"
   },
   "about": {
     "eyebrow": "Who we are",
@@ -969,5 +970,80 @@
     "dansala": "Our dansala",
     "from": "from {time}",
     "newYearIn": "New Year in {h}h {m}m {s}s"
+  },
+  "inspection": {
+    "badge": "Royal Certified",
+    "heading": "Inspection report",
+    "intro": "Every item was checked by our team before sale. Tap a photo to see it full screen.",
+    "score": "Score",
+    "summary": "{pass} pass · {attention} need attention · {fail} fail",
+    "inspector": "Inspector",
+    "date": "Inspection date",
+    "status": {
+      "pass": "Pass",
+      "attention": "Attention",
+      "fail": "Fail"
+    },
+    "items": {
+      "paint": "Exterior paint",
+      "body": "Body and rust",
+      "tyres": "Tyres",
+      "engine": "Engine",
+      "gearbox": "Gearbox",
+      "obd": "OBD scan result",
+      "suspension": "Suspension",
+      "brakes": "Brakes",
+      "ac": "Air conditioning",
+      "electrics": "Electrics",
+      "interior": "Interior",
+      "underbody": "Underbody",
+      "documents": "Documents"
+    },
+    "paintHeading": "Paint thickness (microns)",
+    "paintHint": "A repainted panel reads much higher than the others.",
+    "panels": {
+      "bonnet": "Bonnet",
+      "roof": "Roof",
+      "boot": "Boot",
+      "frontBumper": "Front bumper",
+      "rearBumper": "Rear bumper",
+      "frontLeftFender": "Front left fender",
+      "frontRightFender": "Front right fender",
+      "frontLeftDoor": "Front left door",
+      "frontRightDoor": "Front right door",
+      "rearLeftDoor": "Rear left door",
+      "rearRightDoor": "Rear right door",
+      "rearLeftQuarter": "Rear left quarter panel",
+      "rearRightQuarter": "Rear right quarter panel"
+    },
+    "tyresHeading": "Tyres",
+    "treadDepth": "Tread depth",
+    "tyreYear": "Tyre year",
+    "mm": "{value} mm",
+    "positions": {
+      "frontLeft": "Front left",
+      "frontRight": "Front right",
+      "rearLeft": "Rear left",
+      "rearRight": "Rear right",
+      "spare": "Spare"
+    },
+    "documentsHeading": "Documents",
+    "registration": "Registration (CR) checked",
+    "owners": "Number of owners",
+    "originalBook": "Original book",
+    "yes": "Yes",
+    "no": "No",
+    "photoCount": "{count, plural, one {# photo} other {# photos}}",
+    "openPhoto": "{item}: open photo {n}",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "download": "Download PDF",
+    "downloadHint": "Opens the printable report. Choose “Save as PDF”.",
+    "reportTitle": "Royal Certified inspection report",
+    "printNow": "Save as PDF / Print",
+    "backToVehicle": "Back to the vehicle",
+    "disclaimer": "This report shows the vehicle's condition on the inspection date. Please check or test drive the vehicle yourself before buying.",
+    "metaTitle": "Inspection report: {year} {name}"
   }
 }

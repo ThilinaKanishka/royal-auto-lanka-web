@@ -788,3 +788,63 @@ Notes for the next chat:
   標準色 / オプション色 (Japanese colour names, no colour codes), 本革シート.
   It has no interior colour and no seat material other than leather.
   Dimensions are rounded to 10 mm there, so they stay empty.
+
+## Customer tools (branch feature/customer-tools)
+
+### Progress (update after every phase; a new chat continues from here)
+
+- [x] Phase 1: "Royal Certified" inspection report
+- [ ] Phase 2: Hybrid and EV battery health (+ draft article)
+- [ ] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
+- [ ] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
+- [ ] Phase 5: Happy customers gallery
+- [ ] Phase 6: Digital service book and reminders
+- [ ] Phase 7: Auto reels for social media
+
+Rules for every phase: type check (`npx tsc --noEmit`; run `npx next typegen`
+first after adding a route), lint, commit, push, update this list.
+`npm run lint` has 2 old errors in `scripts/research/check-plate-fields.mts`
+(they were on main before this branch).
+
+**Apply the migrations** in `supabase/migrations/` (newest:
+`20261218000001_vehicle_inspections.sql`) to the live database before
+deploying this branch: the website now reads `vehicles.certified`, so pages
+that list vehicles fail until the migration has run. On 2026-12-18 the
+Supabase project address did not resolve (paused?), so nothing here has been
+tried against the real database yet.
+
+### Phase 1: Royal Certified inspection report
+
+- **Admin:** Vehicles › Edit vehicle › "Royal Certified inspection" (below the
+  vehicle form; it has its own Save button, and appears once the vehicle has
+  been saved). 13 items (exterior paint, body and rust, tyres, engine,
+  gearbox, OBD scan, suspension, brakes, AC, electrics, interior, underbody,
+  documents), each Pass / Attention / Fail (tap again to clear), a short note
+  in EN / SI / TA (empty = English) and up to 12 photos. Extra fields: paint
+  thickness per panel (13 panels, microns, optional), tread depth and tyre
+  year for 4 tyres + spare, and the document check (registration checked,
+  number of owners, original book).
+- **Complete = certified:** when every item has a result and the inspector
+  name and date are filled in, the save marks the inspection complete and a
+  database trigger sets `vehicles.certified`. Only then do the badge (vehicle
+  cards, vehicle page) and the public report appear. A complete inspection
+  with Fail items is allowed (the admin shows a warning); the report shows
+  them openly. "Delete report" removes it, its photos and the badge.
+- **Score:** Pass = full marks, Attention = half, Fail = none, out of 100.
+- **Table** `vehicle_inspections` (one row per vehicle, deleted with the
+  vehicle). The public can read only complete reports of published vehicles
+  (Row Level Security). Photos are in the `media` bucket under
+  `vehicles/<id>/inspection/`; removed photos are deleted on save, and all of
+  them when the vehicle is deleted.
+- **Vehicle page:** "Inspection report" section with the score ring, every
+  item, photos opening full screen (swipe / arrow keys), paint and tyre
+  tables, and the document check. The badge next to the brand jumps to it.
+- **Download PDF:** opens `/inventory/<slug>/inspection-report`, a white,
+  A4-friendly version with the logo; its button opens the print dialog,
+  where "Save as PDF" downloads it. A PDF library was not used because they
+  can't shape Sinhala and Tamil text; the browser can. That page is
+  `noindex`.
+- **Inventory:** "Royal Certified only" filter (shown once at least one
+  vehicle is certified).
+- Translations to check: the Sinhala and Tamil item and panel names in
+  `messages/si.json` / `ta.json` under `inspection`.
