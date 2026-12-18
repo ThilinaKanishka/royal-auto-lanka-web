@@ -10,7 +10,7 @@ import { generationPath, yearRange, type GenerationDetail, type GradeSpecs, type
 import { getGenerationDetail } from "@/lib/data/specs";
 import { getGenerationExtras, type AssistantFaq, type GenerationExtras } from "@/lib/data/assistant";
 import { createPublicClient } from "@/lib/supabase/public";
-import { getAllVehicles, rowToVehicle, VEHICLE_COLUMNS, type VehicleRow } from "@/lib/data/vehicles";
+import { getAllVehicles, rowToVehicle, type VehicleRow } from "@/lib/data/vehicles";
 import { formatNumber } from "@/lib/vehicles";
 import { formatDate } from "@/lib/format";
 import { lookupChassis } from "@/app/actions/tools";

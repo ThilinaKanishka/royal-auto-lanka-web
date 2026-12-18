@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { whatsappLink } from "@/config/site";
 import { formatNumber, sortVehicles, FUELS, TRANSMISSIONS, type SortKey, type Vehicle } from "@/lib/vehicles";
@@ -38,6 +38,12 @@ export default function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) 
   const tv = useTranslations("vehicle");
   const wa = useTranslations("whatsapp");
   const [f, setF] = useState<FilterState>(EMPTY);
+  // ?q=Toyota%20Vitz (e.g. from the Vehicle Assistant) fills the search box, read after hydration
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("q")?.trim().slice(0, 80);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- initial state comes from the URL
+    if (q) setF((x) => ({ ...x, q }));
+  }, []);
   const [showFilters, setShowFilters] = useState(false);
 
   const set = <K extends keyof FilterState>(key: K, value: FilterState[K]) => setF((prev) => ({ ...prev, [key]: value }));

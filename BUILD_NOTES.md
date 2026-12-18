@@ -799,7 +799,7 @@ answers come only from our own database (specs, inventory, chassis ranges, FAQ).
 - [x] Step 1: synonyms file, question parser (pure, no database), tests (59/59 pass)
 - [x] Step 2: migration `20261218000001_vehicle_assistant.sql` (not run yet: Docker was off; run `npm run db:reset` or push it)
 - [x] Step 3: server answer builder (`lib/assistant/answer.ts`) + server action (`app/actions/assistant.ts`) + EN/SI/TA texts (`assistant` in messages)
-- [ ] Step 4: chat widget on public pages + EN/SI/TA texts
+- [x] Step 4: chat widget (`components/assistant/*`, mounted in `app/[locale]/layout.tsx`); inventory reads `?q=`, Find a vehicle reads `?brand=- [ ] Step 4: chat widget on public pages + EN/SI/TA textsmodel=`
 - [ ] Step 5: admin "Assistant" page (questions, FAQ, synonyms)
 - [ ] Step 6: final notes, lint, typecheck, pass rate
 

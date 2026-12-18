@@ -21,6 +21,7 @@ import SmoothScroll from "@/components/layout/SmoothScroll";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
+import AssistantWidget from "@/components/assistant/AssistantWidget";
 import BootScript from "@/components/layout/BootScript";
 import CompareBar from "@/components/vehicles/CompareBar";
 import LeadTracker from "@/components/layout/LeadTracker";
@@ -122,6 +123,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <CompareBar />
             <LeadTracker />
             <WhatsAppFloat />
+            <AssistantWidget />
           </IntroProvider>
         </NextIntlClientProvider>
       </body>
