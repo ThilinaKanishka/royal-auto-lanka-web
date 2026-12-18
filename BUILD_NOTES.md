@@ -788,3 +788,27 @@ Notes for the next chat:
   標準色 / オプション色 (Japanese colour names, no colour codes), 本革シート.
   It has no interior colour and no seat material other than leather.
   Dimensions are rounded to 10 mm there, so they stay empty.
+
+## Vehicle Assistant (branch feature/vehicle-assistant)
+
+A free chat on the public website. No AI API, API key or outside service: the
+answers come only from our own database (specs, inventory, chassis ranges, FAQ).
+
+### Progress (update after every step; a new chat continues from here)
+
+- [ ] Step 1: synonyms file, question parser (pure, no database), tests
+- [ ] Step 2: migration (FAQ, synonyms, question log, trigram + full-text indexes)
+- [ ] Step 3: server answer builder + server action (one request per question)
+- [ ] Step 4: chat widget on public pages + EN/SI/TA texts
+- [ ] Step 5: admin "Assistant" page (questions, FAQ, synonyms)
+- [ ] Step 6: final notes, lint, typecheck, pass rate
+
+Plan (files):
+- `lib/assistant/synonyms.ts` – every word list (intents, features, model nicknames, language markers)
+- `lib/assistant/text.ts` – normalising, tokens, fuzzy matching, language detection
+- `lib/assistant/parser.ts` – `parseQuestion(text, catalog, context)`; pure, so tests run without a database
+- `lib/assistant/answer.ts` (server only) – turns a parse into answer cards
+- `lib/data/assistant.ts` – cached catalog loader (reuses `getSpecCatalog`)
+- `app/actions/assistant.ts` – `askAssistant()` server action, logs question + result type only
+- `components/assistant/*` – floating button + chat panel
+- Tests: `tests/assistant/*.test.ts`, run with `npm run test:assistant` (node:test via tsx); they build the catalog from `data/vehicle-specs/*.json`
