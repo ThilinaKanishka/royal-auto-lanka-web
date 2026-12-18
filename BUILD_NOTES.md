@@ -534,6 +534,36 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
   grades). Carsensor's 2013– Skyline page also has the V36 sedan that was
   sold next to the V37: it is split by chassis code into V36. Skyline GT-R
   (R32–R34) is not included (it was not in the list).
+- Batch 7 (Vanette C22 / S20 / S21, Vanette Truck S20 / S21, NV200 Vanette
+  M20, Largo GC22 / W30, Prairie M11 / M12, Lafesta B30 / B35) and batch 8
+  (Caravan E24 / E25 / E26, Homy E24, Serena C23–C28): **built but NOT
+  imported yet** (9 files, 22 generations, 1,931 grades). On 2026-12-18 the
+  database address did not resolve (the Supabase project looked paused or
+  its address changed). Next session: make sure the project is running, then
+  run `npm run import-specs -- nissan-vanette nissan-vanette-truck
+  nissan-nv200-vanette nissan-largo nissan-prairie nissan-lafesta
+  nissan-caravan nissan-homy nissan-serena` and `check-db.mts` on the same
+  files before starting batch 9. Every generation has Commons photos.
+  Vanette: Carsensor's first page mixes the last C22 Coach (1993–1995 only;
+  the C22 from 1985 isn't in the catalogue) with the Bongo-based S20, split by
+  chassis code. Vanette Truck photos are of its twin, the Mazda Bongo Truck
+  (4th / 5th generation). NV200 Vanette joins the wagon and van ("Van …").
+  Largo GC22 is the Vanette Largo page. Prairie M11 joins Prairie Joy ("Joy
+  …"); M12 joins Prairie Liberty and Liberty ("Liberty …"). Lafesta Highway
+  Star (2011–2018, Mazda Premacy CW) is filed as B35 (code to check).
+  Caravan E24 / E25 join the Coach pages ("Coach …"); E26 joins NV350
+  Caravan, the 2021– Caravan, both wagons ("Wagon …") and the Microbus
+  ("Microbus …"). Homy E24 joins Homy Coach. Serena C23 joins Vanette Serena
+  and Serena Cargo ("Cargo …").
+- **Tool changes (batches 7–8):** Serena / NV200 "Step type" (ステップタイプ,
+  the power-step welfare conversion) is left out like other welfare trims.
+  Long grade names are still cut to 80 characters, but where that would make
+  two names the same (Caravan freezer vans, kindergarten buses) the middle is
+  cut instead ("… Long Body…Turbo (4-door, 5MT)") (`grades.mjs`).
+- Names to check from batches 7–8: Largo "Umibozu" (ウミボウズ), "Grandage"
+  (グランデージ), Prairie Liberty "Kitakitsune" (キタキツネ), Lafesta
+  "Supremo" (スプレモ), Caravan "Planeta Roof" (プラネタルーフ), "Bikkuri
+  Window" (ビックリウインドウ), Serena "Luxion" (ルキシオン), "Fino" (フィノ).
 - Names to check from batches 5–6: Laurel "Serencia" (セレンシア), Silvia
   "Dia Selection" / "Dia Package" (ダイヤ…), Silvia "Almighty" (オールマイティ).
 - More names to check: March K11 "C Sharp" / "E Flat" (Cシャープ / Eフラット),
@@ -550,7 +580,8 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
 
 #### Nissan: what is left
 
-Done so far: batches 1–6. Left, in this order (2 batches per session; after
+Done so far: batches 1–6 imported; 7–8 built, import pending (see above).
+Left, in this order (2 batches per session; after
 each session import, run `check-db.mts`, commit, push and update this list).
 Carsensor addresses are in brackets.
 

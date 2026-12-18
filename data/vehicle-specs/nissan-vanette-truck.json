@@ -1,0 +1,3498 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Vanette Truck",
+  "tagline": {
+    "en": "Small cab-over truck",
+    "si": "කුඩා කැබ්-ඕවර් ට්‍රක් රථය",
+    "ta": "சிறிய கேப்-ஓவர் டிரக்"
+  },
+  "generations": [
+    {
+      "code": "S20",
+      "chassisCodes": [
+        "SE28MN",
+        "SE28TN",
+        "SE58TN",
+        "SE88MN",
+        "SE88TN"
+      ],
+      "localName": "SE28TN",
+      "productionStart": 1993,
+      "productionEnd": 1999,
+      "bodyType": "pickup",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Mazda_Bongo_Truck,_fourth_generation,_front_right.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Mr.choppers / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:The_rearview_of_4th_generation_Mazda_Bongo_truck_as_delivery_truck_of_liquor_seller.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ],
+      "features": [
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.5 DX Double Tyre",
+          "variants": [
+            {
+              "engineCode": "D5",
+              "engineCc": 1490,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 113,
+              "weightKg": 1130,
+              "seats": 3,
+              "modelCodes": [
+                "T-SE58TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ドーバーホワイト",
+              "en": "Dover White"
+            }
+          ],
+          "features": {
+            "power_windows": false
+          }
+        },
+        {
+          "name": "1.5 GL Double Tyre",
+          "variants": [
+            {
+              "engineCode": "D5",
+              "engineCc": 1490,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 113,
+              "weightKg": 1130,
+              "seats": 3,
+              "modelCodes": [
+                "T-SE58TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ドーバーホワイト",
+              "en": "Dover White"
+            }
+          ],
+          "features": {
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.5 DX",
+          "variants": [
+            {
+              "engineCode": "D5",
+              "engineCc": 1490,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 113,
+              "weightKg": 1130,
+              "seats": 3,
+              "modelCodes": [
+                "T-SE58TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ドーバーホワイト",
+              "en": "Dover White"
+            }
+          ],
+          "features": {
+            "power_windows": false
+          }
+        },
+        {
+          "name": "1.5 GL",
+          "variants": [
+            {
+              "engineCode": "D5",
+              "engineCc": 1490,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 49.3,
+              "torqueNm": 113,
+              "weightKg": 1130,
+              "seats": 3,
+              "modelCodes": [
+                "T-SE58TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ドーバーホワイト",
+              "en": "Dover White"
+            }
+          ],
+          "features": {
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX (5MT)",
+          "variants": [
+            {
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1140,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX (4AT)",
+          "variants": [
+            {
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1170,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 GL",
+          "variants": [
+            {
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1140,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": true
+          }
+        },
+        {
+          "name": "1.8 DX Double Tyre (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1140,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1320,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88MN",
+                "T-SE88MN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R13",
+              "wheelSizeRear": 13
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 DX Double Tyre (4AT)",
+          "variants": [
+            {
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1160,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "1.8 GL Double Tyre",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1140,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 130,
+              "weightKg": 1320,
+              "seats": 3,
+              "modelCodes": [
+                "GA-SE88MN",
+                "T-SE88MN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R13",
+              "wheelSizeRear": 13
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": true
+          }
+        },
+        {
+          "name": "2.2 DX Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1210,
+              "seats": 3,
+              "modelCodes": [
+                "KB-SE28TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1230,
+              "seats": 3,
+              "modelCodes": [
+                "KB-SE28TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 GL Diesel",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1210,
+              "seats": 3,
+              "modelCodes": [
+                "KB-SE28TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": true
+          }
+        },
+        {
+          "name": "2.2 DX Double Tyre Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1210,
+              "seats": 3,
+              "modelCodes": [
+                "KB-SE28TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1400,
+              "seats": 3,
+              "modelCodes": [
+                "KC-SE28MN",
+                "U-SE28MN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R13",
+              "wheelSizeRear": 13
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 DX Double Tyre Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1240,
+              "seats": 3,
+              "modelCodes": [
+                "KB-SE28TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.2 GL Double Tyre Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1210,
+              "seats": 3,
+              "modelCodes": [
+                "KB-SE28TN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 55.9,
+              "torqueNm": 137,
+              "weightKg": 1400,
+              "seats": 3,
+              "modelCodes": [
+                "KC-SE28MN",
+                "U-SE28MN"
+              ],
+              "tyreFront": "165R14",
+              "wheelSize": 14,
+              "tyreRear": "145R13",
+              "wheelSizeRear": 13
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シャストホワイト",
+              "en": null
+            },
+            {
+              "ja": "アスターブルー",
+              "en": null
+            }
+          ],
+          "features": {
+            "power_windows": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "S21",
+      "chassisCodes": [
+        "SK22LN",
+        "SK22TN",
+        "SK82LN",
+        "SK82TN",
+        "SKF2LN",
+        "SKF2TN",
+        "SKP2LN",
+        "SKP2TN"
+      ],
+      "localName": "SK82TN",
+      "productionStart": 1999,
+      "productionEnd": 2016,
+      "bodyType": "pickup",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Mazda_BONGO_TRUCK_DX_(5BF-S403F).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "DX (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 3,
+              "modelCodes": [
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.9,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 3,
+              "modelCodes": [
+                "ABF-SK82LN",
+                "TC-SK82LN",
+                "GC-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1200,
+              "seats": 3,
+              "modelCodes": [
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 69.9,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 9.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 3,
+              "modelCodes": [
+                "ABF-SK82LN",
+                "TC-SK82LN",
+                "GC-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX (4AT)",
+          "variants": [
+            {
+              "engineCode": "F8",
+              "engineCc": 1789,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 69.9,
+              "torqueNm": 135,
+              "fuelEconomy": {
+                "kmpl": 9.9,
+                "mode": "10-15"
+              },
+              "weightKg": 1220,
+              "seats": 3,
+              "modelCodes": [
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Double Tyre (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1400,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2LN",
+                "ABF-SK82LN",
+                "TC-SK82LN",
+                "GE-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long (5MT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Double Tyre (5MT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Double Tyre (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1400,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2LN",
+                "ABF-SK82LN",
+                "TC-SK82LN",
+                "GE-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long (5MT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Wooden Deck Double Tyre",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1410,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2LN",
+                "ABF-SK82LN",
+                "TC-SK82LN",
+                "GE-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long Double Tyre (5MT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Wooden Deck Double Tyre",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1280,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Double Tyre (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 9.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1400,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2LN",
+                "ABF-SK82LN",
+                "TC-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long (4AT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1280,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Wooden Deck Double Tyre",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1410,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2LN",
+                "ABF-SK82LN",
+                "TC-SK82LN",
+                "GE-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Double Tyre (4AT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long Wooden Deck Double Tyre",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 11.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1280,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Double Tyre (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN",
+                "ABF-SK82TN",
+                "TC-SK82TN",
+                "GC-SK82TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 9.6,
+                "mode": "JC08"
+              },
+              "weightKg": 1400,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2LN",
+                "ABF-SK82LN",
+                "TC-SK82LN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long (4AT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1280,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "165R14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long Double Tyre (4AT)",
+          "variants": [
+            {
+              "engineCode": "L8",
+              "engineCc": 1798,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75,
+              "torqueNm": 147,
+              "fuelEconomy": {
+                "kmpl": 10.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1270,
+              "seats": 2,
+              "modelCodes": [
+                "ABF-SKP2TN"
+              ],
+              "tyreFront": "165R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long Double Tyre Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1530,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Wooden Deck Double Tyre Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1520,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Wooden Deck Double Tyre Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1520,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long Wooden Deck Double Tyre Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1540,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Long Double Tyre Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "weightKg": 1540,
+              "seats": 3,
+              "modelCodes": [
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1500,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Double Tyre Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1510,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Double Tyre Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1350,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1530,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1500,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Double Tyre Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1330,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1510,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Double Tyre Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "weightKg": 1520,
+              "seats": 3,
+              "modelCodes": [
+                "KR-SKF2LN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Wooden Deck Double Tyre Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 15.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 12.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1540,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2LN",
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Double Tyre Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1360,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN",
+                "KR-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "weightKg": 1540,
+              "seats": 3,
+              "modelCodes": [
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Double Tyre Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "fuelEconomy": {
+                "kmpl": 14.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1340,
+              "seats": 3,
+              "modelCodes": [
+                "ADF-SKF2TN",
+                "KQ-SKF2TN"
+              ],
+              "tyreFront": "175R14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "RF",
+              "engineCc": 1998,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 63.3,
+              "torqueNm": 178,
+              "weightKg": 1520,
+              "seats": 3,
+              "modelCodes": [
+                "KR-SKF2LN"
+              ],
+              "tyreFront": "175R14-8PRLT",
+              "wheelSize": 14,
+              "tyreRear": "145R12-6PRLT",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "DX Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "GL Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1440,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Double Tyre Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "weightKg": 1440,
+              "seats": 3,
+              "modelCodes": [
+                "KG-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "DX Double Tyre Diesel (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "weightKg": 1450,
+              "seats": 3,
+              "modelCodes": [
+                "KG-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "GL Double Tyre Diesel (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "weightKg": 1440,
+              "seats": 3,
+              "modelCodes": [
+                "KG-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "GL Double Tyre Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Wooden Deck Double Tyre Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "weightKg": 1450,
+              "seats": 3,
+              "modelCodes": [
+                "KG-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "GL Wooden Deck Double Tyre Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            },
+            {
+              "name": "4WD",
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "weightKg": 1450,
+              "seats": 3,
+              "modelCodes": [
+                "KG-SK22LN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Double Tyre Diesel (5MT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "DX Long Double Tyre Diesel (4AT)",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1280,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "GL Long Double Tyre Diesel",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1290,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Long Wooden Deck Double Tyre Diesel",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "GL Long Wooden Deck Double Tyre Diesel",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 13.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1300,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true
+          }
+        },
+        {
+          "name": "DX Diesel Double Tyre",
+          "variants": [
+            {
+              "engineCode": "R2",
+              "engineCc": 2184,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 138,
+              "fuelEconomy": {
+                "kmpl": 12.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1270,
+              "seats": 3,
+              "modelCodes": [
+                "KF-SK22TN"
+              ],
+              "tyreFront": "175R14",
+              "wheelSize": 14,
+              "tyreRear": "145R12",
+              "wheelSizeRear": 12
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クールホワイト",
+              "en": "Cool White"
+            }
+          ],
+          "features": {
+            "airbag_driver": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": false,
+            "power_windows": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
