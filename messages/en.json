@@ -1045,5 +1045,24 @@
     "backToVehicle": "Back to the vehicle",
     "disclaimer": "This report shows the vehicle's condition on the inspection date. Please check or test drive the vehicle yourself before buying.",
     "metaTitle": "Inspection report: {year} {name}"
+  },
+  "battery": {
+    "heading": "Battery health",
+    "checked": "Checked {date}",
+    "health": "{value}%",
+    "bars": "Capacity bars",
+    "barsValue": "{bars} of 12 bars",
+    "result": "Test result",
+    "soh": "State of health",
+    "results": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair",
+      "weak": "Weak"
+    },
+    "openPhoto": "Open the photo of the test screen",
+    "photoLabel": "Battery test screen",
+    "close": "Close",
+    "guide": "How to check the battery of a used Aqua, Prius or Leaf"
   }
 }

@@ -794,7 +794,7 @@ Notes for the next chat:
 ### Progress (update after every phase; a new chat continues from here)
 
 - [x] Phase 1: "Royal Certified" inspection report
-- [ ] Phase 2: Hybrid and EV battery health (+ draft article)
+- [x] Phase 2: Hybrid and EV battery health (+ draft article)
 - [ ] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
 - [ ] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
 - [ ] Phase 5: Happy customers gallery
@@ -807,7 +807,7 @@ first after adding a route), lint, commit, push, update this list.
 (they were on main before this branch).
 
 **Apply the migrations** in `supabase/migrations/` (newest:
-`20261218000001_vehicle_inspections.sql`) to the live database before
+`20261218000002_battery_health.sql`) to the live database before
 deploying this branch: the website now reads `vehicles.certified`, so pages
 that list vehicles fail until the migration has run. On 2026-12-18 the
 Supabase project address did not resolve (paused?), so nothing here has been
@@ -848,3 +848,29 @@ tried against the real database yet.
   vehicle is certified).
 - Translations to check: the Sinhala and Tamil item and panel names in
   `messages/si.json` / `ta.json` under `inspection`.
+
+### Phase 2: Hybrid and EV battery health
+
+- **Admin:** Vehicles › Edit vehicle › "Battery health", shown only when the
+  vehicle's fuel is Hybrid or Electric (save the fuel type first). Electric:
+  check date, capacity bars out of 12 (Nissan Leaf) and / or state of health %
+  (one of them is required). Hybrid: check date, test result (Excellent /
+  Good / Fair / Weak), optional health % if the tester gives one. Both: notes
+  in EN / SI / TA and one photo of the test screen.
+- **Vehicle page:** "Battery health" card with a half-circle gauge (green 75
+  and up, amber 50–74, red below 50), the 12 capacity bars for electric
+  vehicles, the result, notes, the check date and the photo (opens full
+  screen). Gauge value: health % if given, otherwise bars (12 = 100%), or the
+  hybrid result (Excellent 95, Good 80, Fair 60, Weak 35).
+- **Table** `vehicle_battery_checks` (one row per vehicle). The public sees it
+  only for published hybrid / electric vehicles. Photo in `media` under
+  `vehicles/<id>/battery/`; deleted when replaced, removed or the vehicle is
+  deleted.
+- **Article (draft, for you to review):** "How to check the battery of a
+  used Aqua, Prius or Leaf before you buy", in English, Sinhala and Tamil,
+  category Vehicle Guides, address `/articles/check-used-aqua-prius-leaf-battery`.
+  The migration adds it as a draft (Admin › Articles). Add a cover image and
+  publish it; the battery card links to it automatically once it is
+  published. Please check the Sinhala and Tamil wording, and the facts in it
+  (Leaf bars: the first bar goes at about 85% health, then about 6–7 points
+  per bar; apps named: Dr. Prius, Hybrid Assistant, LeafSpy).

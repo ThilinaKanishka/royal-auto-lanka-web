@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin/auth";
-import { getInspectionForAdmin, getVehicleForAdmin } from "@/lib/admin/vehicles";
+import { getBatteryCheckForAdmin, getInspectionForAdmin, getVehicleForAdmin } from "@/lib/admin/vehicles";
 import { toLocalized } from "@/lib/i18n-content";
 import VehicleForm from "@/components/admin/VehicleForm";
 import InspectionForm from "@/components/admin/InspectionForm";
+import BatteryForm from "@/components/admin/BatteryForm";
 
 export const metadata: Metadata = { title: "Edit vehicle" };
 
@@ -15,6 +16,8 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
   const v = await getVehicleForAdmin(id);
   if (!v) notFound();
   const inspection = await getInspectionForAdmin(v.id);
+  const hasBattery = v.fuel === "hybrid" || v.fuel === "electric";
+  const battery = hasBattery ? await getBatteryCheckForAdmin(v.id) : null;
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -56,6 +59,14 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
         </p>
         <InspectionForm key={inspection.updatedAt ?? "new"} initial={inspection} folder={`vehicles/${v.id}/inspection`} />
       </section>
+
+      {hasBattery && (
+        <section id="battery" className="mt-8 scroll-mt-24 rounded-2xl border border-line bg-panel/50 p-4 sm:p-6">
+          <h2 className="text-xs font-semibold tracking-[0.2em] text-gold uppercase">Battery health ({v.fuel === "electric" ? "electric" : "hybrid"})</h2>
+          <p className="mt-2 mb-5 text-sm text-mist">Shown on the vehicle page as a “Battery health” card with a gauge.</p>
+          <BatteryForm key={battery?.updatedAt ?? "new"} vehicleId={v.id} fuel={v.fuel === "electric" ? "electric" : "hybrid"} initial={battery} folder={`vehicles/${v.id}/battery`} />
+        </section>
+      )}
     </div>
   );
 }

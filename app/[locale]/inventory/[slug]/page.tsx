@@ -7,7 +7,9 @@ import { Link } from "@/i18n/navigation";
 import { siteConfig, whatsappLink } from "@/config/site";
 import { localeAlternates, localeUrl, ogLocale } from "@/lib/seo";
 import { formatNumber, vehicleName, type Vehicle } from "@/lib/vehicles";
-import { getAllVehicles, getInspection, getRelatedVehicles, getVehicle } from "@/lib/data/vehicles";
+import { getAllVehicles, getBatteryCheck, getInspection, getRelatedVehicles, getVehicle } from "@/lib/data/vehicles";
+import { getArticle } from "@/lib/data/articles";
+import { BATTERY_ARTICLE_SLUG } from "@/lib/battery";
 import { getTestDriveSettings } from "@/lib/data/calculators";
 import { tr } from "@/lib/i18n-content";
 import { absoluteImageUrl } from "@/lib/images";
@@ -16,6 +18,7 @@ import VehicleCard from "@/components/vehicles/VehicleCard";
 import SaveButton from "@/components/vehicles/SaveButton";
 import CertifiedBadge from "@/components/vehicles/CertifiedBadge";
 import InspectionReport from "@/components/vehicles/InspectionReport";
+import BatteryHealthCard from "@/components/vehicles/BatteryHealthCard";
 import TestDriveBooking from "@/components/vehicles/TestDriveBooking";
 import PriceAlertForm from "@/components/forms/PriceAlertForm";
 import { VehicleView } from "@/components/layout/LeadTracker";
@@ -102,6 +105,10 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
   const related = await getRelatedVehicles(v, 3);
   const inspection = v.certified ? await getInspection(v.id).catch(() => null) : null;
   const ti = await getTranslations({ locale, namespace: "inspection" });
+  const hasBattery = v.fuel === "hybrid" || v.fuel === "electric";
+  const battery = hasBattery ? await getBatteryCheck(v.id).catch(() => null) : null;
+  // The battery guide is linked only once it is published
+  const batteryGuide = battery ? await getArticle(BATTERY_ARTICLE_SLUG).catch(() => undefined) : undefined;
   const testDrive = v.sold ? null : await getTestDriveSettings();
   const description = tr(v.description, locale);
   const conditionNotes = tr(v.conditionNotes, locale);
@@ -234,6 +241,12 @@ export default async function VehiclePage({ params }: PageProps<"/[locale]/inven
             </table>
           </section>
         </Reveal>
+
+        {battery && (
+          <div className="mt-16 max-w-3xl">
+            <BatteryHealthCard check={battery} fuel={v.fuel === "electric" ? "electric" : "hybrid"} articleHref={batteryGuide ? `/articles/${batteryGuide.slug}` : undefined} />
+          </div>
+        )}
 
         {inspection && (
           <section id="inspection-report" className="mt-20 scroll-mt-28">

@@ -4,6 +4,7 @@ import { createPublicClient } from "@/lib/supabase/public";
 import { toLocalized } from "@/lib/i18n-content";
 import type { Fuel, Transmission, Vehicle } from "@/lib/vehicles";
 import { rowToInspection, type Inspection } from "@/lib/inspection";
+import { BATTERY_COLUMNS, rowToBattery, type BatteryCheck, type BatteryRow } from "@/lib/battery";
 
 /** Cache tag for every public vehicle query. Admin saves call updateTag(VEHICLES_TAG). */
 export const VEHICLES_TAG = "vehicles";
@@ -124,4 +125,22 @@ export const getInspection = unstable_cache(
   },
   ["inspections:one"],
   { tags: [INSPECTIONS_TAG, VEHICLES_TAG], revalidate: 3600 },
+);
+
+/** Cache tag for battery health checks. The admin's battery save calls updateTag(BATTERY_TAG). */
+export const BATTERY_TAG = "battery-checks";
+
+/** The battery health check of a published hybrid or electric vehicle, if there is one. */
+export const getBatteryCheck = unstable_cache(
+  async (vehicleId: string): Promise<BatteryCheck | null> => {
+    const { data, error } = await createPublicClient()
+      .from("vehicle_battery_checks")
+      .select(BATTERY_COLUMNS)
+      .eq("vehicle_id", vehicleId)
+      .maybeSingle();
+    if (error) throw new Error(`Could not load the battery check: ${error.message}`);
+    return data ? rowToBattery(data as BatteryRow) : null;
+  },
+  ["battery:one"],
+  { tags: [BATTERY_TAG, VEHICLES_TAG], revalidate: 3600 },
 );
