@@ -1,0 +1,637 @@
+/**
+ * Vehicle Assistant: question parser. Rules and search only (no AI).
+ *
+ * `parseQuestion()` is pure: it gets the catalog (models, generations, grade
+ * names, feature names) and returns what the visitor asked about. The server
+ * loads the catalog from the database; the tests build it from the spec files.
+ */
+import { parseChassis } from "../tools";
+import {
+  COMMON_WORD_MODELS,
+  EXAMPLE_QUESTIONS,
+  FAQ_INTENTS,
+  FEATURE_GROUPS,
+  FEATURE_WORDS,
+  INTENT_WORDS,
+  MODEL_WORDS,
+  POPULAR_MODELS,
+  SPEC_INTENTS,
+  STOP_WORDS,
+  WHICH_GRADES_WORDS,
+  type Intent,
+} from "./synonyms";
+import { detectLanguage, fuzzyEqual, hasSinhala, hasTamil, normalize, squash, tokenize, type Lang } from "./text";
+
+export { EXAMPLE_QUESTIONS };
+export type { Intent, Lang };
+
+// ---------------------------------------------------------------------------
+// Catalog (what the parser knows about)
+// ---------------------------------------------------------------------------
+
+export type CatGrade = { slug: string; name: string };
+export type CatGeneration = {
+  id: string;
+  slug: string;
+  code: string;
+  chassisCodes: string[];
+  localName: string | null;
+  start: number | null;
+  end: number | null;
+  grades: CatGrade[];
+};
+/** `generations` newest first. */
+export type CatModel = { slug: string; name: string; brand: string; brandSlug: string; generations: CatGeneration[] };
+export type CatFeature = { key: string; label: { en: string; si?: string; ta?: string } };
+export type Catalog = { models: CatModel[]; features: CatFeature[] };
+
+/** Words added by the admin (Admin → Assistant → Synonyms). */
+export type ExtraWord = { kind: "intent" | "feature" | "model"; target: string; word: string };
+/** An admin FAQ entry: keywords (any language) that point to its answer. */
+export type FaqKeywords = { id: string; keywords: string[] };
+
+/** What the chat remembers from the last answer (kept in the browser). */
+export type ChatContext = { modelSlug?: string; generationId?: string; gradeSlugs?: string[]; intent?: Intent; features?: string[] };
+/** A choice the visitor clicked after "Did you mean …?". */
+export type ChatPick = { modelSlug?: string; generationId?: string };
+
+export type Target = {
+  model: CatModel;
+  /** the chosen generation, or null when it is not clear (see `options`) */
+  generation: CatGeneration | null;
+  /** generations to ask about when `generation` is null */
+  options: CatGeneration[];
+  /** grades named in the question (exact) */
+  grades: CatGrade[];
+  /** grades narrowed by engine size ("1.3") when no exact grade was named */
+  gradeFilter: CatGrade[];
+  /** the year did not match any generation */
+  yearMismatch?: boolean;
+};
+
+export type Parsed = {
+  text: string;
+  lang: Lang;
+  singlish: boolean;
+  intent: Intent | "faq" | null;
+  /** feature keys asked about */
+  features: string[];
+  /** "which grades have …" */
+  whichGrades: boolean;
+  targets: Target[];
+  /** a name matched several models equally ("Did you mean …?") */
+  modelChoices: CatModel[];
+  brand: string | null;
+  year: number | null;
+  cc: string | null;
+  chassis: { code: string; serial: string; input: string } | null;
+  faqId: string | null;
+  usedContext: boolean;
+  /** for the admin log: did the parser understand anything */
+  understood: boolean;
+};
+
+// ---------------------------------------------------------------------------
+// Index (built once per catalog)
+// ---------------------------------------------------------------------------
+
+type EntryKind = "intent" | "feature" | "model" | "brand";
+type Entry = { kind: EntryKind; target: string; tokens: string[]; weight: number; strength: number; fuzzy: boolean };
+type ScriptEntry = { kind: EntryKind; target: string; text: string; weight: number; strength: number };
+
+type Index = {
+  byFirst: Map<string, Entry[]>;
+  single: Entry[]; // single-token latin entries that may be typed with mistakes
+  script: ScriptEntry[];
+  codes: Map<string, { model: string; gen: string }[]>;
+  codeList: string[];
+  models: Map<string, CatModel>;
+  gens: Map<string, { model: CatModel; gen: CatGeneration }>;
+  featureKeys: Set<string>;
+  whichGrades: { latin: string[][]; script: string[] };
+};
+
+const cache = new WeakMap<Catalog, Map<string, Index>>();
+
+const isScript = (w: string) => hasSinhala(w) || hasTamil(w);
+const words = (w: string) => tokenize(normalize(w));
+const isCodeLike = (s: string) => /^[a-z]{1,6}\d{1,4}[a-z]{0,3}$/.test(s);
+
+function buildIndex(catalog: Catalog, extra: ExtraWord[]): Index {
+  const byFirst = new Map<string, Entry[]>();
+  const single: Entry[] = [];
+  const script: ScriptEntry[] = [];
+  const add = (kind: EntryKind, target: string, word: string, weight = 1, strength = 1, fuzzy = true) => {
+    const n = normalize(word);
+    if (!n) return;
+    if (isScript(n)) {
+      script.push({ kind, target, text: n, weight, strength });
+      return;
+    }
+    const tokens = tokenize(n);
+    if (!tokens.length) return;
+    const e: Entry = { kind, target, tokens, weight, strength, fuzzy };
+    const list = byFirst.get(tokens[0]) ?? [];
+    list.push(e);
+    byFirst.set(tokens[0], list);
+    if (fuzzy && tokens.length === 1 && tokens[0].length >= 4 && !/\d/.test(tokens[0])) single.push(e);
+  };
+
+  for (const [intent, list] of Object.entries(INTENT_WORDS)) {
+    for (const w of list.words) add("intent", intent, w, 1);
+    for (const w of list.weak ?? []) add("intent", intent, w, 0.4);
+  }
+  for (const [key, list] of Object.entries(FEATURE_WORDS)) for (const w of list) add("feature", key, w);
+  const featureKeys = new Set<string>(Object.keys(FEATURE_GROUPS));
+  for (const f of catalog.features) {
+    featureKeys.add(f.key);
+    for (const l of [f.label.en, f.label.si, f.label.ta]) if (l) add("feature", f.key, l.replace(/\(.*?\)/g, ""));
+  }
+
+  const models = new Map<string, CatModel>();
+  const gens = new Map<string, { model: CatModel; gen: CatGeneration }>();
+  const codes = new Map<string, { model: string; gen: string }[]>();
+  const addCode = (code: string, model: string, gen: string) => {
+    const c = squash(code);
+    if (!isCodeLike(c)) return;
+    const list = codes.get(c) ?? [];
+    if (!list.some((x) => x.gen === gen)) list.push({ model, gen });
+    codes.set(c, list);
+  };
+  const brands = new Set<string>();
+  const nameSet = new Map<string, string>(); // normalised model name → slug
+  for (const m of catalog.models) {
+    models.set(m.slug, m);
+    nameSet.set(normalize(m.name), m.slug);
+    brands.add(m.brand);
+    for (const g of m.generations) {
+      gens.set(g.id, { model: m, gen: g });
+      for (const c of g.chassisCodes) addCode(c, m.slug, g.id);
+      addCode(g.code, m.slug, g.id);
+      if (g.localName) addCode(g.localName, m.slug, g.id);
+    }
+  }
+  for (const b of brands) add("brand", b, b, 1, 1, true);
+  for (const m of catalog.models) {
+    const name = normalize(m.name);
+    const common = COMMON_WORD_MODELS.has(name);
+    add("model", m.slug, name, 1, 3, !common && name.length >= 4);
+    add("model", m.slug, `${m.brand} ${m.name}`, 1, 3, false);
+    const joined = name.replace(/[\s-]+/g, "");
+    if (joined !== name) add("model", m.slug, joined, 1, 2, true);
+    // "Corolla Axio" is also "Axio"; "Land Cruiser Prado" is also "Prado"
+    const t = tokenize(name);
+    for (let i = 1; i < t.length; i++) {
+      if (nameSet.has(t.slice(0, i).join(" "))) {
+        const rest = t.slice(i).join(" ");
+        if (!STOP_WORDS.has(rest)) add("model", m.slug, rest, 1, 1, rest.length >= 4);
+      }
+    }
+    for (const w of MODEL_WORDS[m.slug] ?? []) add("model", m.slug, w, 1, 2, true);
+  }
+  for (const e of extra) {
+    if (e.kind === "model" && models.has(e.target)) add("model", e.target, e.word, 1, 2, true);
+    else if (e.kind === "feature") add("feature", e.target, e.word);
+    else if (e.kind === "intent" && e.target in INTENT_WORDS) add("intent", e.target, e.word);
+  }
+  // Longest phrases first
+  for (const list of byFirst.values()) list.sort((a, b) => b.tokens.length - a.tokens.length || b.strength - a.strength);
+  script.sort((a, b) => b.text.length - a.text.length);
+
+  const wg = WHICH_GRADES_WORDS.map(normalize);
+  return {
+    byFirst,
+    single,
+    script,
+    codes,
+    codeList: [...codes.keys()],
+    models,
+    gens,
+    featureKeys,
+    whichGrades: { latin: wg.filter((w) => !isScript(w)).map(tokenize), script: wg.filter(isScript) },
+  };
+}
+
+function getIndex(catalog: Catalog, extra: ExtraWord[]): Index {
+  const key = extra.map((e) => `${e.kind}:${e.target}:${e.word}`).join("|");
+  let m = cache.get(catalog);
+  if (!m) cache.set(catalog, (m = new Map()));
+  let idx = m.get(key);
+  if (!idx) {
+    if (m.size > 8) m.clear();
+    idx = buildIndex(catalog, extra);
+    m.set(key, idx);
+  }
+  return idx;
+}
+
+// ---------------------------------------------------------------------------
+// Matching
+// ---------------------------------------------------------------------------
+
+type Hit = { kind: EntryKind; target: string; weight: number; strength: number; pos: number; len: number; fuzzy: boolean };
+
+/** Exact phrase matches (longest first), then single words with small spelling mistakes. */
+function matchLatin(tokens: string[], used: boolean[], idx: Index): Hit[] {
+  const hits: Hit[] = [];
+  // Pass 1: exact
+  for (let i = 0; i < tokens.length; i++) {
+    if (used[i]) continue;
+    const list = idx.byFirst.get(tokens[i]);
+    if (!list) continue;
+    let best: Entry[] = [];
+    let bestLen = 0;
+    for (const e of list) {
+      const n = e.tokens.length;
+      if (n < bestLen) break;
+      if (i + n > tokens.length) continue;
+      let ok = true;
+      for (let k = 0; k < n; k++) if (used[i + k] || tokens[i + k] !== e.tokens[k]) ok = false;
+      if (!ok) continue;
+      // a single stop word only counts as an intent/feature word, never as a model or brand
+      if (n === 1 && (e.kind === "model" || e.kind === "brand") && STOP_WORDS.has(tokens[i])) continue;
+      bestLen = n;
+      best.push(e);
+    }
+    if (!best.length) continue;
+    // keep the strongest of each kind (e.g. "latio" is the Latio model, not Tiida Latio)
+    const top = Math.max(...best.filter((e) => e.kind === "model").map((e) => e.strength), 0);
+    best = best.filter((e) => e.kind !== "model" || e.strength === top);
+    for (let k = 0; k < bestLen; k++) used[i + k] = true;
+    for (const e of best) hits.push({ kind: e.kind, target: e.target, weight: e.weight, strength: e.strength, pos: i, len: bestLen, fuzzy: false });
+    i += bestLen - 1;
+  }
+  // Pass 2: small spelling mistakes in single words
+  for (let i = 0; i < tokens.length; i++) {
+    const w = tokens[i];
+    if (used[i] || w.length < 4 || STOP_WORDS.has(w) || /^\d/.test(w)) continue;
+    const found = idx.single.filter((e) => fuzzyEqual(w, e.tokens[0]));
+    if (!found.length) continue;
+    // prefer the closest word kind: models and features over intents only when equally close
+    used[i] = true;
+    const top = Math.max(...found.filter((e) => e.kind === "model").map((e) => e.strength), 0);
+    for (const e of found)
+      if (e.kind !== "model" || e.strength === top) hits.push({ kind: e.kind, target: e.target, weight: e.weight * 0.9, strength: e.strength, pos: i, len: 1, fuzzy: true });
+  }
+  return hits;
+}
+
+/** Sinhala / Tamil phrases are found anywhere in the text (word endings vary). */
+function matchScript(norm: string, idx: Index): Hit[] {
+  if (!isScript(norm)) return [];
+  let rest = norm;
+  const hits: Hit[] = [];
+  for (const e of idx.script) {
+    const at = rest.indexOf(e.text);
+    if (at < 0) continue;
+    rest = rest.slice(0, at) + " ".repeat(e.text.length) + rest.slice(at + e.text.length);
+    hits.push({ kind: e.kind, target: e.target, weight: e.weight, strength: e.strength, pos: 1000 + at, len: 0, fuzzy: false });
+  }
+  return hits;
+}
+
+type CodeHit = { pos: number; len: number; gens: { model: string; gen: string }[] };
+
+/** Chassis codes, generation codes and Sri Lankan names (NZE141, KSP130, FB15, "nze 141", "kdh201"). */
+function matchCodes(tokens: string[], used: boolean[], idx: Index): CodeHit[] {
+  const hits: CodeHit[] = [];
+  for (let i = 0; i < tokens.length; i++) {
+    if (used[i]) continue;
+    let tok = tokens[i];
+    let span = 1;
+    if (/^[a-z]{1,5}$/.test(tok) && i + 1 < tokens.length && !used[i + 1] && /^\d{1,4}[a-z]{0,2}$/.test(tokens[i + 1])) {
+      const joined = tok + tokens[i + 1];
+      if (idx.codes.has(joined) || (joined.length >= 5 && idx.codeList.some((c) => c.startsWith(joined)))) {
+        tok = joined;
+        span = 2;
+      }
+    }
+    if (!isCodeLike(tok) || !/\d/.test(tok)) continue;
+    let gens = idx.codes.get(tok);
+    if (!gens && tok.length >= 5) {
+      const list = idx.codeList.filter((c) => c.startsWith(tok) && c.length - tok.length <= 2);
+      if (list.length) gens = list.flatMap((c) => idx.codes.get(c)!);
+    }
+    if (!gens?.length) continue;
+    for (let k = 0; k < span; k++) used[i + k] = true;
+    hits.push({ pos: i, len: span, gens });
+    i += span - 1;
+  }
+  return hits;
+}
+
+/** A chassis (frame) number with its serial: "NZE141-6012345", "ksp130 2012345". */
+function findChassisNumber(tokens: string[], used: boolean[]): Parsed["chassis"] {
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i];
+    let input: string | null = null;
+    let span = 1;
+    if (/^[a-z]{1,5}\d{1,4}[a-z]?$/.test(t) && /^\d{5,8}$/.test(tokens[i + 1] ?? "")) {
+      input = `${t}-${tokens[i + 1]}`;
+      span = 2;
+    } else if (/^[a-z]{1,5}\d{2,4}[a-z]?\d{6,7}$/.test(t)) input = t;
+    if (!input) continue;
+    const p = parseChassis(input);
+    if (!p) continue;
+    for (let k = 0; k < span; k++) used[i + k] = true;
+    // an emissions prefix ("dba") before it is part of the number too
+    if (i > 0 && /^[a-z]{2,3}$/.test(tokens[i - 1])) used[i - 1] = true;
+    return { code: p.code, serial: p.serialText, input: input.toUpperCase() };
+  }
+  return null;
+}
+
+// ---------------------------------------------------------------------------
+// Grades
+// ---------------------------------------------------------------------------
+
+function gradeTokens(name: string) {
+  const main = name.replace(/\(.*?\)/g, " ");
+  const extras = (name.match(/\((.*?)\)/g) ?? []).join(" ");
+  return { main: words(main), extras: words(extras) };
+}
+
+/**
+ * Grades named in the question. A grade matches when every word of its name
+ * (outside brackets) is in the question; the longest name wins ("A15 G
+ * Package" over "A15"). Single letters count only in capitals or next to
+ * another word of the name, so "a" in "a car" is not grade "A".
+ */
+function matchGrades(gen: CatGeneration, q: string[], upper: Set<string>, cc: string | null): { exact: CatGrade[]; filter: CatGrade[] } {
+  const qs = new Set(q);
+  let best: CatGrade[] = [];
+  let bestScore = 0;
+  for (const g of gen.grades) {
+    const { main, extras } = gradeTokens(g.name);
+    if (!main.length) continue;
+    const singles = main.filter((t) => t.length === 1 && !/\d/.test(t));
+    const all = main.every((t) => qs.has(t));
+    if (!all) continue;
+    if (main.length === singles.length && !singles.every((s) => upper.has(s))) continue;
+    if (main.length === 1 && /^\d\.\d$/.test(main[0])) continue; // "1.3" alone is an engine size, not a grade
+    const score = main.length * 10 + extras.filter((t) => qs.has(t)).length;
+    if (score > bestScore) {
+      best = [g];
+      bestScore = score;
+    } else if (score === bestScore) best.push(g);
+  }
+  // Same name words but different brackets: keep only those whose bracket words also match, if any do
+  const filter = cc ? gen.grades.filter((g) => words(g.name).includes(cc)) : [];
+  return { exact: best, filter: best.length ? [] : filter };
+}
+
+// ---------------------------------------------------------------------------
+// The parser
+// ---------------------------------------------------------------------------
+
+export type ParseOptions = {
+  siteLocale?: Lang;
+  context?: ChatContext | null;
+  pick?: ChatPick | null;
+  extraWords?: ExtraWord[];
+  faqs?: FaqKeywords[];
+};
+
+export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions = {}): Parsed {
+  const raw = String(text ?? "").slice(0, 300);
+  const idx = getIndex(catalog, opts.extraWords ?? []);
+  const norm = normalize(raw);
+  const tokens = tokenize(norm);
+  const used = tokens.map(() => false);
+  const { lang, singlish } = detectLanguage(norm, tokens, opts.siteLocale ?? "en");
+  const upper = new Set((raw.normalize("NFKC").match(/(?<![A-Za-z])[A-Z](?![A-Za-z])/g) ?? []).map((s) => s.toLowerCase()));
+
+  // Numbers first: chassis number, year, engine size
+  const chassis = findChassisNumber(tokens, used);
+  let year: number | null = null;
+  let cc: string | null = null;
+  tokens.forEach((t, i) => {
+    if (used[i]) return;
+    if (/^(19[6-9]\d|20[0-3]\d)$/.test(t)) {
+      year = Number(t);
+      used[i] = true;
+    }
+    const m = t.match(/^(\d)\.(\d)l?$/) ?? t.match(/^(\d)(\d)\d\dcc$/) ?? (tokens[i + 1] === "cc" ? t.match(/^(\d)(\d)\d\d$/) : null);
+    if (m && !cc) cc = `${m[1]}.${m[2]}`;
+  });
+  if (cc) tokens.forEach((t, i) => (/^\d\d\d\dcc$/.test(t) || (/^\d\d\d\d$/.test(t) && tokens[i + 1] === "cc")) && (tokens[i] = cc!));
+
+  const nameUsed = [...used]; // tokens that name the vehicle (not intent words): grades are looked for in the rest
+  const hits = [...matchLatin(tokens, used, idx), ...matchScript(norm, idx)];
+  const codeHits = matchCodes(tokens, used, idx);
+  for (const h of [...hits.filter((x) => x.kind === "model" || x.kind === "brand"), ...codeHits])
+    for (let k = 0; k < h.len; k++) nameUsed[h.pos + k] = true;
+
+  // Intents
+  const scores = new Map<Intent, number>();
+  const weak = new Map<Intent, number>();
+  for (const h of hits.filter((x) => x.kind === "intent")) {
+    const map = h.weight < 1 ? weak : scores;
+    map.set(h.target as Intent, (map.get(h.target as Intent) ?? 0) + h.weight);
+  }
+  if (!scores.size) for (const [k, v] of weak) scores.set(k, v);
+
+  // Features (a group stands for several keys)
+  const features: string[] = [];
+  for (const h of hits.filter((x) => x.kind === "feature")) {
+    for (const k of FEATURE_GROUPS[h.target] ?? [h.target]) if (!features.includes(k)) features.push(k);
+  }
+  const brandHits = [...new Set(hits.filter((h) => h.kind === "brand").map((h) => h.target))];
+  const brand = brandHits.length === 1 ? brandHits[0] : null;
+
+  // Model slots: each place in the question that names a model (maybe several equally)
+  type Slot = { pos: number; models: string[]; gens?: string[] };
+  const slots: Slot[] = [];
+  const byPos = new Map<number, Hit[]>();
+  for (const h of hits.filter((x) => x.kind === "model")) byPos.set(h.pos, [...(byPos.get(h.pos) ?? []), h]);
+  for (const [pos, list] of byPos) {
+    let models = [...new Set(list.map((h) => h.target))];
+    if (brand) {
+      const same = models.filter((s) => idx.models.get(s)?.brand === brand);
+      if (same.length) models = same;
+    }
+    models = models.filter((s) => {
+      const m = idx.models.get(s)!;
+      return !COMMON_WORD_MODELS.has(normalize(m.name)) || brand === m.brand;
+    });
+    if (models.length > 1) {
+      const pop = models.filter((s) => POPULAR_MODELS.includes(s));
+      if (pop.length === 1 && list.every((h) => h.fuzzy)) models = pop;
+    }
+    if (models.length) slots.push({ pos, models });
+  }
+  for (const c of codeHits) {
+    let models = [...new Set(c.gens.map((g) => g.model))];
+    if (brand) models = models.filter((s) => idx.models.get(s)?.brand === brand);
+    if (models.length) slots.push({ pos: c.pos, models, gens: c.gens.map((g) => g.gen) });
+  }
+  slots.sort((a, b) => a.pos - b.pos);
+
+  // Merge slots: a code slot that agrees with a name slot narrows it
+  const named = slots.filter((s) => !s.gens);
+  const coded = slots.filter((s) => s.gens);
+  const merged: Slot[] = [...named.map((s) => ({ ...s }))];
+  for (const c of coded) {
+    const into = merged.find((s) => s.models.some((m) => c.models.includes(m)));
+    if (into) {
+      into.models = into.models.filter((m) => c.models.includes(m));
+      into.gens = [...(into.gens ?? []), ...c.gens!.filter((g) => into.models.includes(idx.gens.get(g)!.model.slug))];
+    } else merged.push({ ...c });
+  }
+  // Two slots naming the same single model are one target
+  const finalSlots: Slot[] = [];
+  for (const s of merged) {
+    const same = finalSlots.find((f) => f.models.length === 1 && s.models.length === 1 && f.models[0] === s.models[0]);
+    if (same) same.gens = same.gens || s.gens ? [...(same.gens ?? []), ...(s.gens ?? [])] : undefined;
+    else finalSlots.push(s);
+  }
+
+  // Letters of a chassis code narrow a named model ("Hiace KDH" → the KDH201 generation)
+  tokens.forEach((t, i) => {
+    if (used[i] || !/^[a-z]{3,4}$/.test(t) || STOP_WORDS.has(t)) return;
+    for (const s of finalSlots) {
+      if (s.models.length !== 1) continue;
+      const m = idx.models.get(s.models[0])!;
+      const gs = m.generations.filter((g) => g.chassisCodes.some((c) => new RegExp(`^${t}\\d`, "i").test(c)) && (!s.gens || s.gens.includes(g.id)));
+      if (gs.length && gs.length < m.generations.length) {
+        s.gens = gs.map((g) => g.id);
+        used[i] = nameUsed[i] = true;
+      }
+    }
+  });
+
+  const remaining = tokens.filter((_, i) => !nameUsed[i]);
+  finalSlots.sort((a, b) => a.pos - b.pos);
+  const ctx = opts.context ?? null;
+  const pick = opts.pick ?? null;
+
+  let modelChoices: CatModel[] = [];
+  const targets: Target[] = [];
+  const resolve = (model: CatModel, genIds?: string[]): Target => {
+    let pool = model.generations;
+    let generation: CatGeneration | null = null;
+    let yearMismatch = false;
+    if (genIds?.length) pool = pool.filter((g) => genIds.includes(g.id));
+    if (pick?.generationId && pool.some((g) => g.id === pick.generationId)) pool = pool.filter((g) => g.id === pick.generationId);
+    if (pool.length > 1 && year) {
+      const inYear = pool.filter((g) => (g.start ?? 0) <= year! && year! <= (g.end ?? 9999));
+      if (inYear.length) pool = [inYear.sort((a, b) => (b.start ?? 0) - (a.start ?? 0))[0]];
+      else yearMismatch = true;
+    }
+    if (pool.length > 1) {
+      const withGrade = pool.filter((g) => matchGrades(g, remaining, upper, cc).exact.length);
+      if (withGrade.length === 1) pool = withGrade;
+    }
+    if (pool.length > 1 && ctx?.modelSlug === model.slug && ctx.generationId && pool.some((g) => g.id === ctx.generationId))
+      pool = pool.filter((g) => g.id === ctx.generationId);
+    if (pool.length === 1) generation = pool[0];
+    const gm = generation ? matchGrades(generation, remaining, upper, cc) : { exact: [], filter: [] };
+    return { model, generation, options: generation ? [] : pool.slice(0, 6), grades: gm.exact, gradeFilter: gm.filter, yearMismatch };
+  };
+
+  if (pick?.modelSlug && idx.models.has(pick.modelSlug) && finalSlots.some((s) => s.models.includes(pick.modelSlug!))) {
+    const s = finalSlots.find((x) => x.models.includes(pick.modelSlug!))!;
+    s.models = [pick.modelSlug];
+  }
+  for (const s of finalSlots) {
+    if (s.models.length === 1) targets.push(resolve(idx.models.get(s.models[0])!, s.gens));
+    else if (!modelChoices.length) modelChoices = s.models.map((m) => idx.models.get(m)!).slice(0, 6);
+  }
+  if (pick?.generationId && !targets.length && !modelChoices.length) {
+    const g = idx.gens.get(pick.generationId);
+    if (g) targets.push(resolve(g.model, [g.gen.id]));
+  }
+
+  // FAQ written by the admin (keywords in any language)
+  let faqId: string | null = null;
+  if (opts.faqs?.length) {
+    let best = 0;
+    for (const f of opts.faqs) {
+      let score = 0;
+      for (const k of f.keywords) {
+        const kn = normalize(k);
+        if (!kn) continue;
+        if (isScript(kn) ? norm.includes(kn) : ` ${norm} `.includes(` ${kn} `)) score += tokenize(kn).length;
+      }
+      if (score > best) {
+        best = score;
+        faqId = f.id;
+      }
+    }
+  }
+
+  const whichGrades =
+    idx.whichGrades.latin.some((p) => ` ${norm} `.includes(` ${p.join(" ")} `)) || idx.whichGrades.script.some((p) => norm.includes(p));
+
+  // --- Decide the intent -----------------------------------------------------
+  const top = (pool: readonly Intent[]) => {
+    let best: Intent | null = null;
+    let score = 0;
+    for (const [k, v] of scores) if (pool.includes(k) && v > score) [best, score] = [k, v];
+    return best;
+  };
+  let intent: Parsed["intent"] = null;
+  let usedContext = false;
+  const specTop = top(SPEC_INTENTS.filter((i) => i !== "overview"));
+  const faqTop = top(FAQ_INTENTS);
+
+  if (chassis) intent = "chassis_year";
+  else if (scores.has("stock") && (targets.length || modelChoices.length || brand) && !features.length && !specTop)
+    intent = "stock";
+  else if (targets.length >= 2 || (targets.length === 1 && targets[0].grades.length >= 2 && scores.has("compare"))) intent = "compare";
+  else if (features.length) intent = "feature";
+  else if (faqTop && (scores.get(faqTop) ?? 0) >= 1 && !specTop && (faqTop !== "faq_location" || !targets.length)) intent = faqId ? "faq" : faqTop;
+  else if (faqId && !targets.length && !specTop) intent = "faq";
+  else if (specTop) intent = specTop;
+  else if (scores.has("stock")) intent = "stock";
+  else if (scores.has("compare") && targets.length) intent = "overview";
+  else if (scores.has("grades")) intent = "grades";
+  else if (targets.length || modelChoices.length) intent = ctx?.intent && SPEC_INTENTS.includes(ctx.intent) ? ctx.intent : "overview";
+  else if (scores.has("overview")) intent = "overview";
+  else if (scores.has("greeting")) intent = "greeting";
+  else if (scores.has("thanks")) intent = "thanks";
+  else if (faqId) intent = "faq";
+
+  // Keep the features of the last answer when only the model changed ("and the Premio?")
+  if (intent === "feature" && !features.length && ctx?.features?.length) features.push(...ctx.features);
+  if (!features.length && intent === ctx?.intent && ctx?.features?.length && targets.length) {
+    features.push(...ctx.features);
+    intent = "feature";
+  }
+
+  // Follow-up: no model named, use the last one ("what about the tyre size?", "and A18?")
+  if (!targets.length && !modelChoices.length && ctx?.modelSlug && idx.models.has(ctx.modelSlug)) {
+    const needsModel = intent && (SPEC_INTENTS.includes(intent as Intent) || intent === "stock" || intent === "compare");
+    const ctxGen = ctx.generationId ? idx.gens.get(ctx.generationId)?.gen : undefined;
+    const gm = ctxGen ? matchGrades(ctxGen, remaining, upper, cc) : null;
+    if (needsModel || (!intent && gm?.exact.length) || (!intent && year)) {
+      const model = idx.models.get(ctx.modelSlug)!;
+      const t = year ? resolve(model) : resolve(model, ctxGen ? [ctxGen.id] : undefined);
+      if (!gm?.exact.length && !year && ctx.gradeSlugs?.length && t.generation)
+        t.grades = t.generation.grades.filter((g) => ctx.gradeSlugs!.includes(g.slug));
+      targets.push(t);
+      usedContext = true;
+      if (!intent) intent = ctx.intent ?? "overview";
+      if (intent === "feature" && !features.length && ctx.features) features.push(...ctx.features);
+    }
+  }
+
+  const understood = Boolean(intent || targets.length || modelChoices.length);
+  return {
+    text: raw,
+    lang,
+    singlish,
+    intent,
+    features,
+    whichGrades,
+    targets,
+    modelChoices,
+    brand,
+    year,
+    cc,
+    chassis,
+    faqId: intent === "faq" ? faqId : null,
+    usedContext,
+    understood,
+  };
+}
