@@ -797,7 +797,7 @@ answers come only from our own database (specs, inventory, chassis ranges, FAQ).
 ### Progress (update after every step; a new chat continues from here)
 
 - [x] Step 1: synonyms file, question parser (pure, no database), tests (59/59 pass)
-- [ ] Step 2: migration (FAQ, synonyms, question log, trigram + full-text indexes)
+- [x] Step 2: migration `20261218000001_vehicle_assistant.sql` (not run yet: Docker was off; run `npm run db:reset` or push it)
 - [ ] Step 3: server answer builder + server action (one request per question)
 - [ ] Step 4: chat widget on public pages + EN/SI/TA texts
 - [ ] Step 5: admin "Assistant" page (questions, FAQ, synonyms)
