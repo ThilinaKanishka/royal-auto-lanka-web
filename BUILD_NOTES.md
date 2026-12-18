@@ -876,7 +876,7 @@ Plan (files):
   `messages/si.json` and `ta.json`) and the Sinhala/Tamil words in
   `lib/assistant/synonyms.ts` were written by me. Please have them checked.
 - **Models whose name is a common word** (e.g. Toyota Rush, Tank, Roomy,
-  Nissan March is fine) are only found with the brand ("Toyota Rush"). The
+  Nissan March) are only found with the brand ("Toyota Rush"). The
   list is `COMMON_WORD_MODELS` in `synonyms.ts`.
 
 ### Tests
