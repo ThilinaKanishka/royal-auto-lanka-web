@@ -1182,3 +1182,32 @@ Progress:
     the options; a near tie is broken by the rules ("ඇක්වා කීයද" = price).
   - Tests: old 136/136, new **163/163 (100%)**. With the classifier off
     (`ASSISTANT_RULES_ONLY=1`): new 153/163, so the classifier adds 10.
+- [x] Step 4: "Teach the assistant" in Admin → Assistant.
+  - Each logged question shows what was understood (question type, vehicle,
+    how: rules / learned / follow-up / asked back, and how sure) and whether
+    it was answered. New filter: "Not reviewed".
+  - **Mark as correct**: confirms it; the question is added to the training
+    examples with what the assistant understood (source "confirmed").
+  - **Correct this**: choose the right question type, vehicle and
+    (optionally) generation from dropdowns → **Save and teach**. The question
+    is saved as a training example (source "correction"; Sinhala / Tamil
+    letters → si / ta, English letters on a Sinhala/Tamil answer → singlish).
+    Reviewing a question again replaces its example.
+  - Accuracy cards for the last 7 and 30 days: of the questions you reviewed,
+    the share marked correct (corrected ones count as wrong).
+  - "Training examples" section: counts by source and the latest taught
+    examples, each can be deleted.
+  - Retraining: saving calls updateTag("assistant"), so the next question
+    reloads the examples and the server retrains (about 0.1–0.7 s once).
+  - Checked against the local database: logging with the new columns, review
+    update, example insert (duplicates ignoring case/spaces are blocked), and
+    retraining (one correction raised confidence on that question from 0.47
+    to 0.65). Visitors and non-admins can't read examples or change reviews.
+  - Not checked in a browser: the admin page needs an admin login. `next build`
+    compiles it.
+  - Build: `npm run build` passes. (The Car Finder pages log "statement
+    timeout" from the local database while prerendering; unrelated.)
+  - **To do on the live database:** apply the migrations
+    (`20261218000006_vehicle_assistant`, `20261219000001_assistant_training`,
+    `20261219000002_assistant_examples_seed`). Until then the assistant uses
+    the built-in examples and logs without the new columns.

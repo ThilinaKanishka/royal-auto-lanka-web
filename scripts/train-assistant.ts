@@ -10,6 +10,8 @@
  *
  * Run: npx tsx scripts/train-assistant.ts
  */
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { catalogFromFiles } from "../tests/assistant/catalog-from-files";
 import { buildIntentModel, dictionaryExamples, parseQuestion } from "../lib/assistant/parser";
 import { classify, trainClassifier } from "../lib/assistant/classifier";
@@ -33,7 +35,17 @@ async function dbExamples(): Promise<{ question: string; intent: string }[]> {
   }
 }
 
+/** The seed migration must hold the same examples as examples.ts (regenerate it after changing them). */
+function checkSeedMigration() {
+  const file = join(process.cwd(), "supabase", "migrations", "20261219000002_assistant_examples_seed.sql");
+  if (!existsSync(file)) return;
+  const m = readFileSync(file, "utf8").match(/\((\d+) examples\)/);
+  if (m && Number(m[1]) !== SEED_EXAMPLES.length)
+    throw new Error(`The seed migration has ${m[1]} examples but examples.ts has ${SEED_EXAMPLES.length}: run npx tsx scripts/assistant-examples-sql.ts`);
+}
+
 async function main() {
+  checkSeedMigration();
   const catalog = catalogFromFiles();
   const fromDb = await dbExamples();
   const seen = new Set<string>();

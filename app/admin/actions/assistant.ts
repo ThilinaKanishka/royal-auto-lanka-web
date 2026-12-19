@@ -4,9 +4,9 @@ import { revalidatePath, updateTag } from "next/cache";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/admin/auth";
 import { createSessionClient } from "@/lib/supabase/server";
-import { ASSISTANT_TAG } from "@/lib/data/assistant";
+import { ASSISTANT_TAG, getAssistantCatalog } from "@/lib/data/assistant";
 import { isUuid, zodErrors, type FormState } from "@/lib/admin/forms";
-import { EDITABLE_INTENTS } from "@/lib/assistant/synonyms";
+import { EDITABLE_INTENTS, INTENTS } from "@/lib/assistant/synonyms";
 
 const fail = (message: string): FormState => ({ ok: false, message });
 const loc = (max: number, required: boolean, label: string) =>
@@ -97,4 +97,94 @@ export async function deleteQuestions(ids: number[] | "old"): Promise<FormState>
   if (error) return fail(`Could not delete: ${error.message}`);
   revalidatePath("/admin/assistant");
   return { ok: true, message: "Deleted." };
+}
+
+// ---------------------------------------------------------------------------
+// Teach the assistant: review logged questions
+// ---------------------------------------------------------------------------
+
+const reviewInput = z.object({
+  id: z.number().int().positive(),
+  /** "correct": what the assistant understood was right; "corrected": the admin chose the right answer */
+  review: z.enum(["correct", "corrected"]),
+  intent: z.enum(INTENTS).optional(),
+  model: z.string().max(120).regex(/^[a-z0-9-]+$/).optional().or(z.literal("")),
+  generation: z.string().max(120).regex(/^[a-z0-9-]+$/).optional().or(z.literal("")),
+});
+export type ReviewInput = z.input<typeof reviewInput>;
+
+/** Answer language → example language: Sinhala or Tamil typed in English letters is "singlish". */
+function exampleLang(question: string, lang: string): "en" | "si" | "ta" | "singlish" {
+  if (/[\u0D80-\u0DFF]/.test(question)) return "si";
+  if (/[\u0B80-\u0BFF]/.test(question)) return "ta";
+  return lang === "si" || lang === "ta" ? "singlish" : "en";
+}
+
+/**
+ * "Mark as correct" or "Correct this": saves the review on the question and
+ * adds the question to the training examples with the right intent and
+ * vehicle. The classifier is retrained on the next question (cache tag).
+ */
+export async function reviewQuestion(input: ReviewInput): Promise<FormState> {
+  await requireAdmin();
+  const parsed = reviewInput.safeParse(input);
+  if (!parsed.success) return zodErrors(parsed.error);
+  const { id, review } = parsed.data;
+  const db = await createSessionClient();
+  const { data: q, error } = await db
+    .from("assistant_questions")
+    .select("id, question, lang, intent, model_slug, generation_slug")
+    .eq("id", id)
+    .maybeSingle();
+  if (error) return fail(error.code === "42703" ? "Run the latest database migration first (assistant training)." : `Could not load the question: ${error.message}`);
+  if (!q) return fail("That question was deleted.");
+
+  const intent = review === "correct" ? q.intent : parsed.data.intent;
+  const model = (review === "correct" ? q.model_slug : parsed.data.model) || null;
+  const generation = (review === "correct" ? q.generation_slug : parsed.data.generation) || null;
+  if (!intent || !(INTENTS as readonly string[]).includes(intent))
+    return review === "correct" ? fail("The assistant did not understand this question: use “Correct this”.") : fail("Choose what the question asks.");
+
+  // the vehicle must be one the assistant knows
+  const catalog = await getAssistantCatalog();
+  const m = model ? catalog.models.find((x) => x.slug === model) : null;
+  if (model && !m) return fail("Unknown vehicle model.");
+  const g = generation && m ? m.generations.find((x) => x.slug === generation) : null;
+  if (generation && !g) return fail("That generation is not part of the chosen model.");
+
+  const { error: e1 } = await db
+    .from("assistant_questions")
+    .update({ review, correct_intent: intent, correct_model: model, correct_generation: g?.slug ?? null, reviewed_at: new Date().toISOString() })
+    .eq("id", id);
+  if (e1) return fail(`Could not save the review: ${e1.message}`);
+
+  // One example per question: a new review replaces the earlier one
+  await db.from("assistant_examples").delete().eq("question_id", id);
+  const { error: e2 } = await db.from("assistant_examples").insert({
+    question: q.question,
+    lang: exampleLang(q.question, q.lang),
+    intent,
+    brand: m?.brand ?? null,
+    model,
+    generation: g?.slug ?? null,
+    source: review === "correct" ? "confirmed" : "correction",
+    question_id: id,
+  });
+  // 23505: the same question with the same intent is already an example (nothing to add)
+  if (e2 && e2.code !== "23505") return fail(`Saved the review, but could not add the example: ${e2.message}`);
+
+  updateTag(ASSISTANT_TAG);
+  revalidatePath("/admin/assistant");
+  return { ok: true, message: review === "correct" ? "Marked as correct and added to the examples." : "Corrected. The assistant has learned it." };
+}
+
+export async function deleteExample(id: number): Promise<FormState> {
+  await requireAdmin();
+  if (!Number.isInteger(id) || id <= 0) return fail("Unknown example.");
+  const db = await createSessionClient();
+  const { error } = await db.from("assistant_examples").delete().eq("id", id);
+  if (error) return fail(`Could not delete: ${error.message}`);
+  updateTag(ASSISTANT_TAG);
+  revalidatePath("/admin/assistant");
+  return { ok: true, message: "Example deleted. The assistant is retrained without it." };
 }

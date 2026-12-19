@@ -9,7 +9,7 @@ import type { AdminFaq, AdminSynonym } from "@/lib/admin/assistant";
 import { EDITABLE_INTENTS, type Intent } from "@/lib/assistant/synonyms";
 import { addSynonym, deleteFaq, deleteQuestions, deleteSynonym, saveFaq } from "@/app/admin/actions/assistant";
 
-const INTENT_LABEL: Record<Intent, string> = {
+export const INTENT_LABEL: Record<Intent, string> = {
   fuel_economy: "Fuel economy",
   engine: "Engine and cc",
   power: "Power and torque",
