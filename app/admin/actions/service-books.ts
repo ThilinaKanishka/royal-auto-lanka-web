@@ -16,7 +16,7 @@ const optionalInt = z
   .string()
   .trim()
   .transform((v) => v.replace(/[,\s]/g, ""))
-  .pipe(z.union([z.literal(""), z.coerce.number().int("Whole number").min(0, "0 or more").max(2_000_000, "Too large")]))
+  .pipe(z.union([z.literal(""), z.coerce.number<string>().int("Whole number").min(0, "0 or more").max(2_000_000, "Too large")]))
   .transform((v) => (v === "" ? null : v));
 
 const bookSchema = z.object({
@@ -155,7 +155,7 @@ const recordSchema = z.object({
     .string()
     .trim()
     .transform((v) => v.replace(/[,\s]/g, ""))
-    .pipe(z.union([z.literal(""), z.coerce.number().min(0, "0 or more").max(100_000_000, "Too large")]))
+    .pipe(z.union([z.literal(""), z.coerce.number<string>().min(0, "0 or more").max(100_000_000, "Too large")]))
     .transform((v) => (v === "" ? null : v)),
   garage: z.string().trim().max(100, "Up to 100 characters"),
   next_service_date: optionalDate,

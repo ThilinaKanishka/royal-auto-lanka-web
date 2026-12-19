@@ -1131,6 +1131,35 @@
         "body": "The {vehicle} you were watching has been sold. Have a look at our other vehicles, or ask us to find a similar one for you.",
         "button": "Browse vehicles"
       }
+    },
+    "serviceBook": {
+      "hello": "Hello {name},",
+      "button": "Open my service book",
+      "footer": "You get this email because you bought your vehicle from {site}.",
+      "stop": "Don’t want reminders? Turn them off here: {url}",
+      "subject": {
+        "licence": "Revenue licence due soon: {vehicle} ({date})",
+        "insurance": "Insurance renewal due soon: {vehicle} ({date})",
+        "service": "Service due soon: {vehicle} ({date})"
+      },
+      "reminder": {
+        "licence": "This is a reminder that the revenue licence for your {vehicle} expires on {date}.",
+        "insurance": "This is a reminder that the insurance for your {vehicle} expires on {date}.",
+        "service": "Your {vehicle} is due for its next service on {date}.",
+        "serviceKm": "Or at {km} km, whichever comes first.",
+        "help": "Need help? Call or WhatsApp us on {phone}."
+      },
+      "welcome": {
+        "heading": "Your digital service book: {vehicle}",
+        "body": "Thank you for buying from {site}. Your vehicle’s service book is now online: service history, licence and insurance dates, all in one place.",
+        "keep": "Keep this email. The link is private, so only share it with people you trust."
+      },
+      "whatsapp": {
+        "welcome": "Hello {name}, thank you for buying your {vehicle} from {site}. Here is your digital service book: {url}",
+        "licence": "Hello {name}, this is {site}. The revenue licence for your {vehicle} expires on {date}. Your service book: {url}",
+        "insurance": "Hello {name}, this is {site}. The insurance for your {vehicle} expires on {date}. Your service book: {url}",
+        "service": "Hello {name}, this is {site}. Your {vehicle} is due for a service on {date}. Your service book: {url}"
+      }
     }
   },
   "season": {
