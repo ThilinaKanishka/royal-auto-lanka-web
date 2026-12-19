@@ -8,7 +8,8 @@
 import { createClient } from "@supabase/supabase-js";
 
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false } });
-const count = async (table: string, f: (q: any) => any) => (await f(db.from(table).select("id", { count: "exact", head: true }))).count ?? 0;
+type CountQuery = ReturnType<ReturnType<typeof db.from>["select"]>;
+const count = async (table: string, f: (q: CountQuery) => PromiseLike<{ count: number | null }>) => (await f(db.from(table).select("id", { count: "exact", head: true }))).count ?? 0;
 
 for (const t of ["car_models", "car_generations", "car_grades"]) {
   console.log(`${t}: ${await count(t, (q) => q.eq("data_status", "published"))} published, ${await count(t, (q) => q.eq("data_status", "needs_review"))} need review`);

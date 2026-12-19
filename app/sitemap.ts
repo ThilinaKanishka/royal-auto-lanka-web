@@ -26,6 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(await getAllVehicles().catch(() => [])).flatMap((v) => entry(`/inventory/${v.slug}`, v.sold ? 0.4 : 0.8, v.updatedAt)),
     ...entry("/find-a-vehicle", 0.7),
     ...entry("/sell-your-vehicle", 0.7),
+    ...entry("/happy-customers", 0.6),
     ...entry("/tools", 0.7),
     ...TOOLS.flatMap((t) => entry(t.path, 0.7)),
     ...(await getSpecCatalog().catch(() => [])).flatMap((b) => b.models.flatMap((m) => m.generations.flatMap((g, i) => entry(i === 0 ? `/tools/grade-comparison/${m.slug}` : `/tools/grade-comparison/${m.slug}/${generationPath(m.slug, g.slug)}`, i === 0 ? 0.6 : 0.5, g.updatedAt)))),

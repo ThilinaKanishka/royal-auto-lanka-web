@@ -234,10 +234,19 @@ export function buildGrades(trims, { translate, prefix = "" }) {
     return Object.fromEntries(Object.entries(v).filter(([, x]) => x !== null && x !== undefined));
   };
 
+  // Long names are cut to 80 characters; where that would make two names the same,
+  // the middle is cut instead (start … last words), keeping what tells them apart
+  const midCut = (n) => {
+    const tail = n.slice(-24).replace(/^\S*\s/, "");
+    return `${n.slice(0, 79 - tail.length).replace(/\s+\S*$/, "")}…${tail}`;
+  };
+  const cut = (n) => n.slice(0, 80);
+  const cutCount = new Map();
+  for (const u of all) cutCount.set(cut(u.name).toLowerCase(), (cutCount.get(cut(u.name).toLowerCase()) ?? 0) + 1);
   const grades = all.map((u) => {
     const features = { ...(u.four?.features ?? {}), ...(u.two?.features ?? {}) };
     return {
-      name: u.name.slice(0, 80),
+      name: cutCount.get(cut(u.name).toLowerCase()) > 1 ? midCut(u.name) : cut(u.name),
       variants: [u.two, u.four].filter(Boolean).map((t) => variant(t, Boolean(u.two && u.four))),
       ...gradeExtras(u.two ?? u.four, u.two ? u.four : null),
       features,

@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { formatNumber, vehicleName, type Vehicle } from "@/lib/vehicles";
 import { ArrowRight } from "@/components/ui/icons";
 import CardActions from "./CardActions";
+import CertifiedBadge from "./CertifiedBadge";
 
 type Props = {
   vehicle: Vehicle;
@@ -54,6 +55,7 @@ export default function VehicleCard({ vehicle: v, priority = false, reveal = fal
                 <span className="btn-label">{t("featured")}</span>
               </span>
             )}
+            {v.certified && <CertifiedBadge />}
           </div>
           {!v.sold && v.negotiable && (
             <span className="absolute top-4 right-4 rounded-full border border-gold/60 bg-ink/60 px-3 py-1 text-xs text-gold-light backdrop-blur">

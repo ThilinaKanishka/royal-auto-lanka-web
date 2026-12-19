@@ -29,6 +29,8 @@ export type Vehicle = {
   negotiable: boolean;
   sold: boolean;
   featured: boolean;
+  /** "Royal Certified": the inspection report is complete */
+  certified: boolean;
   /** YYYY-MM-DD — used for "Latest arrivals" and "Newest" sorting */
   addedDate: string;
   /** First image is the cover photo */

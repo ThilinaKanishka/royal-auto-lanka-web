@@ -54,6 +54,7 @@ export default function Footer() {
             <li><Link href="/tools" className="text-cream/80 transition-colors hover:text-gold">{nav("tools")}</Link></li>
             <li><Link href="/find-a-vehicle" className="text-cream/80 transition-colors hover:text-gold">{nav("findVehicle")}</Link></li>
             <li><Link href="/sell-your-vehicle" className="text-cream/80 transition-colors hover:text-gold">{nav("sellVehicle")}</Link></li>
+            <li><Link href="/happy-customers" className="text-cream/80 transition-colors hover:text-gold">{nav("happyCustomers")}</Link></li>
             <li><Link href="/saved" className="text-cream/80 transition-colors hover:text-gold">{nav("saved")}</Link></li>
             <li><Link href="/#about" className="text-cream/80 transition-colors hover:text-gold">{nav("about")}</Link></li>
             <li><Link href="/#why-us" className="text-cream/80 transition-colors hover:text-gold">{nav("whyUs")}</Link></li>

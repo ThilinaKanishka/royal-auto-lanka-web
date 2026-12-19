@@ -1,0 +1,6096 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Largo",
+  "tagline": {
+    "en": "Spacious family minivan",
+    "si": "ඉඩකඩ සහිත පවුලේ මිනිවෑන් රථය",
+    "ta": "இடவசதியான குடும்ப மினிவேன்"
+  },
+  "generations": [
+    {
+      "code": "GC22",
+      "chassisCodes": [
+        "KHGC22",
+        "KHGNC22",
+        "KMGC22",
+        "KMGNC22",
+        "KUGC22",
+        "KUGNC22"
+      ],
+      "localName": "KMGC22",
+      "productionStart": 1992,
+      "productionEnd": 1993,
+      "bodyType": "minivan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Largo_GC22_001.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tennen-Gas / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Vanette_Largo_Umibouzu_KMGNC22_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Ypy31 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "features": [
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Super Cruising (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1360,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1650,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Cruising (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1380,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1670,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Cruising Panorama Roof (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1420,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1710,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Cruising Panorama Roof (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1440,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "E-KHGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Grand Cruising (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1440,
+              "seats": 7,
+              "modelCodes": [
+                "E-KHGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1720,
+              "seats": 7,
+              "modelCodes": [
+                "E-KHGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Grand Cruising (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1460,
+              "seats": 7,
+              "modelCodes": [
+                "E-KHGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA18ET",
+              "engineCc": 1809,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 88.3,
+              "torqueNm": 181,
+              "weightKg": 1740,
+              "seats": 7,
+              "modelCodes": [
+                "E-KHGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1330,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1350,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1640,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon Panorama Roof (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1390,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1670,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon SV (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1390,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1670,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon Panorama Roof (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1410,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1700,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon SV (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1410,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1700,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Grand Saloon (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1430,
+              "seats": 7,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1710,
+              "seats": 7,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Grand Saloon (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1450,
+              "seats": 7,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1740,
+              "seats": 7,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Umibozu 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1700,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "205/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブルーパール/イエローグリーン/ホワイト",
+              "en": "Blue Pearl / Yellow Green / White"
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Umibozu 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "E-KMGNC22"
+              ],
+              "tyreFront": "205/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブルーパール/イエローグリーン/ホワイト",
+              "en": "Blue Pearl / Yellow Green / White"
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Exclusive Saloon",
+          "variants": [
+            {
+              "engineCode": "CA20S",
+              "engineCc": 1973,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 145,
+              "weightKg": 1490,
+              "seats": 7,
+              "modelCodes": [
+                "E-KMGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1420,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1700,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1440,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon Panorama Roof Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1480,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1760,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon SV Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1480,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1760,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon Panorama Roof Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1500,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1790,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Super Saloon SV Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1500,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1790,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Ground Saloon Diesel Turbo (5MT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1520,
+              "seats": 7,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1800,
+              "seats": 7,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Ground Saloon Diesel Turbo (4AT)",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1540,
+              "seats": 7,
+              "modelCodes": [
+                "Q-KUGC22"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14
+            },
+            {
+              "name": "4WD",
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1830,
+              "seats": 7,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "195/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "セピアベージュパールグラファイト",
+              "en": "Sepia Beige Pearl Graphite"
+            },
+            {
+              "ja": "ブルーイッシュグレーメタリック",
+              "en": "Bluish Gray Metallic"
+            },
+            {
+              "ja": "ワインレッドパール/パープリッシュグレーP",
+              "en": "Wine Red Pearl / Purplish Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーパール/シルバーメタリック",
+              "en": "Blue Pearl / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グレイッシュグリーンM/シルバーM",
+              "en": "Grayish Green Metallic / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "グリニッシュシルバーM/ブラウングレーM",
+              "en": "Greenish Silver Metallic / Brown Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブルーイッシュグレーM/ガングレーM",
+              "en": "Bluish Gray Metallic / Gun Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Umibozu Diesel Turbo 4WD (5MT)",
+          "variants": [
+            {
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1790,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "205/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブルーパール/イエローグリーン/ホワイト",
+              "en": "Blue Pearl / Yellow Green / White"
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        },
+        {
+          "name": "Umibozu Diesel Turbo 4WD (4AT)",
+          "variants": [
+            {
+              "engineCode": "LD20T・II",
+              "engineCc": 1952,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 58.1,
+              "torqueNm": 167,
+              "weightKg": 1820,
+              "seats": 8,
+              "modelCodes": [
+                "Q-KUGNC22"
+              ],
+              "tyreFront": "205/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブルーパール/イエローグリーン/ホワイト",
+              "en": "Blue Pearl / Yellow Green / White"
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "third_row_seats": true,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "W30",
+      "chassisCodes": [
+        "CW30",
+        "NCW30",
+        "NW30",
+        "VNW30",
+        "VW30",
+        "W30"
+      ],
+      "localName": "W30",
+      "productionStart": 1993,
+      "productionEnd": 1999,
+      "bodyType": "minivan",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Largo_Highway-star_Touring_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: XVR 7785 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Largo_Highway-star_Touring_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: XVR 7785 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_sliding_doors",
+          "section": "comfort",
+          "label": {
+            "en": "Power sliding doors",
+            "si": "විදුලි ස්ලයිඩින් දොරවල්",
+            "ta": "மின் சறுக்கு கதவுகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "RX-G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1520,
+              "seats": 7,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1630,
+              "seats": 7,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ノルディックグリーンM/ダークグレーパール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナシルバーM/ダークグレーパール",
+              "en": "Platinum Silver Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1580,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "RX-G Plus",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1530,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1640,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ノルディックグリーンM/ダークグレーパール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナシルバーM/ダークグレーパール",
+              "en": "Platinum Silver Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Plus Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ライトゴールドメタリック",
+              "en": "Light Gold Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1550,
+              "seats": 7,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1660,
+              "seats": 7,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパール",
+              "en": "Black / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "フォレストグリーンP/GシルバーM",
+              "en": "Forest Green Pearl / G Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G Plus",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1580,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ライトゴールドメタリック",
+              "en": "Light Gold Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1580,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Umibozu Grand Star",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1540,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1650,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Grand Star M",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1580,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Highway Star II",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイト/プラチナシルバーメタリック",
+              "en": "White / Platinum Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Grand Star",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "SX-G Limited Pack",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G GT Pack",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1600,
+              "seats": 8,
+              "modelCodes": [
+                "E-CW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1710,
+              "seats": 8,
+              "modelCodes": [
+                "E-NCW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G Plus Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G Plus GT Pack",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1600,
+              "seats": 8,
+              "modelCodes": [
+                "E-CW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1710,
+              "seats": 8,
+              "modelCodes": [
+                "E-NCW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G Limited",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1560,
+              "seats": 7,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1670,
+              "seats": 7,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパール",
+              "en": "Black / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl"
+            },
+            {
+              "ja": "フォレストグリーンP/GシルバーM",
+              "en": "Forest Green Pearl / G Silver Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Grandage GT Pack",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.2,
+                "mode": "10-15"
+              },
+              "weightKg": 1590,
+              "seats": 7,
+              "modelCodes": [
+                "E-CW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.6,
+                "mode": "10-15"
+              },
+              "weightKg": 1700,
+              "seats": 7,
+              "modelCodes": [
+                "E-NCW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Highway Star",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1610,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "ホワイト/プラチナシルバーメタリック",
+              "en": "White / Platinum Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Highway Star M",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1580,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1690,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "ホワイト/プラチナシルバーメタリック",
+              "en": "White / Platinum Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Highway Star Touring",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1620,
+              "seats": 8,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Umibozu 4WD",
+          "variants": [
+            {
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1660,
+              "seats": 8,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ノルディックグリーンM/ダークグレーパール",
+              "en": null
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Grandage",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1570,
+              "seats": 7,
+              "modelCodes": [
+                "E-W30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 106.6,
+              "torqueNm": 216,
+              "fuelEconomy": {
+                "kmpl": 7.8,
+                "mode": "10-15"
+              },
+              "weightKg": 1680,
+              "seats": 7,
+              "modelCodes": [
+                "E-NW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "RX-G Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1560,
+              "seats": 7,
+              "modelCodes": [
+                "Y-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1670,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VNW30",
+                "Y-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ノルディックグリーンM/ダークグレーパール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナシルバーM/ダークグレーパール",
+              "en": "Platinum Silver Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "RX-G Plus Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1570,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30",
+                "Y-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1680,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30",
+                "Y-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ノルディックグリーンM/ダークグレーパール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "プラチナシルバーM/ダークグレーパール",
+              "en": "Platinum Silver Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1630,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Plus Limited Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1650,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1750,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ライトゴールドメタリック",
+              "en": "Light Gold Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Limited Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1590,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1700,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ベージュメタリック",
+              "en": "Beige Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパール",
+              "en": "Black / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "フォレストグリーンP/GシルバーM",
+              "en": "Forest Green Pearl / G Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G Plus Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1620,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30",
+                "Y-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30",
+                "Y-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ライトゴールドメタリック",
+              "en": "Light Gold Metallic"
+            },
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Umibozu Grand Star Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1580,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1690,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "G Grand Star M Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1620,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "SX-G Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1630,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30",
+                "Y-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30",
+                "Y-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": false,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Highway Star II Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1660,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ホワイト/プラチナシルバーメタリック",
+              "en": "White / Platinum Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "SX-G Plus Limited Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1650,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1750,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "SX-G Limited Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1600,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1710,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパール",
+              "en": "Black / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ベージュメタリック/ダークグレーパール",
+              "en": "Beige Metallic / Dark Gray Pearl"
+            },
+            {
+              "ja": "フォレストグリーンP/GシルバーM",
+              "en": "Forest Green Pearl / G Silver Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Highway Star M Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1620,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1720,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "ホワイト/プラチナシルバーメタリック",
+              "en": "White / Platinum Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Grand Star Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1660,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1760,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "SX-G Limited Pack Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1660,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1760,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ソニックグレーメタリック/グレーM",
+              "en": "Sonic Gray Metallic / Gray Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "Highway Star Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1660,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1730,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "ホワイト/プラチナシルバーメタリック",
+              "en": "White / Platinum Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Umibozu Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1700,
+              "seats": 8,
+              "modelCodes": [
+                "KD-VNW30",
+                "Y-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ノルディックグリーンM/ダークグレーパール",
+              "en": null
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": false
+          }
+        },
+        {
+          "name": "Grandage Diesel Turbo",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1610,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VW30",
+                "Y-VW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "CD20ETi",
+              "engineCc": 1973,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 77.2,
+              "torqueNm": 221,
+              "weightKg": 1720,
+              "seats": 7,
+              "modelCodes": [
+                "KD-VNW30",
+                "Y-VNW30"
+              ],
+              "tyreFront": "195/70R14",
+              "wheelSize": 14,
+              "tyreRear": "215/65R14"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック/ダークグレーパールメタリック",
+              "en": "Black / Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダークグリーンパール/ダークグレーパール",
+              "en": "Dark Green Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ブラウンパール/ダークグレーパール",
+              "en": "Brown Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークグレーパープルP/ダークグレーP",
+              "en": "Dark Gray Purple Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "オーシャンブルーパール/ダークグレーP",
+              "en": "Ocean Blue Pearl / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトブルーグレーTiP/ダークグレーP",
+              "en": "Light Blue Gray TiP / Dark Gray Pearl"
+            },
+            {
+              "ja": "ライトゴールドM/ダークグレーパール",
+              "en": "Light Gold Metallic / Dark Gray Pearl"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "third_row_seats": true,
+            "power_sliding_doors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "sunroof": true,
+            "rear_spoiler": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

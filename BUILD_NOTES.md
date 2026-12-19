@@ -534,6 +534,36 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
   grades). Carsensor's 2013– Skyline page also has the V36 sedan that was
   sold next to the V37: it is split by chassis code into V36. Skyline GT-R
   (R32–R34) is not included (it was not in the list).
+- Batch 7 (Vanette C22 / S20 / S21, Vanette Truck S20 / S21, NV200 Vanette
+  M20, Largo GC22 / W30, Prairie M11 / M12, Lafesta B30 / B35) and batch 8
+  (Caravan E24 / E25 / E26, Homy E24, Serena C23–C28): **built but NOT
+  imported yet** (9 files, 22 generations, 1,931 grades). On 2026-12-18 the
+  database address did not resolve (the Supabase project looked paused or
+  its address changed). Next session: make sure the project is running, then
+  run `npm run import-specs -- nissan-vanette nissan-vanette-truck
+  nissan-nv200-vanette nissan-largo nissan-prairie nissan-lafesta
+  nissan-caravan nissan-homy nissan-serena` and `check-db.mts` on the same
+  files before starting batch 9. Every generation has Commons photos.
+  Vanette: Carsensor's first page mixes the last C22 Coach (1993–1995 only;
+  the C22 from 1985 isn't in the catalogue) with the Bongo-based S20, split by
+  chassis code. Vanette Truck photos are of its twin, the Mazda Bongo Truck
+  (4th / 5th generation). NV200 Vanette joins the wagon and van ("Van …").
+  Largo GC22 is the Vanette Largo page. Prairie M11 joins Prairie Joy ("Joy
+  …"); M12 joins Prairie Liberty and Liberty ("Liberty …"). Lafesta Highway
+  Star (2011–2018, Mazda Premacy CW) is filed as B35 (code to check).
+  Caravan E24 / E25 join the Coach pages ("Coach …"); E26 joins NV350
+  Caravan, the 2021– Caravan, both wagons ("Wagon …") and the Microbus
+  ("Microbus …"). Homy E24 joins Homy Coach. Serena C23 joins Vanette Serena
+  and Serena Cargo ("Cargo …").
+- **Tool changes (batches 7–8):** Serena / NV200 "Step type" (ステップタイプ,
+  the power-step welfare conversion) is left out like other welfare trims.
+  Long grade names are still cut to 80 characters, but where that would make
+  two names the same (Caravan freezer vans, kindergarten buses) the middle is
+  cut instead ("… Long Body…Turbo (4-door, 5MT)") (`grades.mjs`).
+- Names to check from batches 7–8: Largo "Umibozu" (ウミボウズ), "Grandage"
+  (グランデージ), Prairie Liberty "Kitakitsune" (キタキツネ), Lafesta
+  "Supremo" (スプレモ), Caravan "Planeta Roof" (プラネタルーフ), "Bikkuri
+  Window" (ビックリウインドウ), Serena "Luxion" (ルキシオン), "Fino" (フィノ).
 - Names to check from batches 5–6: Laurel "Serencia" (セレンシア), Silvia
   "Dia Selection" / "Dia Package" (ダイヤ…), Silvia "Almighty" (オールマイティ).
 - More names to check: March K11 "C Sharp" / "E Flat" (Cシャープ / Eフラット),
@@ -550,7 +580,8 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
 
 #### Nissan: what is left
 
-Done so far: batches 1–6. Left, in this order (2 batches per session; after
+Done so far: batches 1–6 imported; 7–8 built, import pending (see above).
+Left, in this order (2 batches per session; after
 each session import, run `check-db.mts`, commit, push and update this list).
 Carsensor addresses are in brackets.
 
@@ -789,6 +820,184 @@ Notes for the next chat:
   It has no interior colour and no seat material other than leather.
   Dimensions are rounded to 10 mm there, so they stay empty.
 
+## Customer tools (branch feature/customer-tools)
+
+### Progress (update after every phase; a new chat continues from here)
+
+- [x] Phase 1: "Royal Certified" inspection report
+- [x] Phase 2: Hybrid and EV battery health (+ draft article)
+- [x] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
+- [x] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
+- [x] Phase 5: Happy customers gallery
+- [ ] Phase 6: Digital service book and reminders
+- [ ] Phase 7: Auto reels for social media
+
+Rules for every phase: type check (`npx tsc --noEmit`; run `npx next typegen`
+first after adding a route), lint, commit, push, update this list.
+`npm run lint` is clean (the 2 old errors in
+`scripts/research/check-plate-fields.mts` were fixed).
+
+**Apply the migrations** in `supabase/migrations/` (newest:
+`20261218000004_customer_stories.sql`) to the live database before
+deploying this branch: the website now reads `vehicles.certified`, so pages
+that list vehicles fail until the migration has run. On 2026-12-18 the
+Supabase project address did not resolve (paused?), so nothing here has been
+tried against the real database yet.
+
+### Phase 1: Royal Certified inspection report
+
+- **Admin:** Vehicles › Edit vehicle › "Royal Certified inspection" (below the
+  vehicle form; it has its own Save button, and appears once the vehicle has
+  been saved). 13 items (exterior paint, body and rust, tyres, engine,
+  gearbox, OBD scan, suspension, brakes, AC, electrics, interior, underbody,
+  documents), each Pass / Attention / Fail (tap again to clear), a short note
+  in EN / SI / TA (empty = English) and up to 12 photos. Extra fields: paint
+  thickness per panel (13 panels, microns, optional), tread depth and tyre
+  year for 4 tyres + spare, and the document check (registration checked,
+  number of owners, original book).
+- **Complete = certified:** when every item has a result and the inspector
+  name and date are filled in, the save marks the inspection complete and a
+  database trigger sets `vehicles.certified`. Only then do the badge (vehicle
+  cards, vehicle page) and the public report appear. A complete inspection
+  with Fail items is allowed (the admin shows a warning); the report shows
+  them openly. "Delete report" removes it, its photos and the badge.
+- **Score:** Pass = full marks, Attention = half, Fail = none, out of 100.
+- **Table** `vehicle_inspections` (one row per vehicle, deleted with the
+  vehicle). The public can read only complete reports of published vehicles
+  (Row Level Security). Photos are in the `media` bucket under
+  `vehicles/<id>/inspection/`; removed photos are deleted on save, and all of
+  them when the vehicle is deleted.
+- **Vehicle page:** "Inspection report" section with the score ring, every
+  item, photos opening full screen (swipe / arrow keys), paint and tyre
+  tables, and the document check. The badge next to the brand jumps to it.
+- **Download PDF:** opens `/inventory/<slug>/inspection-report`, a white,
+  A4-friendly version with the logo; its button opens the print dialog,
+  where "Save as PDF" downloads it. A PDF library was not used because they
+  can't shape Sinhala and Tamil text; the browser can. That page is
+  `noindex`.
+- **Inventory:** "Royal Certified only" filter (shown once at least one
+  vehicle is certified).
+- Translations to check: the Sinhala and Tamil item and panel names in
+  `messages/si.json` / `ta.json` under `inspection`.
+
+### Phase 2: Hybrid and EV battery health
+
+- **Admin:** Vehicles › Edit vehicle › "Battery health", shown only when the
+  vehicle's fuel is Hybrid or Electric (save the fuel type first). Electric:
+  check date, capacity bars out of 12 (Nissan Leaf) and / or state of health %
+  (one of them is required). Hybrid: check date, test result (Excellent /
+  Good / Fair / Weak), optional health % if the tester gives one. Both: notes
+  in EN / SI / TA and one photo of the test screen.
+- **Vehicle page:** "Battery health" card with a half-circle gauge (green 75
+  and up, amber 50–74, red below 50), the 12 capacity bars for electric
+  vehicles, the result, notes, the check date and the photo (opens full
+  screen). Gauge value: health % if given, otherwise bars (12 = 100%), or the
+  hybrid result (Excellent 95, Good 80, Fair 60, Weak 35).
+- **Table** `vehicle_battery_checks` (one row per vehicle). The public sees it
+  only for published hybrid / electric vehicles. Photo in `media` under
+  `vehicles/<id>/battery/`; deleted when replaced, removed or the vehicle is
+  deleted.
+- **Article (draft, for you to review):** "How to check the battery of a
+  used Aqua, Prius or Leaf before you buy", in English, Sinhala and Tamil,
+  category Vehicle Guides, address `/articles/check-used-aqua-prius-leaf-battery`.
+  The migration adds it as a draft (Admin › Articles). Add a cover image and
+  publish it; the battery card links to it automatically once it is
+  published. Please check the Sinhala and Tamil wording, and the facts in it
+  (Leaf bars: the first bar goes at about 85% health, then about 6–7 points
+  per bar; apps named: Dr. Prius, Hybrid Assistant, LeafSpy).
+
+### Phase 3: "Which car suits me?" quiz (/tools/car-finder)
+
+- **Page:** `/[locale]/tools/car-finder`, first in the Tools menu and the
+  sitemap (it is in `TOOLS` in `lib/tools.ts`). 7 questions, one per screen
+  with big buttons: budget, family size, daily distance, roads, fuel, body
+  type, what matters most. A Back button and a progress bar.
+- **Results:** the top 3 models (the best generation of each), each with its
+  match %, up to 3 "why it suits you" reasons, a link to its Grade Comparison
+  page, and matching vehicles from our stock (same brand, model name at the
+  start of the vehicle's model, e.g. "Vezel" → "Vezel Z Hybrid"). No stock =
+  "Find one for me" (Find a vehicle form).
+- **Share:** the answers are in the address (`?b=5to8&f=3-4&d=…`), so the
+  link opens the same results. "Share on WhatsApp" (any contact) and "Copy
+  link".
+- **Rules** (`lib/car-finder.ts`): each part scores 0–1 and the match % is the
+  weighted average. Budget: the generation's price range (Models & grades ›
+  generation › price) against the band; no price = neutral. Seats: enough for
+  the family. Fuel and body type: also filters (relaxed only when nothing
+  matches). Fuel economy: best km/l, 8 km/l = 0 up to 25 km/l = 1, electric =
+  best (except over 100 km a day); counts up to 2× for long distances. Roads:
+  city prefers compact (hatchback or up to 1500 cc); village / hill prefer
+  SUV, pickup or 4WD, and hill country also wants 1300 cc+, hybrid or
+  electric. Ground clearance is not in the specs data, so body type and 4WD
+  stand in for it. What matters most: fuel saving = economy; comfort =
+  sedan / SUV / minivan, 1500 cc+; space = 7+ seats or van / minivan / wagon /
+  SUV; low maintenance and resale = the brand lists below.
+- **Admin:** Tools › Car finder quiz: the 7 weights (0–10, 0 = off) and the
+  "low maintenance" and "resale value" brand lists. Stored in `settings`
+  (key `car_finder`); defaults come with the migration.
+- **Data:** database view `car_finder_generations` (one row per generation,
+  summing up its published grades; it respects Row Level Security). Only
+  published generations appear. Filling in generation price ranges in
+  Models & grades makes the budget question much more useful (most are
+  empty now).
+- Translations to check: `tools.finder` in si / ta. The Tamil budget answers
+  use lakhs and crores (ரூ. 50 – 80 லட்சம்); change them to மில்லியன் if you
+  prefer.
+
+### Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
+
+- **Page:** `/[locale]/tools/ownership-cost` (in the Tools menu after the fuel
+  calculator). Yearly distance (with 10k / 15k / 20k / 30k buttons) and up to
+  3 vehicles, each chosen from our stock or from any published model
+  generation. The choice fills in price, fuel, km/l, engine cc, body type and a
+  usual wheel size; every value can be changed (price must be entered when a
+  model has no price range).
+- **Results:** a card per vehicle (5-year total, per year, running costs,
+  value after 5 years) with "Cheapest to own" on the lowest total; a stacked
+  bar chart of the 5-year total by type (hover a segment for its amount;
+  colours checked for colour-blind readers on the dark panel); and a table
+  per vehicle with every year and the total. A clear "these are estimates"
+  note with the dates the rates and the fuel prices were last updated.
+- **Rules** (`lib/ownership-cost.ts`): fuel = km ÷ km/l × the admin fuel
+  price (petrol 92 for petrol and hybrid, auto diesel for diesel; electric =
+  kWh per 100 km × electricity price). Revenue licence = the cc band (hybrid:
+  a % of the petrol fee; electric: one fee). Insurance = % of that year's
+  value. Service = LKR per km by body type × a fuel %. Tyres = km ÷ tyre life
+  × 4 × the price per tyre for the wheel size. Value after 5 years = price ×
+  (1 − depreciation % for the body type + the fuel adjustment); the value
+  falls by the same share each year (used for insurance). Total = running
+  costs + value lost.
+- **Admin:** Tools › Ownership cost rates: every rate above, plus licence
+  bands you can add or remove. Saved in `settings` (key `ownership_costs`);
+  saving sets the "last updated" date. **The starting values are examples,
+  not official figures; please replace them** (especially the licence fees,
+  which also differ by province). Until you save, the calculator uses the
+  examples and shows no "last updated" date for the rates.
+- No migration for this phase.
+
+### Phase 5: Happy customers gallery
+
+- **Admin:** Happy customers (main menu): add / edit / hide / delete
+  stories. Fields: photo (customer with the vehicle or keys), first name,
+  town, vehicle, delivery date, review in the customer's own words (and its
+  language, so it is shown as written, not translated), star rating, and the
+  required "Customer gave permission to publish" tick, plus "Show on the
+  website".
+- **Permission is enforced by the database:** a story can't be shown without
+  permission (table check), and the public can only read stories that are
+  shown and have permission (Row Level Security). Photos are in `media` under
+  `customers/`; replaced or deleted photos are removed.
+- **Public:** `/[locale]/happy-customers` (grid, in the footer and the
+  sitemap) and a swipeable slider on the home page after "Why us" (up to 10
+  newest; hidden until the first story is shown).
+- **Structured data: none, on purpose.** Google does not allow review rich
+  results for reviews a business collects and shows about itself on its own
+  website ("self-serving reviews" for LocalBusiness / Organization), and
+  marking them up can lead to a manual action. These stories are about our
+  service, not about a product page, so there is no place on the site where
+  review markup is allowed for them. Google reviews (Google Business
+  Profile) are the place for star ratings in search.
+
 ## Vehicle Assistant (branch feature/vehicle-assistant)
 
 A free chat on the public website. No AI API, API key or outside service: the
@@ -884,4 +1093,3 @@ Plan (files):
 `npm run test:assistant` runs 59 example questions (English, Singlish,
 Sinhala, Tamil, spelling mistakes, follow-ups) against the catalog built from
 `data/vehicle-specs/*.json`, and prints the pass rate. Last run: 59/59 (100%).
-
