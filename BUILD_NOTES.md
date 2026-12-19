@@ -1106,3 +1106,20 @@ Progress:
   Misses were spelling mistakes in general questions ("sel my car", "thnx",
   "ur adress pls"), misspelled model names ("alyon", "lief", "aksio"), other
   Sinhala/Tamil spellings ("ප්‍රියුස්", "ஆக்சியோ") and "KDH 201".
+- [x] Step 1: training examples table `assistant_examples`
+  (`supabase/migrations/20261219000001_assistant_training.sql`) with question,
+  language (en / si / ta / singlish), intent and optional brand, model,
+  generation, grade, feature, and where it came from (seed, correction,
+  confirmed, admin). Seeded with **434 examples** covering all 28 intents
+  (179 English, 118 Singlish, 72 Sinhala, 65 Tamil), with spelling mistakes
+  and casual words (machan, aiya, bn). Source:
+  `lib/assistant/training/examples.ts`; the seed migration
+  (`…000002_assistant_examples_seed.sql`) is generated from it with
+  `npx tsx scripts/assistant-examples-sql.ts`. None of the 163 accuracy test
+  questions is in the examples. The same migration adds review columns to the
+  question log (what was understood, "correct" / "corrected").
+  - **Fixed a migration clash:** `20261218000001_vehicle_assistant.sql` had
+    the same version number as `…000001_vehicle_inspections.sql`, so Supabase
+    skipped it (the assistant tables did not exist in the local database).
+    Renamed it to `20261218000006_vehicle_assistant.sql`. Run
+    `supabase migration up` (or `npm run db:reset` locally) to create them.
