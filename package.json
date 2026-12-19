@@ -15,7 +15,8 @@
     "create-admin": "tsx scripts/create-admin.ts",
     "db:start": "supabase start",
     "db:reset": "supabase db reset",
-    "theme-assets": "node scripts/theme-assets.mjs"
+    "theme-assets": "node scripts/theme-assets.mjs",
+    "test:assistant": "tsx --test tests/assistant/parser.test.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

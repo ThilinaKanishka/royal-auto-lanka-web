@@ -834,8 +834,8 @@ Notes for the next chat:
 
 Rules for every phase: type check (`npx tsc --noEmit`; run `npx next typegen`
 first after adding a route), lint, commit, push, update this list.
-`npm run lint` has 2 old errors in `scripts/research/check-plate-fields.mts`
-(they were on main before this branch).
+`npm run lint` is clean (the 2 old errors in
+`scripts/research/check-plate-fields.mts` were fixed).
 
 **Apply the migrations** in `supabase/migrations/` (newest:
 `20261218000004_customer_stories.sql`) to the live database before
@@ -997,3 +997,99 @@ tried against the real database yet.
   service, not about a product page, so there is no place on the site where
   review markup is allowed for them. Google reviews (Google Business
   Profile) are the place for star ratings in search.
+
+## Vehicle Assistant (branch feature/vehicle-assistant)
+
+A free chat on the public website. No AI API, API key or outside service: the
+answers come only from our own database (specs, inventory, chassis ranges, FAQ).
+
+### Progress (update after every step; a new chat continues from here)
+
+- [x] Step 1: synonyms file, question parser (pure, no database), tests (59/59 pass)
+- [x] Step 2: migration `20261218000001_vehicle_assistant.sql` (not run yet: Docker was off; run `npm run db:reset` or push it)
+- [x] Step 3: server answer builder (`lib/assistant/answer.ts`) + server action (`app/actions/assistant.ts`) + EN/SI/TA texts (`assistant` in messages)
+- [x] Step 4: chat widget (`components/assistant/*`, mounted in `app/[locale]/layout.tsx`); inventory reads `?q=`, Find a vehicle reads `?brand=…&model=…`
+- [x] Step 5: admin page `/admin/assistant` (recent questions with unanswered highlighted, FAQ editor in 3 languages, extra words)
+- [x] Step 6: final notes, lint, typecheck, pass rate (59/59 = 100%)
+
+Plan (files):
+- `lib/assistant/synonyms.ts` – every word list (intents, features, model nicknames, language markers)
+- `lib/assistant/text.ts` – normalising, tokens, fuzzy matching, language detection
+- `lib/assistant/parser.ts` – `parseQuestion(text, catalog, context)`; pure, so tests run without a database
+- `lib/assistant/answer.ts` (server only) – turns a parse into answer cards
+- `lib/data/assistant.ts` – cached catalog loader (reuses `getSpecCatalog`)
+- `app/actions/assistant.ts` – `askAssistant()` server action, logs question + result type only
+- `components/assistant/*` – floating button + chat panel
+- Tests: `tests/assistant/*.test.ts`, run with `npm run test:assistant` (node:test via tsx); they build the catalog from `data/vehicle-specs/*.json`
+
+### How it works
+
+- **One request per question:** the chat calls the `askAssistant` server
+  action. It loads the cached catalog (model, generation and grade names,
+  feature names), parses the question, loads full specs only for the vehicle
+  found, and sends back answer cards. Only the question text, language, kind
+  of question, result type and vehicle found are logged (`assistant_questions`).
+- **Understanding (no AI):** exact words and phrases first (longest wins),
+  then single words with small spelling mistakes (1 mistake for 4–5 letters,
+  2 for longer). Sinhala and Tamil words are found anywhere in the question,
+  so word endings don't matter. Chassis codes (NZE141), generation codes
+  (E160), Sri Lankan names (FB15) and code letters ("Hiace KDH") pick the
+  generation; a year ("Axio 2015") picks the generation made that year; grade
+  names are matched word by word (longest name wins: "A15 G Package" beats "A15").
+- **Answer language:** Sinhala or Tamil letters decide. **Singlish** (e.g.
+  "vitz ekka fuel kiyada") is answered **in Sinhala**; Tamil in English letters
+  in Tamil; clear English in English; anything unclear in the site's language.
+- **Ask back instead of guessing:** when a model has several generations and
+  the question doesn't say which, the chat asks ("Which Toyota Vitz do you
+  mean?" with the generations as buttons). For a comparison it uses the newest
+  generation (or the one the year points to).
+- **Never invents:** an empty value becomes "We don't have the … for … yet.
+  Ask us on WhatsApp". Grades with no value show "Not available yet".
+- **Follow-ups:** the chat remembers the last model, generation, grade, kind
+  of question and feature for this visit (sessionStorage, cleared when the tab
+  closes). "What about the tyre size?" uses the last vehicle; "and the Aqua?"
+  asks the last question about the new model.
+- **Buttons under every answer:** Compare grades (Vehicle comparison with the
+  grades preselected), See this model (Grade comparison page), Check our stock
+  (inventory with the search filled in, `?q=`), Ask on WhatsApp (pre-filled
+  with the question; counted as a lead with source `assistant`).
+- **Stock:** `assistant_find_stock()` (trigram index on brand + model, small
+  spelling mistakes allowed). "Not in stock" shows "Find me a vehicle", which
+  opens the form with brand and model filled in.
+- **Chassis numbers** use the same lookup as Chassis Number Check
+  (`lookupChassis`).
+- **Business questions** (hours, location, phone, test drive, selling) are
+  answered from `config/site.ts`; your own FAQ answers come from Admin →
+  Assistant. Two starting FAQ answers (leasing, importing) are added by the
+  migration: please check the wording.
+
+### Changed outside the assistant
+
+- **Fixed: the spec catalog missed grades past the first 1000.** The database
+  API returns at most 1000 rows per request and there are about 10,000
+  grades, so Grade comparison, Vehicle comparison and the fuel calculator
+  could leave out generations. `selectAll()` in `lib/data/specs.ts` now reads
+  them in pages.
+- Inventory reads `?q=`; Find a vehicle reads `?brand=` and `?model=`.
+
+### Needs your input / to check
+
+- **Run the migration** `20261218000001_vehicle_assistant.sql` (Docker was
+  off, so it has not been run here). Until it runs, the chat still answers
+  from the built-in words; stock falls back to the cached inventory list, and
+  logging and the admin page need the new tables.
+- **Not tried in a browser yet**, because the local database wasn't running.
+  Typecheck, lint and the parser tests pass. Please open the site, ask a few
+  questions and check the admin page.
+- **Translations:** the Sinhala and Tamil chat texts (`assistant` in
+  `messages/si.json` and `ta.json`) and the Sinhala/Tamil words in
+  `lib/assistant/synonyms.ts` were written by me. Please have them checked.
+- **Models whose name is a common word** (e.g. Toyota Rush, Tank, Roomy,
+  Nissan March) are only found with the brand ("Toyota Rush"). The
+  list is `COMMON_WORD_MODELS` in `synonyms.ts`.
+
+### Tests
+
+`npm run test:assistant` runs 59 example questions (English, Singlish,
+Sinhala, Tamil, spelling mistakes, follow-ups) against the catalog built from
+`data/vehicle-specs/*.json`, and prints the pass rate. Last run: 59/59 (100%).

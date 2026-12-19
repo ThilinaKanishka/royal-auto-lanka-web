@@ -20,6 +20,21 @@ import {
   type SpecVariant,
 } from "@/lib/specs";
 
+/**
+ * Every row of a query, 1000 at a time (the API returns at most 1000 rows per
+ * request, and there are more grades than that). `make` builds the query and
+ * must have a stable order.
+ */
+export async function selectAll<T>(make: () => { range: (from: number, to: number) => PromiseLike<{ data: T[] | null; error: { message: string } | null }> }) {
+  const out: T[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await make().range(from, from + 999);
+    if (error) return { data: null, error };
+    out.push(...(data ?? []));
+    if (!data || data.length < 1000) return { data: out, error: null };
+  }
+}
+
 /** Cache tag: every admin change to specs calls updateTag(SPECS_TAG). */
 export const SPECS_TAG = "vehicle-specs";
 
@@ -138,9 +153,9 @@ export const getSpecCatalog = unstable_cache(
     const [brands, models, gens, grades, images] = await Promise.all([
       db.from("car_brands").select("id, name, slug, sort_order").order("sort_order").order("name"),
       db.from("car_models").select("id, brand_id, name, slug, tagline, sort_order").order("sort_order").order("name"),
-      db.from("car_generations").select(`${GENERATION_COLUMNS}, updated_at`),
-      db.from("car_grades").select("id, generation_id, updated_at"),
-      db.from("car_spec_images").select("generation_id, grade_id, category, url, sort_order").order("sort_order"),
+      selectAll(() => db.from("car_generations").select(`${GENERATION_COLUMNS}, updated_at`).order("id")),
+      selectAll(() => db.from("car_grades").select("id, generation_id, updated_at").order("id")),
+      selectAll(() => db.from("car_spec_images").select("generation_id, grade_id, category, url, sort_order").order("sort_order").order("id")),
     ]);
     const error = brands.error ?? models.error ?? gens.error ?? grades.error ?? images.error;
     if (error) throw new Error(`Could not load vehicle specs: ${error.message}`);
@@ -277,8 +292,15 @@ export const getEconomyOptions = unstable_cache(
     const catalog = await getSpecCatalog();
     const db = createPublicClient();
     const [grades, variants] = await Promise.all([
-      db.from("car_grades").select("id, generation_id, name, slug").order("sort_order"),
-      db.from("car_grade_variants").select("id, grade_id, name, fuel_type, fuel_economy_kmpl, fuel_economy_mode").not("fuel_economy_kmpl", "is", null).order("sort_order"),
+      selectAll(() => db.from("car_grades").select("id, generation_id, name, slug").order("sort_order").order("id")),
+      selectAll(() =>
+        db
+          .from("car_grade_variants")
+          .select("id, grade_id, name, fuel_type, fuel_economy_kmpl, fuel_economy_mode")
+          .not("fuel_economy_kmpl", "is", null)
+          .order("sort_order")
+          .order("id"),
+      ),
     ]);
     const error = grades.error ?? variants.error;
     if (error) throw new Error(error.message);

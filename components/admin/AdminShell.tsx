@@ -11,6 +11,7 @@ import {
   IconCalendar,
   IconCar,
   IconChart,
+  IconChat,
   IconClose,
   IconDashboard,
   IconExternal,
@@ -40,6 +41,7 @@ const ICONS: Record<NavIcon, typeof IconCar> = {
   gauge: IconGauge,
   tag: IconTag,
   sparkle: IconSparkle,
+  chat: IconChat,
 };
 
 function isActive(pathname: string, item: NavItem) {

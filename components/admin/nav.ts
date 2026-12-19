@@ -1,5 +1,5 @@
 /** Admin navigation. */
-export type NavIcon = "dashboard" | "car" | "plus" | "article" | "inbox" | "tools" | "settings" | "ship" | "calendar" | "chart" | "gauge" | "tag" | "sparkle";
+export type NavIcon = "dashboard" | "car" | "plus" | "article" | "inbox" | "tools" | "settings" | "ship" | "calendar" | "chart" | "gauge" | "tag" | "sparkle" | "chat";
 
 export type NavItem = {
   href: string;
@@ -19,6 +19,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin/vehicles", label: "Vehicles", icon: "car", primary: true },
       { href: "/admin/inbox", label: "Inbox", icon: "inbox", primary: true },
       { href: "/admin/test-drives", label: "Test drives", icon: "calendar" },
+      { href: "/admin/assistant", label: "Assistant", icon: "chat" },
       { href: "/admin/articles", label: "Articles", icon: "article" },
       { href: "/admin/customers", label: "Happy customers", icon: "sparkle" },
       { href: "/admin/themes", label: "Seasonal themes", icon: "sparkle" },

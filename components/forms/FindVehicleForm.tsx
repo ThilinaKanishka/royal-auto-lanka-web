@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { submitFindVehicle } from "@/app/actions/forms";
 import { FUELS, formatNumber } from "@/lib/vehicles";
@@ -16,6 +16,16 @@ export default function FindVehicleForm({ brands, models }: { brands: string[]; 
   const tv = useTranslations("vehicle");
   const locale = useLocale();
   const [brand, setBrand] = useState("");
+  const modelRef = useRef<HTMLInputElement>(null);
+  // ?brand=Toyota&model=Vitz (e.g. from the Vehicle Assistant) fills the form, read after hydration
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const b = params.get("brand")?.trim().slice(0, 60);
+    const m = params.get("model")?.trim().slice(0, 60);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- initial state comes from the URL
+    if (b) setBrand(b);
+    if (m && modelRef.current && !modelRef.current.value) modelRef.current.value = m;
+  }, []);
   const { state, pending, errors, formProps, sent } = usePublicForm(submitFindVehicle);
   const thisYear = new Date().getFullYear();
 
@@ -53,7 +63,7 @@ export default function FindVehicleForm({ brands, models }: { brands: string[]; 
           </datalist>
         </FormField>
         <FormField label={t("model")} htmlFor="fv-model" optional error={errors.model}>
-          <input id="fv-model" name="model" list="fv-models" autoComplete="off" placeholder="Vezel" {...field(errors.model)} />
+          <input ref={modelRef} id="fv-model" name="model" list="fv-models" autoComplete="off" placeholder="Vezel" {...field(errors.model)} />
           <datalist id="fv-models">
             {modelOptions.map((m) => (
               <option key={m} value={m} />
