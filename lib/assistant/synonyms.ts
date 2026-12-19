@@ -37,6 +37,8 @@ export const INTENTS = [
   "price",
   "chassis_year",
   "stock",
+  "inventory",
+  "brand_new",
   "overview",
   "faq_hours",
   "faq_location",
@@ -201,7 +203,7 @@ export const INTENT_WORDS: Record<Intent, WordList> = {
     words: [
       "price", "prices", "prise", "cost", "value", "market price", "market value", "rate", "lakhs", "lakh",
       "million", "millions", "budget", "worth",
-      "gana", "ganan", "ganana", "gaana", "milak", "milay", "mila", "kochchara", "gana kiyada", "ganan kiyada", "price eka",
+      "gana", "ganan", "ganana", "gaana", "lakshe", "laksha", "lakshaya", "milak", "milay", "mila", "kochchara", "gana kiyada", "ganan kiyada", "price eka",
       "vilai",
       "මිල", "ගණන", "වටිනාකම", "ලක්ෂ", "මිලියන",
       "விலை", "மதிப்பு", "லட்சம்",
@@ -226,7 +228,41 @@ export const INTENT_WORDS: Record<Intent, WordList> = {
       "තියෙනවද", "තියනවද", "තිබේද", "ඇත්ද", "විකිණීමට", "ස්ටොක්", "ගන්න පුළුවන්ද",
       "இருக்கிறதா", "இருக்கா", "கிடைக்குமா", "விற்பனைக்கு", "ஸ்டாக்",
     ],
-    weak: ["buy", "any", "got", "ganna", "showroom"],
+    weak: ["buy", "any", "got", "ganna", "gann", "ganna puluwan", "showroom"],
+  },
+  // "What vehicles do you have?" (no model named). Filters in the question
+  // (brand, car/SUV/van, hybrid, budget, year) are read from INVENTORY_WORDS below.
+  inventory: {
+    words: [
+      "what vehicles", "what cars", "which vehicles", "which cars", "what vehicles do you have", "what cars do you have",
+      "what do you have", "what have you got", "available cars", "available vehicles", "cars available", "vehicles available",
+      "vehicles for sale", "cars for sale", "your stock", "current stock", "stock list", "all vehicles", "all cars",
+      "your vehicles", "your cars", "show me cars", "show me vehicles", "list of vehicles", "list of cars",
+      // Singlish
+      "thiyena wahana", "thiyena wahna", "thiyna wahana", "thiyna wahna", "thiyena vahana", "thiyena cars", "thiyena car",
+      "thiyena kar", "tiyena wahana", "wahana monawada", "wahana mokada", "monawada thiyenne", "mokada thiyenne",
+      "mokakda thiyenne", "monawada thiyena", "monwda thiyena", "mokada thiyena", "stock eke thiyena", "stock eke monawada",
+      "stock eke mokada", "wikunanna thiyena", "wikunanna thiyena wahana", "wikunanna thiyenne",
+      // Tanglish
+      "enna vehicles irukku", "enna car irukku", "enna cars irukku", "enna vaganam",
+      // Sinhala
+      "තියෙන වාහන", "තියන වාහන", "විකුණන්න තියෙන", "විකිණීමට ඇති", "වාහන මොනවද", "මොනවද තියෙන්නේ", "මොකද තියෙන්නේ",
+      "මොනවද තියෙන", "ඇති වාහන", "තියෙන කාර්",
+      // Tamil
+      "என்ன வாகனங்கள்", "என்ன வாகனம்", "வாகனங்கள் உள்ளன", "என்ன கார்கள்", "கார்கள் உள்ளன", "விற்பனைக்கு உள்ள", "என்ன வண்டி",
+    ],
+  },
+  // Brand new or unregistered vehicles: we sell only quality used vehicles
+  brand_new: {
+    words: [
+      "brand new", "brandnew", "unregistered", "unregister", "un registered", "non registered", "not registered", "unreg",
+      "zero mileage", "zero km", "0km", "0 km", "showroom new",
+      "aluthma", "aluthma wahana", "aluth wahana", "aluth wahna", "aluth car", "brand new ekak", "register nokarapu",
+      "register karapu nathi",
+      "brand new vandi", "puthu vandi",
+      "අලුත්ම", "බ්‍රෑන්ඩ් නිව්", "බ්‍රෑන්ඩ් නිව", "ලියාපදිංචි නොකළ", "රෙජිස්ටර් නොකළ", "අලුත් වාහන", "අලුත් කාර්",
+      "புத்தம் புதிய", "பிராண்ட் நியூ", "பதிவு செய்யப்படாத", "புதிய வாகனம்", "புதிய வாகனங்கள்", "புதிய கார்",
+    ],
   },
   overview: {
     words: ["specs", "spec", "specification", "specifications", "details", "info", "information", "about", "review", "features"],
@@ -235,7 +271,7 @@ export const INTENT_WORDS: Record<Intent, WordList> = {
     words: [
       "open", "opening", "opening hours", "hours", "open today", "closing", "close", "closed", "working hours", "business hours",
       "timing", "what time", "sunday", "poya",
-      "kiyatada", "kiyata da", "arinne", "wahanne", "open da", "welawa",
+      "kiyatada", "kiyata da", "arinne", "wahanne", "open da", "welawa", "kochchara welawata", "kochchara welawada", "welawata",
       "විවෘත", "වේලාව", "වසන", "අරින්නේ", "වහන්නේ", "කීයටද",
       "திறக்கும்", "நேரம்", "மூடும்", "திறந்திருக்கும்",
     ],
@@ -402,7 +438,16 @@ export const SINGLISH_MARKERS = new Set([
   "yanne", "yanawa", "yanawada", "wenasa", "wenas", "ewa", "meka", "wage", "ayubowan", "isthuthi", "sthuthi", "kiyatada",
   "arinne", "wahanne", "awurudda", "auruddha", "hadapu", "kiyadenekta", "innawada", "kumana", "litareta", "litreta",
   "thel", "palala", "dige", "bara", "pata", "kalaya", "welawa", "karanna", "kiyanna", "dan", "dang", "hari",
+  // everyday Singlish (also keeps these words from being read as other words with a spelling mistake,
+  // e.g. "gann" is "ganna" (buy), not "gana" (price); "wahana" is not "wahanne" (closing time))
+  "monwda", "monawda", "monawa", "thiyena", "thiyna", "tiyena", "tiyenawa", "thiyenawa", "thiyanawa", "thiyana", "gawa",
+  "langa", "laga", "gann", "gan", "wahana", "wahna", "vahana", "wahanaya", "wahanayak", "wahan", "kar", "karr", "kochchara",
+  "kochara", "lakshe", "laksha", "lakshaya", "ekata", "oyalage", "aluth", "aluthma", "adu", "wadi", "wage", "witharai",
+  "pamana", "athule", "passe", "kalin", "machan", "machang", "aiya", "ayya", "bn", "bung", "malli", "akke",
 ]);
+
+/** Friendly words ("machan", "aiya", "bn") that are skipped when looking for what was asked. */
+export const FRIENDLY_WORDS = new Set(["machan", "machang", "machn", "aiya", "ayya", "aiye", "bn", "bung", "bro", "malli", "akke", "nangi", "sir", "madam"]);
 
 /** Tamil in English letters. */
 export const TANGLISH_MARKERS = new Set([
@@ -414,7 +459,7 @@ export const TANGLISH_MARKERS = new Set([
 export const ENGLISH_MARKERS = new Set([
   "what", "whats", "is", "the", "how", "does", "do", "have", "has", "which", "where", "when", "can", "you", "your", "are",
   "much", "many", "of", "for", "with", "and", "tell", "me", "show", "please", "about", "it", "there", "i", "my", "want",
-  "need", "price", "compare", "between", "size", "open", "available",
+  "need", "price", "compare", "between", "size", "open", "available", "cars", "vehicles", "under", "below", "sale",
 ]);
 
 /** Words that never name a model (they are skipped when looking for a model name). */
@@ -426,8 +471,62 @@ export const STOP_WORDS = new Set([
   "per", "km", "l", "car", "cars", "vehicle", "vehicles", "model", "models", "grade", "grades", "version", "new", "old",
   "used", "year", "years", "type", "get", "give", "need", "like", "know", "than", "more", "less", "best", "good", "also",
   "what", "with", "will", "would", "should", "could", "from", "into", "only", "just", "then", "them", "they", "their",
-  "here", "now", "today", "brand", "make", "car's", "its", "both", "all", "between",
+  "here", "now", "today", "brand", "make", "car's", "its", "both", "all", "between", "kar", "suv", "van", "vans", "jeep",
+  "hybrid", "lakhs", "lakh", "million", "sir", "bro", "nangi", "madam", "machn", "aiye",
 ]);
+
+/**
+ * "What vehicles do you have?": the words that make a question a stock
+ * question when no model is named, and the filters read from it. Latin
+ * entries are whole words or phrases; Sinhala and Tamil entries are found
+ * anywhere in the question.
+ */
+export const INVENTORY_WORDS = {
+  /** a word for "vehicle" */
+  nouns: [
+    "wahana", "wahna", "vahana", "wahanaya", "wahanayak", "wahan", "vehicle", "vehicles", "vehicals", "vehical", "car", "cars",
+    "kar", "karr", "vaganam", "vahanam", "vandi", "motor car",
+    "වාහන", "කාර්", "කාරය", "வாகன", "கார்", "வண்டி",
+  ],
+  /** "what", "have", "available", "can I buy" */
+  asks: [
+    "what", "which", "have", "got", "available", "stock", "sale", "show", "list", "any", "buy", "sell",
+    "monawada", "monwda", "monawda", "mokada", "mokakda", "mokadda", "mona", "monada", "thiyenawada", "thiyena", "thiyna",
+    "tiyena", "tiyenawa", "thiyenawa", "thiyenne", "tiyenne", "thiyanawa", "thiyana", "thiyeda", "gawa", "langa", "laga",
+    "ganna", "gann", "ganna puluwan", "innawa", "innawada", "wikunanna", "irukku", "irukka", "enna", "ullathu", "kidaikkum",
+    "මොනවද", "මොකද", "තියෙන", "තියන", "ඇති", "ළඟ", "ගාව", "ගන්න", "විකිණීමට", "විකුණන්න",
+    "என்ன", "உள்ளன", "உள்ள", "இருக்கு", "இருக்கிற", "கிடைக்கும்", "விற்பனைக்கு", "எந்த",
+  ],
+  body: {
+    car: ["car", "cars", "kar", "karr", "sedan", "sedans", "saloon", "hatchback", "hatchbacks", "hatch", "කාර්", "සෙඩාන්", "கார்"],
+    suv: ["suv", "suvs", "jeep", "jeeps", "crossover", "4x4 jeep", "ජීප්", "එස්යූවී", "எஸ்யூவி", "ஜீப்"],
+    van: ["van", "vans", "minivan", "minivans", "mpv", "family van", "වෑන්", "வேன்"],
+    pickup: ["pickup", "pick up", "pickups", "cab", "double cab", "single cab", "පිකප්", "කැබ්", "பிக்கப்"],
+  },
+  fuel: {
+    hybrid: ["hybrid", "hybrids", "hybird", "haibrid", "hybrid cars", "හයිබ්‍රිඩ්", "හයිබ්රිඩ්", "ஹைப்ரிட்"],
+    electric: ["electric", "ev", "evs", "electric car", "electric cars", "විදුලි", "ඉලෙක්ට්‍රික්", "மின்சார", "எலக்ட்ரிக்"],
+    diesel: ["diesel", "disel", "deisel", "ඩීසල්", "டீசல்"],
+    petrol: ["petrol", "gasoline", "පෙට්‍රල්", "பெட்ரோல்"],
+  },
+  /** money units: the number before or after is in lakhs, millions or crores */
+  lakh: ["lakh", "lakhs", "lak", "laks", "lac", "lacs", "lakshe", "laksha", "lakshaya", "lks", "lk", "ලක්ෂ", "லட்ச", "லட்சம்"],
+  million: ["million", "millions", "milion", "mn", "mil", "මිලියන", "மில்லியன்"],
+  crore: ["crore", "crores", "kodi", "koti", "kotiya", "කෝටි", "கோடி"],
+  rupees: ["rs", "rupees", "rupee", "lkr", "රු", "රුපියල්", "ரூ", "ரூபாய்"],
+  /** budget or year direction */
+  max: [
+    "under", "below", "less", "less than", "within", "max", "maximum", "upto", "up to", "budget", "cheaper", "adu", "aduwen",
+    "athule", "yatathe", "ta adu", "kulla", "අඩු", "ඇතුළත", "යටතේ", "අඩුවෙන්", "குறைவான", "குறைவு", "க்குள்", "கீழ்",
+  ],
+  min: ["over", "above", "more than", "minimum", "min", "plus", "wadi", "ta wadi", "uda", "වැඩි", "மேல்", "அதிகம்"],
+  around: ["around", "about", "approximately", "approx", "roughly", "near", "wage", "witharai", "pamana", "වගේ", "පමණ", "විතර", "சுமார்", "அளவில்", "கிட்ட"],
+  after: [
+    "after", "newer", "later", "onwards", "onward", "upwards", "plus", "above", "or newer", "passe", "passata", "ta passe",
+    "wadi", "පස්සේ", "පසු", "වැඩි", "பிறகு", "மேல்", "பின்",
+  ],
+  before: ["before", "older", "below", "kalin", "ta kalin", "කලින්", "පෙර", "முன்", "முந்தைய"],
+} as const;
 
 /** Example questions shown when nothing matched (per language). */
 export const EXAMPLE_QUESTIONS: Record<"en" | "si" | "ta", string[]> = {

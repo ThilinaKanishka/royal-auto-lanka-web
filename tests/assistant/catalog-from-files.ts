@@ -22,6 +22,7 @@ type Json = {
     localName?: string;
     productionStart?: number;
     productionEnd?: number;
+    bodyType?: string;
     features?: { key: string; label: { en: string; si?: string; ta?: string } }[];
     grades?: { name: string }[];
   }[];
@@ -47,6 +48,7 @@ export function catalogFromFiles(dir = join(process.cwd(), "data", "vehicle-spec
           localName: g.localName ?? null,
           start: g.productionStart ?? null,
           end: g.productionEnd ?? null,
+          bodyType: g.bodyType ?? null,
           grades: (g.grades ?? []).map((gr) => ({ slug: slugify(gr.name), name: gr.name })),
         };
       })
