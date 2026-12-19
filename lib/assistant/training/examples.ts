@@ -496,6 +496,8 @@ add("faq_hours", "ta", [
   ["எப்போது திறந்திருக்கும்", {}],
   ["ஞாயிற்றுக்கிழமை திறந்திருக்குமா", {}],
   ["மூடும் நேரம்", {}],
+  ["எத்தனை மணிக்கு திறக்கும்", {}],
+  ["கடை எப்போது மூடும்", {}],
 ]);
 
 // --- Location ---------------------------------------------------------------
@@ -508,6 +510,9 @@ add("faq_location", "en", [
   ["google map link", {}],
   ["which city are you in", {}],
   ["how to find you", {}],
+  ["how can i reach your place", {}],
+  ["route to the showroom", {}],
+  ["where is your yard", {}],
 ]);
 add("faq_location", "singlish", [
   ["showroom eka koheda", {}],
@@ -568,6 +573,8 @@ add("faq_sell", "en", [
   ["trade in my old car", {}],
   ["what will you pay for my car", {}],
   ["exchange my vehicle", {}],
+  ["do you buy old vehicles", {}],
+  ["will you take my car", {}],
 ]);
 add("faq_sell", "singlish", [
   ["mage wahanaya wikunanna puluwanda", {}],

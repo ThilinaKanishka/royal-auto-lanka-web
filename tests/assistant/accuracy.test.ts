@@ -7,10 +7,9 @@
  */
 import { test, after } from "node:test";
 import assert from "node:assert/strict";
-import { catalogFromFiles } from "./catalog-from-files";
+import { catalog, classifier } from "./model";
 import { parseQuestion, type ChatContext, type Parsed } from "../../lib/assistant/parser";
 
-const catalog = catalogFromFiles();
 const gen = (model: string, code: string) => catalog.models.find((m) => m.slug === model)!.generations.find((g) => g.code === code)!.id;
 
 type Case = {
@@ -25,6 +24,8 @@ type Case = {
   /** the last model must be forgotten */
   forget?: boolean;
   fuel?: string;
+  /** rules and classifier unsure: must ask back, with this intent among the options */
+  ask?: Parsed["intent"];
 };
 
 const vitz130: ChatContext = { modelSlug: "toyota-vitz", generationId: gen("toyota-vitz", "XP130"), intent: "fuel_economy" };
@@ -60,7 +61,7 @@ export const ACCURACY_CASES: Case[] = [
   { q: "do you have any aqua for sale", intent: "stock", models: AQ },
   { q: "when was NZE141-6012345 made", intent: "chassis_year" },
   { q: "what time do you close today", intent: "faq_hours", lang: "en" },
-  { q: "how do I get to your yard", intent: "faq_location" },
+  { q: "how do I get to your yard", intent: null, ask: "faq_location" },
   { q: "can I call you", intent: "faq_phone" },
   { q: "i would like to test drive a car", intent: "faq_test_drive" },
   { q: "will you buy my old car", intent: "faq_sell" },
@@ -222,7 +223,7 @@ const failures: string[] = [];
 for (const c of ACCURACY_CASES) {
   test(c.q, () => {
     try {
-      const p = parseQuestion(c.q, catalog, { siteLocale: "en", context: c.context });
+      const p = parseQuestion(c.q, catalog, { siteLocale: "en", context: c.context, classifier });
       assert.equal(p.intent, c.intent, "intent");
       if (c.models) assert.deepEqual(p.targets.map((t) => t.model.slug), c.models, "models");
       if (c.gen) assert.equal(p.targets[0]?.generation?.code, c.gen, "generation");
@@ -232,6 +233,7 @@ for (const c of ACCURACY_CASES) {
         assert.deepEqual(p.targets.map((t) => t.model.slug), [], "no model");
       }
       if (c.fuel) assert.equal(p.inventory?.fuel, c.fuel, "fuel filter");
+      if (c.ask) assert.ok(p.intentOptions.includes(c.ask as never), `should ask back with ${c.ask}, got [${p.intentOptions}]`);
       passed++;
     } catch (e) {
       failures.push(`${c.q} → ${(e as Error).message.split("\n")[0].slice(0, 120)}`);

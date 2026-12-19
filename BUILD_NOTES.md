@@ -1123,3 +1123,37 @@ Progress:
     skipped it (the assistant tables did not exist in the local database).
     Renamed it to `20261218000006_vehicle_assistant.sql`. Run
     `supabase migration up` (or `npm run db:reset` locally) to create them.
+- [x] Step 2: intent classifier (`lib/assistant/classifier.ts`), no AI model.
+  - Normalises each word: lower case, friendly/filler words dropped (machan,
+    aiya, bn, pls…), chat spellings (u, ur, wat, tym, thx, no → number),
+    Singlish spelling (th/t, w/v, z/s, ph/f, double letters), Sinhala and Tamil
+    long/short vowels and similar letters made the same. Vehicle names,
+    chassis numbers and years are removed first by the parser (the same way
+    for training examples and visitors' questions).
+  - Features: character 3–5-grams of each word + whole words + word pairs,
+    TF-IDF, cosine similarity. Score = ½ best matching example + ½ the
+    intent's average.
+  - Trained from the examples table **plus the intent words of the synonyms
+    dictionary** (and intent words added in the admin). Without the
+    dictionary words, cross-validation was 55.8%; with them **85.0%**.
+  - Combined with the rules in `parseQuestion`: rules sure (the intent's own
+    word typed correctly, a chassis number, two vehicles, a feature, the stock
+    list) → rules. Otherwise the classifier, if its score ≥ 0.42 and it is
+    ≥ 0.06 ahead of the next intent. Otherwise the rules' guess if any;
+    otherwise, if the classifier has some idea (≥ 0.30), the assistant **asks
+    back with 2–3 options** ("What would you like to know? Our location /
+    Vehicles we have"); clicking one answers that question. A classifier answer
+    that is impossible (compare with one vehicle, chassis year without a
+    number) is not used.
+  - Trained at build time (`prebuild` runs `scripts/train-assistant.ts`: it
+    reports cross-validation accuracy and speed and stops the build below 75%
+    or above 50 ms per question), and on the server from the examples table,
+    retrained when the examples change (cache tag `assistant`). Speed: about
+    0.7 ms per question (worst 6 ms); training about 0.5 s once per server.
+  - The question log now also saves what was understood: model and
+    generation slugs, how (rules / classifier / context / ask) and confidence.
+  - Small rule fix: "size" alone is now a weak dimensions word, so "what size
+    tyres" is a tyre question.
+  - Tests: old 136/136, new **153/163 (93.9%)** (remaining misses are vehicle
+    names, step 3). `ASSISTANT_RULES_ONLY=1 npm run test:assistant` runs
+    without the classifier for comparison.

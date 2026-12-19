@@ -6,10 +6,9 @@
  */
 import { test, after } from "node:test";
 import assert from "node:assert/strict";
-import { catalogFromFiles } from "./catalog-from-files";
+import { catalog, classifier } from "./model";
 import { parseQuestion, type ChatContext, type InventoryQuery, type Parsed } from "../../lib/assistant/parser";
 
-const catalog = catalogFromFiles();
 const gen = (model: string, code: string) => catalog.models.find((m) => m.slug === model)!.generations.find((g) => g.code === code)!.id;
 
 type Case = {
@@ -170,7 +169,7 @@ const failures: string[] = [];
 for (const c of CASES) {
   test(c.q, () => {
     try {
-      const p = parseQuestion(c.q, catalog, { siteLocale: c.site ?? "en", context: c.context });
+      const p = parseQuestion(c.q, catalog, { siteLocale: c.site ?? "en", context: c.context, classifier });
       assert.equal(p.intent, c.intent, "intent");
       if (c.models) assert.deepEqual(p.targets.map((t) => t.model.slug), c.models, "models");
       if (c.gen === "?") assert.equal(p.targets[0].generation, null, "should ask which generation");

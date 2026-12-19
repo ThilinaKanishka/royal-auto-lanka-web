@@ -527,6 +527,22 @@ export async function buildReply(p: Parsed, site: Lang, t: Translate, faqs: Assi
     return done();
   }
 
+  // Not sure what was asked: offer the likely question types ("Did you mean the price or the fuel economy?")
+  if (!p.intent && p.intentOptions.length) {
+    cards.push({
+      type: "options",
+      title: t("whichIntent"),
+      options: p.intentOptions.map((i) => ({
+        label: t(`intentName.${i}`),
+        text: p.text,
+        pick: { intent: i, ...(tg ? { modelSlug: tg.model.slug, generationId: tg.generation?.id } : {}) },
+      })),
+    });
+    result = "clarify";
+    if (tg) context = { modelSlug: tg.model.slug, generationId: tg.generation?.id };
+    return done();
+  }
+
   // Chassis number → Chassis Check
   if (p.intent === "chassis_year" && p.chassis) {
     const r = await lookupChassis(p.chassis.input);

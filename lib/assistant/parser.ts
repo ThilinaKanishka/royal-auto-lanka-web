@@ -22,10 +22,11 @@ import {
   type Intent,
 } from "./synonyms";
 import { readInventoryQuery, type InventoryQuery } from "./inventory";
+import { classify, trainClassifier, type IntentModel, type Ranked } from "./classifier";
 import { detectLanguage, fuzzyEqual, hasSinhala, hasTamil, normalize, squash, tokenize, type Lang } from "./text";
 
 export { EXAMPLE_QUESTIONS };
-export type { Intent, InventoryQuery, Lang };
+export type { Intent, InventoryQuery, IntentModel, Lang };
 
 // ---------------------------------------------------------------------------
 // Catalog (what the parser knows about)
@@ -56,8 +57,11 @@ export type FaqKeywords = { id: string; keywords: string[] };
 
 /** What the chat remembers from the last answer (kept in the browser). */
 export type ChatContext = { modelSlug?: string; generationId?: string; gradeSlugs?: string[]; intent?: Intent; features?: string[] };
-/** A choice the visitor clicked after "Did you mean …?". */
-export type ChatPick = { modelSlug?: string; generationId?: string };
+/** A choice the visitor clicked after "Did you mean …?" (a model, a generation, or what they meant to ask). */
+export type ChatPick = { modelSlug?: string; generationId?: string; intent?: Intent };
+
+/** How the intent was found: rules, the classifier, the last answer (follow-up), asked back, or not at all. */
+export type UnderstoodBy = "rules" | "classifier" | "context" | "ask" | "none";
 
 export type Target = {
   model: CatModel;
@@ -95,6 +99,15 @@ export type Parsed = {
   usedContext: boolean;
   /** for the admin log: did the parser understand anything */
   understood: boolean;
+  /** rules and classifier both unsure: the likely intents to ask about ("Did you mean the price or the fuel economy?") */
+  intentOptions: Intent[];
+  understoodBy: UnderstoodBy;
+  /** how sure (0 to 1): 1 for clear rules, the classifier's score otherwise */
+  confidence: number;
+  /** the question's words without vehicle names, chassis numbers, years and friendly words (what the classifier reads) */
+  classifierTokens: string[];
+  /** the classifier's top intents, for the admin log and tests */
+  classifierRanked: Ranked[];
 };
 
 // ---------------------------------------------------------------------------
@@ -235,7 +248,7 @@ function getIndex(catalog: Catalog, extra: ExtraWord[]): Index {
 // Matching
 // ---------------------------------------------------------------------------
 
-type Hit = { kind: EntryKind; target: string; weight: number; strength: number; pos: number; len: number; fuzzy: boolean };
+type Hit = { kind: EntryKind; target: string; weight: number; strength: number; pos: number; len: number; fuzzy: boolean; text?: string };
 
 /** Exact phrase matches (longest first), then single words with small spelling mistakes. */
 function matchLatin(tokens: string[], used: boolean[], idx: Index): Hit[] {
@@ -291,7 +304,7 @@ function matchScript(norm: string, idx: Index): Hit[] {
     const at = rest.indexOf(e.text);
     if (at < 0) continue;
     rest = rest.slice(0, at) + " ".repeat(e.text.length) + rest.slice(at + e.text.length);
-    hits.push({ kind: e.kind, target: e.target, weight: e.weight, strength: e.strength, pos: 1000 + at, len: 0, fuzzy: false });
+    hits.push({ kind: e.kind, target: e.target, weight: e.weight, strength: e.strength, pos: 1000 + at, len: 0, fuzzy: false, text: e.text });
   }
   return hits;
 }
@@ -396,7 +409,16 @@ export type ParseOptions = {
   pick?: ChatPick | null;
   extraWords?: ExtraWord[];
   faqs?: FaqKeywords[];
+  /** the trained intent classifier (see buildIntentModel); without it only the rules are used */
+  classifier?: IntentModel | null;
 };
+
+/** Classifier thresholds: sure enough to answer, and enough to ask back with options. */
+export const CLASSIFIER_SURE = 0.42;
+export const CLASSIFIER_MARGIN = 0.06;
+export const CLASSIFIER_ASK = 0.3;
+/** General questions (no vehicle needed). */
+const GENERAL: readonly Intent[] = [...FAQ_INTENTS, "greeting", "thanks", "brand_new"];
 
 export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions = {}): Parsed {
   const raw = String(text ?? "").slice(0, 300);
@@ -426,6 +448,7 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
   const nameUsed = [...used]; // tokens that name the vehicle (not intent words): grades are looked for in the rest
   const hits = [...matchLatin(tokens, used, idx), ...matchScript(norm, idx)];
   const codeHits = matchCodes(tokens, used, idx);
+  const scriptNames = hits.filter((h) => (h.kind === "model" || h.kind === "brand") && h.text).map((h) => h.text!);
   for (const h of [...hits.filter((x) => x.kind === "model" || x.kind === "brand"), ...codeHits])
     for (let k = 0; k < h.len; k++) nameUsed[h.pos + k] = true;
 
@@ -619,6 +642,77 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
   else if (scores.has("thanks")) intent = "thanks";
   else if (faqId) intent = "faq";
 
+  // --- How sure are the rules? Otherwise ask the classifier -----------------
+  // Sure: a chassis number, two vehicles to compare, a feature, the stock list,
+  // an admin FAQ, or the intent's own word typed correctly. Not sure: only a
+  // misspelt or weak word, or no intent word at all (a vehicle name alone).
+  const exact = new Map<Intent, number>();
+  for (const h of hits) if (h.kind === "intent" && !h.fuzzy && h.weight >= 1) exact.set(h.target as Intent, (exact.get(h.target as Intent) ?? 0) + h.weight);
+  const structural =
+    intent === "chassis_year" || intent === "inventory" || intent === "feature" || intent === "faq" || (intent === "compare" && targets.length >= 2);
+  const rulesSure = Boolean(intent && (structural || (exact.get(intent as Intent) ?? 0) >= 1));
+  const softList = intent === "inventory" && !exact.has("inventory") && !exact.has("stock") && !budget && filterKinds < 2;
+  const classifierTokens = tokens.filter((t, i) => !nameUsed[i] && !scriptNames.some((n) => t.includes(n) || n.includes(t)));
+  let understoodBy: UnderstoodBy = intent ? "rules" : "none";
+  let confidence = rulesSure ? 1 : 0;
+  let intentOptions: Intent[] = [];
+  let classifierRanked: Ranked[] = [];
+
+  // What the classifier may say here: some intents need something the rules find
+  const allowed = (i: Intent): Intent | null => {
+    if (i === "chassis_year") return chassis ? i : null;
+    if (i === "feature") return features.length ? i : null;
+    if (i === "compare") return targets.length >= 2 ? i : targets.length ? "overview" : null; // "is the Vitz good?"
+    if (i === "stock" && !targets.length && !modelChoices.length && !brand) return "inventory";
+    if ((i === "inventory" || i === "brand_new") && (targets.length || modelChoices.length)) return "stock";
+    return i;
+  };
+
+  if (pick?.intent && (INTENT_WORDS as Record<string, unknown>)[pick.intent]) {
+    // the visitor clicked one of the options we asked about
+    intent = allowed(pick.intent) ?? pick.intent;
+    confidence = 1;
+  } else if (softList && opts.classifier) {
+    // "what vehicles do you have" was guessed from words like "car" + "buy" / "what": a sure classifier can
+    // still say it is a general question ("will you buy my old car" = selling, "whare is your shoowroom")
+    const c = classify(opts.classifier, classifierTokens);
+    classifierRanked = c.ranked;
+    const top = c.ranked[0];
+    if (top && GENERAL.includes(top.intent) && top.score >= CLASSIFIER_SURE && c.margin >= CLASSIFIER_MARGIN) {
+      intent = top.intent;
+      understoodBy = "classifier";
+      confidence = top.score;
+    }
+  } else if (!rulesSure && opts.classifier) {
+    const c = classify(opts.classifier, classifierTokens);
+    classifierRanked = c.ranked;
+    const ranked = c.ranked
+      .map((r) => ({ ...r, intent: allowed(r.intent) }))
+      .filter((r): r is Ranked => r.intent !== null)
+      .filter((r, k, a) => a.findIndex((x) => x.intent === r.intent) === k);
+    // the classifier's first choice is not possible here (e.g. a chassis question without a number): not sure
+    const top = c.ranked[0] && allowed(c.ranked[0].intent) ? ranked[0] : undefined;
+    const margin = top ? top.score - (ranked[1]?.score ?? 0) : 0;
+    if (top && top.score >= CLASSIFIER_SURE && margin >= CLASSIFIER_MARGIN) {
+      intent = top.intent;
+      understoodBy = "classifier";
+      confidence = top.score;
+    } else if (intent) {
+      // the rules' guess stays (e.g. a vehicle name alone: its overview, or the last question's topic)
+      confidence = Math.max(top?.score ?? 0, 0.3);
+    } else if (top && top.score >= CLASSIFIER_ASK) {
+      const close = ranked.filter((r) => r.score >= Math.max(CLASSIFIER_ASK * 0.8, top.score - 0.12)).slice(0, 3);
+      if (close.length >= 2) {
+        intentOptions = close.map((r) => r.intent);
+        understoodBy = "ask";
+      } else {
+        intent = top.intent;
+        understoodBy = "classifier";
+      }
+      confidence = top.score;
+    }
+  }
+
   // Keep the features of the last answer when only the model changed ("and the Premio?")
   if (intent === "feature" && !features.length && ctx?.features?.length) features.push(...ctx.features);
   if (!features.length && intent === ctx?.intent && ctx?.features?.length && targets.length) {
@@ -641,11 +735,12 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
       targets.push(t);
       usedContext = true;
       if (!intent) intent = ctx.intent ?? "overview";
+      if (understoodBy === "none") understoodBy = "context";
       if (intent === "feature" && !features.length && ctx.features) features.push(...ctx.features);
     }
   }
 
-  const understood = Boolean(intent || targets.length || modelChoices.length);
+  const understood = Boolean(intent || targets.length || modelChoices.length || intentOptions.length);
   return {
     text: raw,
     lang,
@@ -663,5 +758,53 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
     inventory: intent === "inventory" || intent === "brand_new" ? inv : null,
     usedContext,
     understood,
+    intentOptions,
+    understoodBy: intent || intentOptions.length ? understoodBy : "none",
+    confidence: Math.round(confidence * 100) / 100,
+    classifierTokens,
+    classifierRanked,
   };
+}
+
+// ---------------------------------------------------------------------------
+// Training the classifier
+// ---------------------------------------------------------------------------
+
+/**
+ * Trains the intent classifier from example questions. Each example is read
+ * by the parser first, so vehicle names, chassis numbers and years are removed
+ * exactly as they are from a visitor's question.
+ */
+export function buildIntentModel(catalog: Catalog, examples: readonly { question: string; intent: string }[], extraWords: ExtraWord[] = []): IntentModel {
+  const valid = [...dictionaryExamples(extraWords), ...examples].filter((e) => e.intent in INTENT_WORDS);
+  // Reading an example takes about a millisecond: keep what was read, so retraining after an admin change is quick
+  const extraKey = extraWords.map((e) => `${e.kind}:${e.target}:${e.word}`).join("|");
+  let byExtra = tokenCache.get(catalog);
+  if (!byExtra) tokenCache.set(catalog, (byExtra = new Map()));
+  let seen = byExtra.get(extraKey);
+  if (!seen) {
+    if (byExtra.size > 4) byExtra.clear();
+    byExtra.set(extraKey, (seen = new Map()));
+  }
+  return trainClassifier(
+    valid.map((e) => {
+      let tokens = seen.get(e.question);
+      if (!tokens) seen.set(e.question, (tokens = parseQuestion(e.question, catalog, { extraWords }).classifierTokens));
+      return { intent: e.intent as Intent, tokens };
+    }),
+  );
+}
+
+const tokenCache = new WeakMap<Catalog, Map<string, Map<string, string[]>>>();
+
+/**
+ * The intent words of the synonyms dictionary (and intent words the admin
+ * added) as extra short examples: they give the classifier every language's
+ * words for each question type, even ones no example uses yet.
+ */
+export function dictionaryExamples(extraWords: ExtraWord[] = []): { question: string; intent: Intent }[] {
+  const out: { question: string; intent: Intent }[] = [];
+  for (const [intent, list] of Object.entries(INTENT_WORDS) as [Intent, { words: string[] }][]) for (const w of list.words) out.push({ question: w, intent });
+  for (const e of extraWords) if (e.kind === "intent" && e.target in INTENT_WORDS) out.push({ question: e.word, intent: e.target as Intent });
+  return out;
 }
