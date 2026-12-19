@@ -46,7 +46,7 @@ export async function askAssistant(input: AskInput): Promise<AssistantReply | { 
     const [catalog, words] = await Promise.all([getAssistantCatalog(), getAssistantWords()]);
     parsed = parseQuestion(text, catalog, { siteLocale: locale, context, pick, extraWords: words.extra, faqs: words.faqs });
     const t = (await getTranslations({ locale: parsed.lang, namespace: "assistant" })) as unknown as Translate;
-    const reply = await buildReply(parsed, locale, t, words.faqs);
+    const reply = await buildReply(parsed, locale, t, words.faqs, catalog);
     log(text, reply.lang, parsed, reply.result);
     return reply;
   } catch (e) {

@@ -1284,7 +1284,24 @@
     "nomatch": "Sorry, I couldn’t find an answer to that in our database. Try one of these, or ask us on WhatsApp.",
     "yearMismatch": "We don’t have a {name} made in {year}. These are the ones we have:",
     "whichGeneration": "Which {name} do you mean?",
-    "aboutModel": "About the {name}:"
+    "aboutModel": "About the {name}:",
+    "seeAll": "See all vehicles",
+    "inventoryAll": "Our vehicles for sale now ({count})",
+    "inventoryMatching": "{filters} — in our showroom now ({count})",
+    "inventoryNone": "We don’t have {filters} vehicles right now. Here is what we have:",
+    "inventoryEmpty": "We have no vehicles for sale right now. Tell us what you want and we’ll find one for you.",
+    "brandNew": "We sell only quality used vehicles — not brand new or unregistered ones. Here is what we have right now. Looking for something specific? Tap “Find me a vehicle” and we’ll find it for you.",
+    "body": {
+      "car": "Car",
+      "suv": "SUV",
+      "van": "Van",
+      "pickup": "Pickup / cab"
+    },
+    "filterUnder": "under {price}",
+    "filterOver": "over {price}",
+    "filterBetween": "{min} – {max}",
+    "filterYearFrom": "{year} or newer",
+    "filterYearTo": "{year} or older"
   },
   "inspection": {
     "badge": "Royal Certified",

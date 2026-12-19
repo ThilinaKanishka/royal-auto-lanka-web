@@ -14,15 +14,18 @@ import { getAllVehicles, rowToVehicle, type VehicleRow } from "@/lib/data/vehicl
 import { formatNumber } from "@/lib/vehicles";
 import { formatDate } from "@/lib/format";
 import { lookupChassis } from "@/app/actions/tools";
-import { EXAMPLE_QUESTIONS, type CatGeneration, type CatGrade, type Parsed, type Target } from "./parser";
+import { EXAMPLE_QUESTIONS, type CatGeneration, type CatGrade, type Catalog, type Parsed, type Target } from "./parser";
+import { askedBrand, filterInventory, readInventoryQuery, type InventoryQuery } from "./inventory";
 import { FAQ_INTENTS, type Intent } from "./synonyms";
 import type { Actions, AssistantReply, Card, ChatContext, Lang, ResultType, TickState } from "./types";
 
 export type Translate = (key: string, values?: Record<string, string | number>) => string;
 
-type Ctx = { p: Parsed; t: Translate; lang: Lang; site: Lang; faqs: AssistantFaq[] };
+type Ctx = { p: Parsed; t: Translate; lang: Lang; site: Lang; faqs: AssistantFaq[]; catalog: Catalog | null };
 
 const MAX_ROWS = 14;
+/** vehicles shown for "what vehicles do you have" */
+const MAX_STOCK = 6;
 
 // ---------------------------------------------------------------------------
 // Links
@@ -358,7 +361,76 @@ async function stockCards(c: Ctx): Promise<{ cards: Card[]; found: boolean; quer
   return finishStock(c, [], query);
 }
 
-function finishStock(c: Ctx, list: ReturnType<typeof rowToVehicle>[], query: string, latest = false) {
+type StockItem = ReturnType<typeof rowToVehicle>;
+
+const stockCard = (c: Ctx, title: string, list: StockItem[]): Card => ({
+  type: "stock",
+  title,
+  vehicles: list.map((v) => ({
+    href: path(c.site, `/inventory/${v.slug}`),
+    title: `${v.manufactureYear} ${v.brand} ${v.model}`,
+    price: `Rs. ${formatNumber(v.price)}`,
+    image: v.images[0] ?? null,
+    mileage: `${formatNumber(v.mileageKm)} km`,
+  })),
+});
+
+/** "Toyota · Hybrid · SUV · under Rs. 5,000,000 · 2018 or newer" */
+function describeFilters(c: Ctx, q: InventoryQuery, brand: string | null): string {
+  const rs = (n: number) => `Rs. ${formatNumber(n)}`;
+  const parts: string[] = [];
+  if (brand) parts.push(brand);
+  if (q.fuel) parts.push(c.t(`fuel.${q.fuel}`));
+  if (q.body) parts.push(c.t(`body.${q.body}`));
+  if (q.minPrice && q.maxPrice) parts.push(c.t("filterBetween", { min: rs(q.minPrice), max: rs(q.maxPrice) }));
+  else if (q.maxPrice) parts.push(c.t("filterUnder", { price: rs(q.maxPrice) }));
+  else if (q.minPrice) parts.push(c.t("filterOver", { price: rs(q.minPrice) }));
+  if (q.yearFrom && q.yearTo) parts.push(q.yearFrom === q.yearTo ? String(q.yearFrom) : `${q.yearFrom}–${q.yearTo}`);
+  else if (q.yearFrom) parts.push(c.t("filterYearFrom", { year: q.yearFrom }));
+  else if (q.yearTo) parts.push(c.t("filterYearTo", { year: q.yearTo }));
+  return parts.join(" · ");
+}
+
+/**
+ * "What vehicles do you have?": our available vehicles that match the filters
+ * in the question, newest arrivals first, with "See all vehicles". For "brand
+ * new" questions it first says we sell only quality used vehicles and offers
+ * "Find me a vehicle".
+ */
+async function inventoryCards(c: Ctx, brandNew: boolean): Promise<{ cards: Card[]; found: boolean; seeAll: string }> {
+  const q = c.p.inventory ?? readInventoryQuery(c.p.text, c.p.brand);
+  const stock = (await getAllVehicles()).filter((v) => !v.sold); // newest arrivals first
+  const brand = askedBrand(q, stock);
+  const list = filterInventory(stock, q, c.catalog);
+  const filters = describeFilters(c, q, brand);
+  const seeAll = stockHref(c.site, brand ?? undefined);
+  const params = new URLSearchParams();
+  if (brand) params.set("brand", brand);
+  const findMe = { label: c.t("findMe"), href: path(c.site, `/find-a-vehicle${params.size ? `?${params}` : ""}`) };
+  const seeAllLink = { label: c.t("seeAll"), href: seeAll };
+  const cards: Card[] = [];
+  if (brandNew) cards.push({ type: "text", text: c.t("brandNew") });
+  if (list.length) {
+    const title = filters
+      ? c.t("inventoryMatching", { filters, count: list.length })
+      : c.t("inventoryAll", { count: list.length });
+    cards.push(stockCard(c, title, list.slice(0, MAX_STOCK)));
+    cards.push({ type: "links", links: brandNew ? [findMe, seeAllLink] : [seeAllLink] });
+    return { cards, found: true, seeAll };
+  }
+  if (!stock.length) {
+    cards.push({ type: "text", tone: "info", text: c.t("inventoryEmpty") });
+    cards.push({ type: "links", links: [findMe] });
+    return { cards, found: false, seeAll };
+  }
+  // Nothing matches the filters: say so, and show what we do have
+  cards.push({ type: "text", tone: "info", text: c.t("inventoryNone", { filters }) });
+  cards.push(stockCard(c, c.t("inventoryAll", { count: stock.length }), stock.slice(0, MAX_STOCK)));
+  cards.push({ type: "links", links: [findMe, seeAllLink] });
+  return { cards, found: false, seeAll: stockHref(c.site) };
+}
+
+function finishStock(c: Ctx, list: StockItem[], query: string, latest = false) {
   if (!list.length) {
     const tg = c.p.targets[0];
     const params = new URLSearchParams();
@@ -378,19 +450,7 @@ function finishStock(c: Ctx, list: ReturnType<typeof rowToVehicle>[], query: str
   return {
     found: true,
     query,
-    cards: [
-      {
-        type: "stock",
-        title: latest ? c.t("latestArrivals") : c.t("inStock", { name: query }),
-        vehicles: list.map((v) => ({
-          href: path(c.site, `/inventory/${v.slug}`),
-          title: `${v.manufactureYear} ${v.brand} ${v.model}`,
-          price: `Rs. ${formatNumber(v.price)}`,
-          image: v.images[0] ?? null,
-          mileage: `${formatNumber(v.mileageKm)} km`,
-        })),
-      } as Card,
-    ],
+    cards: [stockCard(c, latest ? c.t("latestArrivals") : c.t("inStock", { name: query }), list)],
   };
 }
 
@@ -436,8 +496,8 @@ function faqCards(c: Ctx, intent: Intent | "faq"): Card[] {
 // Main
 // ---------------------------------------------------------------------------
 
-export async function buildReply(p: Parsed, site: Lang, t: Translate, faqs: AssistantFaq[]): Promise<AssistantReply> {
-  const c: Ctx = { p, t, lang: p.lang, site, faqs };
+export async function buildReply(p: Parsed, site: Lang, t: Translate, faqs: AssistantFaq[], catalog: Catalog | null = null): Promise<AssistantReply> {
+  const c: Ctx = { p, t, lang: p.lang, site, faqs, catalog };
   const cards: Card[] = [];
   let result: ResultType = "answer";
   let context: ChatContext | null = null;
@@ -500,6 +560,15 @@ export async function buildReply(p: Parsed, site: Lang, t: Translate, faqs: Assi
       if (tg?.generation) context = { modelSlug: tg.model.slug, generationId: tg.generation.id };
       return done();
     }
+  }
+
+  // "What vehicles do you have?" / "brand new" (the last model is forgotten: context stays null)
+  if (p.intent === "inventory" || p.intent === "brand_new") {
+    const s = await inventoryCards(c, p.intent === "brand_new");
+    cards.push(...s.cards);
+    actions.stock = s.seeAll;
+    result = s.found ? "stock" : "nostock";
+    return done();
   }
 
   // "Did you mean …?" between models

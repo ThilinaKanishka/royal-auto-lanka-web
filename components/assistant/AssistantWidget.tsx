@@ -108,7 +108,8 @@ export default function AssistantWidget() {
           return;
         }
         setMessages((m) => [...m, { id: nextId.current++, role: "bot", reply }]);
-        if (reply.context) setContext(reply.context);
+        // A general answer (stock, opening hours, location…) has no context: forget the last model
+        setContext(reply.context ?? null);
       });
     },
     [context, locale, pending],

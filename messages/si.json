@@ -1284,7 +1284,24 @@
     "nomatch": "සමාවන්න, අපගේ දත්ත ගබඩාවේ ඊට පිළිතුරක් සොයාගත නොහැකි විය. මේවායින් එකක් අසා බලන්න, නැතහොත් WhatsApp හරහා අසන්න.",
     "yearMismatch": "{year} දී නිෂ්පාදිත {name} අප සතුව නැත. අප සතු ඒවා මෙන්න:",
     "whichGeneration": "ඔබ අදහස් කරන්නේ කුමන {name} ද?",
-    "aboutModel": "{name} ගැන:"
+    "aboutModel": "{name} ගැන:",
+    "seeAll": "සියලු වාහන බලන්න",
+    "inventoryAll": "දැන් විකිණීමට ඇති අපගේ වාහන ({count})",
+    "inventoryMatching": "{filters} — දැන් අපගේ ෂෝරූමයේ ({count})",
+    "inventoryNone": "දැනට අප සතුව {filters} වාහන නැත. දැන් අප සතු වාහන මෙන්න:",
+    "inventoryEmpty": "දැනට විකිණීමට වාහන නැත. ඔබට අවශ්‍ය වාහනය කියන්න, අපි සොයා දෙන්නෙමු.",
+    "brandNew": "අපි විකුණන්නේ ගුණාත්මක භාවිත කළ (used) වාහන පමණි — අලුත්ම (brand new) හෝ ලියාපදිංචි නොකළ වාහන නොවේ. දැන් අප සතු වාහන මෙන්න. විශේෂ වාහනයක් අවශ්‍ය නම් “මට වාහනයක් සොයා දෙන්න” ඔබන්න, අපි සොයා දෙන්නෙමු.",
+    "body": {
+      "car": "කාර්",
+      "suv": "SUV / ජීප්",
+      "van": "වෑන්",
+      "pickup": "පිකප් / කැබ්"
+    },
+    "filterUnder": "{price} ට අඩු",
+    "filterOver": "{price} ට වැඩි",
+    "filterBetween": "{min} – {max}",
+    "filterYearFrom": "{year} හෝ ඊට අලුත්",
+    "filterYearTo": "{year} හෝ ඊට පැරණි"
   },
   "inspection": {
     "badge": "Royal Certified",

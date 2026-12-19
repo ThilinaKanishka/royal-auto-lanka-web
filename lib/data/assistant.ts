@@ -50,6 +50,7 @@ export const getAssistantCatalog = unstable_cache(
               localName: g.localName,
               start: g.start,
               end: g.end,
+              bodyType: g.bodyType,
               grades: byGen.get(g.id) ?? [],
             }))
             .filter((g) => g.grades.length),

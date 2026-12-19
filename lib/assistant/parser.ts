@@ -12,6 +12,7 @@ import {
   FAQ_INTENTS,
   FEATURE_GROUPS,
   FEATURE_WORDS,
+  FRIENDLY_WORDS,
   INTENT_WORDS,
   MODEL_WORDS,
   POPULAR_MODELS,
@@ -20,10 +21,11 @@ import {
   WHICH_GRADES_WORDS,
   type Intent,
 } from "./synonyms";
+import { readInventoryQuery, type InventoryQuery } from "./inventory";
 import { detectLanguage, fuzzyEqual, hasSinhala, hasTamil, normalize, squash, tokenize, type Lang } from "./text";
 
 export { EXAMPLE_QUESTIONS };
-export type { Intent, Lang };
+export type { Intent, InventoryQuery, Lang };
 
 // ---------------------------------------------------------------------------
 // Catalog (what the parser knows about)
@@ -38,6 +40,8 @@ export type CatGeneration = {
   localName: string | null;
   start: number | null;
   end: number | null;
+  /** sedan, hatchback, suv, van ... (from the spec data), used to filter our stock by body type */
+  bodyType?: string | null;
   grades: CatGrade[];
 };
 /** `generations` newest first. */
@@ -86,6 +90,8 @@ export type Parsed = {
   cc: string | null;
   chassis: { code: string; serial: string; input: string } | null;
   faqId: string | null;
+  /** "what vehicles do you have" / "brand new": the filters in the question */
+  inventory: InventoryQuery | null;
   usedContext: boolean;
   /** for the admin log: did the parser understand anything */
   understood: boolean;
@@ -397,7 +403,8 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
   const idx = getIndex(catalog, opts.extraWords ?? []);
   const norm = normalize(raw);
   const tokens = tokenize(norm);
-  const used = tokens.map(() => false);
+  // "machan", "aiya", "bn" are skipped when matching (they still show the question is Singlish)
+  const used = tokens.map((t) => FRIENDLY_WORDS.has(t));
   const { lang, singlish } = detectLanguage(norm, tokens, opts.siteLocale ?? "en");
   const upper = new Set((raw.normalize("NFKC").match(/(?<![A-Za-z])[A-Z](?![A-Za-z])/g) ?? []).map((s) => s.toLowerCase()));
 
@@ -575,7 +582,27 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
   const specTop = top(SPEC_INTENTS.filter((i) => i !== "overview"));
   const faqTop = top(FAQ_INTENTS);
 
+  // "What vehicles do you have?" / "brand new": only when no model is named
+  const noModel = !targets.length && !modelChoices.length && !chassis;
+  const inv = readInventoryQuery(raw, brand);
+  const stockAsked = scores.has("stock") || weak.has("stock");
+  const faqAsked = Boolean(faqTop && (scores.get(faqTop) ?? 0) >= 1);
+  const otherSpec = specTop && specTop !== "price" ? specTop : null; // "lakhs" is a budget here, not "the price of"
+  const budget = Boolean(inv.minPrice || inv.maxPrice);
+  const years = Boolean(inv.yearFrom || inv.yearTo);
+  const filterKinds = [inv.body, inv.fuel, budget, years, brand].filter(Boolean).length;
+  const asksForList =
+    noModel &&
+    (scores.has("inventory") ||
+      (!faqAsked &&
+        Boolean(inv.noun || inv.fuel || budget || brand) &&
+        (stockAsked || inv.asks || budget || years || filterKinds >= 2) &&
+        !(otherSpec && !stockAsked && !inv.asks && !budget)) ||
+      (!faqAsked && !otherSpec && stockAsked));
+
   if (chassis) intent = "chassis_year";
+  else if (noModel && scores.has("brand_new")) intent = "brand_new";
+  else if (asksForList) intent = "inventory";
   else if (scores.has("stock") && (targets.length || modelChoices.length || brand) && !features.length && !specTop)
     intent = "stock";
   else if (targets.length >= 2 || (targets.length === 1 && targets[0].grades.length >= 2 && scores.has("compare"))) intent = "compare";
@@ -599,9 +626,11 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
     intent = "feature";
   }
 
-  // Follow-up: no model named, use the last one ("what about the tyre size?", "and A18?")
+  // Follow-up: no model named, use the last one ("what about the tyre size?", "eke fuel kiyada?", "and A18?").
+  // Only for questions about a spec: a general question (stock, what vehicles do you have, opening hours,
+  // location, selling my car) forgets the last model.
   if (!targets.length && !modelChoices.length && ctx?.modelSlug && idx.models.has(ctx.modelSlug)) {
-    const needsModel = intent && (SPEC_INTENTS.includes(intent as Intent) || intent === "stock" || intent === "compare");
+    const needsModel = intent && SPEC_INTENTS.includes(intent as Intent);
     const ctxGen = ctx.generationId ? idx.gens.get(ctx.generationId)?.gen : undefined;
     const gm = ctxGen ? matchGrades(ctxGen, remaining, upper, cc) : null;
     if (needsModel || (!intent && gm?.exact.length) || (!intent && year)) {
@@ -631,6 +660,7 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
     cc,
     chassis,
     faqId: intent === "faq" ? faqId : null,
+    inventory: intent === "inventory" || intent === "brand_new" ? inv : null,
     usedContext,
     understood,
   };

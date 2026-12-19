@@ -28,6 +28,8 @@ const INTENT_LABEL: Record<Intent, string> = {
   price: "Price in Sri Lanka",
   chassis_year: "Manufacture year (chassis number)",
   stock: "In stock?",
+  inventory: "What vehicles do you have?",
+  brand_new: "Brand new / unregistered",
   overview: "Overview",
   faq_hours: "Opening hours",
   faq_location: "Location",
