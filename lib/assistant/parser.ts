@@ -23,6 +23,7 @@ import {
 } from "./synonyms";
 import { readInventoryQuery, type InventoryQuery } from "./inventory";
 import { classify, trainClassifier, type IntentModel, type Ranked } from "./classifier";
+import { buildNameIndex, findLatinName, findScriptName, NAME_SPELLINGS, type NameIndex } from "./names";
 import { detectLanguage, fuzzyEqual, hasSinhala, hasTamil, normalize, squash, tokenize, type Lang } from "./text";
 
 export { EXAMPLE_QUESTIONS };
@@ -128,6 +129,8 @@ type Index = {
   gens: Map<string, { model: CatModel; gen: CatGeneration }>;
   featureKeys: Set<string>;
   whichGrades: { latin: string[][]; script: string[] };
+  /** names with mistakes and in other scripts */
+  names: NameIndex;
 };
 
 const cache = new WeakMap<Catalog, Map<string, Index>>();
@@ -207,7 +210,20 @@ function buildIndex(catalog: Catalog, extra: ExtraWord[]): Index {
       }
     }
     for (const w of MODEL_WORDS[m.slug] ?? []) add("model", m.slug, w, 1, 2, true);
+    for (const w of NAME_SPELLINGS[m.slug] ?? []) add("model", m.slug, w, 1, 2, false);
   }
+  // Name index for close spellings: every name of a model (not those that are common words)
+  const nameList: [string, string][] = [];
+  for (const m of catalog.models) {
+    const name = normalize(m.name);
+    if (COMMON_WORD_MODELS.has(name)) continue;
+    nameList.push([m.slug, name], [m.slug, `${m.brand} ${m.name}`]);
+    const t = tokenize(name);
+    for (let i = 1; i < t.length; i++) if (nameSet.has(t.slice(0, i).join(" "))) nameList.push([m.slug, t.slice(i).join(" ")]);
+    for (const w of [...(MODEL_WORDS[m.slug] ?? []), ...(NAME_SPELLINGS[m.slug] ?? [])]) nameList.push([m.slug, normalize(w)]);
+    for (const g of m.generations) if (g.localName) nameList.push([m.slug, g.localName]);
+  }
+  for (const e of extra) if (e.kind === "model" && models.has(e.target)) nameList.push([e.target, normalize(e.word)]);
   for (const e of extra) {
     if (e.kind === "model" && models.has(e.target)) add("model", e.target, e.word, 1, 2, true);
     else if (e.kind === "feature") add("feature", e.target, e.word);
@@ -228,6 +244,7 @@ function buildIndex(catalog: Catalog, extra: ExtraWord[]): Index {
     gens,
     featureKeys,
     whichGrades: { latin: wg.filter((w) => !isScript(w)).map(tokenize), script: wg.filter(isScript) },
+    names: buildNameIndex(nameList.filter(([, n]) => !/\d/.test(n))),
   };
 }
 
@@ -280,7 +297,25 @@ function matchLatin(tokens: string[], used: boolean[], idx: Index): Hit[] {
     for (const e of best) hits.push({ kind: e.kind, target: e.target, weight: e.weight, strength: e.strength, pos: i, len: bestLen, fuzzy: false });
     i += bestLen - 1;
   }
-  // Pass 2: small spelling mistakes in single words
+  // Pass 2: names that sound alike or are very close ("alyon", "lief", "aksio", "land cruser"), longest phrase first
+  const free = (i: number) => !used[i] && !STOP_WORDS.has(tokens[i]) && /^[a-z][a-z-]*$/.test(tokens[i]);
+  for (const n of [3, 2, 1]) {
+    for (let i = 0; i + n <= tokens.length; i++) {
+      let ok = true;
+      for (let k = 0; k < n; k++) if (!free(i + k)) ok = false;
+      if (!ok) continue;
+      const phrase = tokens.slice(i, i + n).join(" ");
+      if (phrase.replace(/[\s-]/g, "").length < 4) continue;
+      // a misspelt question word ("tyer", "prise") is left for pass 3
+      if (n === 1 && idx.single.some((e) => e.kind === "intent" || e.kind === "feature" ? fuzzyEqual(phrase, e.tokens[0]) : false)) continue;
+      const found = findLatinName(idx.names, phrase, n === 1 ? 0.75 : 0.72);
+      if (!found.models.length || found.models.length > 3) continue;
+      for (let k = 0; k < n; k++) used[i + k] = true;
+      for (const m of found.models) hits.push({ kind: "model", target: m, weight: 1, strength: 2, pos: i, len: n, fuzzy: found.score < 1 });
+      i += n - 1;
+    }
+  }
+  // Pass 3: small spelling mistakes in single words
   for (let i = 0; i < tokens.length; i++) {
     const w = tokens[i];
     if (used[i] || w.length < 4 || STOP_WORDS.has(w) || /^\d/.test(w)) continue;
@@ -305,6 +340,14 @@ function matchScript(norm: string, idx: Index): Hit[] {
     if (at < 0) continue;
     rest = rest.slice(0, at) + " ".repeat(e.text.length) + rest.slice(at + e.text.length);
     hits.push({ kind: e.kind, target: e.target, weight: e.weight, strength: e.strength, pos: 1000 + at, len: 0, fuzzy: false, text: e.text });
+  }
+  // Names spelt another way ("ප්‍රියුස්", "ඇක්ෂියෝ", "ஆக்சியோ"): words left over
+  if (!hits.some((h) => h.kind === "model")) {
+    for (const m of rest.matchAll(/[\u0D80-\u0DFF\u0B80-\u0BFF\u200C\u200D]+/g)) {
+      const found = findScriptName(idx.names, m[0]);
+      if (!found.length || found.length > 3) continue;
+      for (const model of found) hits.push({ kind: "model", target: model, weight: 1, strength: 2, pos: 1000 + m.index!, len: 0, fuzzy: true, text: m[0] });
+    }
   }
   return hits;
 }
@@ -472,8 +515,20 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
   // Model slots: each place in the question that names a model (maybe several equally)
   type Slot = { pos: number; models: string[]; gens?: string[] };
   const slots: Slot[] = [];
+  // "land cruser" + "prado" next to each other: one Land Cruiser Prado, not two vehicles
+  const modelHits = hits.filter((x) => x.kind === "model" && x.pos < 1000);
+  const joinedHits = new Set<Hit>();
+  for (const a of modelHits) {
+    const b = modelHits.find((x) => x.pos === a.pos + a.len && x !== a && !joinedHits.has(x));
+    if (!b || joinedHits.has(a)) continue;
+    if (normalize(idx.models.get(b.target)!.name).startsWith(`${normalize(idx.models.get(a.target)!.name)} `)) {
+      b.pos = a.pos;
+      b.len += a.len;
+      joinedHits.add(a);
+    }
+  }
   const byPos = new Map<number, Hit[]>();
-  for (const h of hits.filter((x) => x.kind === "model")) byPos.set(h.pos, [...(byPos.get(h.pos) ?? []), h]);
+  for (const h of hits.filter((x) => x.kind === "model" && !joinedHits.has(x))) byPos.set(h.pos, [...(byPos.get(h.pos) ?? []), h]);
   for (const [pos, list] of byPos) {
     let models = [...new Set(list.map((h) => h.target))];
     if (brand) {
@@ -493,7 +548,10 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
   for (const c of codeHits) {
     let models = [...new Set(c.gens.map((g) => g.model))];
     if (brand) models = models.filter((s) => idx.models.get(s)?.brand === brand);
-    if (models.length) slots.push({ pos: c.pos, models, gens: c.gens.map((g) => g.gen) });
+    // a code shared by a popular model and a rare twin (KDH201: Hiace and Regius Ace) means the popular one
+    const pop = models.filter((s) => POPULAR_MODELS.includes(s));
+    if (models.length > 1 && pop.length === 1) models = pop;
+    if (models.length) slots.push({ pos: c.pos, models, gens: c.gens.filter((g) => models.includes(g.model)).map((g) => g.gen) });
   }
   slots.sort((a, b) => a.pos - b.pos);
 
@@ -697,8 +755,22 @@ export function parseQuestion(text: string, catalog: Catalog, opts: ParseOptions
       intent = top.intent;
       understoodBy = "classifier";
       confidence = top.score;
+    } else if (
+      intent &&
+      (scores.has(intent as Intent) || weak.has(intent as Intent)) &&
+      // when the classifier is almost as sure of the rules' guess, the rules break the tie ("ඇක්වා කීයද" = the price)
+      (ranked.find((r) => r.intent === intent)?.score ?? 0) < (top?.score ?? 0) - 0.05
+    ) {
+      // the rules guessed from a misspelt or weak word and the classifier is not sure either: ask
+      const others = ranked.filter((r) => r.intent !== intent && r.score >= CLASSIFIER_ASK * 0.8).slice(0, 2);
+      if (others.length) {
+        intentOptions = [intent as Intent, ...others.map((r) => r.intent)];
+        intent = null;
+        understoodBy = "ask";
+      }
+      confidence = Math.max(top?.score ?? 0, 0.3);
     } else if (intent) {
-      // the rules' guess stays (e.g. a vehicle name alone: its overview, or the last question's topic)
+      // the rules' guess stays: a vehicle name alone (its overview) or the last question's topic
       confidence = Math.max(top?.score ?? 0, 0.3);
     } else if (top && top.score >= CLASSIFIER_ASK) {
       const close = ranked.filter((r) => r.score >= Math.max(CLASSIFIER_ASK * 0.8, top.score - 0.12)).slice(0, 3);

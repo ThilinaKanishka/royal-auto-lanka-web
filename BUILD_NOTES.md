@@ -1157,3 +1157,28 @@ Progress:
   - Tests: old 136/136, new **153/163 (93.9%)** (remaining misses are vehicle
     names, step 3). `ASSISTANT_RULES_ONLY=1 npm run test:assistant` runs
     without the classifier for comparison.
+- [x] Step 3: vehicle name index (`lib/assistant/names.ts`), built from our
+  catalog: model names, brand + name, joined names, the second part of
+  names ("Prado"), local names, the admin's model words, and a list of other
+  spellings (`NAME_SPELLINGS`: common mistakes and Sinhala / Tamil spellings
+  of popular models; chassis and generation codes keep their own index).
+  - Latin: a sound-alike key (double letters, y/i, ie/ea/ee, x/ks, c/k/q,
+    z/s, w/v, ph/f, th/t are the same), then character-trigram similarity,
+    over 1–3 word phrases ("land cruser").
+  - Sinhala / Tamil: compared after evening out vowel lengths and similar
+    letters, with word endings allowed, then the same consonants
+    ("ප්‍රියුස්" = "ප්‍රියස්"), then trigram similarity.
+  - Two names next to each other where one continues the other are one
+    vehicle ("land cruser" + "prado" → Land Cruiser Prado, not a comparison).
+  - A chassis code shared by a popular model and a rare twin means the
+    popular one (KDH201 → Hiace, not Regius Ace).
+  - The year in the question still picks the generation.
+  - To test honestly, none of the misspellings in the accuracy tests are in
+    `NAME_SPELLINGS`: they are found by the fuzzy index.
+  - "spare", "parts", "service", "leasing", "loan", "insurance" never name a
+    vehicle (before: "spare parts" → Toyota Spade).
+  - Rules + classifier: when the rules guessed from a misspelt or weak word
+    and the classifier is not sure either, the assistant now asks back with
+    the options; a near tie is broken by the rules ("ඇක්වා කීයද" = price).
+  - Tests: old 136/136, new **163/163 (100%)**. With the classifier off
+    (`ASSISTANT_RULES_ONLY=1`): new 153/163, so the classifier adds 10.

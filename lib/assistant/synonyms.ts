@@ -466,6 +466,7 @@ export const ENGLISH_MARKERS = new Set([
 
 /** Words that never name a model (they are skipped when looking for a model name). */
 export const STOP_WORDS = new Set([
+  "spare", "parts", "service", "center", "centre", "leasing", "lease", "loan", "insurance",
   ...ENGLISH_MARKERS,
   ...SINGLISH_MARKERS,
   ...TANGLISH_MARKERS,
