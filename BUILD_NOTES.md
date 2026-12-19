@@ -1211,3 +1211,25 @@ Progress:
     (`20261218000006_vehicle_assistant`, `20261219000001_assistant_training`,
     `20261219000002_assistant_examples_seed`). Until then the assistant uses
     the built-in examples and logs without the new columns.
+- [x] Step 5: tests (`npm run test:assistant`, 317 tests).
+  - `tests/assistant/accuracy.test.ts`: 163 varied questions not in the
+    examples (other wordings, typos, Singlish, Sinhala, Tamil, follow-ups,
+    general questions after a vehicle question, one ask-back).
+  - `tests/assistant/classifier.test.ts`: asking back, a clicked option,
+    teaching (a correction makes it understand that question and similar
+    ones), names not learned as question words, speed (< 50 ms), spelling
+    keys, 10 more name spellings, ordinary words not taken as vehicles.
+
+### Pass rate before → after
+
+| Tests | Before | After |
+|---|---|---|
+| Old parser tests | 112/112 (100%) | 112/112 (100%) |
+| Old stock tests | 24/24 (100%) | 24/24 (100%) |
+| New accuracy questions | 142/163 (87.1%) | **163/163 (100%)** |
+| New accuracy, classifier off | — | 153/163 (93.9%) |
+| Classifier cross-validation (classifier alone) | — | 85.0% |
+
+The accuracy questions were written before the work started and only one
+expectation was changed afterwards ("how do I get to your yard" now expects
+the assistant to ask back with "Our location" first, as designed).
