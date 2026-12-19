@@ -1093,3 +1093,16 @@ Plan (files):
 `npm run test:assistant` runs 59 example questions (English, Singlish,
 Sinhala, Tamil, spelling mistakes, follow-ups) against the catalog built from
 `data/vehicle-specs/*.json`, and prints the pass rate. Last run: 59/59 (100%).
+
+## Assistant accuracy (branch fix/assistant-accuracy)
+
+Goal: a more accurate Vehicle Assistant using only our own data (no AI
+service, no API key, no downloaded model; everything runs on our server).
+
+Progress:
+
+- [x] Step 0: 163 new varied test questions (`tests/assistant/accuracy.test.ts`).
+  **Before** any change: old tests 136/136 (100%), new tests **142/163 (87.1%)**.
+  Misses were spelling mistakes in general questions ("sel my car", "thnx",
+  "ur adress pls"), misspelled model names ("alyon", "lief", "aksio"), other
+  Sinhala/Tamil spellings ("ප්‍රියුස්", "ஆக்சியோ") and "KDH 201".
