@@ -829,8 +829,9 @@ Notes for the next chat:
 - [x] Phase 3: "Which car suits me?" quiz (/tools/car-finder)
 - [x] Phase 4: 5-year cost of ownership calculator (/tools/ownership-cost)
 - [x] Phase 5: Happy customers gallery
-- [ ] Phase 6: Digital service book and reminders
-- [ ] Phase 7: Auto reels for social media
+- [x] Phase 6: Digital service book and reminders (**gap:** the buyer page
+  `/[locale]/service-book/[token]` was never built; see Phase 6 below)
+- [x] Phase 7: Auto reels for social media (branch feature/auto-reels)
 
 Rules for every phase: type check (`npx tsc --noEmit`; run `npx next typegen`
 first after adding a route), lint, commit, push, update this list.
@@ -838,7 +839,7 @@ first after adding a route), lint, commit, push, update this list.
 `scripts/research/check-plate-fields.mts` were fixed).
 
 **Apply the migrations** in `supabase/migrations/` (newest:
-`20261218000004_customer_stories.sql`) to the live database before
+`20261220000001_reel_music.sql`) to the live database before
 deploying this branch: the website now reads `vehicles.certified`, so pages
 that list vehicles fail until the migration has run. On 2026-12-18 the
 Supabase project address did not resolve (paused?), so nothing here has been
@@ -997,6 +998,74 @@ tried against the real database yet.
   service, not about a product page, so there is no place on the site where
   review markup is allowed for them. Google reviews (Google Business
   Profile) are the place for star ratings in search.
+
+### Phase 6: Digital service book and reminders
+
+- **Admin:** Service books (main menu; the link was missing from the menu
+  until Phase 7): a book per buyer with the vehicle, buyer name, phone, email,
+  language, sale date, revenue licence and insurance expiry, next service date
+  / km, and the service records (date, km, work done, cost, garage). Each book
+  has a private link (long random token; "new link" makes the old one stop
+  working), "Email the link" and a WhatsApp welcome message.
+- **Reminders:** 14 days before the licence, insurance or service date. A
+  daily Vercel cron (`vercel.json`, 02:30 UTC = 8.00 AM Sri Lanka) calls
+  `/api/cron/service-reminders`, which emails each reminder once (needs
+  `CRON_SECRET` in Vercel, see `.env.example`). Buyers without an email show in
+  the admin's "Reminders due" list with a pre-filled WhatsApp message and a
+  "Sent" tick. Emails carry a one-click unsubscribe (`/api/service-book/stop`).
+- **Tables** `service_books`, `service_records`, `service_reminders_sent`
+  (migration `20261218000005_service_books.sql`), admins only; the public
+  side reads with the service key, by token only.
+- **Gap (not built yet):** the buyer's page `/[locale]/service-book/[token]`
+  (service history, the dates, and a button to turn reminders off).
+  `getBookByToken()` and `stopRemindersByToken()` in
+  `lib/data/service-books.ts` are ready for it, but the page and its texts
+  are missing, so the "Open my service book" button and the "turn off
+  reminders" link in the emails and WhatsApp messages lead to the
+  not-found page.
+
+### Phase 7: Auto reels for social media
+
+- **Where:** Vehicles › Edit vehicle › "Social media reel" › **Create reel**.
+  It uses the saved vehicle (save first after changes). Everything happens in
+  the admin's browser: canvas + `MediaRecorder`, no server, no paid service,
+  nothing uploaded.
+- **The reel:** 1080×1920, 15 s, 30 fps. Logo intro (0–2 s); up to 7 photos
+  in the vehicle's order with a slow zoom and pan (landscape photos are a
+  little wider than the frame over a blurred copy of themselves, so the whole
+  car stays visible); model and year with the manufactured / registered
+  years; then the 3 key specs (mileage, engine cc + fuel, gearbox); then the
+  price (+ "Negotiable"); the "Royal Certified" badge when the vehicle is
+  certified; final card (12–15 s) with the phone, WhatsApp and website from
+  `config/site.ts`.
+- **Options:** language (English, Sinhala, Tamil; the text comes from the
+  existing `messages/*.json` strings, so no new translations), 3 styles:
+  Royal gold (dark, gold lines, cross-fades), Clean white (white info card,
+  sliding transitions), Bold colour (yellow price tag, zoom + flash
+  transitions). A live preview with a time slider and "Play preview".
+- **Music:** Admin › Reel music: upload your own royalty-free tracks (MP3,
+  M4A, AAC, OGG, WAV, FLAC; up to 20 MB), rename, listen, delete. Pick one (or
+  "No music") when making the reel: it fades in, loops if shorter than 15 s
+  and fades out at the end. Storage bucket `reel-music` (public, audio only,
+  admins upload / delete) and table `reel_music` (admins only), migration
+  `20261220000001_reel_music.sql`.
+- **Format:** MP4 (H.264 + AAC) when the browser can record it (Chrome / Edge
+  130+, Safari), otherwise WebM, which the panel says plainly (fine for
+  Facebook and TikTok; Instagram prefers MP4). Recording takes the real 15 s:
+  **keep the tab on screen** (it stops with a message if the tab is hidden,
+  because browsers pause animation in hidden tabs).
+- **Photos must allow CORS** to be drawn into a recordable canvas: Supabase
+  Storage URLs do; photos under `/public` are same-origin. A photo that fails
+  to load is left out (the panel says how many).
+- **Code:** `lib/reels/render.ts` (draws a frame for time t: timeline, 3
+  styles), `lib/reels/record.ts` (loading, music, preview, recording),
+  `lib/reels/text.ts` (the reel's text per language, server side),
+  `components/admin/reels/ReelMaker.tsx`, `components/admin/reels/MusicLibrary.tsx`,
+  `app/admin/(panel)/reel-music/page.tsx`, `app/admin/actions/reel-music.ts`.
+- **Tested:** frames of all 3 styles in English, Sinhala and Tamil rendered
+  in headless Edge, and a real recording in headless Chrome: MP4, 1080×1920,
+  14.94 s, about 10 MB, with an audio track. Not yet tried against the real
+  database (the music upload needs the migration).
 
 ## Vehicle Assistant (branch feature/vehicle-assistant)
 
