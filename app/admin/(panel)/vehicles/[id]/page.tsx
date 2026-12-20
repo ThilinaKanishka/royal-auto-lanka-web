@@ -6,6 +6,9 @@ import { toLocalized } from "@/lib/i18n-content";
 import VehicleForm from "@/components/admin/VehicleForm";
 import InspectionForm from "@/components/admin/InspectionForm";
 import BatteryForm from "@/components/admin/BatteryForm";
+import ReelMaker from "@/components/admin/reels/ReelMaker";
+import { listReelMusic } from "@/lib/admin/reel-music";
+import { reelTexts } from "@/lib/reels/text";
 
 export const metadata: Metadata = { title: "Edit vehicle" };
 
@@ -18,6 +21,7 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
   const inspection = await getInspectionForAdmin(v.id);
   const hasBattery = v.fuel === "hybrid" || v.fuel === "electric";
   const battery = hasBattery ? await getBatteryCheckForAdmin(v.id) : null;
+  const music = await listReelMusic();
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -67,6 +71,14 @@ export default async function EditVehiclePage({ params }: PageProps<"/admin/vehi
           <BatteryForm key={battery?.updatedAt ?? "new"} vehicleId={v.id} fuel={v.fuel === "electric" ? "electric" : "hybrid"} initial={battery} folder={`vehicles/${v.id}/battery`} />
         </section>
       )}
+
+      <section id="reel" className="mt-8 scroll-mt-24 rounded-2xl border border-line bg-panel/50 p-4 sm:p-6">
+        <h2 className="text-xs font-semibold tracking-[0.2em] text-gold uppercase">Social media reel</h2>
+        <p className="mt-2 mb-5 text-sm text-mist">
+          Uses the saved details and photos (save the vehicle first if you changed them). Nothing is uploaded: the video is made and downloaded in this browser.
+        </p>
+        <ReelMaker key={v.updated_at} slug={v.slug} photos={v.images} texts={reelTexts(v)} music={music.tracks} musicError={music.error} />
+      </section>
     </div>
   );
 }
