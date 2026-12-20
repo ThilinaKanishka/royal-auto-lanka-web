@@ -86,6 +86,9 @@ export const NAMES_JA = {
   "ペアスタイル": "Pair Style",
   "シャンブル": "Chambre",
   "ア": "à",
+  // so "アーバン" is never read as "ア" (à) + "バン" (Van)
+  "アーバン": "Urban",
+  "コロンビア": "Columbia",
   "パリ": "Paris",
   "クリーム": "Cream",
   "スマイル": "Smile",
@@ -223,6 +226,14 @@ export const NAMES_JA = {
   "エグゼクティブラウンジ": "Executive Lounge",
   "ラウンジ": "Lounge",
   "ダブルキャブ": "Double Cab",
+  "キングキャブ": "King Cab",
+  "セミロングボディ": "Semi-Long Body",
+  // Datsun D21 special edition: no official English found, transliterated
+  "ワイルドアダックス": "Wild Adax",
+  // Juke F15
+  "パーソナライズ": "Personalize",
+  "ドレスアップ": "Dress Up",
+  "アラウンドビューモニター": "Around View Monitor",
   "シングルキャブ": "Single Cab",
   "エクストラキャブ": "Extra Cab",
   "キャブ": "Cab",

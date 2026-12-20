@@ -1,0 +1,2074 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Kicks",
+  "tagline": {
+    "en": "Compact e-POWER crossover",
+    "si": "සංයුක්ත e-POWER ක්‍රොස්ඕවර් රථය",
+    "ta": "சிறிய e-POWER கிராஸ்ஓவர்"
+  },
+  "generations": [
+    {
+      "code": "P15",
+      "chassisCodes": [
+        "P15",
+        "RP15",
+        "SNP15"
+      ],
+      "localName": "RP15",
+      "productionStart": 2020,
+      "productionEnd": 2026,
+      "bodyType": "suv",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Columbia Edition",
+          "variants": [
+            {
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 21.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1350,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパールメタリック",
+              "en": "Dark Blue Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムカーキパールメタリック",
+              "en": "Titanium Khaki Pearl Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X Columbia Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-RP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークブルーパールメタリック",
+              "en": "Dark Blue Pearl Metallic"
+            },
+            {
+              "ja": "チタニウムカーキパールメタリック",
+              "en": "Titanium Khaki Pearl Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-RP15",
+                "6AA-P15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "プレミアムホライズンオレンジ/PブラックPM",
+              "en": "Premium Horizon Orange / P Black PM",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレーM/ピュアブラックPM",
+              "en": "Dark Metal Gray Metallic / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトP/ピュアブラックPM",
+              "en": "Brilliant White Pearl / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "チタニウムカーキパールメタリック",
+              "en": "Titanium Khaki Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレミアムホライズンオレンジパールM",
+              "en": "Premium Horizon Orange Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーP/ブリリアントホワイトP",
+              "en": "Dark Blue Pearl / Brilliant White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ラディアントレッドPM/ピュアブラックPM",
+              "en": "Radiant Red PM / Pure Black PM",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X Two-tone Interior Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-RP15",
+                "6AA-P15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "プレミアムホライズンオレンジ/PブラックPM",
+              "en": "Premium Horizon Orange / P Black PM",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレーM/ピュアブラックPM",
+              "en": "Dark Metal Gray Metallic / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトP/ピュアブラックPM",
+              "en": "Brilliant White Pearl / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "チタニウムカーキパールメタリック",
+              "en": "Titanium Khaki Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレミアムホライズンオレンジパールM",
+              "en": "Premium Horizon Orange Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーP/ブリリアントホワイトP",
+              "en": "Dark Blue Pearl / Brilliant White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ラディアントレッドPM/ピュアブラックPM",
+              "en": "Radiant Red PM / Pure Black PM",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X Style Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-RP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ラディアントレッドパールメタリック",
+              "en": "Radiant Red Pearl Metallic"
+            },
+            {
+              "ja": "ナイトベールパープルパールメタリック",
+              "en": "Night Veil Purple Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパールメタリック",
+              "en": "Dark Blue Pearl Metallic"
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "プレミアムホライズンオレンジ/PブラックPM",
+              "en": "Premium Horizon Orange / P Black PM",
+              "option": true
+            },
+            {
+              "ja": "ラディアントレッドP/ピュアブラックPM",
+              "en": "Radiant Red Pearl / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレーM/ピュアブラックPM",
+              "en": "Dark Metal Gray Metallic / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトP/ピュアブラックPM",
+              "en": "Brilliant White Pearl / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "チタニウムカーキパールメタリック",
+              "en": "Titanium Khaki Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレミアムホライズンオレンジパールM",
+              "en": "Premium Horizon Orange Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーPM/ブリリアントホワイトP",
+              "en": "Dark Blue PM / Brilliant White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X 90th Anniversary Edition",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 23,
+                "mode": "WLTC"
+              },
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-RP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "fuelEconomy": {
+                "kmpl": 19.2,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブリリアントシルバーメタリック",
+              "en": "Brilliant Silver Metallic"
+            },
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパール",
+              "en": "Dark Blue Pearl"
+            },
+            {
+              "ja": "ダークメタルグレーM/ピュアブラックPM",
+              "en": "Dark Metal Gray Metallic / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトP/ピュアブラックPM",
+              "en": "Brilliant White Pearl / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "チタニウムカーキパールメタリック",
+              "en": "Titanium Khaki Pearl Metallic",
+              "option": true
+            },
+            {
+              "ja": "ラディアントレッドPM/ピュアブラックPM",
+              "en": "Radiant Red PM / Pure Black PM",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "AUTECH",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "weightKg": 1360,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-RP15",
+                "6AA-P15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR12DE",
+              "engineCc": 1198,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 60.3,
+              "torqueNm": 103,
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP15"
+              ],
+              "tyreFront": "205/55R17",
+              "wheelSize": 17
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "ピュアブラックパールメタリック",
+              "en": "Pure Black Pearl Metallic"
+            },
+            {
+              "ja": "ブリリアントホワイトP/ピュアブラックPM",
+              "en": "Brilliant White Pearl / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ブリリアントホワイトパール3コートパール",
+              "en": "Brilliant White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ラディアントレッドPM/ピュアブラックPM",
+              "en": "Radiant Red PM / Pure Black PM",
+              "option": true
+            },
+            {
+              "ja": "ダークブルーP/ピュアブラックPM",
+              "en": "Dark Blue Pearl / Pure Black PM",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "roof_rails": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Kicks_SV_front_3.30.19.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Kevauto / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Kicks_SV_rear_3.30.19.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Kevauto / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Kicks_e-Power_P15_FL_1.2_LE_Plus_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Ethan Llamas / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "P16",
+      "chassisCodes": [
+        "P16",
+        "SNP16"
+      ],
+      "localName": "P16",
+      "productionStart": 2026,
+      "productionEnd": null,
+      "bodyType": "suv",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "roof_rails",
+          "section": "exterior",
+          "label": {
+            "en": "Roof rails",
+            "si": "වහල රේල් (Roof rails)",
+            "ta": "கூரை தண்டவாளங்கள் (Roof rails)"
+          }
+        },
+        {
+          "key": "power_back_door",
+          "section": "exterior",
+          "label": {
+            "en": "Power tailgate",
+            "si": "විදුලි පසු දොර",
+            "ta": "மின் பின் கதவு"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "X Simple Package",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 25.7,
+                "mode": "WLTC"
+              },
+              "weightKg": 1430,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1550,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークメタルグレー",
+              "en": "Dark Metal Gray"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": false,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 25.7,
+                "mode": "WLTC"
+              },
+              "weightKg": 1430,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1550,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークメタルグレー",
+              "en": "Dark Metal Gray"
+            },
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ピュアホワイトP/スーパーブラック2トーン",
+              "en": "Pure White Pearl / Super Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ピュアホワイトパール",
+              "en": "Pure White Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーロラフレアブルーパール",
+              "en": "Aurora Flare Blue Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Rock Creek",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "weightKg": 1430,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "weightKg": 1550,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ピュアホワイトパール",
+              "en": "Pure White Pearl",
+              "option": true
+            },
+            {
+              "ja": "クリスタルブラウン",
+              "en": "Crystal Brown",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレー/Sブラック2トーン",
+              "en": "Dark Metal Gray / S Black 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": false,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": false,
+            "rear_camera": false,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "X Plus",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 25.7,
+                "mode": "WLTC"
+              },
+              "weightKg": 1450,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 21.5,
+                "mode": "WLTC"
+              },
+              "weightKg": 1550,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ピュアホワイトP/スーパーブラック2トーン",
+              "en": "Pure White Pearl / Super Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ピュアホワイトパール",
+              "en": "Pure White Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーロラフレアブルーパール",
+              "en": "Aurora Flare Blue Pearl",
+              "option": true
+            },
+            {
+              "ja": "ガーネットレッド/スーパーブラック2トーン",
+              "en": "Garnet Red / Super Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレー/Sブラック2トーン",
+              "en": "Dark Metal Gray / S Black 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": false,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 23.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1480,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P16"
+              ],
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "fuelEconomy": {
+                "kmpl": 20.1,
+                "mode": "WLTC"
+              },
+              "weightKg": 1590,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP16"
+              ],
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ピュアホワイトP/スーパーブラック2トーン",
+              "en": "Pure White Pearl / Super Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ピュアホワイトパール",
+              "en": "Pure White Pearl",
+              "option": true
+            },
+            {
+              "ja": "オーロラフレアブルーパール",
+              "en": "Aurora Flare Blue Pearl",
+              "option": true
+            },
+            {
+              "ja": "ガーネットレッド/スーパーブラック2トーン",
+              "en": "Garnet Red / Super Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレー/Sブラック2トーン",
+              "en": "Dark Metal Gray / S Black 2 Tone",
+              "option": true
+            },
+            {
+              "ja": "レゾナンスブルー/スーパーブラック2トーン",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "クリスタルブラウン",
+              "en": "Crystal Brown",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Rock Creek Utility Spec",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "weightKg": 1450,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-P16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            },
+            {
+              "name": "4WD",
+              "engineCode": "HR14DDe",
+              "engineCc": 1433,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 72.1,
+              "torqueNm": 115,
+              "weightKg": 1550,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-SNP16"
+              ],
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "スーパーブラック",
+              "en": "Super Black"
+            },
+            {
+              "ja": "ピュアホワイトパール",
+              "en": "Pure White Pearl",
+              "option": true
+            },
+            {
+              "ja": "クリスタルブラウン",
+              "en": "Crystal Brown",
+              "option": true
+            },
+            {
+              "ja": "ダークメタルグレー/Sブラック2トーン",
+              "en": "Dark Metal Gray / S Black 2 Tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": false,
+            "rear_spoiler": true,
+            "roof_rails": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_KICKS_X+_e-4ORCE_(6AA-SNP16)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_KICKS_X+_e-4ORCE_(6AA-SNP16)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_KICKS_X+_e-4ORCE_(6AA-SNP16)_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ]
+    }
+  ]
+}

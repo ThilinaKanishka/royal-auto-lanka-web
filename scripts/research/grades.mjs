@@ -124,7 +124,7 @@ const sortFuel = { petrol: 0, diesel: 1, hybrid: 2, plugin_hybrid: 3, electric: 
  *   features: { key: value }, doors?, transRaw?, price?, order? }]
  * Returns { grades, featureKeys, problems }.
  */
-export function buildGrades(trims, { translate, prefix = "" }) {
+export function buildGrades(trims, { translate, prefix = "" , mergeBody = false }) {
   const problems = [];
   // 1. English names, suffixes split off, duplicates (same trim in several
   //    facelift periods) dropped: the first one listed is kept.
@@ -155,6 +155,32 @@ export function buildGrades(trims, { translate, prefix = "" }) {
     seen.set(key, row);
     rows.push(row);
   });
+
+  // 1b. mergeBody: a grade is the trim name only. The gearbox and door versions of one
+  //     trim ("R3M 4WD (3-door, 5MT)", "R3M 4WD (5-door, 4AT)") become one grade; its
+  //     specs come from the automatic, most-doors version (the first listed when equal),
+  //     and it keeps the model codes and colours of all of them.
+  if (mergeBody) {
+    const groups = new Map();
+    for (const r of rows) {
+      const k = [r.en.toLowerCase(), r.fuelType, r.engineCc ? Math.round(r.engineCc / 50) : null, r.driveType].join("|");
+      groups.set(k, [...(groups.get(k) ?? []), r]);
+    }
+    const rank = (r) => [r.transmission === "manual" ? 1 : 0, -(r.doors ?? 0), r.order];
+    const cmp = (a, b) => { const x = rank(a), y = rank(b); return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; };
+    rows.length = 0;
+    for (const g of groups.values()) {
+      const [best, ...rest] = g.slice().sort(cmp);
+      for (const r of rest) {
+        for (const c of r.modelCodes) if (!best.modelCodes.includes(c)) best.modelCodes.push(c);
+        for (const c of r.colours ?? []) if (!(best.colours ?? []).some((x) => x.ja === c.ja)) best.colours = [...(best.colours ?? []), c];
+      }
+      best.order = Math.min(...g.map((r) => r.order));
+      best.doors = null;
+      rows.push(best);
+    }
+    rows.sort((a, b) => a.order - b.order);
+  }
 
   // 2. Pair each 4WD trim with the 2WD version of the same grade
   const twos = rows.filter((r) => r.driveType !== "4wd");

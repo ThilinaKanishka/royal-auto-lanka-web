@@ -537,6 +537,8 @@ MODELS.push(
     // WD21 and R50 are the Japanese Pathfinder; Terrano Regulus is the R50's long version
     tagline: t("Rugged four-wheel-drive SUV", "ශක්තිමත් සිව්රෝද ධාවන SUV රථය", "உறுதியான நான்கு சக்கர இயக்க SUV"),
     aliases: ["Terrano Regulus"],
+    // A grade is the trim name only: gearbox and door versions are one grade
+    mergeBody: true,
     gens: [
       { code: "WD21", src: ["terrano/F001"], bodyType: "suv", commons: ["Nissan Terrano (WD21)", "Nissan Pathfinder (WD21)"] },
       { code: "R50", src: ["terrano/F002", { s: "terrano_regulus/F001", prefix: "Regulus" }], bodyType: "suv", commons: ["Nissan Terrano (R50)", "Nissan Pathfinder (R50)", "Nissan Terrano Regulus"] },
@@ -574,5 +576,46 @@ MODELS.push(
     tagline: t("Compact crossover SUV", "සංයුක්ත ක්‍රොස්ඕවර් SUV රථය", "சிறிய கிராஸ்ஓவர் SUV"),
     aliases: ["Qashqai"],
     gens: [{ code: "J10", src: ["dualis/F001"], bodyType: "suv", commons: ["Nissan Dualis", "Nissan Qashqai (J10)"] }],
+  },
+);
+
+// ----------------------------------------------------------------- Batch 11
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-juke",
+    model: "Juke",
+    mergeBody: true,
+    tagline: t("Bold, compact crossover", "නිර්භීත පෙනුමක් ඇති සංයුක්ත ක්‍රොස්ඕවර් රථය", "தனித்துவமான தோற்றம் கொண்ட சிறிய கிராஸ்ஓவர்"),
+    gens: [{ code: "F15", src: ["juke/F001"], bodyType: "suv", localName: "YF15", commons: ["Nissan Juke (F15)"] }],
+  },
+  {
+    ...nissan,
+    file: "nissan-kicks",
+    model: "Kicks",
+    // Carsensor's "kix" pages: F001 is the 2008–2012 Kix kei car (H59A, a Mitsubishi
+    // Pajero Mini), not the Kicks, so only F002 (P15) and F003 (P16) are used
+    mergeBody: true,
+    // Every P15 is an e-POWER: Carsensor's "(e-POWER)" would be read as the name's English
+    dropName: /\s*\(e-POWER\)/g,
+    tagline: t("Compact e-POWER crossover", "සංයුක්ත e-POWER ක්‍රොස්ඕවර් රථය", "சிறிய e-POWER கிராஸ்ஓவர்"),
+    gens: [
+      { code: "P15", src: ["kix/F002"], bodyType: "suv", commons: ["Nissan Kicks (P15)"] },
+      { code: "P16", src: ["kix/F003"], bodyType: "suv", commons: ["Nissan Kicks (P16)"] },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-datsun",
+    model: "Datsun",
+    // The Japanese-market Nissan pickup (Navara / Frontier / Hardbody elsewhere)
+    tagline: t("Tough, simple pickup truck", "ශක්තිමත්, සරල පිකප් ට්‍රක් රථය", "உறுதியான, எளிமையான பிக்கப் டிரக்"),
+    aliases: ["Datsun Truck", "Datsun Pickup"],
+    // A grade is the trim name only (the cab is in the name): gearbox versions are one grade
+    mergeBody: true,
+    gens: [
+      { code: "D21", src: ["datsun/F001"], bodyType: "pickup", commons: ["Nissan D21", "Nissan Datsun (D21)", "Nissan Hardbody"] },
+      { code: "D22", src: ["datsun/F002"], bodyType: "pickup", commons: ["Nissan D22", "Nissan Datsun (D22)"] },
+    ],
   },
 );

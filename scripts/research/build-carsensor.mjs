@@ -66,7 +66,8 @@ export async function makeModel(cfg) {
     const trims = rows.map((r) => {
       const mode = r.economy[main] ? main : modes.find((m) => r.economy[m]);
       return {
-        name: withPrefix(r.name, r.src.prefix),
+        // `dropName`: words every trim of the model has ("(e-POWER)" on the Kicks P15)
+        name: withPrefix(cfg.dropName ? r.name.replace(cfg.dropName, " ").replace(/\s+/g, " ").trim() : r.name, r.src.prefix),
         engineCode: r.engineCode,
         engineCc: r.engineCc,
         fuelType: r.fuelType,
@@ -88,7 +89,7 @@ export async function makeModel(cfg) {
         features: r.features,
       };
     });
-    const { grades, featureKeys, problems: p } = buildGrades(trims, { translate });
+    const { grades, featureKeys, problems: p } = buildGrades(trims, { translate, mergeBody: Boolean(g.mergeBody ?? cfg.mergeBody) });
     for (const x of p) {
       problems++;
       console.error(`  ! ${cfg.file} ${g.code}: ${x}`);

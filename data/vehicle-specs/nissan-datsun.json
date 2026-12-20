@@ -1,0 +1,3002 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Datsun",
+  "tagline": {
+    "en": "Tough, simple pickup truck",
+    "si": "ශක්තිමත්, සරල පිකප් ට්‍රක් රථය",
+    "ta": "உறுதியான, எளிமையான பிக்கப் டிரக்"
+  },
+  "generations": [
+    {
+      "code": "D21",
+      "chassisCodes": [
+        "BD21",
+        "BGD21",
+        "BMD21",
+        "D21",
+        "GD21",
+        "LBMD21",
+        "PD21",
+        "PGD21",
+        "QD21",
+        "QGD21",
+        "QMD21",
+        "QYD21"
+      ],
+      "localName": "BGD21",
+      "productionStart": 1989,
+      "productionEnd": 1996,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "1.6 STD",
+          "variants": [
+            {
+              "engineCode": "NA16",
+              "engineCc": 1627,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 126,
+              "weightKg": 1170,
+              "seats": 3,
+              "modelCodes": [
+                "T-D21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 Double Cab DX",
+          "variants": [
+            {
+              "engineCode": "NA16",
+              "engineCc": 1627,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 126,
+              "weightKg": 1250,
+              "seats": 6,
+              "modelCodes": [
+                "T-GD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 DX",
+          "variants": [
+            {
+              "engineCode": "NA16",
+              "engineCc": 1627,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 126,
+              "weightKg": 1200,
+              "seats": 3,
+              "modelCodes": [
+                "T-D21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 DX Long Body",
+          "variants": [
+            {
+              "engineCode": "NA16",
+              "engineCc": 1627,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 126,
+              "weightKg": 1230,
+              "seats": 3,
+              "modelCodes": [
+                "T-GD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "1.6 DX Flat Deck",
+          "variants": [
+            {
+              "engineCode": "NA16",
+              "engineCc": 1627,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 53.7,
+              "torqueNm": 126,
+              "weightKg": 1230,
+              "seats": 3,
+              "modelCodes": [
+                "T-GD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1290,
+              "seats": 3,
+              "modelCodes": [
+                "GA-QD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Long",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1320,
+              "seats": 3,
+              "modelCodes": [
+                "GA-QGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 DX Long Flat Deck",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1350,
+              "seats": 3,
+              "modelCodes": [
+                "GA-QGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 GL Long",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "seats": 2,
+              "modelCodes": [
+                "GA-QGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 AD 4WD",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1450,
+              "seats": 2,
+              "modelCodes": [
+                "T-QYD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ブルー2コートパールメタリック",
+              "en": "Blue 2 Coat Pearl Metallic"
+            },
+            {
+              "ja": "ブラック/シルバーメタリックツートン",
+              "en": "Black / Silver Metallic Two-tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.0 GL Long Body",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1290,
+              "seats": 2,
+              "modelCodes": [
+                "T-QGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ダークグレーパール2コートパール",
+              "en": "Dark Gray Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグレーメタリック",
+              "en": "Dark Gray Metallic"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 Double Cab DX 4WD",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1520,
+              "seats": 5,
+              "modelCodes": [
+                "T-QMD21"
+              ],
+              "tyreFront": "6.50-15-6PRLT",
+              "wheelSize": 15,
+              "tyreRear": "6.50-15-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 GL",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1220,
+              "seats": 2,
+              "modelCodes": [
+                "T-QD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグレーメタリック",
+              "en": "Dark Gray Metallic"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.0 Double Cab AD 4WD",
+          "variants": [
+            {
+              "engineCode": "NA20",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 66.9,
+              "torqueNm": 159,
+              "weightKg": 1580,
+              "seats": 5,
+              "modelCodes": [
+                "GA-QMD21",
+                "T-QMD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークパープルパール2コートパール",
+              "en": "Dark Purple Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグリーンパール",
+              "en": "Dark Green Pearl"
+            },
+            {
+              "ja": "ブラック/グレーメタリック",
+              "en": "Black / Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.3 DX Long Body Diesel",
+          "variants": [
+            {
+              "engineCode": "TD23",
+              "engineCc": 2289,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 504,
+              "weightKg": 1320,
+              "seats": 3,
+              "modelCodes": [
+                "S-PGD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.3 GL Long Body Diesel",
+          "variants": [
+            {
+              "engineCode": "TD23",
+              "engineCc": 2289,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 504,
+              "weightKg": 1320,
+              "seats": 3,
+              "modelCodes": [
+                "S-PGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "シルバーメタリック",
+              "en": "Silver Metallic"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグレーメタリック",
+              "en": "Dark Gray Metallic"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.3 Double Cab DX Diesel",
+          "variants": [
+            {
+              "engineCode": "TD23",
+              "engineCc": 2289,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 504,
+              "weightKg": 1380,
+              "seats": 6,
+              "modelCodes": [
+                "S-PGD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.3 DX Diesel",
+          "variants": [
+            {
+              "engineCode": "TD23",
+              "engineCc": 2289,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 504,
+              "weightKg": 1290,
+              "seats": 3,
+              "modelCodes": [
+                "S-PD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.3 DX Flat Deck Diesel",
+          "variants": [
+            {
+              "engineCode": "TD23",
+              "engineCc": 2289,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 55.9,
+              "torqueNm": 504,
+              "weightKg": 1330,
+              "seats": 3,
+              "modelCodes": [
+                "S-PGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 DX Long Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1370,
+              "seats": 3,
+              "modelCodes": [
+                "KC-BGD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 DX Long Flat Deck Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1400,
+              "seats": 3,
+              "modelCodes": [
+                "KC-BGD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 AD Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1590,
+              "seats": 2,
+              "modelCodes": [
+                "S-BMD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ブルー2コートパールメタリック",
+              "en": "Blue 2 Coat Pearl Metallic"
+            },
+            {
+              "ja": "ブラック/シルバーメタリックツートン",
+              "en": "Black / Silver Metallic Two-tone",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.7 DX Long Body Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1370,
+              "seats": 3,
+              "modelCodes": [
+                "U-BGD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1590,
+              "seats": 2,
+              "modelCodes": [
+                "KB-BMD21",
+                "S-BMD21"
+              ],
+              "tyreFront": "6.50-15-6PRLT",
+              "wheelSize": 15,
+              "tyreRear": "6.50-15-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 DX Flat Deck Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1370,
+              "seats": 3,
+              "modelCodes": [
+                "U-BGD21"
+              ],
+              "tyreFront": "185R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 Double Cab Wild Adax DR Package Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27T",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 216,
+              "weightKg": 1820,
+              "seats": 5,
+              "modelCodes": [
+                "KC-LBMD21"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークパープルパール2コートパール",
+              "en": "Dark Purple Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグリーンパール",
+              "en": "Dark Green Pearl"
+            },
+            {
+              "ja": "ブラック/グレーメタリック",
+              "en": "Black / Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.7 Double Cab AX Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1650,
+              "seats": 5,
+              "modelCodes": [
+                "S-BMD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ブラック/シルバーメタリックツートン",
+              "en": "Black / Silver Metallic Two-tone"
+            },
+            {
+              "ja": "レッド/ゴールドパール",
+              "en": "Red / Gold Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.7 Double Cab AD Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1690,
+              "seats": 5,
+              "modelCodes": [
+                "KB-BMD21",
+                "S-BMD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークパープルパール2コートパール",
+              "en": "Dark Purple Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグリーンパール",
+              "en": "Dark Green Pearl"
+            },
+            {
+              "ja": "ブラック/グレーメタリック",
+              "en": "Black / Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.7 DX Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1340,
+              "seats": 3,
+              "modelCodes": [
+                "KC-BD21",
+                "U-BD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 Double Cab AD Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27T",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 216,
+              "weightKg": 1770,
+              "seats": 5,
+              "modelCodes": [
+                "KC-BMD21",
+                "U-BMD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークパープルパール2コートパール",
+              "en": "Dark Purple Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグリーンパール",
+              "en": "Dark Green Pearl"
+            },
+            {
+              "ja": "ブラック/グレーメタリック",
+              "en": "Black / Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.7 Double Cab DX Diesel",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1440,
+              "seats": 6,
+              "modelCodes": [
+                "KC-BGD21",
+                "U-BGD21"
+              ],
+              "tyreFront": "6.00-14-6PRLT",
+              "wheelSize": 14,
+              "tyreRear": "6.50-14-8PRLT"
+            },
+            {
+              "name": "4WD",
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1630,
+              "seats": 5,
+              "modelCodes": [
+                "S-BMD21"
+              ],
+              "tyreFront": "6.50-15-6PRLT",
+              "wheelSize": 15,
+              "tyreRear": "6.50-15-8PRLT"
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            }
+          ],
+          "features": {
+            "power_windows": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": false,
+            "sunroof": false
+          }
+        },
+        {
+          "name": "2.7 Double Cab AX Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27T",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 216,
+              "weightKg": 1780,
+              "seats": 5,
+              "modelCodes": [
+                "KC-BMD21",
+                "U-BMD21"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークパープルパール2コートパール",
+              "en": "Dark Purple Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグリーンパール",
+              "en": "Dark Green Pearl"
+            },
+            {
+              "ja": "ブラック/グレーメタリック",
+              "en": "Black / Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "2.7 Double Cab Wild Adax Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27T",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 216,
+              "weightKg": 1800,
+              "seats": 5,
+              "modelCodes": [
+                "KC-LBMD21"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークグレーパール",
+              "en": "Dark Gray Pearl"
+            },
+            {
+              "ja": "ダークパープルパール2コートパール",
+              "en": "Dark Purple Pearl 2 Coat Pearl"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグリーンパール",
+              "en": "Dark Green Pearl"
+            },
+            {
+              "ja": "ブラック/グレーメタリック",
+              "en": "Black / Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "power_windows": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": false,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1987_Nissan_D21_Short_Bed_in_Blue_Mist_Metallic,_front_left,_08-13-2022.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Cutlass / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1991_Nissan_D21_Extended_Cab_in_Winter_Blue_Metallic,_rear_right,_08-01-2024.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Cutlass / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "code": "D22",
+      "chassisCodes": [
+        "BD22",
+        "LBD22",
+        "LFD22",
+        "LFMD22",
+        "LPD22",
+        "LRMD22",
+        "PD22",
+        "QD22"
+      ],
+      "localName": "BD22",
+      "productionStart": 1997,
+      "productionEnd": 2002,
+      "bodyType": "pickup",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "DX Long Body",
+          "variants": [
+            {
+              "engineCode": "KA20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 175,
+              "weightKg": 1350,
+              "seats": 3,
+              "modelCodes": [
+                "GE-LPD22"
+              ],
+              "tyreFront": "195R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "DX Semi-Long Body",
+          "variants": [
+            {
+              "engineCode": "KA20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 175,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 3,
+              "modelCodes": [
+                "GC-PD22",
+                "GA-QD22"
+              ],
+              "tyreFront": "195R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "DX-L Semi-Long Body",
+          "variants": [
+            {
+              "engineCode": "KA20DE",
+              "engineCc": 1998,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 91.9,
+              "torqueNm": 175,
+              "fuelEconomy": {
+                "kmpl": 10.4,
+                "mode": "10-15"
+              },
+              "weightKg": 1310,
+              "seats": 3,
+              "modelCodes": [
+                "GC-PD22",
+                "GA-QD22"
+              ],
+              "tyreFront": "195R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX Double Cab",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 110.3,
+              "torqueNm": 208,
+              "fuelEconomy": {
+                "kmpl": 9,
+                "mode": "10-15"
+              },
+              "weightKg": 1480,
+              "seats": 6,
+              "modelCodes": [
+                "GC-LFD22"
+              ],
+              "tyreFront": "195R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 208,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1700,
+              "seats": 5,
+              "modelCodes": [
+                "GC-LFMD22",
+                "GA-LFMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ソニックシルバーメタリック",
+              "en": "Sonic Silver Metallic"
+            },
+            {
+              "ja": "オレンジパールメタリック",
+              "en": "Orange Pearl Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック/ソニックシルバーM",
+              "en": "Blue Metallic / Sonic Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ソニックシルバーメタリック",
+              "en": "Black / Sonic Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX King Cab",
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 110.3,
+              "torqueNm": 208,
+              "fuelEconomy": {
+                "kmpl": 9,
+                "mode": "10-15"
+              },
+              "weightKg": 1450,
+              "seats": 4,
+              "modelCodes": [
+                "GC-LFD22"
+              ],
+              "tyreFront": "195R15",
+              "wheelSize": 15
+            },
+            {
+              "name": "4WD",
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 208,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1670,
+              "seats": 4,
+              "modelCodes": [
+                "GC-LFMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ソニックシルバーメタリック",
+              "en": "Sonic Silver Metallic"
+            },
+            {
+              "ja": "オレンジパールメタリック",
+              "en": "Orange Pearl Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック/ソニックシルバーM",
+              "en": "Blue Metallic / Sonic Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ソニックシルバーメタリック",
+              "en": "Black / Sonic Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "AD-L Double Cab 4WD",
+          "variants": [
+            {
+              "engineCode": "KA24E",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 198,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1630,
+              "seats": 5,
+              "modelCodes": [
+                "GA-LFMD22"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "イエローイッシュグリーンパール",
+              "en": "Yellowish Green Pearl"
+            },
+            {
+              "ja": "ブルーM/グレイッシュパープルM",
+              "en": "Blue Metallic / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/グレイッシュパープルメタリック",
+              "en": "Black / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX-G Double Cab 4WD",
+          "variants": [
+            {
+              "engineCode": "KA24E",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 95.6,
+              "torqueNm": 198,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1680,
+              "seats": 5,
+              "modelCodes": [
+                "GA-LFMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "イエローイッシュグリーンパール",
+              "en": "Yellowish Green Pearl"
+            },
+            {
+              "ja": "ブルーM/グレイッシュパープルM",
+              "en": "Blue Metallic / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/グレイッシュパープルメタリック",
+              "en": "Black / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX Limited Double Cab 4WD",
+          "variants": [
+            {
+              "engineCode": "KA24DE",
+              "engineCc": 2388,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 110.3,
+              "torqueNm": 208,
+              "fuelEconomy": {
+                "kmpl": 8.5,
+                "mode": "10-15"
+              },
+              "weightKg": 1720,
+              "seats": 5,
+              "modelCodes": [
+                "GC-LFMD22",
+                "GA-LFMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ソニックシルバーメタリック",
+              "en": "Sonic Silver Metallic"
+            },
+            {
+              "ja": "オレンジパールメタリック",
+              "en": "Orange Pearl Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック/ソニックシルバーM",
+              "en": "Blue Metallic / Sonic Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ソニックシルバーメタリック",
+              "en": "Black / Sonic Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        },
+        {
+          "name": "DX-L Semi-Long Body Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1400,
+              "seats": 3,
+              "modelCodes": [
+                "KG-BD22",
+                "KC-BD22"
+              ],
+              "tyreFront": "195R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "DX Semi-Long Body Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1400,
+              "seats": 3,
+              "modelCodes": [
+                "KG-BD22",
+                "KC-BD22"
+              ],
+              "tyreFront": "195R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "DX Long Body Diesel",
+          "variants": [
+            {
+              "engineCode": "TD27",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "2wd",
+              "powerKw": 62.5,
+              "torqueNm": 177,
+              "weightKg": 1440,
+              "seats": 3,
+              "modelCodes": [
+                "KG-LBD22"
+              ],
+              "tyreFront": "195R14-8PRLT",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX King Cab Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1790,
+              "seats": 4,
+              "modelCodes": [
+                "KG-LRMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ソニックシルバーメタリック",
+              "en": "Sonic Silver Metallic"
+            },
+            {
+              "ja": "オレンジパールメタリック",
+              "en": "Orange Pearl Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック/ソニックシルバーM",
+              "en": "Blue Metallic / Sonic Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ソニックシルバーメタリック",
+              "en": "Black / Sonic Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "AD Double Cab Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1760,
+              "seats": 5,
+              "modelCodes": [
+                "KG-LRMD22",
+                "KC-LRMD22"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "AD-L Double Cab Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1760,
+              "seats": 5,
+              "modelCodes": [
+                "KC-LRMD22"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "イエローイッシュグリーンパール",
+              "en": "Yellowish Green Pearl"
+            },
+            {
+              "ja": "ブルーM/グレイッシュパープルM",
+              "en": "Blue Metallic / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/グレイッシュパープルメタリック",
+              "en": "Black / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "DX Long Body Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1700,
+              "seats": 2,
+              "modelCodes": [
+                "KG-LRMD22",
+                "KC-LRMD22"
+              ],
+              "tyreFront": "215R15-8PRLT",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークブルー",
+              "en": "Dark Blue"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
+            "alloy_wheels": false,
+            "privacy_glass": false,
+            "sunroof": false,
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX Double Cab Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1820,
+              "seats": 5,
+              "modelCodes": [
+                "KG-LRMD22",
+                "KC-LRMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ソニックシルバーメタリック",
+              "en": "Sonic Silver Metallic"
+            },
+            {
+              "ja": "オレンジパールメタリック",
+              "en": "Orange Pearl Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック/ソニックシルバーM",
+              "en": "Blue Metallic / Sonic Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ソニックシルバーメタリック",
+              "en": "Black / Sonic Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": false,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX-G Double Cab Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1810,
+              "seats": 5,
+              "modelCodes": [
+                "KC-LRMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "プラチナシルバーメタリック",
+              "en": "Platinum Silver Metallic"
+            },
+            {
+              "ja": "グレイッシュパープルメタリック",
+              "en": "Grayish Purple Metallic"
+            },
+            {
+              "ja": "イエローイッシュグリーンパール",
+              "en": "Yellowish Green Pearl"
+            },
+            {
+              "ja": "ブルーM/グレイッシュパープルM",
+              "en": "Blue Metallic / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/グレイッシュパープルメタリック",
+              "en": "Black / Grayish Purple Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": false,
+            "abs": true,
+            "keyless_entry": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "privacy_glass": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": false
+          }
+        },
+        {
+          "name": "AX Limited Double Cab Diesel 4WD",
+          "variants": [
+            {
+              "engineCode": "QD32",
+              "engineCc": 3153,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 80.9,
+              "torqueNm": 221,
+              "weightKg": 1840,
+              "seats": 5,
+              "modelCodes": [
+                "KG-LRMD22",
+                "KC-LRMD22"
+              ],
+              "tyreFront": "255/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ソニックシルバーメタリック",
+              "en": "Sonic Silver Metallic"
+            },
+            {
+              "ja": "オレンジパールメタリック",
+              "en": "Orange Pearl Metallic"
+            },
+            {
+              "ja": "プラチナホワイトパール3コートパール",
+              "en": "Platinum White Pearl 3 Coat Pearl",
+              "option": true
+            },
+            {
+              "ja": "ブルーメタリック/ソニックシルバーM",
+              "en": "Blue Metallic / Sonic Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/ソニックシルバーメタリック",
+              "en": "Black / Sonic Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "privacy_glass": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            }
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_D22_Tracked_Crawler_front-left_2024_SF_Motegi.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Morio / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_D22_Tracked_Crawler_rear_2024_SF_Motegi.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Morio / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

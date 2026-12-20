@@ -20,6 +20,20 @@
       "productionStart": 1989,
       "productionEnd": 1995,
       "bodyType": "suv",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1994_Nissan_Terrano_(WD21)_Turbo_R3M_5-door_wagon_(2015-08-07)_01.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: OSX / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1990_Nissan_Terrano_V6-3000_R3M_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "CC0"
+        }
+      ],
       "features": [
         {
           "key": "keyless_entry",
@@ -178,194 +192,6 @@
           }
         },
         {
-          "name": "R3M 4WD (3-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "weightKg": 1690,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "グリーンメタリック",
-              "en": "Green Metallic"
-            },
-            {
-              "ja": "レッドパールトーン",
-              "en": "Red Pearl Tone"
-            },
-            {
-              "ja": "レッド",
-              "en": "Red"
-            },
-            {
-              "ja": "ダークグレーメタリック",
-              "en": "Dark Gray Metallic"
-            },
-            {
-              "ja": "ゴールド2コートパールメタリック",
-              "en": "Gold 2 Coat Pearl Metallic"
-            },
-            {
-              "ja": "ダークブルーパールトーン",
-              "en": "Dark Blue Pearl Tone"
-            },
-            {
-              "ja": "ブルー2コートパールメタリック",
-              "en": "Blue 2 Coat Pearl Metallic"
-            },
-            {
-              "ja": "ダークブルーパールトーン/シルバーM",
-              "en": "Dark Blue Pearl Tone / Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ブラック/シルバーメタリックツートン",
-              "en": "Black / Silver Metallic Two-tone",
-              "option": true
-            },
-            {
-              "ja": "ゴールドパール/グリーンメタリック",
-              "en": "Gold Pearl / Green Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R3M 4WD (3-door, 4AT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "weightKg": 1720,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "グリーンメタリック",
-              "en": "Green Metallic"
-            },
-            {
-              "ja": "レッドパールトーン",
-              "en": "Red Pearl Tone"
-            },
-            {
-              "ja": "レッド",
-              "en": "Red"
-            },
-            {
-              "ja": "ダークグレーメタリック",
-              "en": "Dark Gray Metallic"
-            },
-            {
-              "ja": "ゴールド2コートパールメタリック",
-              "en": "Gold 2 Coat Pearl Metallic"
-            },
-            {
-              "ja": "ダークブルーパールトーン",
-              "en": "Dark Blue Pearl Tone"
-            },
-            {
-              "ja": "ブルー2コートパールメタリック",
-              "en": "Blue 2 Coat Pearl Metallic"
-            },
-            {
-              "ja": "ダークブルーパールトーン/シルバーM",
-              "en": "Dark Blue Pearl Tone / Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ブラック/シルバーメタリックツートン",
-              "en": "Black / Silver Metallic Two-tone",
-              "option": true
-            },
-            {
-              "ja": "ゴールドパール/グリーンメタリック",
-              "en": "Gold Pearl / Green Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
           "name": "R3M Selection V 4WD",
           "variants": [
             {
@@ -430,153 +256,7 @@
           }
         },
         {
-          "name": "R3M à Van 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 7.8,
-                "mode": "10-15"
-              },
-              "weightKg": 1780,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M à Van 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 8,
-                "mode": "10-15"
-              },
-              "weightKg": 1840,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R3M à Van 4WD (4AT)",
+          "name": "R3M Urban 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
@@ -649,7 +329,7 @@
           }
         },
         {
-          "name": "Wide R3M à Van 4WD (4AT)",
+          "name": "Wide R3M Urban 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
@@ -722,80 +402,7 @@
           }
         },
         {
-          "name": "R3M 4WD (5-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 7.8,
-                "mode": "10-15"
-              },
-              "weightKg": 1800,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": true,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R3M 4WD (5-door, 4AT)",
+          "name": "R3M 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
@@ -844,6 +451,53 @@
               "ja": "ダークグリーンP/イエローシルバーM",
               "en": "Dark Green Pearl / Yellow Silver Metallic",
               "option": true
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "レッドパールトーン",
+              "en": "Red Pearl Tone"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグレーメタリック",
+              "en": "Dark Gray Metallic"
+            },
+            {
+              "ja": "ゴールド2コートパールメタリック",
+              "en": "Gold 2 Coat Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパールトーン",
+              "en": "Dark Blue Pearl Tone"
+            },
+            {
+              "ja": "ブルー2コートパールメタリック",
+              "en": "Blue 2 Coat Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパールトーン/シルバーM",
+              "en": "Dark Blue Pearl Tone / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/シルバーメタリックツートン",
+              "en": "Black / Silver Metallic Two-tone",
+              "option": true
+            },
+            {
+              "ja": "ゴールドパール/グリーンメタリック",
+              "en": "Gold Pearl / Green Metallic",
+              "option": true
             }
           ],
           "features": {
@@ -868,21 +522,21 @@
           }
         },
         {
-          "name": "Wide R3M 4WD (5-door, 5MT)",
+          "name": "Wide R3M 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
               "engineCc": 2960,
               "fuelType": "petrol",
-              "transmission": "manual",
+              "transmission": "automatic",
               "driveType": "4wd",
               "powerKw": 114,
               "torqueNm": 248,
               "fuelEconomy": {
-                "kmpl": 8,
+                "kmpl": 7.3,
                 "mode": "10-15"
               },
-              "weightKg": 1860,
+              "weightKg": 1880,
               "seats": 5,
               "modelCodes": [
                 "E-WHYD21"
@@ -917,6 +571,18 @@
               "ja": "ダークグリーンP/イエローシルバーM",
               "en": "Dark Green Pearl / Yellow Silver Metallic",
               "option": true
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパールメタリック",
+              "en": "Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダイヤモンドブラックパール",
+              "en": "Diamond Black Pearl"
             }
           ],
           "features": {
@@ -945,88 +611,7 @@
           }
         },
         {
-          "name": "Wide R3M 4WD (3-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 8,
-                "mode": "10-15"
-              },
-              "weightKg": 1830,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M 4WD (5-door, 4AT)",
+          "name": "Wide R3M Sport 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
@@ -1082,83 +667,6 @@
             "power_windows": true,
             "auto_air_conditioning": true,
             "cruise_control": false,
-            "leather_seats": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Sport 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 8,
-                "mode": "10-15"
-              },
-              "weightKg": 1860,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": true,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
             "leather_seats": false,
             "front_seat_heaters": {
               "en": "Option",
@@ -1176,7 +684,7 @@
           }
         },
         {
-          "name": "Wide R3M 4WD (3-door, 4AT)",
+          "name": "Wide R3M Leather Selection 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
@@ -1190,88 +698,7 @@
                 "kmpl": 7.3,
                 "mode": "10-15"
               },
-              "weightKg": 1850,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Leather Selection 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 8,
-                "mode": "10-15"
-              },
-              "weightKg": 1860,
+              "weightKg": 1880,
               "seats": 5,
               "modelCodes": [
                 "E-WHYD21"
@@ -1305,12 +732,22 @@
               "en": null
             },
             {
-              "ja": "ダークグリーンツーコートパール",
-              "en": null
-            },
-            {
               "ja": "ダイヤモンドブラックパール",
               "en": "Diamond Black Pearl"
+            },
+            {
+              "ja": "ダークグレーP/ブルーイッシュシルバーM",
+              "en": "Dark Gray Pearl / Bluish Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンP/イエローシルバーM",
+              "en": "Dark Green Pearl / Yellow Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンツーコートパール",
+              "en": null
             },
             {
               "ja": "ブラック/ダークグレーパール",
@@ -1349,7 +786,7 @@
           }
         },
         {
-          "name": "Wide R3M Sport 4WD (4AT)",
+          "name": "Wide R3M Sport Recaro 4WD",
           "variants": [
             {
               "engineCode": "VG30E",
@@ -1374,20 +811,24 @@
           ],
           "colours": [
             {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
               "ja": "ブラック",
               "en": "Black"
             },
             {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
+              "ja": "ダークグレーパールメタリック",
+              "en": "Dark Gray Pearl Metallic"
             },
             {
               "ja": "ブルーツーコートグラファイトパール",
               "en": null
             },
             {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
+              "ja": "ダイヤモンドブラックパール",
+              "en": "Diamond Black Pearl"
             },
             {
               "ja": "ダークグレーP/ブルーイッシュシルバーM",
@@ -1401,259 +842,130 @@
             }
           ],
           "features": {
-            "keyless_entry": true,
+            "keyless_entry": false,
             "power_windows": true,
             "auto_air_conditioning": true,
+            "cruise_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "R2M Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27T",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 73.5,
+              "torqueNm": 216,
+              "weightKg": 1760,
+              "seats": 5,
+              "modelCodes": [
+                "Q-WBYD21",
+                "Y-WBYD21"
+              ],
+              "tyreFront": "215SR15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "グリーンメタリック",
+              "en": "Green Metallic"
+            },
+            {
+              "ja": "レッドパールトーン",
+              "en": "Red Pearl Tone"
+            },
+            {
+              "ja": "レッド",
+              "en": "Red"
+            },
+            {
+              "ja": "ダークグレーメタリック",
+              "en": "Dark Gray Metallic"
+            },
+            {
+              "ja": "ゴールド2コートパールメタリック",
+              "en": "Gold 2 Coat Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパールトーン",
+              "en": "Dark Blue Pearl Tone"
+            },
+            {
+              "ja": "ブルー2コートパールメタリック",
+              "en": "Blue 2 Coat Pearl Metallic"
+            },
+            {
+              "ja": "ダークブルーパールトーン/シルバーM",
+              "en": "Dark Blue Pearl Tone / Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ブラック/シルバーメタリックツートン",
+              "en": "Black / Silver Metallic Two-tone",
+              "option": true
+            },
+            {
+              "ja": "ゴールドパール/グリーンメタリック",
+              "en": "Gold Pearl / Green Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグレーパールメタリック",
+              "en": "Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ブルーツーコートグラファイトパール",
+              "en": null
+            },
+            {
+              "ja": "ダイヤモンドブラックパール",
+              "en": "Diamond Black Pearl"
+            },
+            {
+              "ja": "ダークグレーP/ブルーイッシュシルバーM",
+              "en": "Dark Gray Pearl / Bluish Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンP/イエローシルバーM",
+              "en": "Dark Green Pearl / Yellow Silver Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "keyless_entry": false,
+            "power_windows": false,
+            "auto_air_conditioning": false,
             "cruise_control": false,
             "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Sport Recaro 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 8,
-                "mode": "10-15"
-              },
-              "weightKg": 1860,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
             "front_seat_heaters": false,
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Leather Selection 4WD (4AT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 7.3,
-                "mode": "10-15"
-              },
-              "weightKg": 1880,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "interior": {
-            "seatMaterial": {
-              "en": "Leather",
-              "si": "සම්",
-              "ta": "தோல்"
-            }
-          },
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": true,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Sport Recaro 4WD (4AT)",
-          "variants": [
-            {
-              "engineCode": "VG30E",
-              "engineCc": 2960,
-              "fuelType": "petrol",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 114,
-              "torqueNm": 248,
-              "fuelEconomy": {
-                "kmpl": 7.3,
-                "mode": "10-15"
-              },
-              "weightKg": 1880,
-              "seats": 5,
-              "modelCodes": [
-                "E-WHYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": true,
+            "alloy_wheels": false,
             "front_fog_lamps": false,
             "sunroof": {
               "en": "Option",
@@ -1724,7 +1036,7 @@
           }
         },
         {
-          "name": "Wide R3M 60th Anniversary Diesel Turbo 4WD (4AT)",
+          "name": "Wide R3M 60th Anniversary Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
@@ -1761,96 +1073,6 @@
               "ta": "விருப்பத்தேர்வு"
             },
             "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R2M Diesel Turbo 4WD (4AT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1760,
-              "seats": 5,
-              "modelCodes": [
-                "Q-WBYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "グリーンメタリック",
-              "en": "Green Metallic"
-            },
-            {
-              "ja": "レッドパールトーン",
-              "en": "Red Pearl Tone"
-            },
-            {
-              "ja": "レッド",
-              "en": "Red"
-            },
-            {
-              "ja": "ダークグレーメタリック",
-              "en": "Dark Gray Metallic"
-            },
-            {
-              "ja": "ゴールド2コートパールメタリック",
-              "en": "Gold 2 Coat Pearl Metallic"
-            },
-            {
-              "ja": "ダークブルーパールトーン",
-              "en": "Dark Blue Pearl Tone"
-            },
-            {
-              "ja": "ブルー2コートパールメタリック",
-              "en": "Blue 2 Coat Pearl Metallic"
-            },
-            {
-              "ja": "ダークブルーパールトーン/シルバーM",
-              "en": "Dark Blue Pearl Tone / Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ブラック/シルバーメタリックツートン",
-              "en": "Black / Silver Metallic Two-tone",
-              "option": true
-            },
-            {
-              "ja": "ゴールドパール/グリーンメタリック",
-              "en": "Gold Pearl / Green Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": false,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": false,
             "front_fog_lamps": false,
             "sunroof": {
               "en": "Option",
@@ -1925,145 +1147,7 @@
           }
         },
         {
-          "name": "R3M à Van Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1830,
-              "seats": 5,
-              "modelCodes": [
-                "Y-WBYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M à Van Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1890,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R3M à Van Diesel Turbo 4WD (4AT)",
+          "name": "R3M Urban Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
@@ -2132,77 +1216,7 @@
           }
         },
         {
-          "name": "R2M Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1790,
-              "seats": 5,
-              "modelCodes": [
-                "Y-WBYD21",
-                "Q-WBYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": false,
-            "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M à Van Diesel Turbo 4WD (4AT)",
+          "name": "Wide R3M Urban Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
@@ -2253,154 +1267,6 @@
             "keyless_entry": false,
             "power_windows": true,
             "auto_air_conditioning": false,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R3M Diesel Turbo 4WD (3-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1840,
-              "seats": 5,
-              "modelCodes": [
-                "Y-WBYD21",
-                "Q-WBYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "R3M Diesel Turbo 4WD (5-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1870,
-              "seats": 5,
-              "modelCodes": [
-                "Y-WBYD21",
-                "Q-WBYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
             "cruise_control": false,
             "leather_seats": false,
             "front_seat_heaters": {
@@ -2595,7 +1461,7 @@
           }
         },
         {
-          "name": "R3M Diesel Turbo 4WD (5-door, 4AT)",
+          "name": "R3M Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
@@ -2641,6 +1507,18 @@
               "ja": "ダークグリーンP/イエローシルバーM",
               "en": "Dark Green Pearl / Yellow Silver Metallic",
               "option": true
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパールメタリック",
+              "en": "Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダイヤモンドブラックパール",
+              "en": "Diamond Black Pearl"
             }
           ],
           "features": {
@@ -2665,428 +1543,7 @@
           }
         },
         {
-          "name": "R3M Diesel Turbo 4WD (3-door, 4AT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1860,
-              "seats": 5,
-              "modelCodes": [
-                "Y-WBYD21",
-                "Q-WBYD21"
-              ],
-              "tyreFront": "215SR15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": false,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Diesel Turbo 4WD (3-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1880,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Diesel Turbo 4WD (5-door, 5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1910,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M 60th Anniversary Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1910,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック/イエロイッシュシルバー",
-              "en": "Black / Yellowish Silver"
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Sport Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1910,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Diesel Turbo 4WD (3-door, 4AT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1900,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Diesel Turbo 4WD (5-door, 4AT)",
+          "name": "Wide R3M Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
@@ -3131,6 +1588,18 @@
               "ja": "ダークグリーンP/イエローシルバーM",
               "en": "Dark Green Pearl / Yellow Silver Metallic",
               "option": true
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパールメタリック",
+              "en": "Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダイヤモンドブラックパール",
+              "en": "Diamond Black Pearl"
             }
           ],
           "features": {
@@ -3159,17 +1628,98 @@
           }
         },
         {
-          "name": "Wide R3M Leather Selection Diesel Turbo 4WD (5MT)",
+          "name": "Wide R3M Sport Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
               "engineCc": 2663,
               "fuelType": "diesel",
-              "transmission": "manual",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 84.6,
+              "torqueNm": 243,
+              "weightKg": 1930,
+              "seats": 5,
+              "modelCodes": [
+                "Y-LBYD21"
+              ],
+              "tyreFront": "265/70R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブラック",
+              "en": "Black"
+            },
+            {
+              "ja": "アクティブレッド",
+              "en": "Active Red"
+            },
+            {
+              "ja": "ブルーツーコートグラファイトパール",
+              "en": null
+            },
+            {
+              "ja": "フォレストグリーンパールメタリック",
+              "en": "Forest Green Pearl Metallic"
+            },
+            {
+              "ja": "ダークグレーP/ブルーイッシュシルバーM",
+              "en": "Dark Gray Pearl / Bluish Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンP/イエローシルバーM",
+              "en": "Dark Green Pearl / Yellow Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ホワイト",
+              "en": "White"
+            },
+            {
+              "ja": "ダークグレーパールメタリック",
+              "en": "Dark Gray Pearl Metallic"
+            },
+            {
+              "ja": "ダイヤモンドブラックパール",
+              "en": "Diamond Black Pearl"
+            }
+          ],
+          "features": {
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": false,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_spoiler": false
+          }
+        },
+        {
+          "name": "Wide R3M Leather Selection Diesel Turbo 4WD",
+          "variants": [
+            {
+              "engineCode": "TD27T",
+              "engineCc": 2663,
+              "fuelType": "diesel",
+              "transmission": "automatic",
               "driveType": "4wd",
               "powerKw": 73.5,
               "torqueNm": 216,
-              "weightKg": 1910,
+              "weightKg": 1930,
               "seats": 5,
               "modelCodes": [
                 "Y-LBYD21"
@@ -3203,12 +1753,22 @@
               "en": null
             },
             {
-              "ja": "ダークグリーンツーコートパール",
-              "en": null
-            },
-            {
               "ja": "ダイヤモンドブラックパール",
               "en": "Diamond Black Pearl"
+            },
+            {
+              "ja": "ダークグレーP/ブルーイッシュシルバーM",
+              "en": "Dark Gray Pearl / Bluish Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンP/イエローシルバーM",
+              "en": "Dark Green Pearl / Yellow Silver Metallic",
+              "option": true
+            },
+            {
+              "ja": "ダークグリーンツーコートパール",
+              "en": null
             },
             {
               "ja": "ブラック/ダークグレーパール",
@@ -3243,229 +1803,7 @@
           }
         },
         {
-          "name": "Wide R3M Sport Diesel Turbo 4WD (4AT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 84.6,
-              "torqueNm": 243,
-              "weightKg": 1930,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "アクティブレッド",
-              "en": "Active Red"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "フォレストグリーンパールメタリック",
-              "en": "Forest Green Pearl Metallic"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": true,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": false,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Sport Recaro Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1910,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "leather_seats": false,
-            "front_seat_heaters": false,
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Leather Selection Diesel Turbo 4WD (4AT)",
-          "variants": [
-            {
-              "engineCode": "TD27T",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "automatic",
-              "driveType": "4wd",
-              "powerKw": 73.5,
-              "torqueNm": 216,
-              "weightKg": 1930,
-              "seats": 5,
-              "modelCodes": [
-                "Y-LBYD21"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "interior": {
-            "seatMaterial": {
-              "en": "Leather",
-              "si": "සම්",
-              "ta": "தோல்"
-            }
-          },
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "ブラック",
-              "en": "Black"
-            },
-            {
-              "ja": "ダークグレーパールメタリック",
-              "en": "Dark Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブルーツーコートグラファイトパール",
-              "en": null
-            },
-            {
-              "ja": "ダイヤモンドブラックパール",
-              "en": "Diamond Black Pearl"
-            },
-            {
-              "ja": "ダークグレーP/ブルーイッシュシルバーM",
-              "en": "Dark Gray Pearl / Bluish Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークグリーンP/イエローシルバーM",
-              "en": "Dark Green Pearl / Yellow Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "cruise_control": false,
-            "leather_seats": true,
-            "front_seat_heaters": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "alloy_wheels": true,
-            "front_fog_lamps": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false
-          }
-        },
-        {
-          "name": "Wide R3M Sport Recaro Diesel Turbo 4WD (4AT)",
+          "name": "Wide R3M Sport Recaro Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27T",
@@ -3536,20 +1874,6 @@
             },
             "rear_spoiler": false
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:1994_Nissan_Terrano_(WD21)_Turbo_R3M_5-door_wagon_(2015-08-07)_01.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: OSX / Wikimedia Commons",
-          "license": "Public domain"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:1990_Nissan_Terrano_V6-3000_R3M_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: TTTNIS / Wikimedia Commons",
-          "license": "CC0"
         }
       ]
     },
@@ -3570,6 +1894,26 @@
       "productionStart": 1995,
       "productionEnd": 2002,
       "bodyType": "suv",
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Terrano_R50.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Terrano_R50_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: TTTNIS / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2001_Nissan_Pathfinder_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: deathpallie325 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
       "features": [
         {
           "key": "airbag_driver",
@@ -3838,7 +2182,7 @@
           }
         },
         {
-          "name": "3.3 à Van 4WD",
+          "name": "3.3 Urban 4WD",
           "variants": [
             {
               "engineCode": "VG33E",
@@ -3918,7 +2262,7 @@
           }
         },
         {
-          "name": "3.3 à Van R 4WD",
+          "name": "3.3 Urban R 4WD",
           "variants": [
             {
               "engineCode": "VG33E",
@@ -4343,7 +2687,7 @@
           }
         },
         {
-          "name": "3.3 Wide à Van R 4WD",
+          "name": "3.3 Wide Urban R 4WD",
           "variants": [
             {
               "engineCode": "VG33E",
@@ -5812,147 +4156,7 @@
           }
         },
         {
-          "name": "2.7 Wide à Van Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27ETi",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 95.6,
-              "torqueNm": 279,
-              "weightKg": 1870,
-              "seats": 5,
-              "modelCodes": [
-                "KD-PR50"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ソニックシルバーメタリック",
-              "en": "Sonic Silver Metallic"
-            },
-            {
-              "ja": "ホワイトパール3コートパール",
-              "en": "White Pearl 3 Coat Pearl",
-              "option": true
-            },
-            {
-              "ja": "ブラック/ソニックシルバーメタリック",
-              "en": "Black / Sonic Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークブルーパール/ソニックシルバーM",
-              "en": "Dark Blue Pearl / Sonic Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": true,
-            "airbag_side": false,
-            "abs": true,
-            "brake_assist": false,
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "leather_seats": false,
-            "alloy_wheels": false,
-            "hid_headlamps": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "front_fog_lamps": false,
-            "privacy_glass": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false,
-            "roof_rails": true,
-            "navigation": false,
-            "center_diff_lock": false
-          }
-        },
-        {
-          "name": "2.7 à Van Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27ETi",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 95.6,
-              "torqueNm": 279,
-              "weightKg": 1840,
-              "seats": 5,
-              "modelCodes": [
-                "KD-PR50"
-              ],
-              "tyreFront": "235/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ソニックシルバーメタリック",
-              "en": "Sonic Silver Metallic"
-            },
-            {
-              "ja": "ホワイトパール3コートパール",
-              "en": "White Pearl 3 Coat Pearl",
-              "option": true
-            },
-            {
-              "ja": "ブラック/ソニックシルバーメタリック",
-              "en": "Black / Sonic Silver Metallic",
-              "option": true
-            },
-            {
-              "ja": "ダークブルーパール/ソニックシルバーM",
-              "en": "Dark Blue Pearl / Sonic Silver Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": true,
-            "airbag_side": false,
-            "abs": true,
-            "brake_assist": false,
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": false,
-            "leather_seats": false,
-            "alloy_wheels": false,
-            "hid_headlamps": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "front_fog_lamps": false,
-            "privacy_glass": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false,
-            "roof_rails": true,
-            "navigation": false,
-            "center_diff_lock": false
-          }
-        },
-        {
-          "name": "2.7 à Van Diesel Turbo 4WD (4AT)",
+          "name": "2.7 Urban Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -6022,7 +4226,7 @@
           }
         },
         {
-          "name": "2.7 à Van R Diesel Turbo 4WD",
+          "name": "2.7 Urban R Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -6098,7 +4302,7 @@
           }
         },
         {
-          "name": "2.7 Wide à Van Diesel Turbo 4WD (4AT)",
+          "name": "2.7 Wide Urban Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -6168,7 +4372,7 @@
           }
         },
         {
-          "name": "2.7 Wide à Van R Diesel Turbo 4WD",
+          "name": "2.7 Wide Urban R Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -6324,96 +4528,6 @@
           }
         },
         {
-          "name": "2.7 R3m Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27ETi",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 95.6,
-              "torqueNm": 279,
-              "weightKg": 1830,
-              "seats": 5,
-              "modelCodes": [
-                "KD-PR50"
-              ],
-              "tyreFront": "235/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "パープリッシュブルーパールメタリック",
-              "en": "Purplish Blue Pearl Metallic"
-            },
-            {
-              "ja": "フォレストグリーンパール",
-              "en": "Forest Green Pearl"
-            },
-            {
-              "ja": "ブルーイッシュグレーパールメタリック",
-              "en": "Bluish Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブラック/ブルーイッシュグレーパール",
-              "en": "Black / Bluish Gray Pearl",
-              "option": true
-            },
-            {
-              "ja": "ブラウニッシュレッドパール/ベージュM",
-              "en": "Brownish Red Pearl / Beige Metallic",
-              "option": true
-            },
-            {
-              "ja": "イエローイッシュグリーンパール/ベージュM",
-              "en": "Yellowish Green Pearl / Beige Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "airbag_side": false,
-            "abs": true,
-            "brake_assist": false,
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "leather_seats": false,
-            "alloy_wheels": true,
-            "hid_headlamps": false,
-            "front_fog_lamps": false,
-            "privacy_glass": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false,
-            "roof_rails": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "navigation": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "center_diff_lock": false
-          }
-        },
-        {
           "name": "2.7 Wide RX-R Diesel Turbo 4WD",
           "variants": [
             {
@@ -6494,97 +4608,7 @@
           }
         },
         {
-          "name": "2.7 Wide R3m Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27ETi",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 95.6,
-              "torqueNm": 279,
-              "weightKg": 1860,
-              "seats": 5,
-              "modelCodes": [
-                "KD-PR50"
-              ],
-              "tyreFront": "265/70R15",
-              "wheelSize": 15
-            }
-          ],
-          "colours": [
-            {
-              "ja": "ホワイト",
-              "en": "White"
-            },
-            {
-              "ja": "パープリッシュブルーパールメタリック",
-              "en": "Purplish Blue Pearl Metallic"
-            },
-            {
-              "ja": "フォレストグリーンパール",
-              "en": "Forest Green Pearl"
-            },
-            {
-              "ja": "ブルーイッシュグレーパールメタリック",
-              "en": "Bluish Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブラック/ブルーイッシュグレーパール",
-              "en": "Black / Bluish Gray Pearl",
-              "option": true
-            },
-            {
-              "ja": "ブラウニッシュレッドパール/ベージュM",
-              "en": "Brownish Red Pearl / Beige Metallic",
-              "option": true
-            },
-            {
-              "ja": "イエローイッシュグリーンパール/ベージュM",
-              "en": "Yellowish Green Pearl / Beige Metallic",
-              "option": true
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "airbag_side": false,
-            "abs": true,
-            "brake_assist": false,
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "leather_seats": false,
-            "alloy_wheels": true,
-            "hid_headlamps": false,
-            "front_fog_lamps": false,
-            "privacy_glass": false,
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": false,
-            "roof_rails": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "navigation": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "center_diff_lock": false
-          }
-        },
-        {
-          "name": "2.7 R3m Diesel Turbo 4WD (4AT)",
+          "name": "2.7 R3m Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -6772,7 +4796,7 @@
           }
         },
         {
-          "name": "2.7 Wide R3m Diesel Turbo 4WD (4AT)",
+          "name": "2.7 Wide R3m Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -6960,82 +4984,6 @@
           }
         },
         {
-          "name": "2.7 Wide R3m Astroad Diesel Turbo 4WD (5MT)",
-          "variants": [
-            {
-              "engineCode": "TD27ETi",
-              "engineCc": 2663,
-              "fuelType": "diesel",
-              "transmission": "manual",
-              "driveType": "4wd",
-              "powerKw": 95.6,
-              "torqueNm": 279,
-              "weightKg": 1910,
-              "seats": 5,
-              "modelCodes": [
-                "KD-PR50"
-              ],
-              "tyreFront": "265/70R16",
-              "wheelSize": 16
-            }
-          ],
-          "colours": [
-            {
-              "ja": "パープリッシュブルーパールメタリック",
-              "en": "Purplish Blue Pearl Metallic"
-            },
-            {
-              "ja": "ブルーイッシュグレーパールメタリック",
-              "en": "Bluish Gray Pearl Metallic"
-            },
-            {
-              "ja": "ブラック/ブルーイッシュグレーパール",
-              "en": "Black / Bluish Gray Pearl",
-              "option": true
-            }
-          ],
-          "features": {
-            "airbag_driver": true,
-            "airbag_passenger": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "airbag_side": false,
-            "abs": true,
-            "brake_assist": false,
-            "keyless_entry": false,
-            "power_windows": true,
-            "auto_air_conditioning": true,
-            "leather_seats": false,
-            "alloy_wheels": true,
-            "hid_headlamps": false,
-            "front_fog_lamps": true,
-            "privacy_glass": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "sunroof": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "rear_spoiler": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "roof_rails": {
-              "en": "Option",
-              "si": "විකල්ප",
-              "ta": "விருப்பத்தேர்வு"
-            },
-            "navigation": false,
-            "center_diff_lock": false
-          }
-        },
-        {
           "name": "2.7 Wide R3m-R Aero Diesel Turbo 4WD",
           "variants": [
             {
@@ -7092,7 +5040,7 @@
           }
         },
         {
-          "name": "2.7 Wide R3m Astroad Diesel Turbo 4WD (4AT)",
+          "name": "2.7 Wide R3m Astroad Diesel Turbo 4WD",
           "variants": [
             {
               "engineCode": "TD27ETi",
@@ -9093,26 +7041,6 @@
             "navigation": false,
             "center_diff_lock": true
           }
-        }
-      ],
-      "images": [
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Terrano_R50.jpg",
-          "category": "exterior_front",
-          "credit": "Photo: TTTNIS / Wikimedia Commons",
-          "license": "Public domain"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Terrano_R50_rear.jpg",
-          "category": "exterior_rear",
-          "credit": "Photo: TTTNIS / Wikimedia Commons",
-          "license": "Public domain"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:2001_Nissan_Pathfinder_interior.jpg",
-          "category": "interior",
-          "credit": "Photo: deathpallie325 / Wikimedia Commons",
-          "license": "CC BY-SA 4.0"
         }
       ]
     }
