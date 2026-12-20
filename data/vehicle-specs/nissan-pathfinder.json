@@ -1,0 +1,476 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Pathfinder",
+  "tagline": {
+    "en": "Spacious seven-seat family SUV",
+    "si": "ඉඩකඩ සහිත ආසන හතේ පවුලේ SUV රථය",
+    "ta": "இடவசதியான ஏழு இருக்கை குடும்ப SUV"
+  },
+  "generations": [
+    {
+      "code": "R52",
+      "productionStart": 2013,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "ST",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "VQ35DD",
+              "engineCc": 3498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "powerKw": 202,
+              "torqueNm": 340,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "2wd",
+              "tyreFront": "235/65R18",
+              "wheelSize": 18
+            },
+            {
+              "name": "4WD",
+              "engineCode": "VQ35DD",
+              "engineCc": 3498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "powerKw": 202,
+              "torqueNm": 340,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "4wd",
+              "tyreFront": "235/65R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "adaptive_cruise": null,
+            "navigation": null,
+            "third_row_seats": true,
+            "rear_camera": null,
+            "airbag_curtain": true,
+            "downhill_assist": null
+          }
+        },
+        {
+          "name": "ST-L",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "VQ35DD",
+              "engineCc": 3498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "powerKw": 202,
+              "torqueNm": 340,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "2wd",
+              "tyreFront": "235/65R18",
+              "wheelSize": 18
+            },
+            {
+              "name": "4WD",
+              "engineCode": "VQ35DD",
+              "engineCc": 3498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "powerKw": 202,
+              "torqueNm": 340,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "4wd",
+              "tyreFront": "235/65R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "sunroof": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": null,
+            "rear_camera": true,
+            "airbag_curtain": null,
+            "downhill_assist": null
+          }
+        },
+        {
+          "name": "Ti",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCode": "VQ35DD",
+              "engineCc": 3498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "powerKw": 202,
+              "torqueNm": 340,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "2wd",
+              "tyreFront": "235/55R20",
+              "wheelSize": 20
+            },
+            {
+              "name": "4WD",
+              "engineCode": "VQ35DD",
+              "engineCc": 3498,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "powerKw": 202,
+              "torqueNm": 340,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "4wd",
+              "tyreFront": "235/55R20",
+              "wheelSize": 20
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "sunroof": true,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": null,
+            "rear_camera": true,
+            "airbag_curtain": null,
+            "downhill_assist": null
+          }
+        },
+        {
+          "name": "Hybrid ST",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "QR25",
+              "engineCc": 2488,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "powerKw": 188,
+              "torqueNm": 330,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "2wd",
+              "tyreFront": "235/65R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "adaptive_cruise": null,
+            "navigation": null,
+            "third_row_seats": true,
+            "rear_camera": null,
+            "airbag_curtain": true,
+            "downhill_assist": null
+          }
+        },
+        {
+          "name": "Hybrid ST-L 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "QR25",
+              "engineCc": 2488,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "powerKw": 188,
+              "torqueNm": 330,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "4wd",
+              "tyreFront": "235/65R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "sunroof": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": null,
+            "rear_camera": true,
+            "airbag_curtain": null,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Hybrid Ti 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "QR25",
+              "engineCc": 2488,
+              "fuelType": "hybrid",
+              "transmission": "cvt",
+              "powerKw": 188,
+              "torqueNm": 330,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5042,
+                "widthMm": 1960,
+                "heightMm": 1766,
+                "wheelbaseMm": 2900
+              },
+              "driveType": "4wd",
+              "tyreFront": "235/55R20",
+              "wheelSize": 20
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "sunroof": true,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": null,
+            "rear_camera": true,
+            "airbag_curtain": null,
+            "downhill_assist": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Pathfinder_(R52_MY15)_Ti_wagon_(18028302351).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: TuRbO_J from Adelaide, Australia / Wikimedia Commons",
+          "license": "CC BY 2.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Pathfinder_Platinum_(8233446001).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: steve lyon from los angeles, ca, usa / Wikimedia Commons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Pathfinder_interior.jpg",
+          "category": "dashboard",
+          "credit": "Photo: deathpallie325 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

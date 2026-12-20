@@ -1,0 +1,630 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Almera",
+  "tagline": {
+    "en": "Economical, roomy small sedan",
+    "si": "ලාභදායී, ඉඩකඩ සහිත කුඩා සෙඩාන් රථය",
+    "ta": "சிக்கனமான, இடவசதியான சிறிய செடான்"
+  },
+  "generations": [
+    {
+      "code": "N17",
+      "productionStart": 2012,
+      "productionEnd": 2020,
+      "bodyType": "sedan",
+      "grades": [
+        {
+          "name": "E",
+          "description": {
+            "en": "Malaysian-market grade",
+            "si": "මැලේසියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "மலேசிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75.3,
+              "torqueNm": 139,
+              "seats": 5,
+              "bootL": 490,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1695,
+                "heightMm": 1510,
+                "wheelbaseMm": 2600
+              },
+              "tyreFront": "185/65R15",
+              "wheelSize": 15,
+              "weightKg": 1035
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": null,
+            "airbag_passenger": false,
+            "keyless_entry": false,
+            "auto_air_conditioning": false,
+            "stability_control": false,
+            "push_start": false,
+            "parking_sensors": true,
+            "alloy_wheels": false,
+            "isofix": true
+          }
+        },
+        {
+          "name": "V",
+          "description": {
+            "en": "Malaysian-market grade",
+            "si": "මැලේසියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "மலேசிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75.3,
+              "torqueNm": 139,
+              "seats": 5,
+              "bootL": 490,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1695,
+                "heightMm": 1510,
+                "wheelbaseMm": 2600
+              },
+              "tyreFront": "185/65R15",
+              "wheelSize": 15,
+              "weightKg": 1045
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": true,
+            "airbag_passenger": true,
+            "keyless_entry": false,
+            "auto_air_conditioning": false,
+            "stability_control": false,
+            "push_start": false,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "isofix": true
+          }
+        },
+        {
+          "name": "VL",
+          "description": {
+            "en": "Malaysian-market grade",
+            "si": "මැලේසියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "மலேசிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 1498,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 75.3,
+              "torqueNm": 139,
+              "seats": 5,
+              "bootL": 490,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1695,
+                "heightMm": 1510,
+                "wheelbaseMm": 2600
+              },
+              "tyreFront": "185/65R15",
+              "wheelSize": 15,
+              "weightKg": 1045
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": true,
+            "airbag_passenger": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "stability_control": false,
+            "push_start": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "isofix": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Almera_1.5_VL_in_Alpine_White,_front_right.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Ethan Llamas / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Almera_VL_4AT_Black_Edition_in_Penang,_Malaysia_(8).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Bindydad123 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Almera_VL_4AT_Black_Edition_in_Penang,_Malaysia_(20).jpg",
+          "category": "interior",
+          "credit": "Photo: Bindydad123 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "N18",
+      "productionStart": 2020,
+      "productionEnd": null,
+      "bodyType": "sedan",
+      "grades": [
+        {
+          "name": "VL",
+          "description": {
+            "en": "Malaysian-market grade",
+            "si": "මැලේසියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "மலேசிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 999,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 73.8,
+              "torqueNm": 152,
+              "seats": 5,
+              "bootL": 482,
+              "dimensions": {
+                "lengthMm": 4495,
+                "widthMm": 1740,
+                "heightMm": 1460,
+                "wheelbaseMm": 2620
+              },
+              "weightKg": 1090,
+              "tyreFront": "195/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": true,
+            "airbag_passenger": true,
+            "airbag_side": null,
+            "keyless_entry": true,
+            "auto_air_conditioning": false,
+            "stability_control": true,
+            "collision_mitigation": true,
+            "lane_assist": false,
+            "push_start": true,
+            "parking_sensors": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "isofix": true,
+            "cruise_control": null,
+            "rear_camera": false,
+            "airbag_curtain": null,
+            "blind_spot_monitor": null
+          }
+        },
+        {
+          "name": "VLP",
+          "description": {
+            "en": "Malaysian-market grade",
+            "si": "මැලේසියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "மலேசிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 999,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 73.8,
+              "torqueNm": 152,
+              "seats": 5,
+              "bootL": 482,
+              "dimensions": {
+                "lengthMm": 4495,
+                "widthMm": 1740,
+                "heightMm": 1460,
+                "wheelbaseMm": 2620
+              },
+              "weightKg": 1112,
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "stability_control": true,
+            "collision_mitigation": true,
+            "lane_assist": false,
+            "push_start": true,
+            "parking_sensors": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "isofix": true,
+            "cruise_control": null,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": false
+          }
+        },
+        {
+          "name": "VLT",
+          "description": {
+            "en": "Malaysian-market grade",
+            "si": "මැලේසියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "மலேசிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 999,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 73.8,
+              "torqueNm": 152,
+              "seats": 5,
+              "bootL": 482,
+              "dimensions": {
+                "lengthMm": 4495,
+                "widthMm": 1740,
+                "heightMm": 1460,
+                "wheelbaseMm": 2620
+              },
+              "weightKg": 1114,
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "stability_control": true,
+            "collision_mitigation": true,
+            "lane_assist": false,
+            "push_start": true,
+            "parking_sensors": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "isofix": true,
+            "cruise_control": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Almera_(N18)_1.0_Turbo_VLT_(With_Tomei_Bodykit_Option).jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Hdbdp4 / Wikimedia Commons",
+          "license": "CC BY 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Almera_(N18)_1.0_Turbo_VLT_(With_Tomei_Bodykit_Option)_(Rear).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Hdbdp4 / Wikimedia Commons",
+          "license": "CC BY 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Almera_VLT_Turbo_interior_(Malaysia).png",
+          "category": "interior",
+          "credit": "Photo: Automachi / Wikimedia Commons",
+          "license": "CC BY 3.0"
+        }
+      ]
+    }
+  ]
+}

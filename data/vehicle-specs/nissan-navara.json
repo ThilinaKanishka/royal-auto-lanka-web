@@ -1,0 +1,358 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Navara",
+  "tagline": {
+    "en": "Tough double-cab pickup truck",
+    "si": "ශක්තිමත් ද්විත්ව කැබ් පිකප් ට්‍රක් රථය",
+    "ta": "உறுதியான டபுள் கேப் பிக்கப் டிரக்"
+  },
+  "generations": [
+    {
+      "code": "D23",
+      "productionStart": 2015,
+      "bodyType": "pickup",
+      "grades": [
+        {
+          "name": "RX",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2298,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "powerKw": 120,
+              "torqueNm": 403,
+              "driveType": "2wd"
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2298,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "powerKw": 120,
+              "torqueNm": 403,
+              "driveType": "4wd"
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "push_start": null,
+            "parking_sensors": null,
+            "leather_seats": null,
+            "power_driver_seat": null,
+            "alloy_wheels": null,
+            "navigation": null,
+            "rear_camera": null,
+            "airbag_curtain": null,
+            "downhill_assist": null
+          }
+        },
+        {
+          "name": "ST",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "name": "2WD",
+              "engineCc": 2298,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "engineCode": "YS23DDTT",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "driveType": "2wd",
+              "dimensions": {
+                "lengthMm": 5255,
+                "widthMm": 1850,
+                "wheelbaseMm": 3150
+              },
+              "tyreFront": "255/70R16",
+              "wheelSize": 16
+            },
+            {
+              "name": "4WD",
+              "engineCc": 2298,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "engineCode": "YS23DDTT",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "driveType": "4wd",
+              "dimensions": {
+                "lengthMm": 5255,
+                "widthMm": 1850,
+                "wheelbaseMm": 3150
+              },
+              "tyreFront": "255/70R16",
+              "wheelSize": 16
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "push_start": null,
+            "parking_sensors": null,
+            "leather_seats": null,
+            "power_driver_seat": null,
+            "alloy_wheels": true,
+            "navigation": null,
+            "rear_camera": null,
+            "airbag_curtain": null,
+            "downhill_assist": null
+          }
+        },
+        {
+          "name": "ST-X 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 2298,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "engineCode": "YS23DDTT",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "driveType": "4wd",
+              "dimensions": {
+                "lengthMm": 5255,
+                "widthMm": 1850,
+                "heightMm": 1780,
+                "wheelbaseMm": 3150
+              },
+              "tyreFront": "255/60R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "push_start": true,
+            "parking_sensors": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "navigation": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "N-TREK 4WD",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCc": 2298,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "engineCode": "YS23DDTT",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "driveType": "4wd",
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 5255,
+                "widthMm": 1850,
+                "heightMm": 1855,
+                "wheelbaseMm": 3150
+              },
+              "tyreFront": "255/60R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "push_start": true,
+            "parking_sensors": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "alloy_wheels": true,
+            "navigation": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "downhill_assist": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Navara_Tekna_DCi_2.3_Front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Vauxford / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Navara_(D23)_2.5_PRO-4X_4x4_2023_(2).jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Ethan Llamas / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Navara_(D23)_2.5_PRO-4X_4x4_2023_(interior).jpg",
+          "category": "interior",
+          "credit": "Photo: Ethan Llamas / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}
