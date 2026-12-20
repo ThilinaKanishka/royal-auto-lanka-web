@@ -527,3 +527,52 @@ MODELS.push(
     ],
   },
 );
+
+// ----------------------------------------------------------------- Batch 10
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-terrano",
+    model: "Terrano",
+    // WD21 and R50 are the Japanese Pathfinder; Terrano Regulus is the R50's long version
+    tagline: t("Rugged four-wheel-drive SUV", "ශක්තිමත් සිව්රෝද ධාවන SUV රථය", "உறுதியான நான்கு சக்கர இயக்க SUV"),
+    aliases: ["Terrano Regulus"],
+    gens: [
+      { code: "WD21", src: ["terrano/F001"], bodyType: "suv", commons: ["Nissan Terrano (WD21)", "Nissan Pathfinder (WD21)"] },
+      { code: "R50", src: ["terrano/F002", { s: "terrano_regulus/F001", prefix: "Regulus" }], bodyType: "suv", commons: ["Nissan Terrano (R50)", "Nissan Pathfinder (R50)", "Nissan Terrano Regulus"] },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-x-trail",
+    model: "X-Trail",
+    tagline: t("Practical, capable family SUV", "ප්‍රායෝගික, හැකියාව ඇති පවුලේ SUV රථය", "நடைமுறையான, திறமையான குடும்ப SUV"),
+    aliases: ["X Trail", "Xtrail"],
+    gens: [
+      { code: "T30", src: ["x-trail/F001"], bodyType: "suv" },
+      // The T31 clean diesel (DNT31) was sold until 2015: Carsensor lists it on the T32 page
+      { code: "T31", src: ["x-trail/F002", { s: "x-trail/F003", chassis: /T31$/ }], bodyType: "suv" },
+      { code: "T32", src: [{ s: "x-trail/F003", chassis: /T32$/ }], bodyType: "suv" },
+      { code: "T33", src: ["x-trail/F004"], bodyType: "suv" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-murano",
+    model: "Murano",
+    tagline: t("Stylish, comfortable large SUV", "විලාසිතාමය, සුවපහසු විශාල SUV රථය", "ஸ்டைலான, வசதியான பெரிய SUV"),
+    gens: [
+      { code: "Z50", src: ["murano/F001"], bodyType: "suv" },
+      { code: "Z51", src: ["murano/F002"], bodyType: "suv" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-dualis",
+    model: "Dualis",
+    // The Dualis is the Japanese-market Qashqai (J10)
+    tagline: t("Compact crossover SUV", "සංයුක්ත ක්‍රොස්ඕවර් SUV රථය", "சிறிய கிராஸ்ஓவர் SUV"),
+    aliases: ["Qashqai"],
+    gens: [{ code: "J10", src: ["dualis/F001"], bodyType: "suv", commons: ["Nissan Dualis", "Nissan Qashqai (J10)"] }],
+  },
+);
