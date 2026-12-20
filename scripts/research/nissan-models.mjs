@@ -481,3 +481,49 @@ MODELS.push(
     ],
   },
 );
+
+// ------------------------------------------------------------------ Batch 9
+MODELS.push(
+  {
+    ...nissan,
+    file: "nissan-elgrand",
+    model: "Elgrand",
+    tagline: t("Large luxury minivan", "විශාල සුඛෝපභෝගී මිනිවෑන් රථය", "பெரிய சொகுசு மினிவேன்"),
+    gens: [
+      { code: "E50", src: ["elgrand/F001"], bodyType: "minivan" },
+      { code: "E51", src: ["elgrand/F002"], bodyType: "minivan" },
+      { code: "E52", src: ["elgrand/F003"], bodyType: "minivan" },
+      { code: "E53", src: ["elgrand/F004"], bodyType: "minivan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-presage",
+    model: "Presage",
+    tagline: t("Comfortable seven-seat family minivan", "ආසන හතක් සහිත සුවපහසු පවුලේ මිනිවෑන් රථය", "ஏழு இருக்கைகளுடன் வசதியான குடும்ப மினிவேன்"),
+    gens: [
+      { code: "U30", src: ["presage/F001"], bodyType: "minivan" },
+      { code: "U31", src: ["presage/F002"], bodyType: "minivan" },
+    ],
+  },
+  {
+    ...nissan,
+    file: "nissan-bassara",
+    model: "Bassara",
+    // The Bassara is the upmarket twin of the Presage U30 (chassis JU30)
+    tagline: t("Upmarket seven-seat minivan, twin of the Presage", "ප්‍රෙසාජ් හා සමාන උසස් ආසන හතක මිනිවෑන් රථය", "பிரசாஜின் இரட்டையான உயர்தர ஏழு இருக்கை மினிவேன்"),
+    gens: [{ code: "U30", src: ["bassara/F001"], bodyType: "minivan", commons: ["Nissan Bassara", "Nissan Bassara Axis"] }],
+  },
+  {
+    ...nissan,
+    file: "nissan-patrol",
+    model: "Patrol",
+    // Sold in Japan as the Safari (Y60 1987–1997, Y61 1997–2007)
+    tagline: t("Tough, large four-wheel-drive SUV", "ශක්තිමත්, විශාල සිව්රෝද ධාවන SUV රථය", "உறுதியான, பெரிய நான்கு சக்கர இயக்க SUV"),
+    aliases: ["Safari"],
+    gens: [
+      { code: "Y60", src: ["safari/F001"], bodyType: "suv", commons: ["Nissan Patrol (Y60)", "Nissan Safari (Y60)"] },
+      { code: "Y61", src: ["safari/F002"], bodyType: "suv", commons: ["Nissan Patrol (Y61)", "Nissan Safari (Y61)"] },
+    ],
+  },
+);
