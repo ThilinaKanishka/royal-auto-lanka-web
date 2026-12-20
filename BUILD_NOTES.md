@@ -590,9 +590,26 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
   "Kingsroad" (キングズロード); Elgrand E51 "Black Leather Urban Sele"
   (ブラックレザーアーバンセレ, cut short by Carsensor, full name not confirmed).
 
+- Batch 10 (2026-12-20, imported, `check-db.mts` passed): Terrano WD21 /
+  R50 (R50 joins Terrano Regulus, "Regulus …"), X-Trail T30 / T31 / T32 /
+  T33 (the T31 clean diesel DNT31 sold until 2015 is on Carsensor's T32 page
+  and is moved to T31 by chassis code), Murano Z50 / Z51, Dualis J10 (alias
+  Qashqai). Mistral (`mistral`) was not built (not in the requested list).
+  Every generation has Commons photos.
+- Tool change (batch 10): "2列車" / "3列車" (two / three rows of seats) become
+  "2-Row" / "3-Row" (`grades.mjs`).
+- Names to check from batch 10: Terrano "Astroad" (アストロード), "Starfire"
+  (スターファイア), Murano "Bianero" / "Bianerosso" (ビアネロ / ビアネロッソ),
+  "Arte" (アルテ), "Artero Set" (アルテーロセット), "Encore" (アンコール),
+  X-Trail "Extremer" (エクストリーマー).
+
 #### Nissan: what is left
 
-Done so far: batches 1–9 imported.
+Done so far: batches 1–10 imported. Still to do from the 15-model list
+(2026-12-20): Juke F15 (`juke`), Kicks P15 / 2026– (`kix` F002–F003),
+Datsun truck D21 / D22 (`datsun`) from Carsensor; Pathfinder, Navara,
+Sentra, Almera (and Patrol 160 / 260 / Y62, Qashqai J11 / J12 into the
+existing Patrol / Dualis files) hand-researched.
 Left, in this order (2 batches per session; after
 each session import, run `check-db.mts`, commit, push and update this list).
 Carsensor addresses are in brackets.
