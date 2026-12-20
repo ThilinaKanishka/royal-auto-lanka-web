@@ -536,8 +536,8 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
   (R32–R34) is not included (it was not in the list).
 - Batch 7 (Vanette C22 / S20 / S21, Vanette Truck S20 / S21, NV200 Vanette
   M20, Largo GC22 / W30, Prairie M11 / M12, Lafesta B30 / B35) and batch 8
-  (Caravan E24 / E25 / E26, Homy E24, Serena C23–C28): **built but NOT
-  imported yet** (9 files, 22 generations, 1,931 grades). On 2026-12-18 the
+  (Caravan E24 / E25 / E26, Homy E24, Serena C23–C28): imported on
+  2026-12-20 with batch 9 (`check-db.mts` passed). Older note: On 2026-12-18 the
   database address did not resolve (the Supabase project looked paused or
   its address changed). Next session: make sure the project is running, then
   run `npm run import-specs -- nissan-vanette nissan-vanette-truck
@@ -578,9 +578,21 @@ pages are cached under `nissan/` in the same cache folder as Toyota.
 - Commons and the import's photo downloads can answer "too many requests":
   wait a few minutes and run the import again (it only fetches what failed).
 
+- Batch 9 (2026-12-20, imported, `check-db.mts` passed): Elgrand E50 / E51
+  / E52 / E53 (`elgrand` F001–F004; E53 is the 2026– e-POWER, 6 grades),
+  Presage U30 / U31, Bassara U30 (the Presage U30's upmarket twin, chassis
+  JU30), Patrol Y60 / Y61 (Carsensor `safari`; filed as "Patrol", alias
+  "Safari", so the hand-researched Patrol generations can join the same
+  file). Every generation has Commons photos (Bassara needed the category
+  hint "Nissan Bassara").
+- Names to check from batch 9: Presage "Pacifique" (パシフィーク), Elgrand /
+  Safari "Field Base" (フィールドベース), Safari "Granroad" (グランロード),
+  "Kingsroad" (キングズロード); Elgrand E51 "Black Leather Urban Sele"
+  (ブラックレザーアーバンセレ, cut short by Carsensor, full name not confirmed).
+
 #### Nissan: what is left
 
-Done so far: batches 1–6 imported; 7–8 built, import pending (see above).
+Done so far: batches 1–9 imported.
 Left, in this order (2 batches per session; after
 each session import, run `check-db.mts`, commit, push and update this list).
 Carsensor addresses are in brackets.

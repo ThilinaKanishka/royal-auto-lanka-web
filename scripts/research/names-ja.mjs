@@ -712,6 +712,21 @@ export const NAMES_JA = {
   "パフォーマンス": "Performance",
   "スター": "Star",
   "ブレーキ": "Brake",
+  "パシフィーク": "Pacifique",
+  "パシフィークホワイトパールエディション": "Pacifique White Pearl Edition",
+  "パシフィーククルージング": "Pacifique Cruising",
+  "フィールドベース": "Field Base",
+  "グランロード": "Granroad",
+  "キングズロード": "Kingsroad",
+  "スピリット": "Spirit",
+  "リアデフ": "Rear Diff",
+  "電動ウィンチ": "Electric Winch",
+  "電動サンルーフ": "Electric Sunroof",
+  "寒冷地仕様車": "Cold Climate Spec",
+  "本革仕様": "Leather Spec",
+  "ジェットブラック": "Jet Black",
+  "ブラックレザーアーバンセレ": "Black Leather Urban Sele",
+  "エスプレッソレザープレミアムセレクション": "Espresso Leather Premium Selection",
 };
 
 /** Welfare (Welcab) and driving-school conversions are not grades: they are left out. */
