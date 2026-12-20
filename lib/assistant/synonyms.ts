@@ -139,12 +139,14 @@ export const INTENT_WORDS: Record<Intent, WordList> = {
   },
   dimensions: {
     words: [
-      "size", "dimension", "dimensions", "length", "width", "height", "wheelbase", "wheel base", "how big", "how long",
+      "dimension", "dimensions", "length", "width", "height", "wheelbase", "wheel base", "how big", "how long",
       "how wide", "how tall", "measurements", "lenght", "hight",
       "loku da", "dige", "palala", "usa",
       "දිග", "පළල", "උස", "ප්‍රමාණය", "මිනුම්",
       "நீளம்", "அகலம்", "உயரம்", "அளவு", "பரிமாணம்",
     ],
+    // "size" alone is weak: "tyre size", "boot size" and "engine size" are other questions
+    weak: ["size"],
   },
   weight: {
     words: ["weight", "weigh", "kg", "kilos", "heavy", "how heavy", "kerb weight", "curb weight", "bara", "බර", "எடை"],
@@ -464,6 +466,7 @@ export const ENGLISH_MARKERS = new Set([
 
 /** Words that never name a model (they are skipped when looking for a model name). */
 export const STOP_WORDS = new Set([
+  "spare", "parts", "service", "center", "centre", "leasing", "lease", "loan", "insurance",
   ...ENGLISH_MARKERS,
   ...SINGLISH_MARKERS,
   ...TANGLISH_MARKERS,

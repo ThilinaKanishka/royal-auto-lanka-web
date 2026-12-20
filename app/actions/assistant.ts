@@ -4,7 +4,7 @@ import { after } from "next/server";
 import { getTranslations } from "next-intl/server";
 import { z } from "zod";
 import { createServiceClient } from "@/lib/supabase/service";
-import { getAssistantCatalog, getAssistantWords } from "@/lib/data/assistant";
+import { getAssistantCatalog, getAssistantExamples, getAssistantWords, intentModelFor } from "@/lib/data/assistant";
 import { parseQuestion, type Parsed } from "@/lib/assistant/parser";
 import { buildReply, type Translate } from "@/lib/assistant/answer";
 import { INTENTS } from "@/lib/assistant/synonyms";
@@ -26,7 +26,7 @@ const Input = z.object({
       features: z.array(z.string().max(60).regex(/^[a-z0-9_]+$/)).max(10).optional(),
     })
     .nullish(),
-  pick: z.object({ modelSlug: slug.optional(), generationId: id.optional() }).nullish(),
+  pick: z.object({ modelSlug: slug.optional(), generationId: id.optional(), intent: z.enum(INTENTS).optional() }).nullish(),
 });
 
 const ANSWERED: ResultType[] = ["answer", "stock", "nostock", "compare", "chassis", "faq", "small_talk", "clarify"];
@@ -43,8 +43,14 @@ export async function askAssistant(input: AskInput): Promise<AssistantReply | { 
 
   let parsed: Parsed | null = null;
   try {
-    const [catalog, words] = await Promise.all([getAssistantCatalog(), getAssistantWords()]);
-    parsed = parseQuestion(text, catalog, { siteLocale: locale, context, pick, extraWords: words.extra, faqs: words.faqs });
+    const [catalog, words, examples] = await Promise.all([getAssistantCatalog(), getAssistantWords(), getAssistantExamples()]);
+    let classifier = null;
+    try {
+      classifier = intentModelFor(catalog, examples, words.extra);
+    } catch (e) {
+      console.error("assistant: classifier not available, using the rules only:", e);
+    }
+    parsed = parseQuestion(text, catalog, { siteLocale: locale, context, pick, extraWords: words.extra, faqs: words.faqs, classifier });
     const t = (await getTranslations({ locale: parsed.lang, namespace: "assistant" })) as unknown as Translate;
     const reply = await buildReply(parsed, locale, t, words.faqs, catalog);
     log(text, reply.lang, parsed, reply.result);
@@ -60,16 +66,24 @@ function log(question: string, lang: (typeof LANGS)[number], p: Parsed | null, r
   after(async () => {
     try {
       const tg = p?.targets[0];
-      await createServiceClient()
-        .from("assistant_questions")
-        .insert({
-          question: question.slice(0, 300),
-          lang,
-          intent: p?.intent ?? null,
-          result,
-          answered: ANSWERED.includes(result),
-          model: tg ? `${tg.model.brand} ${tg.model.name}${tg.generation ? ` ${tg.generation.code}` : ""}` : null,
-        });
+      const row = {
+        question: question.slice(0, 300),
+        lang,
+        intent: p?.intent ?? null,
+        result,
+        answered: ANSWERED.includes(result),
+        model: tg ? `${tg.model.brand} ${tg.model.name}${tg.generation ? ` ${tg.generation.code}` : ""}` : null,
+      };
+      const db = createServiceClient();
+      const { error } = await db.from("assistant_questions").insert({
+        ...row,
+        model_slug: tg?.model.slug ?? null,
+        generation_slug: tg?.generation?.slug ?? null,
+        understood_by: p?.understoodBy ?? "none",
+        confidence: p ? Math.min(1, Math.max(0, p.confidence)) : null,
+      });
+      // before the training migration is applied: log without the new columns
+      if (error?.code === "42703" || error?.code === "PGRST204") await db.from("assistant_questions").insert(row);
     } catch {
       // logging is best-effort
     }

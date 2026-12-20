@@ -3,7 +3,9 @@ import { unstable_cache } from "next/cache";
 import { createPublicClient } from "@/lib/supabase/public";
 import { toLocalized, type Localized } from "@/lib/i18n-content";
 import { getSpecCatalog, selectAll, SPECS_TAG } from "@/lib/data/specs";
-import type { Catalog, CatFeature, ExtraWord, FaqKeywords } from "@/lib/assistant/parser";
+import { createServiceClient } from "@/lib/supabase/service";
+import { buildIntentModel, type Catalog, type CatFeature, type ExtraWord, type FaqKeywords, type IntentModel } from "@/lib/assistant/parser";
+import { SEED_EXAMPLES } from "@/lib/assistant/training/examples";
 
 /** Cache tag: admin changes to assistant FAQ answers and synonyms call updateTag(ASSISTANT_TAG). */
 export const ASSISTANT_TAG = "assistant";
@@ -121,3 +123,51 @@ export const getGenerationExtras = unstable_cache(
   ["assistant:extras"],
   { tags: [SPECS_TAG], revalidate: 3600 },
 );
+
+// ---------------------------------------------------------------------------
+// Intent classifier: trained from the examples table
+// ---------------------------------------------------------------------------
+
+export type ExampleRow = { question: string; intent: string };
+
+/**
+ * Training examples from `assistant_examples` (read with the service role:
+ * they can contain visitors' questions). Refreshed when the admin corrects or
+ * confirms a question (updateTag(ASSISTANT_TAG)). Falls back to the built-in
+ * starting examples when the table can't be read.
+ */
+export const getAssistantExamples = unstable_cache(
+  async (): Promise<{ examples: ExampleRow[]; version: string }> => {
+    try {
+      const db = createServiceClient();
+      const rows: ExampleRow[] = [];
+      let maxId = 0;
+      for (let from = 0; from < 20000; from += 1000) {
+        const { data, error } = await db.from("assistant_examples").select("id, question, intent").order("id").range(from, from + 999);
+        if (error) throw error;
+        for (const r of data ?? []) {
+          rows.push({ question: r.question, intent: r.intent });
+          maxId = Math.max(maxId, r.id);
+        }
+        if (!data || data.length < 1000) break;
+      }
+      if (rows.length) return { examples: rows, version: `db:${rows.length}:${maxId}` };
+    } catch (e) {
+      console.error("assistant: could not load training examples, using the built-in ones:", e instanceof Error ? e.message : e);
+    }
+    return { examples: [...SEED_EXAMPLES], version: `seed:${SEED_EXAMPLES.length}` };
+  },
+  ["assistant:examples"],
+  { tags: [ASSISTANT_TAG], revalidate: 3600 },
+);
+
+let trained: { key: string; model: IntentModel } | null = null;
+
+/** The trained classifier for these examples (trained once per server and again when the examples change). */
+export function intentModelFor(catalog: Catalog, examples: { examples: ExampleRow[]; version: string }, extra: ExtraWord[]): IntentModel {
+  const key = `${examples.version}|${catalog.models.length}:${catalog.models.reduce((n, m) => n + m.generations.length, 0)}|${extra.length}:${extra
+    .map((e) => e.word)
+    .join(",")}`;
+  if (trained?.key !== key) trained = { key, model: buildIntentModel(catalog, examples.examples, extra) };
+  return trained.model;
+}

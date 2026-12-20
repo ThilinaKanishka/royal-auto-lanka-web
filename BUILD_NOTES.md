@@ -1093,3 +1093,143 @@ Plan (files):
 `npm run test:assistant` runs 59 example questions (English, Singlish,
 Sinhala, Tamil, spelling mistakes, follow-ups) against the catalog built from
 `data/vehicle-specs/*.json`, and prints the pass rate. Last run: 59/59 (100%).
+
+## Assistant accuracy (branch fix/assistant-accuracy)
+
+Goal: a more accurate Vehicle Assistant using only our own data (no AI
+service, no API key, no downloaded model; everything runs on our server).
+
+Progress:
+
+- [x] Step 0: 163 new varied test questions (`tests/assistant/accuracy.test.ts`).
+  **Before** any change: old tests 136/136 (100%), new tests **142/163 (87.1%)**.
+  Misses were spelling mistakes in general questions ("sel my car", "thnx",
+  "ur adress pls"), misspelled model names ("alyon", "lief", "aksio"), other
+  Sinhala/Tamil spellings ("ප්‍රියුස්", "ஆக்சியோ") and "KDH 201".
+- [x] Step 1: training examples table `assistant_examples`
+  (`supabase/migrations/20261219000001_assistant_training.sql`) with question,
+  language (en / si / ta / singlish), intent and optional brand, model,
+  generation, grade, feature, and where it came from (seed, correction,
+  confirmed, admin). Seeded with **434 examples** covering all 28 intents
+  (179 English, 118 Singlish, 72 Sinhala, 65 Tamil), with spelling mistakes
+  and casual words (machan, aiya, bn). Source:
+  `lib/assistant/training/examples.ts`; the seed migration
+  (`…000002_assistant_examples_seed.sql`) is generated from it with
+  `npx tsx scripts/assistant-examples-sql.ts`. None of the 163 accuracy test
+  questions is in the examples. The same migration adds review columns to the
+  question log (what was understood, "correct" / "corrected").
+  - **Fixed a migration clash:** `20261218000001_vehicle_assistant.sql` had
+    the same version number as `…000001_vehicle_inspections.sql`, so Supabase
+    skipped it (the assistant tables did not exist in the local database).
+    Renamed it to `20261218000006_vehicle_assistant.sql`. Run
+    `supabase migration up` (or `npm run db:reset` locally) to create them.
+- [x] Step 2: intent classifier (`lib/assistant/classifier.ts`), no AI model.
+  - Normalises each word: lower case, friendly/filler words dropped (machan,
+    aiya, bn, pls…), chat spellings (u, ur, wat, tym, thx, no → number),
+    Singlish spelling (th/t, w/v, z/s, ph/f, double letters), Sinhala and Tamil
+    long/short vowels and similar letters made the same. Vehicle names,
+    chassis numbers and years are removed first by the parser (the same way
+    for training examples and visitors' questions).
+  - Features: character 3–5-grams of each word + whole words + word pairs,
+    TF-IDF, cosine similarity. Score = ½ best matching example + ½ the
+    intent's average.
+  - Trained from the examples table **plus the intent words of the synonyms
+    dictionary** (and intent words added in the admin). Without the
+    dictionary words, cross-validation was 55.8%; with them **85.0%**.
+  - Combined with the rules in `parseQuestion`: rules sure (the intent's own
+    word typed correctly, a chassis number, two vehicles, a feature, the stock
+    list) → rules. Otherwise the classifier, if its score ≥ 0.42 and it is
+    ≥ 0.06 ahead of the next intent. Otherwise the rules' guess if any;
+    otherwise, if the classifier has some idea (≥ 0.30), the assistant **asks
+    back with 2–3 options** ("What would you like to know? Our location /
+    Vehicles we have"); clicking one answers that question. A classifier answer
+    that is impossible (compare with one vehicle, chassis year without a
+    number) is not used.
+  - Trained at build time (`prebuild` runs `scripts/train-assistant.ts`: it
+    reports cross-validation accuracy and speed and stops the build below 75%
+    or above 50 ms per question), and on the server from the examples table,
+    retrained when the examples change (cache tag `assistant`). Speed: about
+    0.7 ms per question (worst 6 ms); training about 0.5 s once per server.
+  - The question log now also saves what was understood: model and
+    generation slugs, how (rules / classifier / context / ask) and confidence.
+  - Small rule fix: "size" alone is now a weak dimensions word, so "what size
+    tyres" is a tyre question.
+  - Tests: old 136/136, new **153/163 (93.9%)** (remaining misses are vehicle
+    names, step 3). `ASSISTANT_RULES_ONLY=1 npm run test:assistant` runs
+    without the classifier for comparison.
+- [x] Step 3: vehicle name index (`lib/assistant/names.ts`), built from our
+  catalog: model names, brand + name, joined names, the second part of
+  names ("Prado"), local names, the admin's model words, and a list of other
+  spellings (`NAME_SPELLINGS`: common mistakes and Sinhala / Tamil spellings
+  of popular models; chassis and generation codes keep their own index).
+  - Latin: a sound-alike key (double letters, y/i, ie/ea/ee, x/ks, c/k/q,
+    z/s, w/v, ph/f, th/t are the same), then character-trigram similarity,
+    over 1–3 word phrases ("land cruser").
+  - Sinhala / Tamil: compared after evening out vowel lengths and similar
+    letters, with word endings allowed, then the same consonants
+    ("ප්‍රියුස්" = "ප්‍රියස්"), then trigram similarity.
+  - Two names next to each other where one continues the other are one
+    vehicle ("land cruser" + "prado" → Land Cruiser Prado, not a comparison).
+  - A chassis code shared by a popular model and a rare twin means the
+    popular one (KDH201 → Hiace, not Regius Ace).
+  - The year in the question still picks the generation.
+  - To test honestly, none of the misspellings in the accuracy tests are in
+    `NAME_SPELLINGS`: they are found by the fuzzy index.
+  - "spare", "parts", "service", "leasing", "loan", "insurance" never name a
+    vehicle (before: "spare parts" → Toyota Spade).
+  - Rules + classifier: when the rules guessed from a misspelt or weak word
+    and the classifier is not sure either, the assistant now asks back with
+    the options; a near tie is broken by the rules ("ඇක්වා කීයද" = price).
+  - Tests: old 136/136, new **163/163 (100%)**. With the classifier off
+    (`ASSISTANT_RULES_ONLY=1`): new 153/163, so the classifier adds 10.
+- [x] Step 4: "Teach the assistant" in Admin → Assistant.
+  - Each logged question shows what was understood (question type, vehicle,
+    how: rules / learned / follow-up / asked back, and how sure) and whether
+    it was answered. New filter: "Not reviewed".
+  - **Mark as correct**: confirms it; the question is added to the training
+    examples with what the assistant understood (source "confirmed").
+  - **Correct this**: choose the right question type, vehicle and
+    (optionally) generation from dropdowns → **Save and teach**. The question
+    is saved as a training example (source "correction"; Sinhala / Tamil
+    letters → si / ta, English letters on a Sinhala/Tamil answer → singlish).
+    Reviewing a question again replaces its example.
+  - Accuracy cards for the last 7 and 30 days: of the questions you reviewed,
+    the share marked correct (corrected ones count as wrong).
+  - "Training examples" section: counts by source and the latest taught
+    examples, each can be deleted.
+  - Retraining: saving calls updateTag("assistant"), so the next question
+    reloads the examples and the server retrains (about 0.1–0.7 s once).
+  - Checked against the local database: logging with the new columns, review
+    update, example insert (duplicates ignoring case/spaces are blocked), and
+    retraining (one correction raised confidence on that question from 0.47
+    to 0.65). Visitors and non-admins can't read examples or change reviews.
+  - Not checked in a browser: the admin page needs an admin login. `next build`
+    compiles it.
+  - Build: `npm run build` passes. (The Car Finder pages log "statement
+    timeout" from the local database while prerendering; unrelated.)
+  - **To do on the live database:** apply the migrations
+    (`20261218000006_vehicle_assistant`, `20261219000001_assistant_training`,
+    `20261219000002_assistant_examples_seed`). Until then the assistant uses
+    the built-in examples and logs without the new columns.
+- [x] Step 5: tests (`npm run test:assistant`, 317 tests).
+  - `tests/assistant/accuracy.test.ts`: 163 varied questions not in the
+    examples (other wordings, typos, Singlish, Sinhala, Tamil, follow-ups,
+    general questions after a vehicle question, one ask-back).
+  - `tests/assistant/classifier.test.ts`: asking back, a clicked option,
+    teaching (a correction makes it understand that question and similar
+    ones), names not learned as question words, speed (< 50 ms), spelling
+    keys, 10 more name spellings, ordinary words not taken as vehicles.
+
+### Pass rate before → after
+
+| Tests | Before | After |
+|---|---|---|
+| Old parser tests | 112/112 (100%) | 112/112 (100%) |
+| Old stock tests | 24/24 (100%) | 24/24 (100%) |
+| New accuracy questions | 142/163 (87.1%) | **163/163 (100%)** |
+| New accuracy, classifier off | — | 153/163 (93.9%) |
+| Classifier cross-validation (classifier alone) | — | 85.0% |
+
+The accuracy questions were written before the work started and only one
+expectation was changed afterwards ("how do I get to your yard" now expects
+the assistant to ask back with "Our location" first, as designed).
