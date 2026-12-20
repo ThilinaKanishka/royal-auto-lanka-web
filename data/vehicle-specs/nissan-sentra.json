@@ -1,0 +1,441 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Nissan",
+  "model": "Sentra",
+  "tagline": {
+    "en": "Modern, safe compact sedan",
+    "si": "නවීන, ආරක්ෂිත සංයුක්ත සෙඩාන් රථය",
+    "ta": "நவீன, பாதுகாப்பான சிறிய செடான்"
+  },
+  "generations": [
+    {
+      "code": "B18",
+      "productionStart": 2020,
+      "bodyType": "sedan",
+      "grades": [
+        {
+          "name": "S",
+          "description": {
+            "en": "US-market grade",
+            "si": "ඇමරිකානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "அமெரிக்க சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20DD",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 111.1,
+              "torqueNm": 198,
+              "seats": 5,
+              "bootL": 405,
+              "weightKg": 1382,
+              "dimensions": {
+                "lengthMm": 4641,
+                "widthMm": 1816,
+                "heightMm": 1445,
+                "wheelbaseMm": 2713
+              },
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": false,
+            "sunroof": false,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": false,
+            "auto_air_conditioning": false,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": false,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": false,
+            "cruise_control": true,
+            "adaptive_cruise": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true
+          }
+        },
+        {
+          "name": "SV",
+          "description": {
+            "en": "US-market grade",
+            "si": "ඇමරිකානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "அமெரிக்க சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20DD",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 111.1,
+              "torqueNm": 198,
+              "seats": 5,
+              "bootL": 405,
+              "weightKg": 1381,
+              "dimensions": {
+                "lengthMm": 4641,
+                "widthMm": 1816,
+                "heightMm": 1445,
+                "wheelbaseMm": 2713
+              },
+              "tyreFront": "205/55R16",
+              "wheelSize": 16
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": false,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true
+          }
+        },
+        {
+          "name": "SR",
+          "description": {
+            "en": "US-market grade",
+            "si": "ඇමරිකානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "அமெரிக்க சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20DD",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 111.1,
+              "torqueNm": 198,
+              "seats": 5,
+              "bootL": 405,
+              "weightKg": 1399,
+              "dimensions": {
+                "lengthMm": 4641,
+                "widthMm": 1816,
+                "heightMm": 1448,
+                "wheelbaseMm": 2713
+              },
+              "tyreFront": "215/45R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "abs": true,
+            "front_fog_lamps": true,
+            "sunroof": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "alloy_wheels": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_B18_front_view_(Colombia).png",
+          "category": "exterior_front",
+          "credit": "Photo: Autosdeprimera / Wikimedia Commons",
+          "license": "CC BY 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_B18_rear_view_(Colombia).png",
+          "category": "exterior_rear",
+          "credit": "Photo: Autosdeprimera / Wikimedia Commons",
+          "license": "CC BY 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_2024_interior.jpg",
+          "category": "interior",
+          "credit": "Photo: Kbalazs211 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}
