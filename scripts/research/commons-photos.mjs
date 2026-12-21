@@ -24,7 +24,10 @@ const ALIASES = { Vitz: ["Yaris"], Aqua: ["Prius c"], Passo: ["Daihatsu Boon"], 
 const HINTS = {
   "toyota-passo": { C10: ["Daihatsu Boon (M300)"], C30: ["Toyota Passo (AC30)", "Daihatsu Boon (M600)"] },
   "toyota-yaris": { XP210: ["Toyota Yaris (XP210)"] },
-  "nissan-patrol": { 160: ["Nissan Patrol (160)"], 260: ["Nissan Patrol (260)"], Y62: ["Nissan Patrol (Y62)"] },
+  "nissan-dualis": { J11: ["Nissan Qashqai (J11)"], J12: ["Nissan Qashqai (J12)"] },
+  "nissan-navara": { D40: ["Nissan Navara (D40)"] },
+  "nissan-pathfinder": { R51: ["Nissan Pathfinder (R51)"] },
+  "nissan-patrol": { 160:["Nissan Patrol (160)"], 260: ["Nissan Patrol (260)"], Y62: ["Nissan Patrol (Y62)"] },
 };
 
 /**
