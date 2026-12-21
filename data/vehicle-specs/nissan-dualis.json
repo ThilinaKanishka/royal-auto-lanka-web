@@ -996,6 +996,1250 @@
           "license": "CC0"
         }
       ]
+    },
+    {
+      "code": "J11",
+      "productionStart": 2013,
+      "productionEnd": 2021,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "ST",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106,
+              "torqueNm": 200,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4394,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "collision_mitigation": null,
+            "lane_assist": null,
+            "auto_high_beam": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "rear_camera": null,
+            "airbag_curtain": null,
+            "blind_spot_monitor": null,
+            "power_driver_seat": null,
+            "adaptive_cruise": null,
+            "navigation": null
+          }
+        },
+        {
+          "name": "ST+",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "fuelType": "petrol"
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "collision_mitigation": null,
+            "lane_assist": null,
+            "auto_high_beam": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": null,
+            "leather_seats": null,
+            "rear_camera": null,
+            "airbag_curtain": null,
+            "blind_spot_monitor": null,
+            "power_driver_seat": null,
+            "adaptive_cruise": null,
+            "navigation": null
+          }
+        },
+        {
+          "name": "ST-L",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106,
+              "torqueNm": 200,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4394,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "seats": 5,
+              "weightKg": 1392,
+              "tyreFront": "215/55R18",
+              "wheelSize": 18
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": false,
+            "collision_mitigation": true,
+            "lane_assist": null,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": null,
+            "navigation": true
+          }
+        },
+        {
+          "name": "N-SPORT",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106,
+              "torqueNm": 200,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4394,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "seats": 5,
+              "weightKg": 1392,
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": false,
+            "collision_mitigation": true,
+            "lane_assist": null,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": null,
+            "navigation": true
+          }
+        },
+        {
+          "name": "Midnight Edition",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106,
+              "torqueNm": 200,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4394,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "seats": 5,
+              "weightKg": 1392,
+              "tyreFront": "215/45R19",
+              "wheelSize": 19
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": false,
+            "collision_mitigation": true,
+            "lane_assist": null,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": null,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true,
+            "power_driver_seat": false,
+            "adaptive_cruise": null,
+            "navigation": true
+          }
+        },
+        {
+          "name": "N-TEC",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106,
+              "torqueNm": 200,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4394,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "seats": 5,
+              "weightKg": 1429,
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": false,
+            "collision_mitigation": true,
+            "lane_assist": null,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": null,
+            "navigation": true
+          }
+        },
+        {
+          "name": "Ti",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "MR20",
+              "engineCc": 1997,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 106,
+              "torqueNm": 200,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4394,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "seats": 5,
+              "weightKg": 1429,
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": true
+          }
+        },
+        {
+          "name": "TS",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "R9M",
+              "engineCc": 1598,
+              "fuelType": "diesel",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96,
+              "torqueNm": 320,
+              "seats": 5,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4377,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "weightKg": 1588,
+              "tyreFront": "215/60R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": null,
+            "lane_assist": null,
+            "auto_high_beam": null,
+            "push_start": true,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": null,
+            "power_driver_seat": false,
+            "adaptive_cruise": null,
+            "navigation": null
+          }
+        },
+        {
+          "name": "TL",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "R9M",
+              "engineCc": 1598,
+              "fuelType": "diesel",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 96,
+              "torqueNm": 320,
+              "seats": 5,
+              "bootL": 430,
+              "dimensions": {
+                "lengthMm": 4377,
+                "widthMm": 1806,
+                "heightMm": 1595,
+                "wheelbaseMm": 2646
+              },
+              "weightKg": 1637,
+              "tyreFront": "225/45R19",
+              "wheelSize": 19
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": null,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "blind_spot_monitor": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": null,
+            "navigation": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_qashqai_j11_front-side.png",
+          "category": "exterior_front",
+          "credit": "Photo: Ki hoon / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Qashqai_Tekna_DCI_1.5_Rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Vauxford / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NISSAN_QASHQAI_GLORY_(NISSAN_QASHQAI_(J11))_INTERIOR.jpg",
+          "category": "interior",
+          "credit": "Photo: Dinkun Chen / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "J12",
+      "productionStart": 2021,
+      "productionEnd": null,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "ST",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "HR13",
+              "engineCc": 1332,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 110,
+              "torqueNm": 250,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1454,
+              "tyreFront": "215/65R17",
+              "wheelSize": 17,
+              "bootL": 504
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": false,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": null,
+            "adaptive_cruise": true,
+            "navigation": null,
+            "parking_assist": null
+          }
+        },
+        {
+          "name": "ST+",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "fuelType": "petrol"
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "sunroof": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "collision_mitigation": null,
+            "lane_assist": null,
+            "auto_high_beam": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": null,
+            "leather_seats": null,
+            "rear_camera": null,
+            "airbag_curtain": null,
+            "power_driver_seat": null,
+            "adaptive_cruise": null,
+            "navigation": null,
+            "parking_assist": null
+          }
+        },
+        {
+          "name": "ST-L",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "HR13",
+              "engineCc": 1332,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 110,
+              "torqueNm": 250,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1482,
+              "tyreFront": "235/50R19",
+              "wheelSize": 19,
+              "bootL": 429
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "parking_assist": null
+          }
+        },
+        {
+          "name": "Ti",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "HR13",
+              "engineCc": 1332,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 110,
+              "torqueNm": 250,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1524,
+              "tyreFront": "235/50R19",
+              "wheelSize": 19,
+              "bootL": 418
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "parking_assist": true
+          }
+        },
+        {
+          "name": "ST-L e-POWER",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "KR15",
+              "engineCc": 1497,
+              "fuelType": "hybrid",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 330,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1710,
+              "tyreFront": "235/55R18",
+              "wheelSize": 18,
+              "bootL": 504
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": false,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": false,
+            "adaptive_cruise": true,
+            "navigation": null,
+            "parking_assist": null
+          }
+        },
+        {
+          "name": "Ti e-POWER",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "KR15",
+              "engineCc": 1497,
+              "fuelType": "hybrid",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 330,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1731,
+              "tyreFront": "235/50R19",
+              "wheelSize": 19,
+              "bootL": 504
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": null,
+            "parking_assist": null
+          }
+        },
+        {
+          "name": "Ti-L e-POWER",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "KR15",
+              "engineCc": 1497,
+              "fuelType": "hybrid",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 330,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1735,
+              "tyreFront": "235/45R20",
+              "wheelSize": 20,
+              "bootL": 452
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": null,
+            "parking_assist": null
+          }
+        },
+        {
+          "name": "N-Design e-POWER",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "KR15",
+              "engineCc": 1497,
+              "fuelType": "hybrid",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 139.7,
+              "torqueNm": 330,
+              "seats": 5,
+              "dimensions": {
+                "lengthMm": 4425,
+                "widthMm": 1835,
+                "heightMm": 1625,
+                "wheelbaseMm": 2665
+              },
+              "weightKg": 1752,
+              "tyreFront": "235/45R20",
+              "wheelSize": 20,
+              "bootL": 404
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "auto_high_beam": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": null,
+            "parking_assist": null
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Qashqai_(J12)_IMG_4900.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Alexander Migl / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Qashqai_ST-L_facelift_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: LuvsMG481 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
     }
   ]
 }

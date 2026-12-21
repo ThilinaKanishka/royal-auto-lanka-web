@@ -9,6 +9,434 @@
   },
   "generations": [
     {
+      "code": "R51",
+      "productionStart": 2004,
+      "productionEnd": 2013,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "ST",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "YD25",
+              "engineCc": 2488,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 4813,
+                "widthMm": 1848,
+                "heightMm": 1770,
+                "wheelbaseMm": 2853
+              },
+              "tyreFront": "255/70R16",
+              "wheelSize": 16
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "airbag_curtain": null,
+            "power_driver_seat": null,
+            "navigation": null,
+            "third_row_seats": null,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "ST-L",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "YD25",
+              "engineCc": 2488,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 4813,
+                "widthMm": 1848,
+                "heightMm": 1781,
+                "wheelbaseMm": 2853
+              },
+              "tyreFront": "255/65R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "airbag_curtain": null,
+            "power_driver_seat": null,
+            "navigation": null,
+            "third_row_seats": null,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Ti",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "YD25",
+              "engineCc": 2488,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 4813,
+                "widthMm": 1848,
+                "heightMm": 1781,
+                "wheelbaseMm": 2853
+              },
+              "tyreFront": "255/65R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "airbag_curtain": null,
+            "power_driver_seat": null,
+            "navigation": null,
+            "third_row_seats": null,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Ti V6",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "V9X",
+              "engineCc": 2991,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 170,
+              "torqueNm": 550,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 4813,
+                "widthMm": 1848,
+                "wheelbaseMm": 2853
+              },
+              "tyreFront": "255/65R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": null,
+            "airbag_passenger": null,
+            "airbag_side": null,
+            "keyless_entry": null,
+            "auto_air_conditioning": null,
+            "push_start": null,
+            "front_seat_heaters": null,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": null,
+            "airbag_curtain": null,
+            "power_driver_seat": null,
+            "navigation": null,
+            "third_row_seats": null,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Adventure",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "YD25",
+              "engineCc": 2488,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 140,
+              "torqueNm": 450,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 4813,
+                "widthMm": 1848,
+                "heightMm": 1781,
+                "wheelbaseMm": 2853
+              },
+              "tyreFront": "255/65R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "navigation": true,
+            "third_row_seats": true,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Titanium Edition",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "YD25",
+              "engineCc": 2488,
+              "fuelType": "diesel",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 126,
+              "torqueNm": 403,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 4740,
+                "widthMm": 1850,
+                "heightMm": 1865,
+                "wheelbaseMm": 2850
+              },
+              "tyreFront": "255/65R17",
+              "wheelSize": 17
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": null,
+            "auto_air_conditioning": true,
+            "push_start": null,
+            "front_seat_heaters": true,
+            "parking_sensors": null,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "navigation": null,
+            "third_row_seats": true,
+            "downhill_assist": true
+          }
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2005-2007_Nissan_Pathfinder_(R51)_ST-L_wagon_03.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: OSX / Wikimedia Commons",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2010_Nissan_Pathfinder_Tekna_DCi_188_2.5_Rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Vauxford / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
       "code": "R52",
       "productionStart": 2013,
       "bodyType": "suv",
