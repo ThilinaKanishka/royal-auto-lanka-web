@@ -9,6 +9,165 @@
   },
   "generations": [
     {
+      "code": "160",
+      "chassisCodes": [
+        "K160",
+        "W160"
+      ],
+      "productionStart": 1980,
+      "productionEnd": 1988,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "2.8 Petrol",
+          "variants": [
+            {
+              "engineCode": "L28",
+              "engineCc": 2753,
+              "fuelType": "petrol",
+              "powerKw": 89,
+              "torqueNm": 201,
+              "driveType": "4wd",
+              "transmission": "manual",
+              "wheelSize": 16,
+              "weightKg": 1710,
+              "dimensions": {
+                "lengthMm": 4720,
+                "widthMm": 1690,
+                "heightMm": 1800,
+                "wheelbaseMm": 2970
+              }
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.2 Diesel",
+          "variants": [
+            {
+              "engineCc": 3246,
+              "fuelType": "diesel",
+              "powerKw": 70,
+              "torqueNm": 216,
+              "driveType": "4wd",
+              "transmission": "manual",
+              "wheelSize": 16,
+              "weightKg": 2020,
+              "dimensions": {
+                "lengthMm": 4720,
+                "widthMm": 1690,
+                "heightMm": 1800,
+                "wheelbaseMm": 2970
+              }
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.2 Turbo Diesel",
+          "variants": [
+            {
+              "engineCc": 3246,
+              "fuelType": "diesel",
+              "powerKw": 81,
+              "torqueNm": 255,
+              "driveType": "4wd",
+              "transmission": "manual",
+              "wheelSize": 16,
+              "weightKg": 2040,
+              "dimensions": {
+                "lengthMm": 4720,
+                "widthMm": 1690,
+                "heightMm": 1800,
+                "wheelbaseMm": 2970
+              }
+            }
+          ],
+          "features": {}
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_Patrol_160_3door.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Corvettec6r / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:FvfKayapaNV3918_11.JPG",
+          "category": "interior",
+          "credit": "Photo: Judgefloro / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "features": []
+    },
+    {
+      "code": "260",
+      "chassisCodes": [
+        "K260",
+        "W260"
+      ],
+      "productionStart": 1986,
+      "productionEnd": 1995,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "2.8 Petrol",
+          "variants": [
+            {
+              "fuelType": "petrol",
+              "driveType": "4wd",
+              "powerKw": 89.5
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "2.8 Turbo Diesel",
+          "variants": [
+            {
+              "engineCc": 2826,
+              "fuelType": "diesel",
+              "transmission": "manual",
+              "driveType": "4wd",
+              "powerKw": 85,
+              "torqueNm": 235,
+              "weightKg": 1970,
+              "wheelSize": 16,
+              "dimensions": {
+                "lengthMm": 4770,
+                "widthMm": 1690,
+                "heightMm": 1800,
+                "wheelbaseMm": 3000
+              }
+            }
+          ],
+          "features": {}
+        },
+        {
+          "name": "3.2 Diesel",
+          "variants": [
+            {
+              "fuelType": "diesel",
+              "driveType": "4wd",
+              "powerKw": 82
+            }
+          ],
+          "features": {}
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Vermosh_66.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Sigismund von Dobschütz / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "features": []
+    },
+    {
       "code": "Y60",
       "chassisCodes": [
         "VRGY60",
@@ -6584,6 +6743,417 @@
           "category": "exterior_rear",
           "credit": "Photo: Ethan Llamas / Wikimedia Commons",
           "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "Y62",
+      "productionStart": 2010,
+      "productionEnd": null,
+      "bodyType": "suv",
+      "grades": [
+        {
+          "name": "ST-L",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "VK56VD",
+              "engineCc": 5552,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 298,
+              "torqueNm": 560,
+              "wheelSize": 18,
+              "seats": 8,
+              "weightKg": 2742,
+              "dimensions": {
+                "lengthMm": 5140,
+                "widthMm": 1995,
+                "heightMm": 1940,
+                "wheelbaseMm": 3075
+              },
+              "tyreFront": "265/70R18"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": null,
+            "lane_assist": null,
+            "push_start": true,
+            "front_seat_heaters": null,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": false,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": null,
+            "navigation": null,
+            "third_row_seats": true,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Ti",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "VK56VD",
+              "engineCc": 5552,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 298,
+              "torqueNm": 560,
+              "wheelSize": 18,
+              "seats": 8,
+              "dimensions": {
+                "lengthMm": 5175,
+                "widthMm": 1995,
+                "heightMm": 1940,
+                "wheelbaseMm": 3075
+              },
+              "tyreFront": "265/70R18"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "push_start": true,
+            "front_seat_heaters": null,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": true,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Ti-L",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "VK56VD",
+              "engineCc": 5552,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 298,
+              "torqueNm": 560,
+              "wheelSize": 18,
+              "seats": 7,
+              "dimensions": {
+                "lengthMm": 5175,
+                "widthMm": 1995,
+                "heightMm": 1955,
+                "wheelbaseMm": 3075
+              },
+              "tyreFront": "265/70R18"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "push_start": true,
+            "front_seat_heaters": true,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": true,
+            "downhill_assist": true
+          }
+        },
+        {
+          "name": "Warrior",
+          "description": {
+            "en": "Australian-market grade",
+            "si": "ඕස්ට්‍රේලියානු වෙළඳපොළ ශ්‍රේණිය",
+            "ta": "ஆஸ்திரேலிய சந்தை கிரேடு"
+          },
+          "variants": [
+            {
+              "engineCode": "VK56VD",
+              "engineCc": 5552,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "4wd",
+              "powerKw": 298,
+              "torqueNm": 560,
+              "wheelSize": 18,
+              "seats": 8,
+              "dimensions": {
+                "lengthMm": 5175,
+                "widthMm": 1995,
+                "heightMm": 1940,
+                "wheelbaseMm": 3075
+              },
+              "tyreFront": "295/70R18"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "sunroof": null,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "keyless_entry": true,
+            "auto_air_conditioning": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "push_start": true,
+            "front_seat_heaters": null,
+            "parking_sensors": true,
+            "alloy_wheels": true,
+            "leather_seats": true,
+            "rear_camera": true,
+            "airbag_curtain": true,
+            "power_driver_seat": true,
+            "adaptive_cruise": true,
+            "navigation": true,
+            "third_row_seats": true,
+            "downhill_assist": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_PATROL_(Y62)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_PATROL_(Y62)_rear.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nissan_PATROL_(Y62)_interior.JPG",
+          "category": "interior",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "third_row_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Third-row seats",
+            "si": "තුන්වන පේළියේ ආසන",
+            "ta": "மூன்றாம் வரிசை இருக்கைகள்"
+          }
+        },
+        {
+          "key": "downhill_assist",
+          "section": "safety",
+          "label": {
+            "en": "Downhill assist control",
+            "si": "බෑවුම් බැසීමේ සහාය (Downhill assist)",
+            "ta": "இறக்க உதவி கட்டுப்பாடு (Downhill assist)"
+          }
         }
       ]
     }
