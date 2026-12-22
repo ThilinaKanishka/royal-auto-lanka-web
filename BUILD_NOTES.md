@@ -648,6 +648,77 @@ Carsensor addresses are in brackets.
     table (model, generation, years, grades, photos) and the list of what was
     not found.
 
+#### Honda
+
+Made the same way as Toyota and Nissan. The model list is
+`scripts/research/honda-models.mjs` (`models.mjs` joins it to the others).
+Carsensor's Honda pages are cached under `honda/` in the cache folder
+(this session: `C:\Users\KMN IT\AppData\Local\Temp\claude\s\030541225441\scratchpad\cache`;
+it is temporary). Every Honda model uses **mergeBody**: a grade is the trim name
+only, so gearbox and door versions are one grade, and 2WD / 4WD stay variants.
+Officially separate model names sold alongside go into the same generation with
+a prefix: Civic "Ferio …", "Coupe …", "Type R …", "GX …" (natural gas),
+"Hybrid …"; Fit "Hybrid …" (GE); Freed "Spike …" (GB3) and "Freed+ …" (GB5);
+CR-V "e:FCEV" (RS). The photo script now knows the Honda brand.
+
+- **Batch 1** (Vezel RU / RV, Fit GD / GE / GK / GR, Grace GM, Civic SL / AG /
+  EF / EG / EK / EU / FD / FB / FC / FL): built 2026-12-22.
+  - Civic 1979–1987 (SL, 2nd generation; AG, 3rd generation "Wonder Civic") are
+    not on Carsensor: entered by `manual-honda-batch-1.mjs` from Honda's own spec
+    sheets (honda.co.jp/auto-archive/civic/…). The archive keeps the line-up when
+    each model ended, so grades dropped earlier in a generation are missing.
+    Honda gives 10-mode and 60 km/h fuel figures only, which the schema has no
+    test for: fuel economy is left empty. Hondamatic counts as automatic. The
+    1983–1987 5-door Civic Shuttle is left for the Civic Shuttle file (batch 7).
+    The 1979–1983 Civic Country wagon is a grade ("1.5 Country") of SL.
+  - Civic FB (9th generation, 2011–2015): Japan only had the Type R (FK2, from
+    Carsensor). The sedan grades (1.8S, 2.0S, 2.0 Navi, 1.5 Hybrid) are
+    Malaysian, from paultan.org research pages; engine codes and chassis codes
+    are not given there and are left empty. Run `build-carsensor.mjs honda-civic`
+    first, then `manual-honda-batch-1.mjs` (the rebuild drops the FB sedan grades).
+  - Not covered: Civic 8th-generation European hatchback (FK / FN) and other
+    export-only Civics.
+- **Batch 2** (CR-V RD1 / RD4 / RE / RM / RW / RS, Insight ZE1 / ZE2 / ZE4 /
+  RM7, Freed GB3 / GB5 / GT, Shuttle GG (Fit Shuttle) / GK): built 2026-12-22,
+  all from Carsensor. CR-V RW has both "Hybrid EX" and "e:HEV EX" grades:
+  Honda renamed Hybrid to e:HEV in 2020 and the catalogue lists both. RS starts
+  in 2024 here (the Japanese e:FCEV; the e:HEV came to Japan in 2026). Insight
+  RM7 is the 2026 electric Insight.
+- **Names transliterated (no English spelling found from Honda; please check):**
+  Fit "Number 1 Edition" (ナンバー1エディション), "Casa" (カーサ), "Maison"
+  (メゾン), "Welcome Edition", "Fine Edition", "Fine Style"; Civic "Extra"
+  (エキストラ), "Formula" (フォーミラ / フォーミュラ), "Quality Edition",
+  "Clean Edition", "Car of the Year Award Commemorative Edition" (and the
+  Japan COTY / RJC special edition), "INTRAC" (イントラック); Vezel
+  "Brilliant" (ブリリアント); CR-V "Fullmark" (フルマーク), "Performa"
+  (パフォーマ), "Navio" (ナビオ), "Smartscape", "Activescape", "Dressy",
+  "Masterpiece"; Fit Shuttle "Fine Line" (ファインライン); Freed "Flex",
+  "Just Selection", "AIR Biz" (エアー ビズ); Insight "Internavi Select",
+  "Honda ON Limited Edition". Confirmed on Honda pages: "She's" (シーズ),
+  "TRAILSPORT" (トレイルスポーツ). Nameless base trims are "Standard"
+  (Carsensor's ベースモデル).
+
+#### Honda: what is left
+
+Done: batches 1–2. Next, 2 batches per session (Carsensor addresses in brackets):
+
+3. City (`city`), Accord (`accord`, `accord_hybrid`, `accord_plugin_hybrid`,
+   `accord_coupe`, `accord_aerodeck`, `accord_ca`, `accord_inspire`),
+   Stepwgn (`step_wgn`), Odyssey (`odyssey`). Also check `grace` against City
+   abroad and `jade`.
+4. Airwave (`airwave`), Fit Aria (`fit_aria`), HR-V (`hr-v`), N-WGN (`n_wgn`).
+5. N-Box (`n_box`, `n_box_plus`, `n_box_slash`), N-One (`n_one`, `n_one_e`),
+   Stream (`stream`), Mobilio (`mobilio`, `mobilio_spike`).
+6. Elysion (`elysion`), Crossroad (`crossroad`), Integra (`integra`,
+   `integra_sedan`, `integra_r`, `integra_r_sedan`, `integra_sj`), Prelude
+   (`prelude`, `prelude_inx`).
+7. CR-Z (`cr-z`), Logo (`logo`), Life (`life`), Civic Shuttle / Orthia /
+   Partner (`civic_shuttle`, `orthia`, `partner`, `civic_pro`).
+8. Accord Wagon (`accord_wagon`, `accord_tourer`), Acty / Vamos (`acty`,
+   `acty_truck`, `vamos`, `vamos_hobio`, `vamos_hobio_van`), ZR-V (`zr_v`),
+   WR-V (`wr_v`).
+9. Element (`element`), MDX (`mdx`).
+
 ## Seasonal themes (branch feature/seasonal-themes)
 
 ### Progress (update after every step; a new chat continues from here)
