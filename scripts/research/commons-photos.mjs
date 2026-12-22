@@ -22,6 +22,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Export names and category hints of the models whose files aren't in toyota-models.mjs */
 const ALIASES = { Vitz: ["Yaris"], Aqua: ["Prius c"], Passo: ["Daihatsu Boon"], Yaris: [] };
 const HINTS = {
+  "honda-civic": { SL: ["Honda Civic (1979) hatchback", "Honda Civic (1979) sedan", "Honda Civic (1979)"], AG: ["Honda Civic (1983) hatchback", "Honda Civic (1983) sedan", "Honda Civic (1983)"] },
   "toyota-passo": { C10: ["Daihatsu Boon (M300)"], C30: ["Toyota Passo (AC30)", "Daihatsu Boon (M600)"] },
   "toyota-yaris": { XP210: ["Toyota Yaris (XP210)"] },
   "nissan-dualis": { J11: ["Nissan Qashqai (J11)"], J12: ["Nissan Qashqai (J12)"] },
@@ -72,7 +73,7 @@ const LICENCE_OK = /^(CC BY(-SA)? \d(\.\d)?( [a-z]{2})?|CC BY(-SA)?|CC0|Public d
 const LICENCE_BAD = /NC|ND|GFDL only|fair use/i;
 
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const brandName = (name) => (/^(Daihatsu|Lexus|Subaru|Nissan|Datsun|Infiniti)\b/i.test(name) ? name : `Toyota ${name}`);
+const brandName = (name) => (/^(Daihatsu|Lexus|Subaru|Nissan|Datsun|Infiniti|Honda|Acura)\b/i.test(name) ? name : `Toyota ${name}`);
 
 /** Codes that identify the generation in a file or category name: XP90, NCP91, KSP90… */
 const genCodes = (gen) => [gen.code, ...(gen.chassisCodes ?? []), gen.localName].filter(Boolean).map(norm);
@@ -208,7 +209,7 @@ if (process.argv[1]?.endsWith("commons-photos.mjs")) {
     const file = path.join(DIR, `${name}.json`);
     const data = JSON.parse(await readFile(file, "utf8"));
     const cfg = MODELS.find((m) => m.file === name);
-    const models = [data.model, ...(cfg?.aliases ?? ALIASES[data.model] ?? [])].map((m) => (data.brand === "Toyota" || /^(Nissan|Datsun|Infiniti) /.test(m) ? m : `${data.brand} ${m}`));
+    const models = [data.model, ...(cfg?.aliases ?? ALIASES[data.model] ?? [])].map((m) => (data.brand === "Toyota" || /^(Nissan|Datsun|Infiniti|Honda|Acura) /.test(m) ? m : `${data.brand} ${m}`));
     for (const g of data.generations) {
       if (g.images?.length) {
         console.log(`${name} ${g.code}: has ${g.images.length} photos, kept`);
@@ -218,6 +219,8 @@ if (process.argv[1]?.endsWith("commons-photos.mjs")) {
         const hints = cfg?.gens.find((x) => x.code === g.code)?.commons ?? HINTS[name]?.[g.code];
         const { images, cats } = await photosFor(models, { ...g, commons: hints });
         if (images.length) g.images = images;
+        // Saved after every generation, so a stalled run keeps what it found
+        await writeFile(file, JSON.stringify(data, null, 2) + "\n");
         console.log(`${name} ${g.code}: ${images.length} photos (${images.map((i) => i.category).join(", ") || "none"}) from ${cats.join(", ") || "no category found"}`);
       } catch (e) {
         console.log(`${name} ${g.code}: photo search failed (${e.message})`);

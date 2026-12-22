@@ -1,0 +1,2239 @@
+{
+  "$schema": "./schema.json",
+  "brand": "Honda",
+  "model": "Insight",
+  "tagline": {
+    "en": "Economical hybrid car",
+    "si": "ඉන්ධන පිරිමසින හයිබ්‍රිඩ් රථය",
+    "ta": "எரிபொருள் சிக்கனமான ஹைப்ரிட் கார்"
+  },
+  "generations": [
+    {
+      "code": "ZE1",
+      "chassisCodes": [
+        "ZE1"
+      ],
+      "localName": "ZE1",
+      "productionStart": 1999,
+      "productionEnd": 2006,
+      "bodyType": "coupe",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Standard",
+          "variants": [
+            {
+              "engineCode": "ECA-MF2",
+              "engineCc": 995,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 51.5,
+              "torqueNm": 92,
+              "fuelEconomy": {
+                "kmpl": 32,
+                "mode": "10-15"
+              },
+              "weightKg": 850,
+              "seats": 2,
+              "modelCodes": [
+                "AAA-ZE1",
+                "YA-ZE1",
+                "HN-ZE1"
+              ],
+              "tyreFront": "165/65R14",
+              "wheelSize": 14
+            }
+          ],
+          "colours": [
+            {
+              "ja": "シルバーストーン・メタリック",
+              "en": "Silver Stone Metallic"
+            },
+            {
+              "ja": "ベルリナブラック",
+              "en": null
+            },
+            {
+              "ja": "ニューフォーミュラレッド",
+              "en": null
+            },
+            {
+              "ja": "グランプリホワイト",
+              "en": null
+            },
+            {
+              "ja": "ロイヤルネイビーブルー・パール",
+              "en": "Royal Navy Blue Pearl"
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "abs": true,
+            "brake_assist": true,
+            "keyless_entry": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "alloy_wheels": true,
+            "privacy_glass": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Honda_Insight_(ZE1)_front.JPG",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Honda_Insight_Hybrid_ZE1_rear_three_quarters_near_Calais.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: Charles01 / Wikimedia Commons",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2001_Honda_Insight_Hybrid_1.0i_(Interior).jpg",
+          "category": "interior",
+          "credit": "Photo: DieselFordMondeo / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "ZE2",
+      "chassisCodes": [
+        "ZE2",
+        "ZE3"
+      ],
+      "localName": "ZE2",
+      "productionStart": 2009,
+      "productionEnd": 2014,
+      "bodyType": "hatchback",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "hid_headlamps",
+          "section": "exterior",
+          "label": {
+            "en": "HID headlamps",
+            "si": "HID හෙඩ්ලයිට්",
+            "ta": "HID முகப்பு விளக்குகள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "navigation",
+          "section": "technology",
+          "label": {
+            "en": "Navigation (factory)",
+            "si": "නැවිගේෂන් (කර්මාන්තශාලා)",
+            "ta": "வழிசெலுத்தல் (தொழிற்சாலை)"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "G",
+          "variants": [
+            {
+              "engineCode": "LDA",
+              "engineCc": 1339,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 27.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1190,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE2"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "アラバスターシルバー・メタリック",
+              "en": null
+            },
+            {
+              "ja": "ポリッシュドメタル・メタリック",
+              "en": null
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムブロンズ・パール",
+              "en": "Premium Bronze Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムゴールドパープル・パール",
+              "en": "Premium Gold Purple Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "L",
+          "variants": [
+            {
+              "engineCode": "LDA",
+              "engineCc": 1339,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 27.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1190,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE2"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "アラバスターシルバー・メタリック",
+              "en": null
+            },
+            {
+              "ja": "ポリッシュドメタル・メタリック",
+              "en": null
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムホワイトパール",
+              "en": "Premium White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムゴールドパープル・パール",
+              "en": "Premium Gold Purple Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "LS",
+          "variants": [
+            {
+              "engineCode": "LDA",
+              "engineCc": 1339,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 26,
+                "mode": "JC08"
+              },
+              "weightKg": 1190,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE2"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ミラノレッド",
+              "en": null
+            },
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "アラバスターシルバー・メタリック",
+              "en": null
+            },
+            {
+              "ja": "ポリッシュドメタル・メタリック",
+              "en": null
+            },
+            {
+              "ja": "シャーベットブルー・メタリック",
+              "en": "Sherbet Blue Metallic"
+            },
+            {
+              "ja": "アーバンチタニウム・メタリック",
+              "en": "Urban Titanium Metallic"
+            },
+            {
+              "ja": "プレミアムディープバイオレット・パール",
+              "en": "Premium Deep Violet Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "G HDD Navi Special Edition",
+          "variants": [
+            {
+              "engineCode": "LDA",
+              "engineCc": 1339,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 64.7,
+              "torqueNm": 121,
+              "fuelEconomy": {
+                "kmpl": 26,
+                "mode": "JC08"
+              },
+              "weightKg": 1190,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE2"
+              ],
+              "tyreFront": "175/65R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ダークルビーレッド・パール",
+              "en": "Dark Ruby Red Pearl"
+            },
+            {
+              "ja": "アーバンチタニウム・メタリック",
+              "en": "Urban Titanium Metallic"
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "traction_control": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "navigation": true,
+            "rear_camera": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Exclusive XG",
+          "variants": [
+            {
+              "engineCode": "LEA",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 81.6,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 23.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1200,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE3"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "ブリリアントスカイ・メタリック",
+              "en": "Brilliant Sky Metallic"
+            },
+            {
+              "ja": "ミラノレッド",
+              "en": null
+            },
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "アラバスターシルバー・メタリック",
+              "en": null
+            },
+            {
+              "ja": "ポリッシュドメタル・メタリック",
+              "en": null
+            },
+            {
+              "ja": "シャーベットブルー・メタリック",
+              "en": "Sherbet Blue Metallic"
+            },
+            {
+              "ja": "アーバンチタニウム・メタリック",
+              "en": "Urban Titanium Metallic"
+            },
+            {
+              "ja": "プレミアムディープバイオレット・パール",
+              "en": "Premium Deep Violet Pearl",
+              "option": true
+            },
+            {
+              "ja": "スペクトラムホワイト・パール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            },
+            {
+              "ja": "スーパープラチナアクア・メタリック",
+              "en": "Super Platinum Aqua Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレミアムディープロッソ・パール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "プレミアムダイナミックブルー・パール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "プレミアムブロンズ・パール",
+              "en": "Premium Bronze Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": false,
+            "leather_seats": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": false,
+            "hid_headlamps": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "rear_camera": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Exclusive XL",
+          "variants": [
+            {
+              "engineCode": "LEA",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 81.6,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 23.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1210,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE3"
+              ],
+              "tyreFront": "185/60R15",
+              "wheelSize": 15
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "アラバスターシルバー・メタリック",
+              "en": null
+            },
+            {
+              "ja": "ポリッシュドメタル・メタリック",
+              "en": null
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムブロンズ・パール",
+              "en": "Premium Bronze Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムゴールドパープル・パール",
+              "en": "Premium Gold Purple Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": false,
+            "airbag_curtain": false,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": false,
+            "front_seat_heaters": false,
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": false,
+            "rear_camera": false,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "Exclusive XL Internavi Select",
+          "variants": [
+            {
+              "engineCode": "LEA",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "cvt",
+              "driveType": "2wd",
+              "powerKw": 81.6,
+              "torqueNm": 142,
+              "fuelEconomy": {
+                "kmpl": 22.2,
+                "mode": "JC08"
+              },
+              "weightKg": 1210,
+              "seats": 5,
+              "modelCodes": [
+                "DAA-ZE3"
+              ],
+              "tyreFront": "185/55R16",
+              "wheelSize": 16
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "アラバスターシルバー・メタリック",
+              "en": null
+            },
+            {
+              "ja": "ポリッシュドメタル・メタリック",
+              "en": null
+            },
+            {
+              "ja": "プレミアムホワイト・パール",
+              "en": "Premium White Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムブロンズ・パール",
+              "en": "Premium Bronze Pearl",
+              "option": true
+            },
+            {
+              "ja": "プレミアムゴールドパープル・パール",
+              "en": "Premium Gold Purple Pearl",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "airbag_curtain": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "keyless_entry": true,
+            "push_start": false,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "front_seat_heaters": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "alloy_wheels": true,
+            "hid_headlamps": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "navigation": true,
+            "rear_camera": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2010_Honda_Insight_LX_in_Alabaster_Silver_Metallic,_Front_Left,_12-15-2021.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Elise240SX / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Honda_EV_02.JPG",
+          "category": "exterior_rear",
+          "credit": "Photo: toshinori baba / Wikimedia Commons",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "code": "ZE4",
+      "chassisCodes": [
+        "ZE4"
+      ],
+      "localName": "ZE4",
+      "productionStart": 2018,
+      "productionEnd": 2022,
+      "bodyType": "sedan",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "front_fog_lamps",
+          "section": "exterior",
+          "label": {
+            "en": "Front fog lamps",
+            "si": "ඉදිරි මීදුම් ලාම්පු",
+            "ta": "முன் பனி விளக்குகள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "idle_stop",
+          "section": "technology",
+          "label": {
+            "en": "Idle stop",
+            "si": "අයිඩ්ලින් නැවැත්වීම (Idle stop)",
+            "ta": "ஐடில் ஸ்டாப்"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "LX",
+          "variants": [
+            {
+              "engineCode": "LEB",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 28.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1370,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZE4"
+              ],
+              "tyreFront": "215/55R16",
+              "wheelSize": 16
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "コスミックブルー・メタリック",
+              "en": "Cosmic Blue Metallic"
+            },
+            {
+              "ja": "プラチナホワイト・パール",
+              "en": "Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "スーパープラチナグレー・メタリック",
+              "en": "Super Platinum Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": false,
+            "power_driver_seat": false,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": false,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "EX",
+          "variants": [
+            {
+              "engineCode": "LEB",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 25.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1390,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZE4"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
+            }
+          ],
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "コスミックブルー・メタリック",
+              "en": "Cosmic Blue Metallic"
+            },
+            {
+              "ja": "プレミアムクリスタルレッド・メタリック",
+              "en": "Premium Crystal Red Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイト・パール",
+              "en": "Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "スーパープラチナグレー・メタリック",
+              "en": "Super Platinum Gray Metallic",
+              "option": true
+            },
+            {
+              "ja": "プレミアムクリスタルブルー・メタリック",
+              "en": "Premium Crystal Blue Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": {
+              "en": "Option",
+              "si": "විකල්ප",
+              "ta": "விருப்பத்தேர்வு"
+            },
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "EX Prime Style",
+          "variants": [
+            {
+              "engineCode": "LEB",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 25.6,
+                "mode": "WLTC"
+              },
+              "weightKg": 1390,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZE4"
+              ],
+              "tyreFront": "215/50R17",
+              "wheelSize": 17
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "コスミックブルー・メタリック",
+              "en": "Cosmic Blue Metallic"
+            },
+            {
+              "ja": "シルバーミストグリーン・メタリック",
+              "en": "Silver Mist Green Metallic"
+            },
+            {
+              "ja": "プラチナホワイト・パール",
+              "en": "Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "スーパープラチナグレー・メタリック",
+              "en": "Super Platinum Gray Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": false,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        },
+        {
+          "name": "EX Black Style",
+          "variants": [
+            {
+              "engineCode": "LEB",
+              "engineCc": 1496,
+              "fuelType": "petrol",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 80.2,
+              "torqueNm": 134,
+              "fuelEconomy": {
+                "kmpl": 24.4,
+                "mode": "WLTC"
+              },
+              "weightKg": 1390,
+              "seats": 5,
+              "modelCodes": [
+                "6AA-ZE4"
+              ],
+              "tyreFront": "235/40R18",
+              "wheelSize": 18
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "プレミアムクリスタルレッド・メタリック",
+              "en": "Premium Crystal Red Metallic",
+              "option": true
+            },
+            {
+              "ja": "プラチナホワイト・パール",
+              "en": "Platinum White Pearl",
+              "option": true
+            },
+            {
+              "ja": "ルーセブラック・メタリック",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "プレミアムクリスタルブルー・メタリック",
+              "en": "Premium Crystal Blue Metallic",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "front_fog_lamps": true,
+            "privacy_glass": true,
+            "rear_spoiler": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "idle_stop": true
+          }
+        }
+      ],
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_LX_(6AA-ZE4)_front.jpg",
+          "category": "exterior_front",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_LX_(6AA-ZE4)_rear.jpg",
+          "category": "exterior_rear",
+          "credit": "Photo: Tokumeigakarinoaoshima / Wikimedia Commons",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "code": "RM7",
+      "chassisCodes": [
+        "RM7"
+      ],
+      "localName": "RM7",
+      "productionStart": 2026,
+      "productionEnd": null,
+      "bodyType": "suv",
+      "features": [
+        {
+          "key": "airbag_driver",
+          "section": "safety",
+          "label": {
+            "en": "Driver airbag",
+            "si": "රියදුරු එයාර්බෑගය",
+            "ta": "ஓட்டுநர் ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_passenger",
+          "section": "safety",
+          "label": {
+            "en": "Front passenger airbag",
+            "si": "ඉදිරි මගී එයාර්බෑගය",
+            "ta": "முன் பயணி ஏர்பேக்"
+          }
+        },
+        {
+          "key": "airbag_side",
+          "section": "safety",
+          "label": {
+            "en": "Side airbags",
+            "si": "පැති එයාර්බෑග්",
+            "ta": "பக்க ஏர்பேக்குகள்"
+          }
+        },
+        {
+          "key": "airbag_curtain",
+          "section": "safety",
+          "label": {
+            "en": "Curtain airbags",
+            "si": "තිර එයාර්බෑග් (Curtain)",
+            "ta": "திரை ஏர்பேக்குகள் (Curtain)"
+          }
+        },
+        {
+          "key": "abs",
+          "section": "safety",
+          "label": {
+            "en": "ABS",
+            "si": "ABS",
+            "ta": "ABS"
+          }
+        },
+        {
+          "key": "brake_assist",
+          "section": "safety",
+          "label": {
+            "en": "Brake assist",
+            "si": "තිරිංග සහාය (Brake assist)",
+            "ta": "பிரேக் உதவி (Brake assist)"
+          }
+        },
+        {
+          "key": "stability_control",
+          "section": "safety",
+          "label": {
+            "en": "Stability control (VSC)",
+            "si": "ස්ථායිතා පාලනය (VSC)",
+            "ta": "நிலைத்தன்மைக் கட்டுப்பாடு (VSC)"
+          }
+        },
+        {
+          "key": "traction_control",
+          "section": "safety",
+          "label": {
+            "en": "Traction control",
+            "si": "ට්‍රැක්ෂන් පාලනය",
+            "ta": "இழுவைக் கட்டுப்பாடு (Traction control)"
+          }
+        },
+        {
+          "key": "isofix",
+          "section": "safety",
+          "label": {
+            "en": "ISOFIX child seat mounts",
+            "si": "ISOFIX ළමා ආසන සවිකිරීම්",
+            "ta": "ISOFIX குழந்தை இருக்கை பொருத்தம்"
+          }
+        },
+        {
+          "key": "collision_mitigation",
+          "section": "safety",
+          "label": {
+            "en": "Pre-collision braking",
+            "si": "ගැටුම් වැළැක්වීමේ තිරිංග",
+            "ta": "மோதல் தவிர்ப்பு பிரேக்"
+          }
+        },
+        {
+          "key": "lane_assist",
+          "section": "safety",
+          "label": {
+            "en": "Lane assist",
+            "si": "මංතීරු සහාය (Lane assist)",
+            "ta": "பாதை உதவி (Lane assist)"
+          }
+        },
+        {
+          "key": "pedal_misapplication",
+          "section": "safety",
+          "label": {
+            "en": "Pedal misapplication prevention",
+            "si": "ඇක්සලරේටරය වැරදීමෙන් පෑගීම වැළැක්වීම",
+            "ta": "ஆக்சிலரேட்டர் தவறான அழுத்த தடுப்பு"
+          }
+        },
+        {
+          "key": "auto_high_beam",
+          "section": "safety",
+          "label": {
+            "en": "Automatic high beam",
+            "si": "ස්වයංක්‍රීය හයි බීම්",
+            "ta": "தானியங்கி ஹை பீம்"
+          }
+        },
+        {
+          "key": "blind_spot_monitor",
+          "section": "safety",
+          "label": {
+            "en": "Blind spot monitor",
+            "si": "අන්ධ කලාප මොනිටරය",
+            "ta": "பார்வையற்ற பகுதி கண்காணிப்பு"
+          }
+        },
+        {
+          "key": "keyless_entry",
+          "section": "comfort",
+          "label": {
+            "en": "Keyless entry",
+            "si": "යතුරු රහිත ඇතුළුවීම",
+            "ta": "சாவியில்லா நுழைவு"
+          }
+        },
+        {
+          "key": "push_start",
+          "section": "comfort",
+          "label": {
+            "en": "Push-button start",
+            "si": "බොත්තමෙන් එන්ජිම පණගැන්වීම",
+            "ta": "பொத்தான் மூலம் இயக்கம்"
+          }
+        },
+        {
+          "key": "power_windows",
+          "section": "comfort",
+          "label": {
+            "en": "Power windows",
+            "si": "විදුලි කවුළු",
+            "ta": "மின் ஜன்னல்கள்"
+          }
+        },
+        {
+          "key": "auto_air_conditioning",
+          "section": "comfort",
+          "label": {
+            "en": "Automatic climate control",
+            "si": "ස්වයංක්‍රීය වායුසමීකරණය",
+            "ta": "தானியங்கி ஏர் கண்டிஷனிங்"
+          }
+        },
+        {
+          "key": "cruise_control",
+          "section": "comfort",
+          "label": {
+            "en": "Cruise control",
+            "si": "ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "adaptive_cruise",
+          "section": "comfort",
+          "label": {
+            "en": "Adaptive cruise control",
+            "si": "ඇඩැප්ටිව් ක්‍රූස් කන්ට්‍රෝල්",
+            "ta": "தகவமைப்பு குரூஸ் கட்டுப்பாடு"
+          }
+        },
+        {
+          "key": "leather_seats",
+          "section": "comfort",
+          "label": {
+            "en": "Leather seats",
+            "si": "සම් ආසන",
+            "ta": "தோல் இருக்கைகள்"
+          }
+        },
+        {
+          "key": "power_driver_seat",
+          "section": "comfort",
+          "label": {
+            "en": "Power driver's seat",
+            "si": "විදුලි රියදුරු ආසනය",
+            "ta": "மின் ஓட்டுநர் இருக்கை"
+          }
+        },
+        {
+          "key": "front_seat_heaters",
+          "section": "comfort",
+          "label": {
+            "en": "Front seat heaters",
+            "si": "ඉදිරි ආසන උණුසුම් කිරීම",
+            "ta": "முன் இருக்கை ஹீட்டர்"
+          }
+        },
+        {
+          "key": "alloy_wheels",
+          "section": "exterior",
+          "label": {
+            "en": "Alloy wheels",
+            "si": "ඇලෝයි රෝද",
+            "ta": "அலாய் சக்கரங்கள்"
+          }
+        },
+        {
+          "key": "privacy_glass",
+          "section": "exterior",
+          "label": {
+            "en": "Privacy glass",
+            "si": "අඳුරු වීදුරු (Privacy glass)",
+            "ta": "இருண்ட கண்ணாடி (Privacy glass)"
+          }
+        },
+        {
+          "key": "sunroof",
+          "section": "exterior",
+          "label": {
+            "en": "Sunroof",
+            "si": "සන්රූෆ්",
+            "ta": "சன்ரூஃப்"
+          }
+        },
+        {
+          "key": "rear_spoiler",
+          "section": "exterior",
+          "label": {
+            "en": "Rear spoiler",
+            "si": "පසු ස්පොයිලරය",
+            "ta": "பின் ஸ்பாய்லர்"
+          }
+        },
+        {
+          "key": "power_back_door",
+          "section": "exterior",
+          "label": {
+            "en": "Power tailgate",
+            "si": "විදුලි පසු දොර",
+            "ta": "மின் பின் கதவு"
+          }
+        },
+        {
+          "key": "rear_camera",
+          "section": "technology",
+          "label": {
+            "en": "Reversing camera",
+            "si": "පසුපස කැමරාව",
+            "ta": "பின்புற கேமரா"
+          }
+        },
+        {
+          "key": "parking_sensors",
+          "section": "technology",
+          "label": {
+            "en": "Parking sensors",
+            "si": "පාකින් සංවේදක",
+            "ta": "பார்க்கிங் சென்சார்கள்"
+          }
+        },
+        {
+          "key": "parking_assist",
+          "section": "technology",
+          "label": {
+            "en": "Intelligent parking assist",
+            "si": "ස්වයංක්‍රීය පාකින් සහාය",
+            "ta": "தானியங்கி பார்க்கிங் உதவி"
+          }
+        }
+      ],
+      "grades": [
+        {
+          "name": "Standard",
+          "variants": [
+            {
+              "engineCode": "MCF62",
+              "fuelType": "electric",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 150,
+              "torqueNm": 310,
+              "weightKg": 1770,
+              "seats": 5,
+              "modelCodes": [
+                "ZAA-RM7"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "オブシダンブルー・パール",
+              "en": null
+            },
+            {
+              "ja": "ダイヤモンドダスト・パール",
+              "en": null,
+              "option": true
+            },
+            {
+              "ja": "スレートグレー・パール",
+              "en": "Slate Gray Pearl",
+              "option": true
+            },
+            {
+              "ja": "アクアトパーズ・メタリックII",
+              "en": "Aqua Topaz Metallic II",
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": true
+          }
+        },
+        {
+          "name": "Honda ON Limited Edition",
+          "variants": [
+            {
+              "engineCode": "MCF62",
+              "fuelType": "electric",
+              "transmission": "automatic",
+              "driveType": "2wd",
+              "powerKw": 150,
+              "torqueNm": 310,
+              "weightKg": 1770,
+              "seats": 5,
+              "modelCodes": [
+                "ZAA-RM7"
+              ],
+              "tyreFront": "225/50R18",
+              "wheelSize": 18
+            }
+          ],
+          "interior": {
+            "seatMaterial": {
+              "en": "Leather",
+              "si": "සම්",
+              "ta": "தோல்"
+            }
+          },
+          "colours": [
+            {
+              "ja": "クリスタルブラック・パール",
+              "en": "Crystal Black Pearl"
+            },
+            {
+              "ja": "ダイヤモンドダスト・パール",
+              "en": null,
+              "option": true
+            }
+          ],
+          "features": {
+            "airbag_driver": true,
+            "airbag_passenger": true,
+            "airbag_side": true,
+            "airbag_curtain": true,
+            "abs": true,
+            "brake_assist": true,
+            "stability_control": true,
+            "traction_control": true,
+            "isofix": true,
+            "collision_mitigation": true,
+            "lane_assist": true,
+            "pedal_misapplication": true,
+            "auto_high_beam": true,
+            "blind_spot_monitor": true,
+            "keyless_entry": true,
+            "push_start": true,
+            "power_windows": true,
+            "auto_air_conditioning": true,
+            "cruise_control": true,
+            "adaptive_cruise": true,
+            "leather_seats": true,
+            "power_driver_seat": true,
+            "front_seat_heaters": true,
+            "alloy_wheels": true,
+            "privacy_glass": true,
+            "sunroof": true,
+            "rear_spoiler": true,
+            "power_back_door": true,
+            "rear_camera": true,
+            "parking_sensors": true,
+            "parking_assist": true
+          }
+        }
+      ]
+    }
+  ]
+}

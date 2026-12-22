@@ -132,7 +132,7 @@ export async function buildModel(cfg) {
 if (isMain) for (const name of wanted) {
   const cfg = MODELS.find((m) => m.file === name);
   if (!cfg) {
-    console.error(`No model "${name}" in toyota-models.mjs or nissan-models.mjs`);
+    console.error(`No model "${name}" in toyota-models.mjs, nissan-models.mjs or honda-models.mjs`);
     problems++;
     continue;
   }
